@@ -53,3 +53,34 @@ As the plan says. Local runs and CI e2e use the in-memory mock.
 `rare-answer-trivia.vercel.app` belongs to an unrelated app, so Vercel gave this
 project the `-delta` address. The deploy smoke test uses it and also checks that
 the home page names this app, so it can never pass against another site.
+
+## 2026-12-18 — Matching details the plan left open
+
+- Length limits (under 2, over 60) apply to the trimmed raw input.
+- The edit allowance uses the shorter of the two normalized strings.
+- The digit rule is symmetric: input and candidate must have the same digit
+  tokens. So "1.6" never matches "1.8", and a number can't be dropped or added.
+- Rejects compete like answers in fuzzy matching; if a reject is the closest
+  candidate, or ties the closest answer, the input is a miss.
+- Every candidate is searched to depth 3 so the runner-up margin uses real
+  distances.
+
+## 2026-12-18 — Reuse cooldown means "at least N days apart"
+
+A prompt used on day d may be used again on day d + reuseCooldownDays. This is
+what makes the plan's readiness number work (147 prompts = 7 per day × 21).
+
+## 2026-12-18 — Scheduler fill order
+
+Least recently used first, ties broken by a hash of slug, date and prompt id.
+It takes 2 easy prompts (mean pop under 2.5) first, then fills the rest with
+harder prompts before easy ones, so easy prompts stay free for later days.
+
+## 2026-12-18 — The first tier must have maxShare 1.0
+
+So every estimate lands in some tier.
+
+## 2026-12-18 — Coverage gate
+
+`pnpm test:coverage` fails under 95% line coverage on `src/lib`. CI runs it in
+place of `pnpm test`.

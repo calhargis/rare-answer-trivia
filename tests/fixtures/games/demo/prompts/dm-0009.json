@@ -1,0 +1,80 @@
+{
+  "id": "dm-0009",
+  "text": "Name a month of the year",
+  "tags": ["months"],
+  "answers": [
+    {
+      "id": "january",
+      "display": "January",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "february",
+      "display": "February",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "march",
+      "display": "March",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "april",
+      "display": "April",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "may",
+      "display": "May",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "june",
+      "display": "June",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "july",
+      "display": "July",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "august",
+      "display": "August",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "september",
+      "display": "September",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "october",
+      "display": "October",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "november",
+      "display": "November",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "december",
+      "display": "December",
+      "aliases": [],
+      "pop": 2
+    }
+  ],
+  "smallSet": true
+}
