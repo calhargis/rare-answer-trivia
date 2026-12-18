@@ -1,0 +1,53 @@
+name: Weekly report
+
+on:
+  schedule:
+    - cron: "0 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    env:
+      KV_REST_API_URL: ${{ secrets.KV_REST_API_URL }}
+      KV_REST_API_READ_ONLY_TOKEN: ${{ secrets.KV_REST_API_READ_ONLY_TOKEN }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: npm install --global vercel@69.5.1
+      - run: pnpm -s ops:report > "$RUNNER_TEMP/report.md"
+      - run: pnpm -s content:runway --json > "$RUNNER_TEMP/runway.json"
+      - name: Create or update this week's report issue
+        run: |
+          title="Weekly report $(date -u +%F)"
+          num="$(gh issue list --repo "$GITHUB_REPOSITORY" --label weekly-report --state all --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --label weekly-report --body-file "$RUNNER_TEMP/report.md"
+          fi
+      - name: Open a runway issue if any game has under 14 days scheduled
+        run: |
+          low="$(jq -r '[.games[] | select(.low) | "\(.game) (\(.days) days)"] | join(", ")' "$RUNNER_TEMP/runway.json")"
+          [ -z "$low" ] && exit 0
+          body="Under 14 days of puzzles scheduled: $low. Write prompts (skill: write-prompts) and run pnpm content:schedule <slug> --days 30."
+          num="$(gh issue list --repo "$GITHUB_REPOSITORY" --label runway --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Content runway is low" --label runway --body "$body"
+          fi

@@ -290,6 +290,50 @@ function ensureGithubSecrets(p: Project) {
   }
 }
 
+/** Issue labels the workflows and the about page use. */
+const LABELS: [string, string, string][] = [
+  ["weekly-report", "1d76db", "Weekly ops report"],
+  ["runway", "d93f0b", "A game has under 14 days scheduled"],
+  ["missing-answer", "fbca04", "A player suggested a missing answer"],
+];
+
+function ensureLabels() {
+  const have = new Set(
+    run("gh", [
+      "label",
+      "list",
+      "--repo",
+      GITHUB_REPO,
+      "--limit",
+      "200",
+      "--json",
+      "name",
+      "--jq",
+      ".[].name",
+    ])
+      .split("\n")
+      .filter(Boolean),
+  );
+  for (const [name, color, description] of LABELS) {
+    if (have.has(name)) {
+      log({ step: `GitHub label ${name}`, result: "reused" });
+      continue;
+    }
+    run("gh", [
+      "label",
+      "create",
+      name,
+      "--repo",
+      GITHUB_REPO,
+      "--color",
+      color,
+      "--description",
+      description,
+    ]);
+    log({ step: `GitHub label ${name}`, result: "created" });
+  }
+}
+
 function main() {
   const p = ensureProject();
   checkNoGitLink(p);
@@ -297,6 +341,7 @@ function main() {
   writeLocalLink(p);
   ensureRedisConnected(p);
   ensureGithubSecrets(p);
+  ensureLabels();
   if (asJson)
     console.log(
       JSON.stringify(

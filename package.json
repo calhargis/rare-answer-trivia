@@ -21,7 +21,12 @@
     "ops:redis-check": "tsx scripts/redis-check.ts",
     "new-game": "tsx scripts/new-game.ts",
     "ops:export": "tsx scripts/nightly-export.ts",
-    "content:stats": "tsx scripts/content-stats.ts"
+    "content:stats": "tsx scripts/content-stats.ts",
+    "ops:misses": "tsx scripts/ops-misses.ts",
+    "ops:tiers": "tsx scripts/ops-tiers.ts",
+    "ops:usage": "tsx scripts/ops-usage.ts",
+    "ops:report": "tsx scripts/ops-report.ts",
+    "domains:sync": "tsx scripts/domains-sync.ts"
   },
   "dependencies": {
     "@upstash/redis": "^1.41.1",
