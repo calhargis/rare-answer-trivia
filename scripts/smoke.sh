@@ -23,7 +23,20 @@ if [ -d games ]; then
   for dir in games/*/; do
     slug="$(basename "$dir")"
     case "$slug" in _*) continue ;; esac
-    check "$base/api/$slug/day/$today"
+    launch="$(node -p "require('./${dir}game.json').launchDate")"
+    check "$base/$slug"
+    if [[ "$today" < "$launch" ]]; then
+      # Not launched: the API must know the game and refuse the day.
+      body="$(curl -sS --retry 3 "$base/api/$slug/day/$today" || true)"
+      if [ "$body" = '{"error":"before launch"}' ]; then
+        echo "ok  $base/api/$slug/day/$today (launches $launch)"
+      else
+        echo "FAIL $base/api/$slug/day/$today: expected before launch, got $body"
+        fail=1
+      fi
+    else
+      check "$base/api/$slug/day/$today"
+    fi
   done
 fi
 exit "$fail"
