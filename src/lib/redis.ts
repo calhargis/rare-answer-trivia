@@ -41,10 +41,24 @@ end
 return 1
 `;
 
-export function toSnapshot(hash: Record<string, unknown> | null): Snapshot {
+/** A hash reply. Upstash with automaticDeserialization off answers HGETALL as [field, value, …]. */
+export type HashReply = Record<string, unknown> | unknown[] | null;
+
+export function hashEntries(hash: HashReply): [string, unknown][] {
+  if (!hash) return [];
+  if (Array.isArray(hash)) {
+    const out: [string, unknown][] = [];
+    for (let i = 0; i + 1 < hash.length; i += 2)
+      out.push([String(hash[i]), hash[i + 1]]);
+    return out;
+  }
+  return Object.entries(hash);
+}
+
+export function toSnapshot(hash: HashReply): Snapshot {
   const counts: Record<string, number> = {};
   let plays = 0;
-  for (const [k, v] of Object.entries(hash ?? {})) {
+  for (const [k, v] of hashEntries(hash)) {
     const n = Number(v);
     if (!Number.isFinite(n) || n < 0) continue;
     if (k === "plays") plays = Math.floor(n);
@@ -53,11 +67,9 @@ export function toSnapshot(hash: Record<string, unknown> | null): Snapshot {
   return { plays, counts };
 }
 
-function toNumbers(
-  hash: Record<string, unknown> | null,
-): Record<string, number> {
+function toNumbers(hash: HashReply): Record<string, number> {
   const out: Record<string, number> = {};
-  for (const [k, v] of Object.entries(hash ?? {})) {
+  for (const [k, v] of hashEntries(hash)) {
     const n = Number(v);
     if (Number.isFinite(n)) out[k] = n;
   }
@@ -68,7 +80,9 @@ export class UpstashStore implements Store {
   constructor(private readonly redis: Redis) {}
 
   async snapshot(game: string, date: string): Promise<Snapshot> {
-    return toSnapshot(await this.redis.hgetall(countsKey(game, date)));
+    return toSnapshot(
+      (await this.redis.hgetall(countsKey(game, date))) as HashReply,
+    );
   }
 
   async recordPlay(p: PlayRecord): Promise<{ counted: boolean }> {
@@ -87,7 +101,7 @@ export class UpstashStore implements Store {
   }
 
   async hash(key: string): Promise<Record<string, number>> {
-    return toNumbers(await this.redis.hgetall(key));
+    return toNumbers((await this.redis.hgetall(key)) as HashReply);
   }
 }
 
