@@ -1,0 +1,58 @@
+name: Nightly export
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      KV_REST_API_URL: ${{ secrets.KV_REST_API_URL }}
+      KV_REST_API_TOKEN: ${{ secrets.KV_REST_API_TOKEN }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm ops:export
+      - id: commit
+        run: |
+          git add games/*/snapshots 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Nightly snapshot export $(date -u +%F)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      # A push made with GITHUB_TOKEN does not start deploy.yml, so deploy here.
+      - if: steps.commit.outputs.changed == 'true'
+        run: npm install --global vercel@69.5.1
+      - if: steps.commit.outputs.changed == 'true'
+        run: vercel pull --yes --environment=production --token "$VERCEL_TOKEN"
+      - if: steps.commit.outputs.changed == 'true'
+        run: vercel build --prod --token "$VERCEL_TOKEN"
+      - if: steps.commit.outputs.changed == 'true'
+        run: vercel deploy --prebuilt --prod --token "$VERCEL_TOKEN"
+      - if: steps.commit.outputs.changed == 'true'
+        run: bash scripts/smoke.sh "https://rare-answer-trivia-delta.vercel.app"

@@ -18,7 +18,9 @@
     "content:schedule": "tsx scripts/content-schedule.ts",
     "content:runway": "tsx scripts/content-runway.ts",
     "e2e:build": "GAMES_DIR=tests/fixtures/games next build",
-    "ops:redis-check": "tsx scripts/redis-check.ts"
+    "ops:redis-check": "tsx scripts/redis-check.ts",
+    "new-game": "tsx scripts/new-game.ts",
+    "ops:export": "tsx scripts/nightly-export.ts"
   },
   "dependencies": {
     "@upstash/redis": "^1.41.1",

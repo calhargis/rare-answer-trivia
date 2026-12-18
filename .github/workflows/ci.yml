@@ -33,6 +33,7 @@ jobs:
       - run: pnpm e2e:build
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm e2e
+      - run: bash scripts/ci-scaffold-smoke.sh
 
   preview:
     # Fork PRs get no secrets, so they get no preview.

@@ -22,6 +22,8 @@ export interface Store {
   recordPlay(play: PlayRecord): Promise<{ counted: boolean }>;
   /** Raw hash read, for the nightly export and reports. */
   hash(key: string): Promise<Record<string, number>>;
+  /** Sets a key's time to live. */
+  expire(key: string, seconds: number): Promise<void>;
 }
 
 /**
@@ -103,6 +105,9 @@ export class UpstashStore implements Store {
   async hash(key: string): Promise<Record<string, number>> {
     return toNumbers((await this.redis.hgetall(key)) as HashReply);
   }
+  async expire(key: string, seconds: number): Promise<void> {
+    await this.redis.expire(key, seconds);
+  }
 }
 
 /** Same behavior as the Lua script, in memory. */
@@ -137,6 +142,11 @@ export class MemoryStore implements Store {
 
   async hash(key: string): Promise<Record<string, number>> {
     return Object.fromEntries(this.hashes.get(key) ?? []);
+  }
+  readonly ttls = new Map<string, number>();
+
+  async expire(key: string, seconds: number): Promise<void> {
+    if (this.hashes.has(key)) this.ttls.set(key, seconds);
   }
 }
 

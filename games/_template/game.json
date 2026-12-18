@@ -1,0 +1,27 @@
+{
+  "slug": "__SLUG__",
+  "name": "__NAME__",
+  "tagline": "__TAGLINE__",
+  "disclaimer": "__DISCLAIMER__",
+  "launchDate": "__LAUNCH__",
+  "promptsPerDay": 7,
+  "secondsPerPrompt": 25,
+  "reuseCooldownDays": 21,
+  "tiers": [
+    { "name": "Common", "points": 10, "maxShare": 1.0 },
+    { "name": "Solid", "points": 30, "maxShare": 0.2 },
+    { "name": "Sharp", "points": 60, "maxShare": 0.08 },
+    { "name": "Expert", "points": 85, "maxShare": 0.025 },
+    { "name": "Legend", "points": 100, "maxShare": 0.006 }
+  ],
+  "progress": { "unit": "ft", "perPoint": 10, "label": "up the climb" },
+  "theme": {
+    "bg": "__BG__",
+    "fg": "__FG__",
+    "accent": "__ACCENT__",
+    "accent2": "__ACCENT2__",
+    "font": "system",
+    "motif": "__MOTIF__"
+  },
+  "domains": []
+}

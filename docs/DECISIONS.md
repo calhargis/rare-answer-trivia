@@ -123,3 +123,22 @@ The client runs with `automaticDeserialization: false`, so values stay strings
 and HGETALL comes back as `[field, value, …]`. `hashEntries()` reads both that
 and object replies. `pnpm ops:redis-check` (run against the real database on
 2026-12-18: 7/7 PASS) caught this; the in-memory mock could not.
+
+## 2026-12-18 — Scaffolder defaults
+
+`pnpm new-game` uses the template's 7 prompts a day, 25 seconds and a 21-day
+cooldown, launch = today + 30 days, and prompt ids prefixed with the slug's
+initials (or its first two letters). It checks the filled-in `game.json` before
+it writes anything.
+
+## 2026-12-18 — The scaffold CI check runs outside `games/`
+
+`scripts/ci-scaffold-smoke.sh` scaffolds `ci-smoke` into a temp games root,
+gives it the demo prompts, schedules, validates, builds, serves and requests
+its pages, then deletes the temp root. So "test it, then delete it" never
+touches the repo's `games/`.
+
+## 2026-12-18 — Nightly export writes a file even for a day with 0 plays
+
+It skips a day whose file already exists, so re-runs change nothing. It
+deploys only when it committed something.
