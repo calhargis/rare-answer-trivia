@@ -1,0 +1,57 @@
+{
+  "id": "dm-0008",
+  "text": "Name a planet in our solar system",
+  "tags": ["planets"],
+  "answers": [
+    {
+      "id": "mercury",
+      "display": "Mercury",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "venus",
+      "display": "Venus",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "earth",
+      "display": "Earth",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "mars",
+      "display": "Mars",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "jupiter",
+      "display": "Jupiter",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "saturn",
+      "display": "Saturn",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "uranus",
+      "display": "Uranus",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "neptune",
+      "display": "Neptune",
+      "aliases": [],
+      "pop": 3
+    }
+  ],
+  "smallSet": true,
+  "strictSpelling": true
+}

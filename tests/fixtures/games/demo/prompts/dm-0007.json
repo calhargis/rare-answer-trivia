@@ -1,0 +1,212 @@
+{
+  "id": "dm-0007",
+  "text": "Name a sport",
+  "tags": ["sports"],
+  "answers": [
+    {
+      "id": "soccer",
+      "display": "Soccer",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "basketball",
+      "display": "Basketball",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "baseball",
+      "display": "Baseball",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "tennis",
+      "display": "Tennis",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "golf",
+      "display": "Golf",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hockey",
+      "display": "Hockey",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "football",
+      "display": "Football",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "volleyball",
+      "display": "Volleyball",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "swimming",
+      "display": "Swimming",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "boxing",
+      "display": "Boxing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cricket",
+      "display": "Cricket",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "rugby",
+      "display": "Rugby",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cycling",
+      "display": "Cycling",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "skiing",
+      "display": "Skiing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "surfing",
+      "display": "Surfing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "wrestling",
+      "display": "Wrestling",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "badminton",
+      "display": "Badminton",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "table-tennis",
+      "display": "Table tennis",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "lacrosse",
+      "display": "Lacrosse",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fencing",
+      "display": "Fencing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "rowing",
+      "display": "Rowing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "archery",
+      "display": "Archery",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "handball",
+      "display": "Handball",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "polo",
+      "display": "Polo",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "curling",
+      "display": "Curling",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bobsleigh",
+      "display": "Bobsleigh",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "water-polo",
+      "display": "Water polo",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "squash",
+      "display": "Squash",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sepak-takraw",
+      "display": "Sepak takraw",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hurling",
+      "display": "Hurling",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kabaddi",
+      "display": "Kabaddi",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "korfball",
+      "display": "Korfball",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bandy",
+      "display": "Bandy",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "pelota",
+      "display": "Pelota",
+      "aliases": [],
+      "pop": 3
+    }
+  ],
+  "rejects": ["Sports"]
+}

@@ -26,8 +26,9 @@ jobs:
       - run: pnpm lint
       - run: pnpm format:check
       - run: pnpm typecheck
-      - run: pnpm test
-      # Phase 1 adds: pnpm content:validate
+      - run: pnpm test:coverage
+      - run: pnpm content:validate
+      - run: pnpm content:validate --root tests/fixtures/games --today 2027-01-10
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm e2e

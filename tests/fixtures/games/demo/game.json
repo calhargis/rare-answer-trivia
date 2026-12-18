@@ -1,0 +1,51 @@
+{
+  "slug": "demo",
+  "name": "Demo Dash",
+  "tagline": "A practice game for tests. The rarer the answer, the higher you go.",
+  "disclaimer": "Test fixture. Not a real game.",
+  "launchDate": "2027-01-01",
+  "promptsPerDay": 3,
+  "secondsPerPrompt": 20,
+  "reuseCooldownDays": 3,
+  "tiers": [
+    {
+      "name": "Common",
+      "points": 10,
+      "maxShare": 1.0
+    },
+    {
+      "name": "Good",
+      "points": 30,
+      "maxShare": 0.2
+    },
+    {
+      "name": "Great",
+      "points": 60,
+      "maxShare": 0.08
+    },
+    {
+      "name": "Rare",
+      "points": 85,
+      "maxShare": 0.025
+    },
+    {
+      "name": "Unicorn",
+      "points": 100,
+      "maxShare": 0.006
+    }
+  ],
+  "progress": {
+    "unit": "ft",
+    "perPoint": 10,
+    "label": "up the hill"
+  },
+  "theme": {
+    "bg": "#101820",
+    "fg": "#f2f2f2",
+    "accent": "#3a86ff",
+    "accent2": "#ffbe0b",
+    "font": "system",
+    "motif": "road"
+  },
+  "domains": []
+}
