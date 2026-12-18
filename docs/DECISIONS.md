@@ -34,3 +34,22 @@ CI installs the pnpm version named in `package.json`.
 
 `pnpm e2e` starts `pnpm start` on port 3100, so run `pnpm build` first.
 Projects: a 390-wide mobile viewport (iPhone 13) and desktop Chrome.
+
+## 2026-12-18 — Redis variable names are the integration's `KV_REST_API_*`
+
+The plan names `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` and
+`UPSTASH_REDIS_REST_READONLY_TOKEN`. The Vercel Upstash integration sets
+`KV_REST_API_URL`, `KV_REST_API_TOKEN` and `KV_REST_API_READ_ONLY_TOKEN`
+instead. We use the integration's names everywhere (Vercel env, GitHub
+secrets, code): `Redis.fromEnv()` reads them, and renaming would need a copy
+that goes stale when the integration rotates its tokens.
+
+## 2026-12-18 — Redis connected to production and preview only
+
+As the plan says. Local runs and CI e2e use the in-memory mock.
+
+## 2026-12-18 — Production address is `rare-answer-trivia-delta.vercel.app`
+
+`rare-answer-trivia.vercel.app` belongs to an unrelated app, so Vercel gave this
+project the `-delta` address. The deploy smoke test uses it and also checks that
+the home page names this app, so it can never pass against another site.
