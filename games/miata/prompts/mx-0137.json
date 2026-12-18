@@ -1,259 +1,295 @@
 {
   "id": "mx-0137",
-  "text": "Name a Porsche model (any era)",
-  "tags": ["rivals", "porsche"],
+  "text": "Name a feature the ND Miata offers that the NA Miata never had",
+  "tags": ["generations", "nd", "na", "features"],
+  "rejects": [
+    "Pop-up headlights",
+    "ABS",
+    "Anti-lock brakes",
+    "Limited-slip differential",
+    "Air conditioning",
+    "Power steering",
+    "Removable hardtop",
+    "Leather seats",
+    "Power windows",
+    "Airbag",
+    "Automatic transmission",
+    "Bilstein shocks"
+  ],
   "answers": [
     {
-      "id": "911",
-      "display": "911",
-      "aliases": ["Nine Eleven", "Porsche 911"],
+      "id": "led-headlights",
+      "display": "LED headlights",
+      "aliases": ["LED lights"],
       "pop": 1
     },
     {
-      "id": "boxster",
-      "display": "Boxster",
-      "aliases": ["Porsche Boxster"],
+      "id": "fixed-headlights",
+      "display": "Fixed headlights",
+      "aliases": ["no pop-ups", "non-pop-up headlights"],
+      "pop": 2
+    },
+    {
+      "id": "touchscreen",
+      "display": "Touchscreen",
+      "aliases": ["touch screen", "infotainment screen", "screen"],
       "pop": 1
     },
     {
-      "id": "cayman",
-      "display": "Cayman",
-      "aliases": ["Porsche Cayman"],
+      "id": "mazda-connect",
+      "display": "Mazda Connect",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "apple-carplay",
+      "display": "Apple CarPlay",
+      "aliases": ["CarPlay"],
       "pop": 1
     },
     {
-      "id": "cayenne",
-      "display": "Cayenne",
-      "aliases": ["Porsche Cayenne"],
+      "id": "android-auto",
+      "display": "Android Auto",
+      "aliases": [],
       "pop": 1
     },
     {
-      "id": "macan",
-      "display": "Macan",
-      "aliases": ["Porsche Macan"],
+      "id": "bluetooth",
+      "display": "Bluetooth",
+      "aliases": [],
       "pop": 1
     },
     {
-      "id": "panamera",
-      "display": "Panamera",
-      "aliases": ["Porsche Panamera"],
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["rear camera", "reverse camera", "rearview camera"],
       "pop": 1
     },
     {
-      "id": "taycan",
-      "display": "Taycan",
-      "aliases": ["Porsche Taycan"],
-      "pop": 1
-    },
-    {
-      "id": "918-spyder",
-      "display": "918 Spyder",
-      "aliases": ["918", "Porsche 918 Spyder"],
+      "id": "blind-spot-monitoring",
+      "display": "Blind spot monitoring",
+      "aliases": ["BSM", "blind spot monitor", "blind spot warning"],
       "pop": 2
     },
     {
-      "id": "carrera-gt",
-      "display": "Carrera GT",
-      "aliases": ["Porsche Carrera GT"],
-      "pop": 2
-    },
-    {
-      "id": "944",
-      "display": "944",
-      "aliases": ["Porsche 944"],
-      "pop": 2
-    },
-    {
-      "id": "928",
-      "display": "928",
-      "aliases": ["Porsche 928"],
-      "pop": 2
-    },
-    {
-      "id": "924",
-      "display": "924",
-      "aliases": ["Porsche 924"],
-      "pop": 2
-    },
-    {
-      "id": "356",
-      "display": "356",
-      "aliases": ["Porsche 356"],
-      "pop": 2
-    },
-    {
-      "id": "914",
-      "display": "914",
-      "aliases": ["Porsche 914"],
-      "pop": 2
-    },
-    {
-      "id": "959",
-      "display": "959",
-      "aliases": ["Porsche 959"],
+      "id": "rear-cross-traffic-alert",
+      "display": "Rear cross traffic alert",
+      "aliases": ["RCTA", "cross traffic alert"],
       "pop": 3
     },
     {
-      "id": "968",
-      "display": "968",
-      "aliases": ["Porsche 968"],
+      "id": "lane-departure-warning",
+      "display": "Lane departure warning",
+      "aliases": ["LDW", "LDWS", "lane departure"],
       "pop": 3
     },
     {
-      "id": "718",
-      "display": "718",
-      "aliases": ["718 Boxster", "718 Cayman", "Porsche 718"],
-      "pop": 2
-    },
-    {
-      "id": "550-spyder",
-      "display": "550 Spyder",
-      "aliases": ["550", "Porsche 550 Spyder"],
-      "pop": 3
-    },
-    {
-      "id": "912",
-      "display": "912",
-      "aliases": ["Porsche 912"],
-      "pop": 3
-    },
-    {
-      "id": "carrera",
-      "display": "Carrera",
-      "aliases": ["911 Carrera", "Porsche Carrera"],
-      "pop": 2
-    },
-    {
-      "id": "911-turbo",
-      "display": "911 Turbo",
-      "aliases": ["Turbo", "Porsche 911 Turbo"],
-      "pop": 2
-    },
-    {
-      "id": "911-gt3",
-      "display": "911 GT3",
-      "aliases": ["GT3", "Porsche 911 GT3"],
-      "pop": 2
-    },
-    {
-      "id": "911-gt2",
-      "display": "911 GT2",
-      "aliases": ["GT2", "Porsche 911 GT2"],
-      "pop": 3
-    },
-    {
-      "id": "targa",
-      "display": "Targa",
-      "aliases": ["911 Targa", "Porsche Targa"],
-      "pop": 2
-    },
-    {
-      "id": "speedster",
-      "display": "Speedster",
-      "aliases": ["356 Speedster", "911 Speedster", "Porsche Speedster"],
-      "pop": 3
-    },
-    {
-      "id": "917",
-      "display": "917",
-      "aliases": ["Porsche 917"],
-      "pop": 3
-    },
-    {
-      "id": "962",
-      "display": "962",
-      "aliases": ["Porsche 962"],
+      "id": "traffic-sign-recognition",
+      "display": "Traffic sign recognition",
+      "aliases": ["TSR", "sign recognition"],
       "pop": 4
     },
     {
-      "id": "935",
-      "display": "935",
-      "aliases": ["Porsche 935"],
+      "id": "smart-city-brake-support",
+      "display": "Smart City Brake Support",
+      "aliases": [
+        "automatic emergency braking",
+        "AEB",
+        "Smart Brake Support",
+        "SCBS"
+      ],
       "pop": 4
     },
     {
-      "id": "956",
-      "display": "956",
-      "aliases": ["Porsche 956"],
+      "id": "adaptive-front-lighting",
+      "display": "Adaptive front lighting",
+      "aliases": ["adaptive headlights", "AFS"],
       "pop": 4
     },
     {
-      "id": "904",
-      "display": "904",
-      "aliases": ["Porsche 904"],
-      "pop": 4
+      "id": "push-button-start",
+      "display": "Push-button start",
+      "aliases": [
+        "push start",
+        "push button start",
+        "keyless start",
+        "start button"
+      ],
+      "pop": 1
     },
     {
-      "id": "906",
-      "display": "906",
-      "aliases": ["Porsche 906"],
-      "pop": 5
-    },
-    {
-      "id": "boxster-spyder",
-      "display": "Boxster Spyder",
-      "aliases": ["Porsche Boxster Spyder"],
+      "id": "advanced-keyless-entry",
+      "display": "Advanced Keyless Entry",
+      "aliases": ["smart key", "proximity key", "keyless go"],
       "pop": 3
     },
     {
-      "id": "cayman-gt4",
-      "display": "Cayman GT4",
-      "aliases": ["GT4", "Porsche Cayman GT4"],
+      "id": "stability-control",
+      "display": "Stability control",
+      "aliases": ["DSC", "Dynamic Stability Control", "ESC"],
+      "pop": 2
+    },
+    {
+      "id": "traction-control",
+      "display": "Traction control",
+      "aliases": ["TCS"],
+      "pop": 2
+    },
+    {
+      "id": "tire-pressure-monitoring",
+      "display": "Tire pressure monitoring",
+      "aliases": ["TPMS", "tire pressure monitor"],
+      "pop": 2
+    },
+    {
+      "id": "six-speed-manual",
+      "display": "Six-speed manual",
+      "aliases": ["6-speed manual", "6-speed", "six-speed", "6MT"],
+      "pop": 2
+    },
+    {
+      "id": "six-speed-automatic",
+      "display": "Six-speed automatic",
+      "aliases": ["6-speed automatic", "6-speed auto", "6AT"],
       "pop": 3
     },
     {
-      "id": "964",
-      "display": "964",
-      "aliases": ["Porsche 964"],
+      "id": "retractable-fastback",
+      "display": "Retractable Fastback",
+      "aliases": ["RF", "retractable hardtop", "power hardtop", "power roof"],
+      "pop": 2
+    },
+    {
+      "id": "2-0-liter-engine",
+      "display": "2.0-liter engine",
+      "aliases": ["2.0L", "2.0", "2-liter", "two liter", "2.0 liter"],
+      "pop": 2
+    },
+    {
+      "id": "skyactiv-g-engine",
+      "display": "SKYACTIV-G engine",
+      "aliases": ["SKYACTIV", "Skyactiv engine", "SKYACTIV-G"],
+      "pop": 3
+    },
+    {
+      "id": "direct-injection",
+      "display": "Direct injection",
+      "aliases": ["direct fuel injection", "DI"],
+      "pop": 4
+    },
+    {
+      "id": "electric-power-steering",
+      "display": "Electric power steering",
+      "aliases": ["EPS", "electric steering"],
+      "pop": 3
+    },
+    {
+      "id": "multi-link-rear-suspension",
+      "display": "Multi-link rear suspension",
+      "aliases": ["multi-link rear", "multilink suspension", "five-link rear"],
+      "pop": 4
+    },
+    {
+      "id": "kinematic-posture-control",
+      "display": "Kinematic Posture Control",
+      "aliases": ["KPC"],
       "pop": 4,
-      "note": "911 generation"
+      "note": "2022 on"
     },
     {
-      "id": "993",
-      "display": "993",
-      "aliases": ["Porsche 993"],
-      "pop": 3,
-      "note": "911 generation"
+      "id": "automatic-climate-control",
+      "display": "Automatic climate control",
+      "aliases": ["auto climate", "auto climate control", "climate control"],
+      "pop": 3
     },
     {
-      "id": "996",
-      "display": "996",
-      "aliases": ["Porsche 996"],
-      "pop": 3,
-      "note": "911 generation"
+      "id": "usb-ports",
+      "display": "USB ports",
+      "aliases": ["USB", "USB port"],
+      "pop": 2
     },
     {
-      "id": "997",
-      "display": "997",
-      "aliases": ["Porsche 997"],
-      "pop": 3,
-      "note": "911 generation"
+      "id": "satellite-radio",
+      "display": "Satellite radio",
+      "aliases": ["SiriusXM", "Sirius XM", "Sirius"],
+      "pop": 3
     },
     {
-      "id": "991",
-      "display": "991",
-      "aliases": ["Porsche 991"],
-      "pop": 4,
-      "note": "911 generation"
+      "id": "navigation",
+      "display": "Navigation",
+      "aliases": ["nav", "GPS", "sat nav"],
+      "pop": 2
     },
     {
-      "id": "992",
-      "display": "992",
-      "aliases": ["Porsche 992"],
-      "pop": 4,
-      "note": "911 generation"
+      "id": "brembo-brakes",
+      "display": "Brembo brakes",
+      "aliases": ["Brembo", "Brembo front brakes"],
+      "pop": 3
     },
     {
-      "id": "911-dakar",
-      "display": "911 Dakar",
-      "aliases": ["Dakar", "Porsche 911 Dakar"],
+      "id": "automatic-headlights",
+      "display": "Automatic headlights",
+      "aliases": ["auto headlights"],
+      "pop": 3
+    },
+    {
+      "id": "rain-sensing-wipers",
+      "display": "Rain-sensing wipers",
+      "aliases": ["automatic wipers", "auto wipers"],
+      "pop": 3
+    },
+    {
+      "id": "auto-dimming-mirror",
+      "display": "Auto-dimming mirror",
+      "aliases": ["auto dimming rearview mirror", "auto-dim mirror"],
       "pop": 4
     },
     {
-      "id": "911-s-t",
-      "display": "911 S/T",
-      "aliases": ["Porsche 911 S/T"],
-      "pop": 5
+      "id": "telescoping-steering-wheel",
+      "display": "Telescoping steering wheel",
+      "aliases": [
+        "telescoping wheel",
+        "tilt and telescope",
+        "telescopic steering"
+      ],
+      "pop": 3,
+      "note": "2019 on"
+    },
+    {
+      "id": "led-taillights",
+      "display": "LED taillights",
+      "aliases": ["LED tail lights"],
+      "pop": 3
+    },
+    {
+      "id": "i-activsense",
+      "display": "i-ACTIVSENSE",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "aluminum-trunk-lid",
+      "display": "Aluminum trunk lid",
+      "aliases": ["aluminium trunk lid", "aluminum trunk"],
+      "pop": 4
+    },
+    {
+      "id": "aluminum-front-fenders",
+      "display": "Aluminum front fenders",
+      "aliases": ["aluminium fenders", "aluminum fenders"],
+      "pop": 4
+    },
+    {
+      "id": "side-airbags",
+      "display": "Side airbags",
+      "aliases": ["side air bags", "head and thorax airbags"],
+      "pop": 3
+    },
+    {
+      "id": "hill-launch-assist",
+      "display": "Hill launch assist",
+      "aliases": ["hill start assist", "hill assist", "hill holder"],
+      "pop": 4
     }
   ]
 }

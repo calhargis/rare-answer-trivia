@@ -1,272 +1,191 @@
 {
   "id": "mx-0146",
-  "text": "Name an Alfa Romeo model, past or present",
-  "tags": ["classics", "alfa-romeo", "italian"],
+  "text": "Name a part of a Miata soft top, hardtop or retractable roof",
+  "tags": ["roof", "bodies"],
   "answers": [
     {
-      "id": "spider",
-      "display": "Spider",
-      "aliases": [
-        "Alfa Spider",
-        "Duetto",
-        "Spider Duetto",
-        "Alfa Romeo Spider"
-      ],
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": ["convertible top", "ragtop", "top"],
       "pop": 1
     },
     {
-      "id": "giulia",
-      "display": "Giulia",
-      "aliases": ["Alfa Romeo Giulia", "Alfa Giulia"],
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["removable hardtop", "hard top"],
       "pop": 1
     },
     {
-      "id": "stelvio",
-      "display": "Stelvio",
-      "aliases": ["Alfa Romeo Stelvio", "Alfa Stelvio"],
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": ["back window"],
       "pop": 1
     },
     {
-      "id": "4c",
-      "display": "4C",
-      "aliases": ["Alfa Romeo 4C", "Alfa 4C"],
+      "id": "glass-rear-window",
+      "display": "Glass rear window",
+      "aliases": ["glass window"],
+      "pop": 2
+    },
+    {
+      "id": "plastic-rear-window",
+      "display": "Plastic rear window",
+      "aliases": ["vinyl window", "vinyl rear window", "plastic window"],
+      "pop": 2
+    },
+    {
+      "id": "zipper",
+      "display": "Zipper",
+      "aliases": ["rear window zipper", "zip-out window"],
+      "pop": 2
+    },
+    {
+      "id": "rear-window-defroster",
+      "display": "Rear window defroster",
+      "aliases": ["defroster", "defogger", "defrost"],
+      "pop": 2
+    },
+    {
+      "id": "top-latches",
+      "display": "Top latches",
+      "aliases": ["latches", "header latches", "latch"],
       "pop": 1
     },
     {
-      "id": "gtv",
-      "display": "GTV",
-      "aliases": ["Alfa Romeo GTV", "Alfa GTV"],
+      "id": "center-latch",
+      "display": "Center latch",
+      "aliases": ["single latch", "center handle"],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "header-rail",
+      "display": "Header rail",
+      "aliases": ["header", "front header", "header bow"],
+      "pop": 3
+    },
+    {
+      "id": "top-frame",
+      "display": "Top frame",
+      "aliases": ["frame"],
       "pop": 2
     },
     {
-      "id": "8c-competizione",
-      "display": "8C Competizione",
-      "aliases": ["8C", "Alfa Romeo 8C Competizione", "Alfa 8C Competizione"],
+      "id": "bows",
+      "display": "Bows",
+      "aliases": ["top bows"],
+      "pop": 3
+    },
+    {
+      "id": "fabric",
+      "display": "Fabric",
+      "aliases": ["cloth", "canvas", "cloth top"],
       "pop": 2
     },
     {
-      "id": "tonale",
-      "display": "Tonale",
-      "aliases": ["Alfa Romeo Tonale", "Alfa Tonale"],
+      "id": "vinyl",
+      "display": "Vinyl",
+      "aliases": ["vinyl top"],
       "pop": 2
     },
     {
-      "id": "mito",
-      "display": "MiTo",
-      "aliases": ["Alfa Romeo MiTo", "Alfa MiTo"],
+      "id": "drain-holes",
+      "display": "Drain holes",
+      "aliases": ["drain hole"],
       "pop": 3
     },
     {
-      "id": "giulietta",
-      "display": "Giulietta",
-      "aliases": ["Alfa Romeo Giulietta", "Alfa Giulietta"],
+      "id": "drain-tubes",
+      "display": "Drain tubes",
+      "aliases": ["drain tube", "drain hoses"],
       "pop": 2
     },
     {
-      "id": "159",
-      "display": "159",
-      "aliases": ["Alfa Romeo 159", "Alfa 159"],
+      "id": "weatherstripping",
+      "display": "Weatherstripping",
+      "aliases": ["seals", "weatherstrip", "rubber seals", "weather seals"],
+      "pop": 2
+    },
+    {
+      "id": "top-boot",
+      "display": "Top boot",
+      "aliases": ["boot cover", "boot"],
       "pop": 3
     },
     {
-      "id": "156",
-      "display": "156",
-      "aliases": ["Alfa Romeo 156", "Alfa 156"],
+      "id": "tonneau-cover",
+      "display": "Tonneau cover",
+      "aliases": ["tonneau"],
       "pop": 3
     },
     {
-      "id": "147",
-      "display": "147",
-      "aliases": ["Alfa Romeo 147", "Alfa 147"],
-      "pop": 3
-    },
-    {
-      "id": "166",
-      "display": "166",
-      "aliases": ["Alfa Romeo 166", "Alfa 166"],
+      "id": "rain-rails",
+      "display": "Rain rails",
+      "aliases": ["rain rail"],
       "pop": 4
     },
     {
-      "id": "164",
-      "display": "164",
-      "aliases": ["Alfa Romeo 164", "Alfa 164"],
-      "pop": 3
-    },
-    {
-      "id": "155",
-      "display": "155",
-      "aliases": ["Alfa Romeo 155", "Alfa 155"],
+      "id": "top-storage-well",
+      "display": "Top storage well",
+      "aliases": ["top well", "storage well"],
       "pop": 4
     },
     {
-      "id": "145",
-      "display": "145",
-      "aliases": ["Alfa Romeo 145", "Alfa 145"],
+      "id": "snaps",
+      "display": "Snaps",
+      "aliases": ["boot snaps"],
       "pop": 4
     },
     {
-      "id": "146",
-      "display": "146",
-      "aliases": ["Alfa Romeo 146", "Alfa 146"],
+      "id": "hardtop-mounting-bolts",
+      "display": "Hardtop mounting bolts",
+      "aliases": ["hardtop bolts", "hardtop clamps"],
       "pop": 4
     },
     {
-      "id": "33",
-      "display": "33",
-      "aliases": ["Alfa Romeo 33", "Alfa 33"],
+      "id": "headliner",
+      "display": "Headliner",
+      "aliases": ["hardtop headliner"],
       "pop": 4
     },
     {
-      "id": "75",
-      "display": "75",
-      "aliases": ["Alfa Romeo 75", "Alfa 75"],
+      "id": "retractable-roof-panels",
+      "display": "Retractable roof panels",
+      "aliases": ["roof panels", "RF roof panels", "roof panel"],
       "pop": 3
     },
     {
-      "id": "90",
-      "display": "90",
-      "aliases": ["Alfa Romeo 90", "Alfa 90"],
-      "pop": 5
+      "id": "buttresses",
+      "display": "Buttresses",
+      "aliases": ["flying buttresses", "sail panels", "fastback buttresses"],
+      "pop": 3,
+      "note": "RF"
     },
     {
-      "id": "milano",
-      "display": "Milano",
-      "aliases": ["Alfa Romeo Milano", "Alfa Milano"],
+      "id": "roof-switch",
+      "display": "Roof switch",
+      "aliases": ["top switch", "roof button"],
       "pop": 3
     },
     {
-      "id": "brera",
-      "display": "Brera",
-      "aliases": ["Alfa Romeo Brera", "Alfa Brera"],
+      "id": "roof-motor",
+      "display": "Roof motor",
+      "aliases": ["PRHT motor", "RF motor", "top motor"],
       "pop": 3
     },
     {
-      "id": "gt",
-      "display": "GT",
-      "aliases": ["Alfa Romeo GT", "Alfa GT"],
-      "pop": 3
+      "id": "power-retractable-hard-top",
+      "display": "Power Retractable Hard Top",
+      "aliases": ["PRHT", "retractable hardtop"],
+      "pop": 2,
+      "note": "NC"
     },
     {
-      "id": "montreal",
-      "display": "Montreal",
-      "aliases": ["Alfa Romeo Montreal", "Alfa Montreal"],
-      "pop": 3
-    },
-    {
-      "id": "alfasud",
-      "display": "Alfasud",
-      "aliases": ["Alfa Romeo Alfasud"],
-      "pop": 3
-    },
-    {
-      "id": "alfetta",
-      "display": "Alfetta",
-      "aliases": ["Alfa Romeo Alfetta", "Alfa Alfetta"],
-      "pop": 3
-    },
-    {
-      "id": "sz",
-      "display": "SZ",
-      "aliases": ["Alfa Romeo SZ", "Alfa SZ"],
-      "pop": 4
-    },
-    {
-      "id": "rz",
-      "display": "RZ",
-      "aliases": ["Alfa Romeo RZ", "Alfa RZ"],
-      "pop": 4
-    },
-    {
-      "id": "junior",
-      "display": "Junior",
-      "aliases": ["Alfa Romeo Junior", "Alfa Junior"],
-      "pop": 3
-    },
-    {
-      "id": "33-stradale",
-      "display": "33 Stradale",
-      "aliases": [
-        "Tipo 33 Stradale",
-        "Alfa Romeo 33 Stradale",
-        "Alfa 33 Stradale"
-      ],
-      "pop": 3
-    },
-    {
-      "id": "giulia-sprint-gta",
-      "display": "Giulia Sprint GTA",
-      "aliases": [
-        "GTA",
-        "Alfa Romeo Giulia Sprint GTA",
-        "Alfa Giulia Sprint GTA"
-      ],
-      "pop": 3
-    },
-    {
-      "id": "giulia-tz",
-      "display": "Giulia TZ",
-      "aliases": ["TZ", "TZ2", "Alfa Romeo Giulia TZ", "Alfa Giulia TZ"],
-      "pop": 4
-    },
-    {
-      "id": "arna",
-      "display": "Arna",
-      "aliases": ["Alfa Romeo Arna", "Alfa Arna"],
-      "pop": 4
-    },
-    {
-      "id": "6c",
-      "display": "6C",
-      "aliases": ["Alfa Romeo 6C", "Alfa 6C"],
-      "pop": 4
-    },
-    {
-      "id": "8c-2900",
-      "display": "8C 2900",
-      "aliases": ["Alfa Romeo 8C 2900", "Alfa 8C 2900"],
-      "pop": 4
-    },
-    {
-      "id": "2600",
-      "display": "2600",
-      "aliases": ["Alfa Romeo 2600", "Alfa 2600"],
-      "pop": 5
-    },
-    {
-      "id": "1750",
-      "display": "1750",
-      "aliases": ["Alfa Romeo 1750", "Alfa 1750"],
-      "pop": 4
-    },
-    {
-      "id": "2000",
-      "display": "2000",
-      "aliases": ["Alfa Romeo 2000", "Alfa 2000"],
-      "pop": 5
-    },
-    {
-      "id": "giulietta-sprint",
-      "display": "Giulietta Sprint",
-      "aliases": ["Alfa Romeo Giulietta Sprint", "Alfa Giulietta Sprint"],
-      "pop": 3
-    },
-    {
-      "id": "giulietta-spider",
-      "display": "Giulietta Spider",
-      "aliases": ["Alfa Romeo Giulietta Spider", "Alfa Giulietta Spider"],
-      "pop": 3
-    },
-    {
-      "id": "disco-volante",
-      "display": "Disco Volante",
-      "aliases": ["Alfa Romeo Disco Volante", "Alfa Disco Volante"],
-      "pop": 4
-    },
-    {
-      "id": "sprint",
-      "display": "Sprint",
-      "aliases": ["Alfasud Sprint", "Alfa Romeo Sprint", "Alfa Sprint"],
-      "pop": 4
+      "id": "retractable-fastback",
+      "display": "Retractable Fastback",
+      "aliases": ["RF"],
+      "pop": 2,
+      "note": "ND"
     }
   ]
 }

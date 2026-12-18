@@ -1,0 +1,518 @@
+{
+  "id": "od-0135",
+  "text": "Name a city on Niall Horan's The Show: Live on Tour",
+  "tags": ["solo-tour-cities", "solo-niall"],
+  "answers": [
+    {
+      "id": "amsterdam",
+      "display": "Amsterdam",
+      "aliases": [],
+      "pop": 1,
+      "note": "Netherlands; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "berlin",
+      "display": "Berlin",
+      "aliases": [],
+      "pop": 1,
+      "note": "Germany; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "dublin",
+      "display": "Dublin",
+      "aliases": [],
+      "pop": 1,
+      "note": "Ireland; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "london",
+      "display": "London",
+      "aliases": [],
+      "pop": 1,
+      "note": "United Kingdom; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "los-angeles",
+      "display": "Los Angeles",
+      "aliases": ["LA"],
+      "pop": 1,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "madrid",
+      "display": "Madrid",
+      "aliases": [],
+      "pop": 1,
+      "note": "Spain; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "manchester",
+      "display": "Manchester",
+      "aliases": [],
+      "pop": 1,
+      "note": "United Kingdom; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "new-york-city",
+      "display": "New York City",
+      "aliases": ["New York", "NYC"],
+      "pop": 1,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "paris",
+      "display": "Paris",
+      "aliases": [],
+      "pop": 1,
+      "note": "France; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "sydney",
+      "display": "Sydney",
+      "aliases": [],
+      "pop": 1,
+      "note": "Australia; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "auckland",
+      "display": "Auckland",
+      "aliases": [],
+      "pop": 2,
+      "note": "New Zealand; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "austin",
+      "display": "Austin",
+      "aliases": [],
+      "pop": 2,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "belfast",
+      "display": "Belfast",
+      "aliases": [],
+      "pop": 2,
+      "note": "United Kingdom; The Show: Live on Tour"
+    },
+    {
+      "id": "birmingham",
+      "display": "Birmingham",
+      "aliases": [],
+      "pop": 2,
+      "note": "United Kingdom; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "cardiff",
+      "display": "Cardiff",
+      "aliases": [],
+      "pop": 2,
+      "note": "United Kingdom; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "copenhagen",
+      "display": "Copenhagen",
+      "aliases": ["København"],
+      "pop": 2,
+      "note": "Denmark; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "dallas",
+      "display": "Dallas",
+      "aliases": [],
+      "pop": 2,
+      "note": "United States; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "denver",
+      "display": "Denver",
+      "aliases": [],
+      "pop": 2,
+      "note": "United States; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "glasgow",
+      "display": "Glasgow",
+      "aliases": [],
+      "pop": 2,
+      "note": "United Kingdom; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "melbourne",
+      "display": "Melbourne",
+      "aliases": [],
+      "pop": 2,
+      "note": "Australia; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "mexico-city",
+      "display": "Mexico City",
+      "aliases": ["CDMX", "Ciudad de Mexico"],
+      "pop": 2,
+      "note": "Mexico; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "milan",
+      "display": "Milan",
+      "aliases": ["Milano"],
+      "pop": 2,
+      "note": "Italy; The Show: Live on Tour"
+    },
+    {
+      "id": "munich",
+      "display": "Munich",
+      "aliases": ["München"],
+      "pop": 2,
+      "note": "Germany; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "nashville",
+      "display": "Nashville",
+      "aliases": [],
+      "pop": 2,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "oslo",
+      "display": "Oslo",
+      "aliases": [],
+      "pop": 2,
+      "note": "Norway; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "philadelphia",
+      "display": "Philadelphia",
+      "aliases": ["Philly"],
+      "pop": 2,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "prague",
+      "display": "Prague",
+      "aliases": ["Praha"],
+      "pop": 2,
+      "note": "Czech Republic; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "rio-de-janeiro",
+      "display": "Rio de Janeiro",
+      "aliases": ["Rio"],
+      "pop": 2,
+      "note": "Brazil; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "stockholm",
+      "display": "Stockholm",
+      "aliases": [],
+      "pop": 2,
+      "note": "Sweden; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "sao-paulo",
+      "display": "São Paulo",
+      "aliases": [],
+      "pop": 2,
+      "note": "Brazil; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "tokyo",
+      "display": "Tokyo",
+      "aliases": [],
+      "pop": 2,
+      "note": "Japan; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "toronto",
+      "display": "Toronto",
+      "aliases": [],
+      "pop": 2,
+      "note": "Canada; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "antwerp",
+      "display": "Antwerp",
+      "aliases": [],
+      "pop": 3,
+      "note": "Belgium; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "bogota",
+      "display": "Bogotá",
+      "aliases": ["Cota"],
+      "pop": 3,
+      "note": "Colombia; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "brisbane",
+      "display": "Brisbane",
+      "aliases": [],
+      "pop": 3,
+      "note": "Australia; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "charlotte",
+      "display": "Charlotte",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "cincinnati",
+      "display": "Cincinnati",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "dusseldorf",
+      "display": "Düsseldorf",
+      "aliases": [],
+      "pop": 3,
+      "note": "Germany; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "guadalajara",
+      "display": "Guadalajara",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mexico; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "inglewood",
+      "display": "Inglewood",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "jakarta",
+      "display": "Jakarta",
+      "aliases": [],
+      "pop": 3,
+      "note": "Indonesia; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "kansas-city",
+      "display": "Kansas City",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "leeds",
+      "display": "Leeds",
+      "aliases": [],
+      "pop": 3,
+      "note": "United Kingdom; The Show: Live on Tour"
+    },
+    {
+      "id": "manila",
+      "display": "Manila",
+      "aliases": ["Bocaue", "Pasay"],
+      "pop": 3,
+      "note": "Philippines; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "monterrey",
+      "display": "Monterrey",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mexico; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "newcastle-upon-tyne",
+      "display": "Newcastle upon Tyne",
+      "aliases": ["Newcastle"],
+      "pop": 3,
+      "note": "United Kingdom; The Show: Live on Tour"
+    },
+    {
+      "id": "phoenix",
+      "display": "Phoenix",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "raleigh",
+      "display": "Raleigh",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "saint-paul",
+      "display": "Saint Paul",
+      "aliases": ["St Paul"],
+      "pop": 3,
+      "note": "United States; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "santiago",
+      "display": "Santiago",
+      "aliases": [],
+      "pop": 3,
+      "note": "Chile; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "singapore",
+      "display": "Singapore",
+      "aliases": [],
+      "pop": 3,
+      "note": "Singapore; Love On Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "tampa",
+      "display": "Tampa",
+      "aliases": [],
+      "pop": 3,
+      "note": "United States; Love On Tour, Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "aberdeen",
+      "display": "Aberdeen",
+      "aliases": [],
+      "pop": 4,
+      "note": "United Kingdom; The Show: Live on Tour"
+    },
+    {
+      "id": "bangor",
+      "display": "Bangor",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "bridgeport",
+      "display": "Bridgeport",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "chula-vista",
+      "display": "Chula Vista",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "hollywood-florida",
+      "display": "Hollywood, Florida",
+      "aliases": ["Hollywood"],
+      "pop": 4,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "mountain-view",
+      "display": "Mountain View",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "saratoga-springs",
+      "display": "Saratoga Springs",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "tinley-park",
+      "display": "Tinley Park",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "west-valley-city",
+      "display": "West Valley City",
+      "aliases": [],
+      "pop": 4,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "odz",
+      "display": "Łódź",
+      "aliases": ["Lodz"],
+      "pop": 4,
+      "note": "Poland; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "alpharetta",
+      "display": "Alpharetta",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "auburn",
+      "display": "Auburn",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "bristow",
+      "display": "Bristow",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "clarkston",
+      "display": "Clarkston",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "cuyahoga-falls",
+      "display": "Cuyahoga Falls",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "darien",
+      "display": "Darien",
+      "aliases": ["Darien Lake"],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "mansfield",
+      "display": "Mansfield",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "maryland-heights",
+      "display": "Maryland Heights",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; Faith in the Future World Tour, The Show: Live on Tour"
+    },
+    {
+      "id": "noblesville",
+      "display": "Noblesville",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "ridgefield",
+      "display": "Ridgefield",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    },
+    {
+      "id": "rogers",
+      "display": "Rogers",
+      "aliases": [],
+      "pop": 5,
+      "note": "United States; The Show: Live on Tour"
+    }
+  ]
+}

@@ -1,136 +1,217 @@
 {
   "id": "mx-0130",
-  "text": "Name a car brand from Japan",
-  "tags": ["markets", "brands"],
-  "smallSet": true,
+  "text": "Name a style or type of Miata build",
+  "tags": ["builds", "aftermarket", "community"],
   "answers": [
     {
-      "id": "toyota",
-      "display": "Toyota",
-      "aliases": [],
+      "id": "track-build",
+      "display": "Track build",
+      "aliases": ["track car", "track Miata"],
       "pop": 1
     },
     {
-      "id": "honda",
-      "display": "Honda",
-      "aliases": [],
+      "id": "autocross-build",
+      "display": "Autocross build",
+      "aliases": ["autocross car", "autox build", "autox car"],
+      "pop": 2
+    },
+    {
+      "id": "spec-miata",
+      "display": "Spec Miata",
+      "aliases": ["Spec Miata race car"],
       "pop": 1
     },
     {
-      "id": "nissan",
-      "display": "Nissan",
-      "aliases": [],
+      "id": "daily-driver",
+      "display": "Daily driver",
+      "aliases": ["daily", "commuter"],
       "pop": 1
     },
     {
-      "id": "mazda",
-      "display": "Mazda",
-      "aliases": [],
+      "id": "stance-build",
+      "display": "Stance build",
+      "aliases": ["stanced", "stance", "slammed", "hellaflush"],
+      "pop": 2
+    },
+    {
+      "id": "drift-build",
+      "display": "Drift build",
+      "aliases": ["drift car", "drift Miata"],
+      "pop": 2
+    },
+    {
+      "id": "rally-build",
+      "display": "Rally build",
+      "aliases": ["rally car", "rally Miata"],
+      "pop": 3
+    },
+    {
+      "id": "safari-build",
+      "display": "Safari build",
+      "aliases": [
+        "lifted Miata",
+        "safari Miata",
+        "off-road build",
+        "overland build",
+        "lifted"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "v8-swap",
+      "display": "V8 swap",
+      "aliases": ["LS swap", "V8 Miata", "LS Miata", "LS-swapped"],
+      "pop": 2
+    },
+    {
+      "id": "turbo-build",
+      "display": "Turbo build",
+      "aliases": ["turbo Miata", "turbocharged"],
       "pop": 1
     },
     {
-      "id": "subaru",
-      "display": "Subaru",
-      "aliases": [],
-      "pop": 1
+      "id": "supercharged-build",
+      "display": "Supercharged build",
+      "aliases": ["supercharged", "supercharged Miata"],
+      "pop": 3
     },
     {
-      "id": "mitsubishi",
-      "display": "Mitsubishi",
-      "aliases": [],
-      "pop": 1
+      "id": "sleeper",
+      "display": "Sleeper",
+      "aliases": ["sleeper build"],
+      "pop": 2
     },
     {
-      "id": "suzuki",
-      "display": "Suzuki",
-      "aliases": [],
-      "pop": 1
-    },
-    {
-      "id": "lexus",
-      "display": "Lexus",
-      "aliases": [],
-      "pop": 1
-    },
-    {
-      "id": "acura",
-      "display": "Acura",
-      "aliases": [],
-      "pop": 2,
-      "note": "Honda's luxury brand"
-    },
-    {
-      "id": "infiniti",
-      "display": "Infiniti",
-      "aliases": [],
-      "pop": 2,
-      "note": "Nissan's luxury brand"
-    },
-    {
-      "id": "isuzu",
-      "display": "Isuzu",
+      "id": "restomod",
+      "display": "Restomod",
       "aliases": [],
       "pop": 2
     },
     {
-      "id": "datsun",
-      "display": "Datsun",
-      "aliases": [],
+      "id": "restoration",
+      "display": "Restoration",
+      "aliases": ["resto", "restored", "restoration project"],
+      "pop": 3
+    },
+    {
+      "id": "survivor",
+      "display": "Survivor",
+      "aliases": ["all original", "unmolested", "original"],
+      "pop": 3
+    },
+    {
+      "id": "stock",
+      "display": "Stock",
+      "aliases": ["bone stock", "stock Miata"],
       "pop": 2
     },
     {
-      "id": "scion",
-      "display": "Scion",
-      "aliases": [],
-      "pop": 2,
-      "note": "Toyota's youth brand, 2003–2016"
-    },
-    {
-      "id": "daihatsu",
-      "display": "Daihatsu",
+      "id": "garage-queen",
+      "display": "Garage queen",
       "aliases": [],
       "pop": 3
     },
     {
-      "id": "mitsuoka",
-      "display": "Mitsuoka",
+      "id": "show-car",
+      "display": "Show car",
+      "aliases": ["show build"],
+      "pop": 2
+    },
+    {
+      "id": "time-attack-build",
+      "display": "Time attack build",
+      "aliases": ["time attack car", "time attack"],
+      "pop": 3
+    },
+    {
+      "id": "widebody",
+      "display": "Widebody",
+      "aliases": ["widebody build", "wide body"],
+      "pop": 2
+    },
+    {
+      "id": "jdm-build",
+      "display": "JDM build",
+      "aliases": ["JDM style", "JDM"],
+      "pop": 2
+    },
+    {
+      "id": "oem",
+      "display": "OEM+",
       "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "budget-build",
+      "display": "Budget build",
+      "aliases": ["$2000 Challenge", "challenge car", "cheap build"],
+      "pop": 3
+    },
+    {
+      "id": "lemons-car",
+      "display": "Lemons car",
+      "aliases": ["24 Hours of Lemons car", "Lemons"],
+      "pop": 3
+    },
+    {
+      "id": "champcar-build",
+      "display": "ChampCar build",
+      "aliases": ["ChampCar", "ChampCar endurance car"],
       "pop": 4
     },
     {
-      "id": "hino",
-      "display": "Hino",
-      "aliases": [],
-      "pop": 4,
-      "note": "trucks and buses"
+      "id": "endurance-race-car",
+      "display": "Endurance race car",
+      "aliases": ["endurance build", "endurance car"],
+      "pop": 3
     },
     {
-      "id": "eunos",
-      "display": "Eunos",
-      "aliases": [],
-      "pop": 4,
-      "note": "Mazda sales brand in Japan"
+      "id": "hill-climb-car",
+      "display": "Hill climb car",
+      "aliases": ["hill climb build", "hillclimb"],
+      "pop": 4
     },
     {
-      "id": "prince",
-      "display": "Prince",
-      "aliases": ["Prince Motor Company"],
-      "pop": 5,
-      "note": "merged into Nissan in 1966"
+      "id": "street-build",
+      "display": "Street build",
+      "aliases": ["street car", "street Miata"],
+      "pop": 3
     },
     {
-      "id": "autozam",
-      "display": "Autozam",
-      "aliases": [],
-      "pop": 5,
-      "note": "Mazda sales brand in Japan"
+      "id": "canyon-carver",
+      "display": "Canyon carver",
+      "aliases": ["canyon car", "canyon build"],
+      "pop": 3
     },
     {
-      "id": "efini",
-      "display": "Efini",
-      "aliases": ["Enfini", "Anfini"],
-      "pop": 5,
-      "note": "Mazda sales brand in Japan"
+      "id": "vintage-racer-look",
+      "display": "Vintage racer look",
+      "aliases": ["retro racer", "vintage race car", "vintage racer"],
+      "pop": 4
+    },
+    {
+      "id": "electric-conversion",
+      "display": "Electric conversion",
+      "aliases": ["EV swap", "electric Miata", "EV conversion", "EV Miata"],
+      "pop": 4
+    },
+    {
+      "id": "bosozoku",
+      "display": "Bosozoku",
+      "aliases": ["bosozoku style"],
+      "pop": 4
+    },
+    {
+      "id": "speedster",
+      "display": "Speedster",
+      "aliases": ["speedster conversion", "chopped windshield"],
+      "pop": 4
+    },
+    {
+      "id": "itasha",
+      "display": "Itasha",
+      "aliases": ["anime livery", "anime wrap"],
+      "pop": 4
     }
   ]
 }

@@ -1,264 +1,214 @@
 {
   "id": "mx-0145",
-  "text": "Name a famous car from a movie or TV show",
-  "tags": ["media", "screen-cars"],
+  "text": "Name something a Miata owner dreads on the road or in a parking lot",
+  "tags": ["hazards", "ownership"],
   "answers": [
     {
-      "id": "delorean",
-      "display": "DeLorean",
+      "id": "potholes",
+      "display": "Potholes",
+      "aliases": ["pothole"],
+      "pop": 1
+    },
+    {
+      "id": "speed-bumps",
+      "display": "Speed bumps",
+      "aliases": ["speed bump", "speed humps"],
+      "pop": 1
+    },
+    {
+      "id": "suvs",
+      "display": "SUVs",
+      "aliases": ["big SUVs", "SUV"],
+      "pop": 1
+    },
+    {
+      "id": "semi-trucks",
+      "display": "Semi trucks",
+      "aliases": ["18-wheelers", "semis", "big trucks", "trucks", "semi"],
+      "pop": 1
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": ["rainstorm", "getting rained on"],
+      "pop": 1
+    },
+    {
+      "id": "steep-driveways",
+      "display": "Steep driveways",
+      "aliases": ["driveways", "steep driveway"],
+      "pop": 2
+    },
+    {
+      "id": "curbs",
+      "display": "Curbs",
+      "aliases": ["curb", "curb rash"],
+      "pop": 2
+    },
+    {
+      "id": "parking-blocks",
+      "display": "Parking blocks",
       "aliases": [
-        "DeLorean DMC-12",
-        "DMC-12",
-        "Back to the Future DeLorean",
-        "Time machine"
+        "wheel stops",
+        "parking stops",
+        "concrete stops",
+        "parking curbs"
       ],
-      "pop": 1
+      "pop": 2
     },
     {
-      "id": "kitt",
-      "display": "KITT",
-      "aliases": [
-        "Knight Rider",
-        "Knight Industries Two Thousand",
-        "Pontiac Trans Am KITT"
-      ],
-      "pop": 1
-    },
-    {
-      "id": "general-lee",
-      "display": "General Lee",
-      "aliases": ["Dodge Charger General Lee"],
-      "pop": 1
-    },
-    {
-      "id": "batmobile",
-      "display": "Batmobile",
+      "id": "snow",
+      "display": "Snow",
       "aliases": [],
-      "pop": 1
-    },
-    {
-      "id": "herbie",
-      "display": "Herbie",
-      "aliases": ["Herbie the Love Bug", "Love Bug"],
-      "pop": 1
-    },
-    {
-      "id": "ecto-1",
-      "display": "Ecto-1",
-      "aliases": ["Ecto 1", "Ghostbusters car", "Ectomobile"],
-      "pop": 1
-    },
-    {
-      "id": "lightning-mcqueen",
-      "display": "Lightning McQueen",
-      "aliases": ["McQueen"],
-      "pop": 1
-    },
-    {
-      "id": "mystery-machine",
-      "display": "Mystery Machine",
-      "aliases": [],
-      "pop": 1
-    },
-    {
-      "id": "bumblebee",
-      "display": "Bumblebee",
-      "aliases": [],
-      "pop": 1
-    },
-    {
-      "id": "eleanor",
-      "display": "Eleanor",
-      "aliases": ["Gone in 60 Seconds Mustang"],
       "pop": 2
     },
     {
-      "id": "bullitt-mustang",
-      "display": "Bullitt Mustang",
-      "aliases": ["Bullitt"],
+      "id": "door-dings",
+      "display": "Door dings",
+      "aliases": ["dings", "door ding"],
       "pop": 2
     },
     {
-      "id": "aston-martin-db5",
-      "display": "Aston Martin DB5",
-      "aliases": ["DB5", "James Bond DB5", "Bond car"],
-      "pop": 1
-    },
-    {
-      "id": "dom-s-charger",
-      "display": "Dom's Charger",
-      "aliases": ["Dodge Charger R/T", "Toretto's Charger"],
+      "id": "bird-droppings",
+      "display": "Bird droppings",
+      "aliases": ["bird poop", "birds"],
       "pop": 2
     },
     {
-      "id": "brian-s-supra",
-      "display": "Brian's Supra",
+      "id": "road-debris",
+      "display": "Road debris",
+      "aliases": ["debris"],
+      "pop": 2
+    },
+    {
+      "id": "drivers-who-can-t-see-you",
+      "display": "Drivers who can't see you",
       "aliases": [
-        "Toyota Supra",
-        "Paul Walker's Supra",
-        "Fast and Furious Supra"
+        "people not seeing you",
+        "not being seen",
+        "invisible to other drivers"
       ],
       "pop": 2
     },
     {
-      "id": "christine",
-      "display": "Christine",
-      "aliases": ["Plymouth Fury"],
+      "id": "shopping-carts",
+      "display": "Shopping carts",
+      "aliases": ["carts", "shopping cart"],
       "pop": 2
     },
     {
-      "id": "bandit-trans-am",
-      "display": "Bandit Trans Am",
-      "aliases": ["Smokey and the Bandit Trans Am", "Bandit"],
-      "pop": 2
-    },
-    {
-      "id": "ferris-bueller-s-ferrari",
-      "display": "Ferris Bueller's Ferrari",
-      "aliases": ["Ferrari 250 GT California", "Ferris Bueller Ferrari"],
-      "pop": 2
-    },
-    {
-      "id": "gran-torino",
-      "display": "Gran Torino",
-      "aliases": ["Starsky and Hutch Gran Torino", "Striped Tomato"],
-      "pop": 2
-    },
-    {
-      "id": "pursuit-special",
-      "display": "Pursuit Special",
-      "aliases": [
-        "Mad Max Interceptor",
-        "Interceptor",
-        "V8 Interceptor",
-        "Ford Falcon XB"
-      ],
-      "pop": 2
-    },
-    {
-      "id": "chitty-chitty-bang-bang",
-      "display": "Chitty Chitty Bang Bang",
-      "aliases": ["Chitty"],
-      "pop": 2
-    },
-    {
-      "id": "mini-cooper",
-      "display": "Mini Cooper",
-      "aliases": ["Italian Job Mini", "The Italian Job"],
-      "pop": 2
-    },
-    {
-      "id": "lotus-esprit-submarine",
-      "display": "Lotus Esprit Submarine",
-      "aliases": ["Wet Nellie", "Lotus Esprit S1", "Spy Who Loved Me Lotus"],
+      "id": "ice",
+      "display": "Ice",
+      "aliases": ["black ice", "icy roads"],
       "pop": 3
     },
     {
-      "id": "jurassic-park-ford-explorer",
-      "display": "Jurassic Park Ford Explorer",
-      "aliases": ["Ford Explorer", "Jurassic Park Explorer"],
+      "id": "road-salt",
+      "display": "Road salt",
+      "aliases": ["salt"],
       "pop": 3
     },
     {
-      "id": "jurassic-park-jeep",
-      "display": "Jurassic Park Jeep",
-      "aliases": ["Jeep Wrangler", "Jurassic Park Wrangler"],
+      "id": "hail",
+      "display": "Hail",
+      "aliases": [],
       "pop": 3
     },
     {
-      "id": "wayne-s-world-pacer",
-      "display": "Wayne's World Pacer",
-      "aliases": ["Mirthmobile", "AMC Pacer"],
+      "id": "tree-sap",
+      "display": "Tree sap",
+      "aliases": ["sap"],
       "pop": 3
     },
     {
-      "id": "mach-5",
-      "display": "Mach 5",
-      "aliases": ["Speed Racer", "Mach Five"],
-      "pop": 2
-    },
-    {
-      "id": "magnum-s-ferrari",
-      "display": "Magnum's Ferrari",
-      "aliases": ["Ferrari 308 GTS", "Magnum PI Ferrari"],
+      "id": "gravel",
+      "display": "Gravel",
+      "aliases": ["gravel roads"],
       "pop": 3
     },
     {
-      "id": "miami-vice-daytona",
-      "display": "Miami Vice Daytona",
-      "aliases": ["Miami Vice Ferrari", "Ferrari Daytona Spyder"],
+      "id": "flying-rocks",
+      "display": "Flying rocks",
+      "aliases": ["rock chips", "stone chips", "rocks"],
       "pop": 3
     },
     {
-      "id": "mr-bean-s-mini",
-      "display": "Mr. Bean's Mini",
-      "aliases": ["Mr Bean Mini"],
-      "pop": 2
+      "id": "deer",
+      "display": "Deer",
+      "aliases": [],
+      "pop": 3
     },
     {
-      "id": "keisuke-s-rx-7",
-      "display": "Keisuke's RX-7",
-      "aliases": ["Yellow FD", "Initial D RX-7", "Keisuke FD"],
+      "id": "distracted-drivers",
+      "display": "Distracted drivers",
+      "aliases": ["texting drivers", "people on their phones"],
+      "pop": 3
+    },
+    {
+      "id": "tailgaters",
+      "display": "Tailgaters",
+      "aliases": ["tailgating"],
+      "pop": 3
+    },
+    {
+      "id": "railroad-crossings",
+      "display": "Railroad crossings",
+      "aliases": ["train tracks", "railroad tracks"],
+      "pop": 3
+    },
+    {
+      "id": "road-construction",
+      "display": "Road construction",
+      "aliases": ["construction"],
+      "pop": 3
+    },
+    {
+      "id": "automatic-car-washes",
+      "display": "Automatic car washes",
+      "aliases": ["car wash", "car washes"],
+      "pop": 3
+    },
+    {
+      "id": "thieves-cutting-the-top",
+      "display": "Thieves cutting the top",
+      "aliases": ["top slashing", "slashed top", "break-ins", "top cutting"],
+      "pop": 3
+    },
+    {
+      "id": "deep-puddles",
+      "display": "Deep puddles",
+      "aliases": ["puddles", "flooded roads"],
+      "pop": 3
+    },
+    {
+      "id": "sunburn",
+      "display": "Sunburn",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "parking-garage-ramps",
+      "display": "Parking garage ramps",
+      "aliases": ["ramps", "parking garages"],
+      "pop": 3
+    },
+    {
+      "id": "bugs",
+      "display": "Bugs",
+      "aliases": ["bees", "bugs in your face"],
+      "pop": 3
+    },
+    {
+      "id": "cats-on-the-soft-top",
+      "display": "Cats on the soft top",
+      "aliases": ["cat claws", "cats"],
       "pop": 4
     },
     {
-      "id": "ae86-trueno",
-      "display": "AE86 Trueno",
-      "aliases": [
-        "Takumi's AE86",
-        "Initial D AE86",
-        "Fujiwara Tofu Shop",
-        "AE86"
-      ],
-      "pop": 2
-    },
-    {
-      "id": "greased-lightning",
-      "display": "Greased Lightning",
-      "aliases": ["Greased Lightnin'"],
-      "pop": 3
-    },
-    {
-      "id": "mutt-cutts-van",
-      "display": "Mutt Cutts Van",
-      "aliases": ["Mutt Cutts", "Dumb and Dumber van"],
-      "pop": 3
-    },
-    {
-      "id": "wagon-queen-family-truckster",
-      "display": "Wagon Queen Family Truckster",
-      "aliases": ["Family Truckster", "Truckster"],
-      "pop": 3
-    },
-    {
-      "id": "bluesmobile",
-      "display": "Bluesmobile",
-      "aliases": ["Blues Brothers Dodge Monaco"],
-      "pop": 3
-    },
-    {
-      "id": "black-beauty",
-      "display": "Black Beauty",
-      "aliases": ["Green Hornet car"],
-      "pop": 3
-    },
-    {
-      "id": "munster-koach",
-      "display": "Munster Koach",
-      "aliases": ["Munsters car"],
+      "id": "pine-needles",
+      "display": "Pine needles",
+      "aliases": ["leaves in the drain tubes"],
       "pop": 4
-    },
-    {
-      "id": "batmobile-tumbler",
-      "display": "Batmobile Tumbler",
-      "aliases": ["Tumbler"],
-      "pop": 2
-    },
-    {
-      "id": "thunderbird",
-      "display": "Thunderbird",
-      "aliases": ["Thelma and Louise Thunderbird"],
-      "pop": 3
     }
   ]
 }

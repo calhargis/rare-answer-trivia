@@ -1,283 +1,216 @@
 {
   "id": "mx-0141",
-  "text": "Name a Toyota model, past or present",
-  "tags": ["rivals", "toyota"],
+  "text": "Name a common complaint about the Miata",
+  "tags": ["complaints", "ownership"],
   "answers": [
     {
-      "id": "camry",
-      "display": "Camry",
-      "aliases": ["Toyota Camry"],
+      "id": "small-trunk",
+      "display": "Small trunk",
+      "aliases": ["no trunk space", "tiny trunk", "trunk space"],
       "pop": 1
     },
     {
-      "id": "corolla",
-      "display": "Corolla",
-      "aliases": ["Toyota Corolla"],
+      "id": "cramped-cabin",
+      "display": "Cramped cabin",
+      "aliases": [
+        "cramped",
+        "small cabin",
+        "no room",
+        "small interior",
+        "tight cabin"
+      ],
       "pop": 1
     },
     {
-      "id": "prius",
-      "display": "Prius",
-      "aliases": ["Toyota Prius"],
+      "id": "not-enough-power",
+      "display": "Not enough power",
+      "aliases": ["slow", "underpowered", "no power", "needs more power"],
       "pop": 1
     },
     {
-      "id": "rav4",
-      "display": "RAV4",
-      "aliases": ["Toyota RAV4"],
+      "id": "too-small-for-tall-drivers",
+      "display": "Too small for tall drivers",
+      "aliases": [
+        "tall people don't fit",
+        "no legroom",
+        "no headroom",
+        "headroom",
+        "legroom"
+      ],
       "pop": 1
     },
     {
-      "id": "tacoma",
-      "display": "Tacoma",
-      "aliases": ["Toyota Tacoma"],
-      "pop": 1
-    },
-    {
-      "id": "tundra",
-      "display": "Tundra",
-      "aliases": ["Toyota Tundra"],
-      "pop": 1
-    },
-    {
-      "id": "highlander",
-      "display": "Highlander",
-      "aliases": ["Toyota Highlander"],
-      "pop": 1
-    },
-    {
-      "id": "4runner",
-      "display": "4Runner",
-      "aliases": ["Toyota 4Runner"],
-      "pop": 1
-    },
-    {
-      "id": "supra",
-      "display": "Supra",
-      "aliases": ["GR Supra", "Toyota Supra"],
-      "pop": 1
-    },
-    {
-      "id": "sienna",
-      "display": "Sienna",
-      "aliases": ["Toyota Sienna"],
-      "pop": 1
-    },
-    {
-      "id": "celica",
-      "display": "Celica",
-      "aliases": ["Toyota Celica"],
-      "pop": 1
-    },
-    {
-      "id": "mr2",
-      "display": "MR2",
-      "aliases": ["MR2 Spyder", "Toyota MR2"],
-      "pop": 1
-    },
-    {
-      "id": "land-cruiser",
-      "display": "Land Cruiser",
-      "aliases": ["Toyota Land Cruiser"],
-      "pop": 1
-    },
-    {
-      "id": "avalon",
-      "display": "Avalon",
-      "aliases": ["Toyota Avalon"],
+      "id": "loud-on-the-highway",
+      "display": "Loud on the highway",
+      "aliases": ["noisy", "highway noise", "road noise", "loud"],
       "pop": 2
     },
     {
-      "id": "yaris",
-      "display": "Yaris",
-      "aliases": ["Toyota Yaris"],
+      "id": "wind-noise",
+      "display": "Wind noise",
+      "aliases": ["windy"],
       "pop": 2
     },
     {
-      "id": "sequoia",
-      "display": "Sequoia",
-      "aliases": ["Toyota Sequoia"],
+      "id": "only-two-seats",
+      "display": "Only two seats",
+      "aliases": ["two seats", "two-seater", "no back seat"],
       "pop": 2
     },
     {
-      "id": "fj-cruiser",
-      "display": "FJ Cruiser",
-      "aliases": ["Toyota FJ Cruiser"],
+      "id": "leaky-soft-top",
+      "display": "Leaky soft top",
+      "aliases": ["leaks", "leaky top", "top leaks", "leaks in the rain"],
       "pop": 2
     },
     {
-      "id": "venza",
-      "display": "Venza",
-      "aliases": ["Toyota Venza"],
+      "id": "rust",
+      "display": "Rust",
+      "aliases": ["rusts"],
       "pop": 2
     },
     {
-      "id": "gr86",
-      "display": "GR86",
-      "aliases": ["86", "Toyota 86", "Toyota GR86"],
-      "pop": 1
-    },
-    {
-      "id": "hilux",
-      "display": "Hilux",
-      "aliases": ["Toyota Hilux"],
+      "id": "no-storage",
+      "display": "No storage",
+      "aliases": ["no storage space", "no cubbies", "nowhere to put stuff"],
       "pop": 2
     },
     {
-      "id": "c-hr",
-      "display": "C-HR",
-      "aliases": ["Toyota C-HR"],
+      "id": "bad-cupholders",
+      "display": "Bad cupholders",
+      "aliases": ["cupholders", "cupholder placement", "cup holders"],
       "pop": 2
     },
     {
-      "id": "matrix",
-      "display": "Matrix",
-      "aliases": ["Toyota Matrix"],
+      "id": "hard-to-get-in-and-out",
+      "display": "Hard to get in and out",
+      "aliases": ["hard to get into", "getting in and out"],
       "pop": 2
     },
     {
-      "id": "echo",
-      "display": "Echo",
-      "aliases": ["Toyota Echo"],
-      "pop": 3
-    },
-    {
-      "id": "tercel",
-      "display": "Tercel",
-      "aliases": ["Toyota Tercel"],
+      "id": "feels-unsafe-in-traffic",
+      "display": "Feels unsafe in traffic",
+      "aliases": ["trucks can't see you", "too low", "unsafe", "safety"],
       "pop": 2
     },
     {
-      "id": "cressida",
-      "display": "Cressida",
-      "aliases": ["Toyota Cressida"],
-      "pop": 3
-    },
-    {
-      "id": "previa",
-      "display": "Previa",
-      "aliases": ["Toyota Previa"],
-      "pop": 3
-    },
-    {
-      "id": "paseo",
-      "display": "Paseo",
-      "aliases": ["Toyota Paseo"],
-      "pop": 3
-    },
-    {
-      "id": "t100",
-      "display": "T100",
-      "aliases": ["Toyota T100"],
-      "pop": 3
-    },
-    {
-      "id": "solara",
-      "display": "Solara",
-      "aliases": ["Camry Solara", "Toyota Solara"],
+      "id": "bad-in-snow",
+      "display": "Bad in snow",
+      "aliases": ["useless in snow", "snow", "winter"],
       "pop": 2
     },
     {
-      "id": "corona",
-      "display": "Corona",
-      "aliases": ["Toyota Corona"],
-      "pop": 3
-    },
-    {
-      "id": "crown",
-      "display": "Crown",
-      "aliases": ["Toyota Crown"],
-      "pop": 3
-    },
-    {
-      "id": "mirai",
-      "display": "Mirai",
-      "aliases": ["Toyota Mirai"],
-      "pop": 3
-    },
-    {
-      "id": "bz4x",
-      "display": "bZ4X",
-      "aliases": ["Toyota bZ4X"],
-      "pop": 3
-    },
-    {
-      "id": "gr-corolla",
-      "display": "GR Corolla",
-      "aliases": ["Toyota GR Corolla"],
+      "id": "impractical",
+      "display": "Impractical",
+      "aliases": ["not practical"],
       "pop": 2
     },
     {
-      "id": "gr-yaris",
-      "display": "GR Yaris",
-      "aliases": ["Toyota GR Yaris"],
+      "id": "no-glovebox",
+      "display": "No glovebox",
+      "aliases": ["no glove box", "no glove compartment"],
+      "pop": 3,
+      "note": "ND"
+    },
+    {
+      "id": "body-roll",
+      "display": "Body roll",
+      "aliases": ["rolls", "too much body roll"],
       "pop": 3
     },
     {
-      "id": "2000gt",
-      "display": "2000GT",
-      "aliases": ["Toyota 2000GT"],
+      "id": "high-revs-on-the-highway",
+      "display": "High revs on the highway",
+      "aliases": [
+        "short gearing",
+        "revs high on the highway",
+        "buzzy",
+        "high RPM on the freeway"
+      ],
       "pop": 3
     },
     {
-      "id": "starlet",
-      "display": "Starlet",
-      "aliases": ["Toyota Starlet"],
+      "id": "poor-visibility-with-the-top-up",
+      "display": "Poor visibility with the top up",
+      "aliases": ["blind spots", "visibility", "poor visibility"],
+      "pop": 3
+    },
+    {
+      "id": "stiff-ride",
+      "display": "Stiff ride",
+      "aliases": ["harsh ride", "bumpy ride", "rough ride"],
+      "pop": 3
+    },
+    {
+      "id": "uncomfortable-seats",
+      "display": "Uncomfortable seats",
+      "aliases": ["bad seats", "seats"],
+      "pop": 3
+    },
+    {
+      "id": "small-gas-tank",
+      "display": "Small gas tank",
+      "aliases": ["small fuel tank", "tiny gas tank"],
+      "pop": 3
+    },
+    {
+      "id": "no-spare-tire",
+      "display": "No spare tire",
+      "aliases": ["no spare"],
+      "pop": 3
+    },
+    {
+      "id": "infotainment",
+      "display": "Infotainment",
+      "aliases": ["bad infotainment", "Mazda Connect", "touchscreen"],
+      "pop": 3
+    },
+    {
+      "id": "weak-stereo",
+      "display": "Weak stereo",
+      "aliases": ["bad stereo", "stereo", "bad speakers"],
+      "pop": 3
+    },
+    {
+      "id": "price",
+      "display": "Price",
+      "aliases": ["too expensive", "expensive", "costs too much"],
+      "pop": 3
+    },
+    {
+      "id": "soft-top-security",
+      "display": "Soft top security",
+      "aliases": [
+        "top can be cut",
+        "easy to break into",
+        "thieves",
+        "break-ins"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cloudy-plastic-rear-window",
+      "display": "Cloudy plastic rear window",
+      "aliases": ["cloudy rear window", "plastic window", "foggy rear window"],
+      "pop": 3
+    },
+    {
+      "id": "cheap-interior",
+      "display": "Cheap interior",
+      "aliases": ["cheap plastics", "hard plastics", "interior plastics"],
+      "pop": 3
+    },
+    {
+      "id": "cowl-shake",
+      "display": "Cowl shake",
+      "aliases": ["chassis flex", "flex"],
       "pop": 4
     },
     {
-      "id": "century",
-      "display": "Century",
-      "aliases": ["Toyota Century"],
+      "id": "no-telescoping-steering-wheel",
+      "display": "No telescoping steering wheel",
+      "aliases": ["steering wheel doesn't telescope", "no telescope"],
       "pop": 4
-    },
-    {
-      "id": "chaser",
-      "display": "Chaser",
-      "aliases": ["Toyota Chaser"],
-      "pop": 4
-    },
-    {
-      "id": "mark-ii",
-      "display": "Mark II",
-      "aliases": ["Toyota Mark II"],
-      "pop": 4
-    },
-    {
-      "id": "soarer",
-      "display": "Soarer",
-      "aliases": ["Toyota Soarer"],
-      "pop": 4
-    },
-    {
-      "id": "sera",
-      "display": "Sera",
-      "aliases": ["Toyota Sera"],
-      "pop": 5
-    },
-    {
-      "id": "ae86",
-      "display": "AE86",
-      "aliases": ["Sprinter Trueno", "Corolla Levin", "Toyota AE86"],
-      "pop": 2
-    },
-    {
-      "id": "pickup",
-      "display": "Pickup",
-      "aliases": ["Toyota Truck", "Toyota Pickup"],
-      "pop": 2
-    },
-    {
-      "id": "grand-highlander",
-      "display": "Grand Highlander",
-      "aliases": ["Toyota Grand Highlander"],
-      "pop": 3
-    },
-    {
-      "id": "sports-800",
-      "display": "Sports 800",
-      "aliases": ["Toyota Sports 800"],
-      "pop": 5
     }
   ]
 }
