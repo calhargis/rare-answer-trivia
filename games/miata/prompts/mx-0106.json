@@ -1,0 +1,229 @@
+{
+  "id": "mx-0106",
+  "text": "Name something that can leak on an old Miata",
+  "tags": ["problems", "leaks"],
+  "answers": [
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": ["convertible top", "roof", "top"],
+      "pop": 1
+    },
+    {
+      "id": "valve-cover-gasket",
+      "display": "Valve cover gasket",
+      "aliases": ["valve cover"],
+      "pop": 1
+    },
+    {
+      "id": "drain-tubes",
+      "display": "Drain tubes",
+      "aliases": ["clogged drain tubes"],
+      "pop": 2
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "oil-pan-gasket",
+      "display": "Oil pan gasket",
+      "aliases": ["oil pan"],
+      "pop": 2
+    },
+    {
+      "id": "cam-seals",
+      "display": "Cam seals",
+      "aliases": ["camshaft seals"],
+      "pop": 3
+    },
+    {
+      "id": "front-crank-seal",
+      "display": "Front crank seal",
+      "aliases": ["crank seal"],
+      "pop": 3
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "radiator-hoses",
+      "display": "Radiator hoses",
+      "aliases": ["coolant hoses"],
+      "pop": 2
+    },
+    {
+      "id": "heater-core",
+      "display": "Heater core",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "thermostat-housing",
+      "display": "Thermostat housing",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spark-plug-tube-seals",
+      "display": "Spark plug tube seals",
+      "aliases": ["tube seals"],
+      "pop": 3
+    },
+    {
+      "id": "cam-angle-sensor-o-ring",
+      "display": "Cam angle sensor O-ring",
+      "aliases": ["CAS o-ring"],
+      "pop": 4
+    },
+    {
+      "id": "oil-filter-gasket",
+      "display": "Oil filter gasket",
+      "aliases": ["oil filter"],
+      "pop": 3
+    },
+    {
+      "id": "oil-drain-plug",
+      "display": "Oil drain plug",
+      "aliases": ["drain plug", "crush washer"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-master-cylinder",
+      "display": "Clutch master cylinder",
+      "aliases": ["clutch master"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-slave-cylinder",
+      "display": "Clutch slave cylinder",
+      "aliases": ["clutch slave"],
+      "pop": 3
+    },
+    {
+      "id": "brake-master-cylinder",
+      "display": "Brake master cylinder",
+      "aliases": ["brake master"],
+      "pop": 4
+    },
+    {
+      "id": "brake-calipers",
+      "display": "Brake calipers",
+      "aliases": ["calipers"],
+      "pop": 3
+    },
+    {
+      "id": "brake-lines",
+      "display": "Brake lines",
+      "aliases": ["brake hoses"],
+      "pop": 3
+    },
+    {
+      "id": "differential-seals",
+      "display": "Differential seals",
+      "aliases": ["diff seals", "axle seals"],
+      "pop": 4
+    },
+    {
+      "id": "pinion-seal",
+      "display": "Pinion seal",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "transmission-tail-seal",
+      "display": "Transmission tail seal",
+      "aliases": ["tailshaft seal", "rear output seal"],
+      "pop": 4
+    },
+    {
+      "id": "steering-rack",
+      "display": "Steering rack",
+      "aliases": ["power steering rack"],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-pump",
+      "display": "Power steering pump",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-hoses",
+      "display": "Power steering hoses",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ac-system",
+      "display": "AC system",
+      "aliases": ["refrigerant", "ac"],
+      "pop": 3
+    },
+    {
+      "id": "windshield-seal",
+      "display": "Windshield seal",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "door-seals",
+      "display": "Door seals",
+      "aliases": ["door weatherstrip"],
+      "pop": 3
+    },
+    {
+      "id": "window-seals",
+      "display": "Window seals",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shocks",
+      "display": "Shocks",
+      "aliases": ["shock absorbers"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-injector-o-rings",
+      "display": "Fuel injector O-rings",
+      "aliases": ["injector o-rings"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-lines",
+      "display": "Fuel lines",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "oil-pressure-sender",
+      "display": "Oil pressure sender",
+      "aliases": ["oil pressure sensor"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-expansion-tank",
+      "display": "Coolant expansion tank",
+      "aliases": ["expansion tank", "coolant reservoir"],
+      "pop": 4
+    },
+    {
+      "id": "head-gasket",
+      "display": "Head gasket",
+      "aliases": [],
+      "pop": 3
+    }
+  ]
+}

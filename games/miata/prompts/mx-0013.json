@@ -1,0 +1,36 @@
+{
+  "id": "mx-0013",
+  "text": "Name a paint color of a US Miata M-Edition (1994–1997)",
+  "tags": ["editions", "colors", "na"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "montego-blue-mica",
+      "display": "Montego Blue Mica",
+      "aliases": ["montego blue", "montego"],
+      "pop": 1,
+      "note": "1994"
+    },
+    {
+      "id": "merlot-mica",
+      "display": "Merlot Mica",
+      "aliases": ["merlot"],
+      "pop": 2,
+      "note": "1995"
+    },
+    {
+      "id": "starlight-blue-mica",
+      "display": "Starlight Blue Mica",
+      "aliases": ["starlight blue", "starlight mica", "starlight"],
+      "pop": 2,
+      "note": "1996"
+    },
+    {
+      "id": "marina-green-mica",
+      "display": "Marina Green Mica",
+      "aliases": ["marina green", "marina"],
+      "pop": 2,
+      "note": "1997"
+    }
+  ]
+}

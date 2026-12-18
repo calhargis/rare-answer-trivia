@@ -1,0 +1,33 @@
+{
+  "id": "mx-0025",
+  "text": "Name one of the M2 Roadsters built in Japan",
+  "tags": ["editions", "japan", "na"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "m2-1028",
+      "display": "M2-1028",
+      "aliases": [
+        "m2 1028",
+        "street competition",
+        "street competition roadster"
+      ],
+      "pop": 1,
+      "note": "1994"
+    },
+    {
+      "id": "m2-1001",
+      "display": "M2-1001",
+      "aliases": ["m2 1001", "cafe roadster"],
+      "pop": 2,
+      "note": "1991"
+    },
+    {
+      "id": "m2-1002",
+      "display": "M2-1002",
+      "aliases": ["m2 1002", "vintage roadster"],
+      "pop": 2,
+      "note": "1992"
+    }
+  ]
+}

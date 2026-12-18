@@ -142,3 +142,20 @@ touches the repo's `games/`.
 
 It skips a day whose file already exists, so re-runs change nothing. It
 deploys only when it committed something.
+
+## 2026-12-18 — Launch content
+
+- Both games: launch date 2027-01-15 (the plan's example; the owner picks the
+  final date and names in Phase 7). 30 days scheduled; a throwaway run showed
+  both pools can schedule a full year at the 21-day cooldown.
+- Miata "Pop-Up": 160 prompts, 4,568 answers, 44% easy, 61 smallSet.
+- One Direction "Midnight Memories": 112 prompts, 2,474 answers, 43% easy, 87
+  smallSet (track lists, singles, credits). Open for review in Phase 7.
+- One Direction progress: 5 prompts a day, so one city per 100 points gives 5
+  stops, not the plan's 7.
+- Dropped one profane real track title from od-0053 to keep the game clean; a
+  player who types it gets a miss.
+- Merged look-alike primary tags ("films" → "film", "intakes" → "intake").
+- Horsepower answers accept the bare number ("116") as an alias: with exact
+  digits and no edits on short strings, "116" would otherwise miss "116 hp".
+- Before launch, a game page says when the first puzzle arrives.

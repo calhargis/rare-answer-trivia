@@ -1,0 +1,241 @@
+{
+  "id": "mx-0119",
+  "text": "Name a part of a racetrack or its facilities",
+  "tags": ["tracks", "facilities"],
+  "answers": [
+    {
+      "id": "pit-lane",
+      "display": "Pit lane",
+      "aliases": ["pits", "pit road"],
+      "pop": 1
+    },
+    {
+      "id": "paddock",
+      "display": "Paddock",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "starting-grid",
+      "display": "Starting grid",
+      "aliases": ["grid"],
+      "pop": 2
+    },
+    {
+      "id": "start-finish-line",
+      "display": "Start/finish line",
+      "aliases": ["finish line"],
+      "pop": 1
+    },
+    {
+      "id": "pit-wall",
+      "display": "Pit wall",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "grandstand",
+      "display": "Grandstand",
+      "aliases": ["grandstands", "stands"],
+      "pop": 1
+    },
+    {
+      "id": "runoff-area",
+      "display": "Runoff area",
+      "aliases": ["run-off"],
+      "pop": 2
+    },
+    {
+      "id": "gravel-trap",
+      "display": "Gravel trap",
+      "aliases": ["gravel", "kitty litter"],
+      "pop": 2
+    },
+    {
+      "id": "tire-wall",
+      "display": "Tire wall",
+      "aliases": ["tire barrier"],
+      "pop": 2
+    },
+    {
+      "id": "guardrail",
+      "display": "Guardrail",
+      "aliases": ["armco"],
+      "pop": 2
+    },
+    {
+      "id": "curbs",
+      "display": "Curbs",
+      "aliases": ["curbing", "rumble strips", "kerbs"],
+      "pop": 1
+    },
+    {
+      "id": "chicane",
+      "display": "Chicane",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "hairpin",
+      "display": "Hairpin",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "apex",
+      "display": "Apex",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "straight",
+      "display": "Straight",
+      "aliases": ["straightaway", "back straight", "front straight"],
+      "pop": 1
+    },
+    {
+      "id": "esses",
+      "display": "Esses",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "corner-station",
+      "display": "Corner station",
+      "aliases": ["flag station", "flag post", "marshal post"],
+      "pop": 3
+    },
+    {
+      "id": "race-control",
+      "display": "Race control",
+      "aliases": ["timing tower", "control tower", "scoring tower"],
+      "pop": 3
+    },
+    {
+      "id": "tech-shed",
+      "display": "Tech shed",
+      "aliases": ["scrutineering bay"],
+      "pop": 4
+    },
+    {
+      "id": "false-grid",
+      "display": "False grid",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hot-pit",
+      "display": "Hot pit",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cold-pit",
+      "display": "Cold pit",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pit-exit",
+      "display": "Pit exit",
+      "aliases": ["pit out"],
+      "pop": 3
+    },
+    {
+      "id": "pit-entry",
+      "display": "Pit entry",
+      "aliases": ["pit in"],
+      "pop": 3
+    },
+    {
+      "id": "blend-line",
+      "display": "Blend line",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "catch-fence",
+      "display": "Catch fence",
+      "aliases": ["debris fence"],
+      "pop": 3
+    },
+    {
+      "id": "bridge",
+      "display": "Bridge",
+      "aliases": ["footbridge"],
+      "pop": 3
+    },
+    {
+      "id": "garages",
+      "display": "Garages",
+      "aliases": ["pit garages", "pit boxes"],
+      "pop": 2
+    },
+    {
+      "id": "podium",
+      "display": "Podium",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "victory-lane",
+      "display": "Victory lane",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "medical-center",
+      "display": "Medical center",
+      "aliases": ["infield care center"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-station",
+      "display": "Fuel station",
+      "aliases": ["gas pumps"],
+      "pop": 3
+    },
+    {
+      "id": "banking",
+      "display": "Banking",
+      "aliases": ["banked turn"],
+      "pop": 2
+    },
+    {
+      "id": "infield",
+      "display": "Infield",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "brake-markers",
+      "display": "Brake markers",
+      "aliases": ["brake boards", "countdown boards"],
+      "pop": 3
+    },
+    {
+      "id": "sweeper",
+      "display": "Sweeper",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kink",
+      "display": "Kink",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wall",
+      "display": "Wall",
+      "aliases": ["concrete wall"],
+      "pop": 2
+    },
+    {
+      "id": "safer-barrier",
+      "display": "SAFER barrier",
+      "aliases": ["soft wall"],
+      "pop": 3
+    }
+  ]
+}

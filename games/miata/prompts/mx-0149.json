@@ -1,0 +1,102 @@
+{
+  "id": "mx-0149",
+  "text": "Name a Mazda production car sold with a rotary engine",
+  "tags": ["mazda", "rotary"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "rx-7",
+      "display": "RX-7",
+      "aliases": ["Savanna RX-7", "Efini RX-7", "FD", "FC", "FB", "Mazda RX-7"],
+      "pop": 1
+    },
+    {
+      "id": "rx-8",
+      "display": "RX-8",
+      "aliases": ["Mazda RX-8"],
+      "pop": 1
+    },
+    {
+      "id": "cosmo-sport",
+      "display": "Cosmo Sport",
+      "aliases": ["Cosmo 110S", "110S", "Mazda Cosmo Sport"],
+      "pop": 2
+    },
+    {
+      "id": "eunos-cosmo",
+      "display": "Eunos Cosmo",
+      "aliases": ["Mazda Eunos Cosmo"],
+      "pop": 3
+    },
+    {
+      "id": "rx-2",
+      "display": "RX-2",
+      "aliases": ["Capella Rotary", "Mazda RX-2"],
+      "pop": 3
+    },
+    {
+      "id": "rx-3",
+      "display": "RX-3",
+      "aliases": ["Savanna", "Mazda RX-3"],
+      "pop": 3
+    },
+    {
+      "id": "rx-4",
+      "display": "RX-4",
+      "aliases": ["Luce AP", "Mazda RX-4"],
+      "pop": 3
+    },
+    {
+      "id": "rx-5",
+      "display": "RX-5",
+      "aliases": ["Cosmo AP", "Mazda RX-5"],
+      "pop": 4
+    },
+    {
+      "id": "r100",
+      "display": "R100",
+      "aliases": ["Familia Rotary", "Mazda R100"],
+      "pop": 4
+    },
+    {
+      "id": "luce-rotary-coupe",
+      "display": "Luce Rotary Coupe",
+      "aliases": ["R130", "Mazda Luce Rotary Coupe"],
+      "pop": 5
+    },
+    {
+      "id": "rotary-pickup",
+      "display": "Rotary Pickup",
+      "aliases": ["REPU", "Mazda Rotary Pickup"],
+      "pop": 4
+    },
+    {
+      "id": "parkway-rotary-26",
+      "display": "Parkway Rotary 26",
+      "aliases": ["Parkway", "Mazda Parkway Rotary 26"],
+      "pop": 5,
+      "note": "a rotary bus"
+    },
+    {
+      "id": "roadpacer-ap",
+      "display": "Roadpacer AP",
+      "aliases": ["Roadpacer", "Mazda Roadpacer AP"],
+      "pop": 5,
+      "note": "Holden-built body, 13B engine"
+    },
+    {
+      "id": "mx-30-r-ev",
+      "display": "MX-30 R-EV",
+      "aliases": ["MX-30 rotary", "MX-30 e-Skyactiv R-EV", "Mazda MX-30 R-EV"],
+      "pop": 3,
+      "note": "rotary range extender"
+    },
+    {
+      "id": "luce",
+      "display": "Luce",
+      "aliases": ["Luce Legato", "929 Legato", "Mazda Luce"],
+      "pop": 5,
+      "note": "later Luce generations offered the 12A and 13B"
+    }
+  ]
+}

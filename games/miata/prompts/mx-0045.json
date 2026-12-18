@@ -1,0 +1,108 @@
+{
+  "id": "mx-0045",
+  "text": "Name a Miata safety or driver-aid system, by name or acronym",
+  "tags": ["features", "safety"],
+  "answers": [
+    {
+      "id": "abs",
+      "display": "ABS",
+      "aliases": ["anti-lock brakes", "anti lock braking system"],
+      "pop": 1
+    },
+    {
+      "id": "airbags",
+      "display": "Airbags",
+      "aliases": ["airbag"],
+      "pop": 1
+    },
+    {
+      "id": "dsc",
+      "display": "DSC",
+      "aliases": ["dynamic stability control", "stability control"],
+      "pop": 2
+    },
+    {
+      "id": "traction-control",
+      "display": "Traction control",
+      "aliases": ["tcs", "traction control system"],
+      "pop": 2
+    },
+    {
+      "id": "tpms",
+      "display": "TPMS",
+      "aliases": [
+        "tire pressure monitoring",
+        "tire pressure monitoring system"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "blind-spot-monitoring",
+      "display": "Blind spot monitoring",
+      "aliases": ["bsm", "blind spot monitor"],
+      "pop": 3
+    },
+    {
+      "id": "rear-cross-traffic-alert",
+      "display": "Rear cross traffic alert",
+      "aliases": ["rcta"],
+      "pop": 3
+    },
+    {
+      "id": "i-activsense",
+      "display": "i-ACTIVSENSE",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["rear camera", "rearview camera", "reverse camera"],
+      "pop": 3
+    },
+    {
+      "id": "lane-departure-warning",
+      "display": "Lane departure warning",
+      "aliases": ["ldws", "lane departure warning system"],
+      "pop": 4
+    },
+    {
+      "id": "smart-city-brake-support",
+      "display": "Smart City Brake Support",
+      "aliases": ["scbs"],
+      "pop": 4
+    },
+    {
+      "id": "adaptive-front-lighting-system",
+      "display": "Adaptive Front-lighting System",
+      "aliases": ["afs", "adaptive headlights"],
+      "pop": 4
+    },
+    {
+      "id": "high-beam-control",
+      "display": "High Beam Control",
+      "aliases": ["hbc", "automatic high beams", "auto high beams"],
+      "pop": 4
+    },
+    {
+      "id": "traffic-sign-recognition",
+      "display": "Traffic Sign Recognition",
+      "aliases": ["tsr"],
+      "pop": 4
+    },
+    {
+      "id": "electronic-brakeforce-distribution",
+      "display": "Electronic brakeforce distribution",
+      "aliases": ["ebd"],
+      "pop": 4
+    },
+    {
+      "id": "kinematic-posture-control",
+      "display": "Kinematic Posture Control",
+      "aliases": ["kpc"],
+      "pop": 4,
+      "note": "ND from 2022"
+    }
+  ],
+  "smallSet": true
+}

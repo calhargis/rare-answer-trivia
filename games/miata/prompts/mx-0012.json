@@ -1,0 +1,33 @@
+{
+  "id": "mx-0012",
+  "text": "Name a paint color offered on the 1990 Miata",
+  "tags": ["colors", "na", "1990"],
+  "smallSet": true,
+  "rejects": ["British Racing Green", "Brilliant Black"],
+  "answers": [
+    {
+      "id": "classic-red",
+      "display": "Classic Red",
+      "aliases": ["red"],
+      "pop": 1
+    },
+    {
+      "id": "mariner-blue",
+      "display": "Mariner Blue",
+      "aliases": ["blue", "mariner"],
+      "pop": 1
+    },
+    {
+      "id": "crystal-white",
+      "display": "Crystal White",
+      "aliases": ["white"],
+      "pop": 1
+    },
+    {
+      "id": "silver-stone-metallic",
+      "display": "Silver Stone Metallic",
+      "aliases": ["silver", "silver stone", "silverstone"],
+      "pop": 2
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "id": "mx-0134",
+  "text": "Name a two-seat sports car other than the Miata",
+  "tags": ["rivals", "sports-cars"],
+  "rejects": ["Miata", "MX-5", "Mazda Miata", "Mazda MX-5", "Eunos Roadster"],
+  "answers": [
+    {
+      "id": "porsche-boxster",
+      "display": "Porsche Boxster",
+      "aliases": ["Boxster"],
+      "pop": 1
+    },
+    {
+      "id": "honda-s2000",
+      "display": "Honda S2000",
+      "aliases": ["S2000"],
+      "pop": 1
+    },
+    {
+      "id": "chevrolet-corvette",
+      "display": "Chevrolet Corvette",
+      "aliases": ["Corvette", "Vette"],
+      "pop": 1
+    },
+    {
+      "id": "toyota-mr2",
+      "display": "Toyota MR2",
+      "aliases": ["MR2"],
+      "pop": 1
+    },
+    {
+      "id": "bmw-z4",
+      "display": "BMW Z4",
+      "aliases": ["Z4"],
+      "pop": 1
+    },
+    {
+      "id": "bmw-z3",
+      "display": "BMW Z3",
+      "aliases": ["Z3"],
+      "pop": 1
+    },
+    {
+      "id": "porsche-cayman",
+      "display": "Porsche Cayman",
+      "aliases": ["Cayman"],
+      "pop": 1
+    },
+    {
+      "id": "dodge-viper",
+      "display": "Dodge Viper",
+      "aliases": ["Viper"],
+      "pop": 1
+    },
+    {
+      "id": "lotus-elise",
+      "display": "Lotus Elise",
+      "aliases": ["Elise"],
+      "pop": 1
+    },
+    {
+      "id": "nissan-350z",
+      "display": "Nissan 350Z",
+      "aliases": ["350Z"],
+      "pop": 1
+    },
+    {
+      "id": "nissan-370z",
+      "display": "Nissan 370Z",
+      "aliases": ["370Z"],
+      "pop": 2
+    },
+    {
+      "id": "fiat-124-spider",
+      "display": "Fiat 124 Spider",
+      "aliases": ["124 Spider", "Fiat 124"],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-solstice",
+      "display": "Pontiac Solstice",
+      "aliases": ["Solstice"],
+      "pop": 2
+    },
+    {
+      "id": "saturn-sky",
+      "display": "Saturn Sky",
+      "aliases": ["Sky"],
+      "pop": 2
+    },
+    {
+      "id": "mercedes-benz-slk",
+      "display": "Mercedes-Benz SLK",
+      "aliases": ["SLK", "Mercedes SLK"],
+      "pop": 2
+    },
+    {
+      "id": "mercedes-benz-sl",
+      "display": "Mercedes-Benz SL",
+      "aliases": ["Mercedes SL"],
+      "pop": 2
+    },
+    {
+      "id": "audi-tt-roadster",
+      "display": "Audi TT Roadster",
+      "aliases": ["Audi TT", "TT"],
+      "pop": 2
+    },
+    {
+      "id": "lotus-exige",
+      "display": "Lotus Exige",
+      "aliases": ["Exige"],
+      "pop": 2
+    },
+    {
+      "id": "alfa-romeo-4c",
+      "display": "Alfa Romeo 4C",
+      "aliases": ["4C"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-supra",
+      "display": "Toyota Supra",
+      "aliases": ["Supra", "GR Supra"],
+      "pop": 2,
+      "note": "A90 is a two-seater"
+    },
+    {
+      "id": "honda-nsx",
+      "display": "Honda NSX",
+      "aliases": ["NSX", "Acura NSX"],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-fiero",
+      "display": "Pontiac Fiero",
+      "aliases": ["Fiero"],
+      "pop": 2
+    },
+    {
+      "id": "honda-cr-x",
+      "display": "Honda CR-X",
+      "aliases": ["CR-X"],
+      "pop": 2
+    },
+    {
+      "id": "honda-del-sol",
+      "display": "Honda del Sol",
+      "aliases": ["del Sol"],
+      "pop": 2
+    },
+    {
+      "id": "alfa-romeo-spider",
+      "display": "Alfa Romeo Spider",
+      "aliases": ["Alfa Spider"],
+      "pop": 2
+    },
+    {
+      "id": "mg-mgb",
+      "display": "MG MGB",
+      "aliases": ["MGB"],
+      "pop": 2
+    },
+    {
+      "id": "triumph-spitfire",
+      "display": "Triumph Spitfire",
+      "aliases": ["Spitfire"],
+      "pop": 2
+    },
+    {
+      "id": "triumph-tr6",
+      "display": "Triumph TR6",
+      "aliases": ["TR6"],
+      "pop": 3
+    },
+    {
+      "id": "lotus-elan",
+      "display": "Lotus Elan",
+      "aliases": ["Elan"],
+      "pop": 3
+    },
+    {
+      "id": "fiat-x1-9",
+      "display": "Fiat X1/9",
+      "aliases": ["X1/9"],
+      "pop": 3
+    },
+    {
+      "id": "nissan-z",
+      "display": "Nissan Z",
+      "aliases": ["2023 Z", "Z Nismo"],
+      "pop": 2
+    },
+    {
+      "id": "ford-gt",
+      "display": "Ford GT",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-f40",
+      "display": "Ferrari F40",
+      "aliases": ["F40"],
+      "pop": 2
+    },
+    {
+      "id": "lotus-emira",
+      "display": "Lotus Emira",
+      "aliases": ["Emira"],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-prowler",
+      "display": "Plymouth Prowler",
+      "aliases": ["Prowler"],
+      "pop": 2
+    },
+    {
+      "id": "chrysler-crossfire",
+      "display": "Chrysler Crossfire",
+      "aliases": ["Crossfire"],
+      "pop": 3
+    },
+    {
+      "id": "toyota-mr2-spyder",
+      "display": "Toyota MR2 Spyder",
+      "aliases": ["MR2 Spyder", "MR-S"],
+      "pop": 2
+    },
+    {
+      "id": "porsche-914",
+      "display": "Porsche 914",
+      "aliases": ["914"],
+      "pop": 3
+    },
+    {
+      "id": "jaguar-f-type",
+      "display": "Jaguar F-Type",
+      "aliases": ["F-Type"],
+      "pop": 2
+    },
+    {
+      "id": "mercedes-benz-slc",
+      "display": "Mercedes-Benz SLC",
+      "aliases": ["SLC"],
+      "pop": 3
+    },
+    {
+      "id": "smart-roadster",
+      "display": "Smart Roadster",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "caterham-seven",
+      "display": "Caterham Seven",
+      "aliases": ["Caterham", "Caterham 7"],
+      "pop": 3
+    },
+    {
+      "id": "ariel-atom",
+      "display": "Ariel Atom",
+      "aliases": ["Atom"],
+      "pop": 3
+    },
+    {
+      "id": "suzuki-cappuccino",
+      "display": "Suzuki Cappuccino",
+      "aliases": ["Cappuccino"],
+      "pop": 3
+    },
+    {
+      "id": "honda-beat",
+      "display": "Honda Beat",
+      "aliases": ["Beat"],
+      "pop": 4
+    },
+    {
+      "id": "honda-s660",
+      "display": "Honda S660",
+      "aliases": ["S660"],
+      "pop": 4
+    },
+    {
+      "id": "daihatsu-copen",
+      "display": "Daihatsu Copen",
+      "aliases": ["Copen"],
+      "pop": 4
+    },
+    {
+      "id": "autozam-az-1",
+      "display": "Autozam AZ-1",
+      "aliases": ["AZ-1"],
+      "pop": 4
+    },
+    {
+      "id": "opel-gt",
+      "display": "Opel GT",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "vauxhall-vx220",
+      "display": "Vauxhall VX220",
+      "aliases": ["VX220", "Opel Speedster"],
+      "pop": 4
+    },
+    {
+      "id": "austin-healey-sprite",
+      "display": "Austin-Healey Sprite",
+      "aliases": ["Sprite", "Bugeye Sprite", "Frogeye Sprite"],
+      "pop": 3
+    },
+    {
+      "id": "mg-midget",
+      "display": "MG Midget",
+      "aliases": ["Midget"],
+      "pop": 3
+    },
+    {
+      "id": "honda-s800",
+      "display": "Honda S800",
+      "aliases": ["S800"],
+      "pop": 4
+    },
+    {
+      "id": "datsun-fairlady",
+      "display": "Datsun Fairlady",
+      "aliases": ["Datsun Roadster", "Fairlady Roadster"],
+      "pop": 4
+    },
+    {
+      "id": "kia-elan",
+      "display": "Kia Elan",
+      "aliases": [],
+      "pop": 5,
+      "note": "the Lotus Elan M100, built by Kia"
+    },
+    {
+      "id": "lotus-elan-m100",
+      "display": "Lotus Elan M100",
+      "aliases": ["M100 Elan"],
+      "pop": 4
+    },
+    {
+      "id": "toyota-2000gt",
+      "display": "Toyota 2000GT",
+      "aliases": ["2000GT"],
+      "pop": 3
+    },
+    {
+      "id": "bmw-z8",
+      "display": "BMW Z8",
+      "aliases": ["Z8"],
+      "pop": 3
+    },
+    {
+      "id": "bmw-z1",
+      "display": "BMW Z1",
+      "aliases": ["Z1"],
+      "pop": 4
+    }
+  ]
+}

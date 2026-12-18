@@ -159,3 +159,13 @@ test("archive lists past days and plays one without submitting", async ({
   ).toBeVisible();
   expect(submitted).toBe(false);
 });
+
+test("before launch the game says when the first puzzle arrives", async ({
+  page,
+}) => {
+  await page.clock.setFixedTime("2026-12-20T12:00:00");
+  await page.goto("/demo");
+  await page.getByRole("button", { name: "Got it" }).click();
+  await expect(page.getByTestId("before-launch")).toHaveText(/January 1, 2027/);
+  await expect(page.getByRole("button", { name: "Start" })).toHaveCount(0);
+});

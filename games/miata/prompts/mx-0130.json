@@ -1,0 +1,136 @@
+{
+  "id": "mx-0130",
+  "text": "Name a car brand from Japan",
+  "tags": ["markets", "brands"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "toyota",
+      "display": "Toyota",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "honda",
+      "display": "Honda",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "nissan",
+      "display": "Nissan",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "mazda",
+      "display": "Mazda",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "subaru",
+      "display": "Subaru",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "mitsubishi",
+      "display": "Mitsubishi",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "suzuki",
+      "display": "Suzuki",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "lexus",
+      "display": "Lexus",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "acura",
+      "display": "Acura",
+      "aliases": [],
+      "pop": 2,
+      "note": "Honda's luxury brand"
+    },
+    {
+      "id": "infiniti",
+      "display": "Infiniti",
+      "aliases": [],
+      "pop": 2,
+      "note": "Nissan's luxury brand"
+    },
+    {
+      "id": "isuzu",
+      "display": "Isuzu",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "datsun",
+      "display": "Datsun",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "scion",
+      "display": "Scion",
+      "aliases": [],
+      "pop": 2,
+      "note": "Toyota's youth brand, 2003–2016"
+    },
+    {
+      "id": "daihatsu",
+      "display": "Daihatsu",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mitsuoka",
+      "display": "Mitsuoka",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hino",
+      "display": "Hino",
+      "aliases": [],
+      "pop": 4,
+      "note": "trucks and buses"
+    },
+    {
+      "id": "eunos",
+      "display": "Eunos",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mazda sales brand in Japan"
+    },
+    {
+      "id": "prince",
+      "display": "Prince",
+      "aliases": ["Prince Motor Company"],
+      "pop": 5,
+      "note": "merged into Nissan in 1966"
+    },
+    {
+      "id": "autozam",
+      "display": "Autozam",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mazda sales brand in Japan"
+    },
+    {
+      "id": "efini",
+      "display": "Efini",
+      "aliases": ["Enfini", "Anfini"],
+      "pop": 5,
+      "note": "Mazda sales brand in Japan"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "mx-0027",
+  "text": "Name a paint color of a US NA Miata special edition",
+  "tags": ["colors", "editions", "na"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "british-racing-green",
+      "display": "British Racing Green",
+      "aliases": ["brg"],
+      "pop": 1,
+      "note": "1991 Special Edition"
+    },
+    {
+      "id": "sunburst-yellow",
+      "display": "Sunburst Yellow",
+      "aliases": ["sunburst"],
+      "pop": 2,
+      "note": "1992"
+    },
+    {
+      "id": "brilliant-black",
+      "display": "Brilliant Black",
+      "aliases": ["black"],
+      "pop": 2,
+      "note": "1992 Black Miata, 1993 Limited Edition"
+    },
+    {
+      "id": "montego-blue-mica",
+      "display": "Montego Blue Mica",
+      "aliases": ["montego blue"],
+      "pop": 2,
+      "note": "1994 M-Edition"
+    },
+    {
+      "id": "merlot-mica",
+      "display": "Merlot Mica",
+      "aliases": ["merlot"],
+      "pop": 3,
+      "note": "1995 M-Edition"
+    },
+    {
+      "id": "starlight-blue-mica",
+      "display": "Starlight Blue Mica",
+      "aliases": ["starlight blue"],
+      "pop": 3,
+      "note": "1996 M-Edition"
+    },
+    {
+      "id": "marina-green-mica",
+      "display": "Marina Green Mica",
+      "aliases": ["marina green"],
+      "pop": 3,
+      "note": "1997 M-Edition"
+    },
+    {
+      "id": "twilight-blue-mica",
+      "display": "Twilight Blue Mica",
+      "aliases": ["twilight blue"],
+      "pop": 3,
+      "note": "1997 STO"
+    },
+    {
+      "id": "laguna-blue-mica",
+      "display": "Laguna Blue Mica",
+      "aliases": ["laguna blue"],
+      "pop": 4,
+      "note": "1994-1995 Laguna Blue and Tan"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "mx-0039",
+  "text": "Name a part of a Miata drivetrain",
+  "tags": ["drivetrain", "parts"],
+  "answers": [
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "transmission",
+      "display": "Transmission",
+      "aliases": ["gearbox", "trans"],
+      "pop": 1
+    },
+    {
+      "id": "shifter",
+      "display": "Shifter",
+      "aliases": ["gear shifter", "gear stick", "shift lever"],
+      "pop": 1
+    },
+    {
+      "id": "driveshaft",
+      "display": "Driveshaft",
+      "aliases": ["propeller shaft", "prop shaft"],
+      "pop": 1
+    },
+    {
+      "id": "differential",
+      "display": "Differential",
+      "aliases": ["diff", "rear end"],
+      "pop": 1
+    },
+    {
+      "id": "limited-slip-differential",
+      "display": "Limited-slip differential",
+      "aliases": ["lsd", "limited slip"],
+      "pop": 2
+    },
+    {
+      "id": "axles",
+      "display": "Axles",
+      "aliases": ["half shafts", "halfshafts", "axle"],
+      "pop": 2
+    },
+    {
+      "id": "flywheel",
+      "display": "Flywheel",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "clutch-disc",
+      "display": "Clutch disc",
+      "aliases": ["clutch plate"],
+      "pop": 2
+    },
+    {
+      "id": "pressure-plate",
+      "display": "Pressure plate",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "throwout-bearing",
+      "display": "Throwout bearing",
+      "aliases": ["release bearing"],
+      "pop": 3
+    },
+    {
+      "id": "pilot-bearing",
+      "display": "Pilot bearing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "clutch-master-cylinder",
+      "display": "Clutch master cylinder",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "clutch-slave-cylinder",
+      "display": "Clutch slave cylinder",
+      "aliases": ["slave cylinder"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-fork",
+      "display": "Clutch fork",
+      "aliases": ["release fork"],
+      "pop": 4
+    },
+    {
+      "id": "power-plant-frame",
+      "display": "Power Plant Frame",
+      "aliases": ["ppf"],
+      "pop": 3,
+      "note": "Ties the transmission to the differential"
+    },
+    {
+      "id": "cv-joints",
+      "display": "CV joints",
+      "aliases": ["cv joint", "cv axles"],
+      "pop": 3
+    },
+    {
+      "id": "cv-boots",
+      "display": "CV boots",
+      "aliases": ["cv boot"],
+      "pop": 4
+    },
+    {
+      "id": "u-joints",
+      "display": "U-joints",
+      "aliases": ["universal joints", "u joint"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["wheel bearing"],
+      "pop": 3
+    },
+    {
+      "id": "hubs",
+      "display": "Hubs",
+      "aliases": ["wheel hubs"],
+      "pop": 3
+    },
+    {
+      "id": "ring-and-pinion",
+      "display": "Ring and pinion",
+      "aliases": ["ring gear", "final drive"],
+      "pop": 3
+    },
+    {
+      "id": "synchros",
+      "display": "Synchros",
+      "aliases": ["synchronizers", "synchro"],
+      "pop": 3
+    },
+    {
+      "id": "shift-fork",
+      "display": "Shift fork",
+      "aliases": ["shift forks"],
+      "pop": 4
+    },
+    {
+      "id": "shift-boot",
+      "display": "Shift boot",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "bellhousing",
+      "display": "Bellhousing",
+      "aliases": ["bell housing"],
+      "pop": 3
+    },
+    {
+      "id": "transmission-mount",
+      "display": "Transmission mount",
+      "aliases": ["trans mount"],
+      "pop": 4
+    },
+    {
+      "id": "differential-mounts",
+      "display": "Differential mounts",
+      "aliases": ["diff mount", "diff bushings"],
+      "pop": 4
+    },
+    {
+      "id": "gear-oil",
+      "display": "Gear oil",
+      "aliases": ["transmission fluid", "diff oil"],
+      "pop": 3
+    },
+    {
+      "id": "torque-converter",
+      "display": "Torque converter",
+      "aliases": [],
+      "pop": 3,
+      "note": "Automatic cars"
+    },
+    {
+      "id": "clutch-pedal",
+      "display": "Clutch pedal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "shift-tower",
+      "display": "Shift tower",
+      "aliases": ["turret"],
+      "pop": 4
+    }
+  ]
+}

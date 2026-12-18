@@ -1,0 +1,193 @@
+{
+  "id": "mx-0083",
+  "text": "Name a standalone ECU or engine tuning brand",
+  "tags": ["tuning", "power"],
+  "answers": [
+    {
+      "id": "megasquirt",
+      "display": "Megasquirt",
+      "aliases": ["MS", "MSPNP"],
+      "pop": 1
+    },
+    {
+      "id": "haltech",
+      "display": "Haltech",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "aem",
+      "display": "AEM",
+      "aliases": ["AEM Infinity"],
+      "pop": 2
+    },
+    {
+      "id": "link",
+      "display": "Link",
+      "aliases": ["Link ECU", "Link G4"],
+      "pop": 2
+    },
+    {
+      "id": "motec",
+      "display": "MoTeC",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cobb",
+      "display": "Cobb",
+      "aliases": ["Cobb Accessport"],
+      "pop": 2
+    },
+    {
+      "id": "hondata",
+      "display": "Hondata",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hp-tuners",
+      "display": "HP Tuners",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ecutek",
+      "display": "EcuTek",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "holley-efi",
+      "display": "Holley EFI",
+      "aliases": ["Holley"],
+      "pop": 2
+    },
+    {
+      "id": "hydra",
+      "display": "Hydra",
+      "aliases": ["Hydra Nemesis"],
+      "pop": 3
+    },
+    {
+      "id": "greddy-e-manage",
+      "display": "Greddy e-Manage",
+      "aliases": ["e-Manage"],
+      "pop": 3
+    },
+    {
+      "id": "fueltech",
+      "display": "FuelTech",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ecumaster",
+      "display": "ECUMaster",
+      "aliases": ["EMU Black", "ECU Master"],
+      "pop": 3
+    },
+    {
+      "id": "speeduino",
+      "display": "Speeduino",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "apexi-power-fc",
+      "display": "Apexi Power FC",
+      "aliases": ["Power FC", "Apexi"],
+      "pop": 3
+    },
+    {
+      "id": "versatuner",
+      "display": "Versatuner",
+      "aliases": ["Versa Tuner"],
+      "pop": 3
+    },
+    {
+      "id": "diyautotune",
+      "display": "DIYAutoTune",
+      "aliases": ["DIY Auto Tune"],
+      "pop": 3
+    },
+    {
+      "id": "emtron",
+      "display": "Emtron",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "syvecs",
+      "display": "Syvecs",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rusefi",
+      "display": "rusEFI",
+      "aliases": ["rus EFI"],
+      "pop": 4
+    },
+    {
+      "id": "adaptronic",
+      "display": "Adaptronic",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vipec",
+      "display": "Vipec",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "microtech",
+      "display": "Microtech",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "maxxecu",
+      "display": "MaxxECU",
+      "aliases": ["Maxx ECU"],
+      "pop": 4
+    },
+    {
+      "id": "bosch-motorsport",
+      "display": "Bosch Motorsport",
+      "aliases": ["Bosch"],
+      "pop": 4
+    },
+    {
+      "id": "ots-tuning",
+      "display": "OTS Tuning",
+      "aliases": ["OTS"],
+      "pop": 4
+    },
+    {
+      "id": "unichip",
+      "display": "Unichip",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "life-racing",
+      "display": "Life Racing",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "autronic",
+      "display": "Autronic",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dta",
+      "display": "DTA",
+      "aliases": ["DTA Fast"],
+      "pop": 5
+    }
+  ]
+}

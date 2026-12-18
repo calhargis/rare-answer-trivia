@@ -1,0 +1,55 @@
+{
+  "id": "mx-0022",
+  "text": "Name a Miata anniversary edition",
+  "tags": ["editions", "anniversary"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "10th-anniversary",
+      "display": "10th Anniversary",
+      "aliases": [
+        "tenth anniversary",
+        "10ae",
+        "10 year anniversary",
+        "10th anniversary edition"
+      ],
+      "pop": 1,
+      "note": "1999, NB"
+    },
+    {
+      "id": "20th-anniversary",
+      "display": "20th Anniversary",
+      "aliases": ["twentieth anniversary", "20th anniversary edition"],
+      "pop": 2,
+      "note": "2009-2010, NC, Japan and Europe"
+    },
+    {
+      "id": "25th-anniversary",
+      "display": "25th Anniversary",
+      "aliases": ["25th anniversary edition", "25ae"],
+      "pop": 2,
+      "note": "2014-2015, NC and ND"
+    },
+    {
+      "id": "30th-anniversary",
+      "display": "30th Anniversary",
+      "aliases": ["30th anniversary edition", "30ae"],
+      "pop": 1,
+      "note": "2019, ND"
+    },
+    {
+      "id": "35th-anniversary",
+      "display": "35th Anniversary",
+      "aliases": ["35th anniversary edition"],
+      "pop": 2,
+      "note": "2024, ND"
+    },
+    {
+      "id": "100th-anniversary",
+      "display": "100th Anniversary",
+      "aliases": ["centenary", "100th anniversary edition"],
+      "pop": 3,
+      "note": "2020, Mazda's centenary"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "mx-0142",
+  "text": "Name a car that shares its platform with the ND Mazda MX-5",
+  "tags": ["relatives", "nd"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "mazda-mx-5-rf",
+      "display": "Mazda MX-5 RF",
+      "aliases": ["MX-5 RF", "RF", "Roadster RF", "Miata RF"],
+      "pop": 2
+    },
+    {
+      "id": "fiat-124-spider",
+      "display": "Fiat 124 Spider",
+      "aliases": ["Fiat 124", "124 Spider", "Fiatta"],
+      "pop": 1
+    },
+    {
+      "id": "abarth-124-spider",
+      "display": "Abarth 124 Spider",
+      "aliases": ["Abarth 124"],
+      "pop": 2
+    },
+    {
+      "id": "abarth-124-gt",
+      "display": "Abarth 124 GT",
+      "aliases": ["124 GT"],
+      "pop": 4
+    },
+    {
+      "id": "abarth-124-rally",
+      "display": "Abarth 124 Rally",
+      "aliases": ["124 Rally", "Abarth 124 R-GT"],
+      "pop": 4,
+      "note": "FIA R-GT rally car"
+    },
+    {
+      "id": "mitsuoka-himiko",
+      "display": "Mitsuoka Himiko",
+      "aliases": ["Himiko"],
+      "pop": 5,
+      "note": "second generation is ND-based"
+    },
+    {
+      "id": "mitsuoka-rock-star",
+      "display": "Mitsuoka Rock Star",
+      "aliases": ["Rock Star", "Rockstar"],
+      "pop": 4,
+      "note": "ND-based, styled like a 1960s Corvette"
+    }
+  ]
+}

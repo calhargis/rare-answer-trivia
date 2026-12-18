@@ -1,0 +1,113 @@
+{
+  "id": "mx-0008",
+  "text": "Name a silver or gray factory Miata paint color",
+  "tags": ["colors", "gray"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "machine-gray-metallic",
+      "display": "Machine Gray Metallic",
+      "aliases": ["machine gray", "machine grey"],
+      "pop": 1,
+      "note": "ND"
+    },
+    {
+      "id": "silver-stone-metallic",
+      "display": "Silver Stone Metallic",
+      "aliases": ["silverstone", "silver stone"],
+      "pop": 2,
+      "note": "NA"
+    },
+    {
+      "id": "polymetal-gray-metallic",
+      "display": "Polymetal Gray Metallic",
+      "aliases": ["polymetal gray", "polymetal grey", "polymetal"],
+      "pop": 2,
+      "note": "ND"
+    },
+    {
+      "id": "titanium-gray-metallic",
+      "display": "Titanium Gray Metallic",
+      "aliases": ["titanium gray", "titanium grey"],
+      "pop": 2,
+      "note": "NB 2002 SE, Shinsen, Mazdaspeed"
+    },
+    {
+      "id": "sunlight-silver-metallic",
+      "display": "Sunlight Silver Metallic",
+      "aliases": ["sunlight silver"],
+      "pop": 3,
+      "note": "NB and NC"
+    },
+    {
+      "id": "highlight-silver-metallic",
+      "display": "Highlight Silver Metallic",
+      "aliases": ["highlight silver", "hilight silver"],
+      "pop": 3,
+      "note": "NB, 1999-2000"
+    },
+    {
+      "id": "galaxy-gray-mica",
+      "display": "Galaxy Gray Mica",
+      "aliases": ["galaxy gray", "galaxy grey"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "liquid-silver-metallic",
+      "display": "Liquid Silver Metallic",
+      "aliases": ["liquid silver", "aluminium silver", "aluminum silver"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "dolphin-gray-mica",
+      "display": "Dolphin Gray Mica",
+      "aliases": ["dolphin gray", "dolphin grey"],
+      "pop": 3,
+      "note": "NC 2011 Special Edition"
+    },
+    {
+      "id": "meteor-gray-mica",
+      "display": "Meteor Gray Mica",
+      "aliases": ["meteor gray", "meteor grey"],
+      "pop": 3,
+      "note": "late NC, early ND"
+    },
+    {
+      "id": "platinum-quartz-metallic",
+      "display": "Platinum Quartz Metallic",
+      "aliases": ["platinum quartz"],
+      "pop": 3,
+      "note": "ND"
+    },
+    {
+      "id": "aero-gray-metallic",
+      "display": "Aero Gray Metallic",
+      "aliases": ["aero gray", "aero grey"],
+      "pop": 4,
+      "note": "ND, from 2024"
+    },
+    {
+      "id": "metropolitan-gray-mica",
+      "display": "Metropolitan Gray Mica",
+      "aliases": ["metropolitan gray", "metropolitan grey"],
+      "pop": 4,
+      "note": "NC, Europe"
+    },
+    {
+      "id": "cerion-silver-metallic",
+      "display": "Cerion Silver Metallic",
+      "aliases": ["cerion silver", "cerrion silver"],
+      "pop": 5,
+      "note": "NB, Europe"
+    },
+    {
+      "id": "titanium-flash-mica",
+      "display": "Titanium Flash Mica",
+      "aliases": ["titanium flash"],
+      "pop": 5,
+      "note": "NC, UK Sport Venture 2014"
+    }
+  ]
+}

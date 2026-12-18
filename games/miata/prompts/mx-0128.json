@@ -1,0 +1,259 @@
+{
+  "id": "mx-0128",
+  "text": "Name something you'd pack for an autocross or track day",
+  "tags": ["track-day", "racing", "ownership"],
+  "answers": [
+    {
+      "id": "helmet",
+      "display": "Helmet",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "display": "Tire pressure gauge",
+      "aliases": ["tire gauge", "pressure gauge"],
+      "pop": 1
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": ["water bottle"],
+      "pop": 1
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": ["sunblock"],
+      "pop": 2
+    },
+    {
+      "id": "snacks",
+      "display": "Snacks",
+      "aliases": ["food", "lunch"],
+      "pop": 2
+    },
+    {
+      "id": "folding-chair",
+      "display": "Folding chair",
+      "aliases": ["chairs", "camp chair"],
+      "pop": 2
+    },
+    {
+      "id": "cooler",
+      "display": "Cooler",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "torque-wrench",
+      "display": "Torque wrench",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "tools",
+      "display": "Tools",
+      "aliases": ["toolbox", "tool kit"],
+      "pop": 1
+    },
+    {
+      "id": "spare-brake-pads",
+      "display": "Spare brake pads",
+      "aliases": ["brake pads"],
+      "pop": 3
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "motor-oil",
+      "display": "Motor oil",
+      "aliases": ["oil", "quart of oil"],
+      "pop": 2
+    },
+    {
+      "id": "painter-s-tape",
+      "display": "Painter's tape",
+      "aliases": ["blue tape", "tape"],
+      "pop": 2
+    },
+    {
+      "id": "car-numbers",
+      "display": "Car numbers",
+      "aliases": ["numbers", "number magnets"],
+      "pop": 3
+    },
+    {
+      "id": "shoe-polish",
+      "display": "Shoe polish",
+      "aliases": ["tire chalk", "chalk"],
+      "pop": 3
+    },
+    {
+      "id": "canopy",
+      "display": "Canopy",
+      "aliases": ["pop up tent", "ez up", "tent"],
+      "pop": 2
+    },
+    {
+      "id": "driving-gloves",
+      "display": "Driving gloves",
+      "aliases": ["gloves"],
+      "pop": 3
+    },
+    {
+      "id": "driving-shoes",
+      "display": "Driving shoes",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "floor-jack",
+      "display": "Floor jack",
+      "aliases": ["jack"],
+      "pop": 2
+    },
+    {
+      "id": "jack-stands",
+      "display": "Jack stands",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "air-compressor",
+      "display": "Air compressor",
+      "aliases": ["tire inflator"],
+      "pop": 3
+    },
+    {
+      "id": "extra-wheels-and-tires",
+      "display": "Extra wheels and tires",
+      "aliases": ["spare wheels", "extra tires"],
+      "pop": 3
+    },
+    {
+      "id": "tarp",
+      "display": "Tarp",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hat",
+      "display": "Hat",
+      "aliases": ["cap"],
+      "pop": 2
+    },
+    {
+      "id": "rain-gear",
+      "display": "Rain gear",
+      "aliases": ["raincoat"],
+      "pop": 3
+    },
+    {
+      "id": "camera",
+      "display": "Camera",
+      "aliases": ["GoPro", "dash cam"],
+      "pop": 2
+    },
+    {
+      "id": "lap-timer",
+      "display": "Lap timer",
+      "aliases": ["timing app"],
+      "pop": 3
+    },
+    {
+      "id": "phone-charger",
+      "display": "Phone charger",
+      "aliases": ["charger"],
+      "pop": 3
+    },
+    {
+      "id": "gas-can",
+      "display": "Gas can",
+      "aliases": ["jerry can", "fuel can"],
+      "pop": 3
+    },
+    {
+      "id": "zip-ties",
+      "display": "Zip ties",
+      "aliases": ["cable ties"],
+      "pop": 3
+    },
+    {
+      "id": "duct-tape",
+      "display": "Duct tape",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "rags",
+      "display": "Rags",
+      "aliases": ["shop towels"],
+      "pop": 3
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First aid kit",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "storage-bin",
+      "display": "Storage bin",
+      "aliases": ["tote"],
+      "pop": 4
+    },
+    {
+      "id": "driver-s-license",
+      "display": "Driver's license",
+      "aliases": ["license"],
+      "pop": 3
+    },
+    {
+      "id": "notebook",
+      "display": "Notebook",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wheel-chocks",
+      "display": "Wheel chocks",
+      "aliases": ["chocks"],
+      "pop": 4
+    },
+    {
+      "id": "sunglasses",
+      "display": "Sunglasses",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fire-extinguisher",
+      "display": "Fire extinguisher",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lug-wrench",
+      "display": "Lug wrench",
+      "aliases": ["breaker bar"],
+      "pop": 4
+    },
+    {
+      "id": "glass-cleaner",
+      "display": "Glass cleaner",
+      "aliases": ["windex"],
+      "pop": 4
+    }
+  ]
+}

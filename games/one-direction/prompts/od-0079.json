@@ -1,0 +1,135 @@
+{
+  "id": "od-0079",
+  "text": "Name a country One Direction played on the Where We Are Tour",
+  "tags": ["countries", "where-we-are-tour"],
+  "smallSet": true,
+  "rejects": ["Paraguay"],
+  "answers": [
+    {
+      "id": "colombia",
+      "display": "Colombia",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "peru",
+      "display": "Peru",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "chile",
+      "display": "Chile",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "argentina",
+      "display": "Argentina",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "uruguay",
+      "display": "Uruguay",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "brazil",
+      "display": "Brazil",
+      "aliases": ["Brasil"],
+      "pop": 2
+    },
+    {
+      "id": "ireland",
+      "display": "Ireland",
+      "aliases": ["Republic of Ireland", "Eire"],
+      "pop": 2
+    },
+    {
+      "id": "united-kingdom",
+      "display": "United Kingdom",
+      "aliases": ["UK", "Britain", "Great Britain"],
+      "pop": 1
+    },
+    {
+      "id": "england",
+      "display": "England",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "scotland",
+      "display": "Scotland",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "sweden",
+      "display": "Sweden",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "denmark",
+      "display": "Denmark",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "france",
+      "display": "France",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "netherlands",
+      "display": "Netherlands",
+      "aliases": ["Holland"],
+      "pop": 2
+    },
+    {
+      "id": "italy",
+      "display": "Italy",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "germany",
+      "display": "Germany",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "switzerland",
+      "display": "Switzerland",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spain",
+      "display": "Spain",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "portugal",
+      "display": "Portugal",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "canada",
+      "display": "Canada",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "united-states",
+      "display": "United States",
+      "aliases": ["USA", "US", "America", "United States of America"],
+      "pop": 1
+    }
+  ]
+}

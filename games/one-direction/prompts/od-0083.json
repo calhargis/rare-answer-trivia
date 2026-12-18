@@ -1,0 +1,57 @@
+{
+  "id": "od-0083",
+  "text": "Name a city in Australia or New Zealand where One Direction played a concert",
+  "tags": ["cities", "oceania"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "sydney",
+      "display": "Sydney",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "melbourne",
+      "display": "Melbourne",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "brisbane",
+      "display": "Brisbane",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "perth",
+      "display": "Perth",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "adelaide",
+      "display": "Adelaide",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "auckland",
+      "display": "Auckland",
+      "aliases": ["Henderson"],
+      "pop": 1,
+      "note": "Trusts Arena (Henderson) 2012; Vector Arena 2013"
+    },
+    {
+      "id": "wellington",
+      "display": "Wellington",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "christchurch",
+      "display": "Christchurch",
+      "aliases": [],
+      "pop": 3
+    }
+  ]
+}

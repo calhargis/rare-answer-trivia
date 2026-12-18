@@ -1,0 +1,205 @@
+{
+  "id": "mx-0090",
+  "text": "Name a gauge or data logger brand",
+  "tags": ["gauges", "brands"],
+  "answers": [
+    {
+      "id": "auto-meter",
+      "display": "Auto Meter",
+      "aliases": ["AutoMeter"],
+      "pop": 1
+    },
+    {
+      "id": "aem",
+      "display": "AEM",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "defi",
+      "display": "Defi",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "greddy",
+      "display": "Greddy",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "innovate",
+      "display": "Innovate",
+      "aliases": ["Innovate Motorsports"],
+      "pop": 2
+    },
+    {
+      "id": "aim",
+      "display": "AiM",
+      "aliases": ["AIM Sports", "AiM Solo"],
+      "pop": 2
+    },
+    {
+      "id": "prosport",
+      "display": "Prosport",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "glowshift",
+      "display": "GlowShift",
+      "aliases": ["Glow Shift"],
+      "pop": 3
+    },
+    {
+      "id": "plx",
+      "display": "PLX",
+      "aliases": ["PLX Devices"],
+      "pop": 3
+    },
+    {
+      "id": "vdo",
+      "display": "VDO",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stewart-warner",
+      "display": "Stewart Warner",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "apexi",
+      "display": "Apexi",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hks",
+      "display": "HKS",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "racelogic",
+      "display": "Racelogic",
+      "aliases": ["VBox"],
+      "pop": 3
+    },
+    {
+      "id": "racechrono",
+      "display": "RaceChrono",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "harrys-laptimer",
+      "display": "Harry's Laptimer",
+      "aliases": ["Harry's Lap Timer"],
+      "pop": 3
+    },
+    {
+      "id": "garmin-catalyst",
+      "display": "Garmin Catalyst",
+      "aliases": ["Garmin"],
+      "pop": 3
+    },
+    {
+      "id": "track-addict",
+      "display": "Track Addict",
+      "aliases": ["TrackAddict"],
+      "pop": 3
+    },
+    {
+      "id": "motec",
+      "display": "MoTeC",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "haltech",
+      "display": "Haltech",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "blitz",
+      "display": "Blitz",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sunpro",
+      "display": "Sunpro",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stack",
+      "display": "Stack",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "racepak",
+      "display": "Racepak",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "speedhut",
+      "display": "SpeedHut",
+      "aliases": ["Speed Hut"],
+      "pop": 4
+    },
+    {
+      "id": "dakota-digital",
+      "display": "Dakota Digital",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "koso",
+      "display": "Koso",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "racecapture",
+      "display": "RaceCapture",
+      "aliases": ["Autosport Labs"],
+      "pop": 4
+    },
+    {
+      "id": "isspro",
+      "display": "Isspro",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "equus",
+      "display": "Equus",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mishimoto",
+      "display": "Mishimoto",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "holley",
+      "display": "Holley",
+      "aliases": ["Holley EFI"],
+      "pop": 4
+    },
+    {
+      "id": "obdlink",
+      "display": "OBDLink",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

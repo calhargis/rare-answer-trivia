@@ -1,0 +1,111 @@
+{
+  "id": "mx-0102",
+  "text": "Name a fluid or filter a Miata needs",
+  "tags": ["maintenance", "fluids"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "engine-oil",
+      "display": "Engine oil",
+      "aliases": ["oil", "motor oil"],
+      "pop": 1
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze"],
+      "pop": 1
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "clutch-fluid",
+      "display": "Clutch fluid",
+      "aliases": [],
+      "pop": 3,
+      "note": "The clutch uses DOT brake fluid"
+    },
+    {
+      "id": "transmission-oil",
+      "display": "Transmission oil",
+      "aliases": ["gear oil", "transmission fluid", "gearbox oil"],
+      "pop": 2
+    },
+    {
+      "id": "differential-oil",
+      "display": "Differential oil",
+      "aliases": ["diff fluid", "diff oil", "rear end oil"],
+      "pop": 2
+    },
+    {
+      "id": "power-steering-fluid",
+      "display": "Power steering fluid",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "automatic-transmission-fluid",
+      "display": "Automatic transmission fluid",
+      "aliases": ["ATF"],
+      "pop": 3
+    },
+    {
+      "id": "washer-fluid",
+      "display": "Washer fluid",
+      "aliases": ["windshield washer fluid"],
+      "pop": 2
+    },
+    {
+      "id": "gasoline",
+      "display": "Gasoline",
+      "aliases": ["fuel", "gas", "petrol"],
+      "pop": 1
+    },
+    {
+      "id": "refrigerant",
+      "display": "Refrigerant",
+      "aliases": ["freon", "R134a", "R12", "R1234yf"],
+      "pop": 3
+    },
+    {
+      "id": "ac-compressor-oil",
+      "display": "AC compressor oil",
+      "aliases": ["PAG oil"],
+      "pop": 5
+    },
+    {
+      "id": "grease",
+      "display": "Grease",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "oil-filter",
+      "display": "Oil filter",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "fuel-filter",
+      "display": "Fuel filter",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cabin-air-filter",
+      "display": "Cabin air filter",
+      "aliases": ["cabin filter"],
+      "pop": 3
+    }
+  ]
+}

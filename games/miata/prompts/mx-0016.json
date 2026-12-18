@@ -1,0 +1,47 @@
+{
+  "id": "mx-0016",
+  "text": "Name a US special edition of the NC Miata (2006–2015)",
+  "tags": ["editions", "nc", "us"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "3rd-generation-limited",
+      "display": "3rd Generation Limited",
+      "aliases": [
+        "third generation limited",
+        "3rd gen limited",
+        "2006 limited edition"
+      ],
+      "pop": 1,
+      "note": "2006, Velocity Red"
+    },
+    {
+      "id": "25th-anniversary-edition",
+      "display": "25th Anniversary Edition",
+      "aliases": ["25th anniversary", "25ae"],
+      "pop": 1,
+      "note": "2015, Soul Red Metallic"
+    },
+    {
+      "id": "2008-special-edition",
+      "display": "2008 Special Edition",
+      "aliases": ["2008 se", "icy blue special edition"],
+      "pop": 2,
+      "note": "Icy Blue"
+    },
+    {
+      "id": "2011-special-edition",
+      "display": "2011 Special Edition",
+      "aliases": ["2011 se"],
+      "pop": 3,
+      "note": "Dolphin Gray or Sparkling Black"
+    },
+    {
+      "id": "2012-special-edition",
+      "display": "2012 Special Edition",
+      "aliases": ["2012 se", "prht special edition"],
+      "pop": 3,
+      "note": "Pearl White or Velocity Red"
+    }
+  ]
+}

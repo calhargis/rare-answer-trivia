@@ -1,0 +1,65 @@
+{
+  "id": "mx-0047",
+  "text": "Name an ND Miata or MX-5 trim sold in the US or Canada",
+  "tags": ["trims", "nd"],
+  "answers": [
+    {
+      "id": "sport",
+      "display": "Sport",
+      "aliases": [],
+      "pop": 1,
+      "note": "US"
+    },
+    {
+      "id": "club",
+      "display": "Club",
+      "aliases": [],
+      "pop": 1,
+      "note": "US"
+    },
+    {
+      "id": "grand-touring",
+      "display": "Grand Touring",
+      "aliases": [],
+      "pop": 1,
+      "note": "US"
+    },
+    {
+      "id": "launch-edition",
+      "display": "Launch Edition",
+      "aliases": [],
+      "pop": 3,
+      "note": "US, 2016 soft top and 2017 RF"
+    },
+    {
+      "id": "gx",
+      "display": "GX",
+      "aliases": [],
+      "pop": 4,
+      "note": "Canada"
+    },
+    {
+      "id": "gs",
+      "display": "GS",
+      "aliases": [],
+      "pop": 3,
+      "note": "Canada"
+    },
+    {
+      "id": "gs-p",
+      "display": "GS-P",
+      "aliases": [],
+      "pop": 4,
+      "note": "Canada"
+    },
+    {
+      "id": "gt",
+      "display": "GT",
+      "aliases": [],
+      "pop": 3,
+      "note": "Canada"
+    }
+  ],
+  "smallSet": true,
+  "strictSpelling": true
+}

@@ -1,0 +1,200 @@
+{
+  "id": "mx-0107",
+  "text": "Name a reason a Miata won't start",
+  "tags": ["problems", "no-start"],
+  "answers": [
+    {
+      "id": "dead-battery",
+      "display": "Dead battery",
+      "aliases": ["flat battery", "battery"],
+      "pop": 1
+    },
+    {
+      "id": "bad-starter",
+      "display": "Bad starter",
+      "aliases": ["starter"],
+      "pop": 1
+    },
+    {
+      "id": "out-of-gas",
+      "display": "Out of gas",
+      "aliases": ["empty tank", "no fuel", "out of fuel"],
+      "pop": 1
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["bad fuel pump"],
+      "pop": 2
+    },
+    {
+      "id": "ignition-switch",
+      "display": "Ignition switch",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "immobilizer",
+      "display": "Immobilizer",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "blown-fuse",
+      "display": "Blown fuse",
+      "aliases": ["fuse"],
+      "pop": 2
+    },
+    {
+      "id": "efi-main-relay",
+      "display": "EFI main relay",
+      "aliases": ["main relay"],
+      "pop": 4
+    },
+    {
+      "id": "circuit-opening-relay",
+      "display": "Circuit opening relay",
+      "aliases": ["COR", "fuel pump relay"],
+      "pop": 4
+    },
+    {
+      "id": "cam-angle-sensor",
+      "display": "Cam angle sensor",
+      "aliases": ["CAS"],
+      "pop": 4
+    },
+    {
+      "id": "crank-position-sensor",
+      "display": "Crank position sensor",
+      "aliases": ["crank sensor", "crankshaft position sensor"],
+      "pop": 3
+    },
+    {
+      "id": "coil-pack",
+      "display": "Coil pack",
+      "aliases": ["ignition coil", "coils"],
+      "pop": 3
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["fouled plugs"],
+      "pop": 2
+    },
+    {
+      "id": "flooded-engine",
+      "display": "Flooded engine",
+      "aliases": ["flooded"],
+      "pop": 2
+    },
+    {
+      "id": "broken-timing-belt",
+      "display": "Broken timing belt",
+      "aliases": ["timing belt"],
+      "pop": 2
+    },
+    {
+      "id": "corroded-battery-terminals",
+      "display": "Corroded battery terminals",
+      "aliases": ["battery terminals", "loose battery cable"],
+      "pop": 2
+    },
+    {
+      "id": "bad-ground",
+      "display": "Bad ground",
+      "aliases": ["ground strap"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-switch",
+      "display": "Clutch switch",
+      "aliases": ["clutch interlock switch", "clutch safety switch"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-not-pressed",
+      "display": "Clutch not pressed",
+      "aliases": ["didn't press the clutch"],
+      "pop": 3
+    },
+    {
+      "id": "neutral-safety-switch",
+      "display": "Neutral safety switch",
+      "aliases": [],
+      "pop": 4,
+      "note": "Automatics"
+    },
+    {
+      "id": "dead-alternator",
+      "display": "Dead alternator",
+      "aliases": ["alternator"],
+      "pop": 2
+    },
+    {
+      "id": "clogged-fuel-filter",
+      "display": "Clogged fuel filter",
+      "aliases": ["fuel filter"],
+      "pop": 3
+    },
+    {
+      "id": "ecu-failure",
+      "display": "ECU failure",
+      "aliases": ["ECU", "computer", "engine computer"],
+      "pop": 3
+    },
+    {
+      "id": "key-fob-battery",
+      "display": "Key fob battery",
+      "aliases": ["dead key fob"],
+      "pop": 4
+    },
+    {
+      "id": "hydrolock",
+      "display": "Hydrolock",
+      "aliases": ["hydrolocked"],
+      "pop": 4
+    },
+    {
+      "id": "low-compression",
+      "display": "Low compression",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "seized-engine",
+      "display": "Seized engine",
+      "aliases": ["engine seized", "blown engine"],
+      "pop": 3
+    },
+    {
+      "id": "clogged-fuel-injectors",
+      "display": "Clogged fuel injectors",
+      "aliases": ["fuel injectors", "injectors"],
+      "pop": 3
+    },
+    {
+      "id": "bad-wiring",
+      "display": "Bad wiring",
+      "aliases": ["wiring"],
+      "pop": 3
+    },
+    {
+      "id": "rodent-damage",
+      "display": "Rodent damage",
+      "aliases": ["mice chewed the wires"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pressure-regulator",
+      "display": "Fuel pressure regulator",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "igniter",
+      "display": "Igniter",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

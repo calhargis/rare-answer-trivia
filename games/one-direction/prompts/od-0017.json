@@ -1,0 +1,46 @@
+{
+  "id": "od-0017",
+  "text": "Name a single from One Direction's album Midnight Memories",
+  "tags": ["singles", "midnight-memories"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "best-song-ever",
+      "display": "Best Song Ever",
+      "aliases": ["BSE"],
+      "pop": 1
+    },
+    {
+      "id": "story-of-my-life",
+      "display": "Story of My Life",
+      "aliases": ["SOML"],
+      "pop": 1
+    },
+    {
+      "id": "midnight-memories",
+      "display": "Midnight Memories",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "you-and-i",
+      "display": "You & I",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "diana",
+      "display": "Diana",
+      "aliases": [],
+      "pop": 3,
+      "note": "promotional single"
+    },
+    {
+      "id": "strong",
+      "display": "Strong",
+      "aliases": [],
+      "pop": 4,
+      "note": "promotional single"
+    }
+  ]
+}

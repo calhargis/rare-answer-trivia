@@ -1,0 +1,46 @@
+{
+  "id": "od-0103",
+  "text": "Name a One Direction single that hit No. 1 in Ireland",
+  "tags": ["charts", "ireland"],
+  "smallSet": true,
+  "rejects": ["Little Things", "Best Song Ever"],
+  "answers": [
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 1
+    },
+    {
+      "id": "live-while-were-young",
+      "display": "Live While We're Young",
+      "aliases": ["LWWY"],
+      "pop": 1
+    },
+    {
+      "id": "story-of-my-life",
+      "display": "Story of My Life",
+      "aliases": ["SOML"],
+      "pop": 1
+    },
+    {
+      "id": "drag-me-down",
+      "display": "Drag Me Down",
+      "aliases": ["DMD"],
+      "pop": 1
+    },
+    {
+      "id": "perfect",
+      "display": "Perfect",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "one-way-or-another-teenage-kicks",
+      "display": "One Way or Another (Teenage Kicks)",
+      "aliases": ["One Way or Another", "Teenage Kicks"],
+      "pop": 2,
+      "note": "Comic Relief single"
+    }
+  ]
+}

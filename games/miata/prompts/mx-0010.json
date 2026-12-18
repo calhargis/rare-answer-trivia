@@ -1,0 +1,96 @@
+{
+  "id": "mx-0010",
+  "text": "Name a white or black factory Miata paint color",
+  "tags": ["colors", "white-black"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "crystal-white",
+      "display": "Crystal White",
+      "aliases": ["white"],
+      "pop": 1,
+      "note": "NA and NB"
+    },
+    {
+      "id": "brilliant-black",
+      "display": "Brilliant Black",
+      "aliases": ["black"],
+      "pop": 1,
+      "note": "all generations"
+    },
+    {
+      "id": "jet-black-mica",
+      "display": "Jet Black Mica",
+      "aliases": ["jet black"],
+      "pop": 2,
+      "note": "ND"
+    },
+    {
+      "id": "snowflake-white-pearl-mica",
+      "display": "Snowflake White Pearl Mica",
+      "aliases": ["snowflake white", "snowflake white pearl"],
+      "pop": 2,
+      "note": "ND"
+    },
+    {
+      "id": "crystal-white-pearl-mica",
+      "display": "Crystal White Pearl Mica",
+      "aliases": [
+        "crystal white pearl",
+        "pearl white",
+        "crystal white pearlescent"
+      ],
+      "pop": 2,
+      "note": "NC and early ND"
+    },
+    {
+      "id": "arctic-white",
+      "display": "Arctic White",
+      "aliases": [],
+      "pop": 3,
+      "note": "ND"
+    },
+    {
+      "id": "marble-white",
+      "display": "Marble White",
+      "aliases": [],
+      "pop": 3,
+      "note": "NC, 2006-2008"
+    },
+    {
+      "id": "pure-white",
+      "display": "Pure White",
+      "aliases": [],
+      "pop": 3,
+      "note": "NB 2003 Club Sport"
+    },
+    {
+      "id": "black-mica",
+      "display": "Black Mica",
+      "aliases": [],
+      "pop": 3,
+      "note": "2005 Mazdaspeed MX-5"
+    },
+    {
+      "id": "sparkling-black-mica",
+      "display": "Sparkling Black Mica",
+      "aliases": ["sparkling black"],
+      "pop": 4,
+      "note": "NC 2011 Special Edition"
+    },
+    {
+      "id": "radiant-ebony-mica",
+      "display": "Radiant Ebony Mica",
+      "aliases": ["radiant ebony"],
+      "pop": 4,
+      "note": "NB and NC, Japan and Europe"
+    },
+    {
+      "id": "chaste-white",
+      "display": "Chaste White",
+      "aliases": [],
+      "pop": 5,
+      "note": "NA and NB, Japan"
+    }
+  ]
+}

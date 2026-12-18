@@ -1,0 +1,258 @@
+{
+  "id": "mx-0132",
+  "text": "Name a Mazda model name used in the Japanese market",
+  "tags": ["markets", "japan", "mazda"],
+  "answers": [
+    {
+      "id": "roadster",
+      "display": "Roadster",
+      "aliases": ["Eunos Roadster"],
+      "pop": 1
+    },
+    {
+      "id": "rx-7",
+      "display": "RX-7",
+      "aliases": ["Savanna RX-7", "Efini RX-7"],
+      "pop": 1
+    },
+    {
+      "id": "rx-8",
+      "display": "RX-8",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cosmo",
+      "display": "Cosmo",
+      "aliases": ["Cosmo Sport", "Eunos Cosmo"],
+      "pop": 2
+    },
+    {
+      "id": "familia",
+      "display": "Familia",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "capella",
+      "display": "Capella",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "luce",
+      "display": "Luce",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "savanna",
+      "display": "Savanna",
+      "aliases": [],
+      "pop": 3,
+      "note": "RX-3 and the first RX-7"
+    },
+    {
+      "id": "atenza",
+      "display": "Atenza",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "axela",
+      "display": "Axela",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "demio",
+      "display": "Demio",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "premacy",
+      "display": "Premacy",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bongo",
+      "display": "Bongo",
+      "aliases": ["Bongo Friendee"],
+      "pop": 3
+    },
+    {
+      "id": "titan",
+      "display": "Titan",
+      "aliases": [],
+      "pop": 4,
+      "note": "truck"
+    },
+    {
+      "id": "carol",
+      "display": "Carol",
+      "aliases": [],
+      "pop": 4,
+      "note": "kei car"
+    },
+    {
+      "id": "scrum",
+      "display": "Scrum",
+      "aliases": [],
+      "pop": 4,
+      "note": "kei van and truck"
+    },
+    {
+      "id": "flair",
+      "display": "Flair",
+      "aliases": [],
+      "pop": 4,
+      "note": "kei car"
+    },
+    {
+      "id": "az-1",
+      "display": "AZ-1",
+      "aliases": ["Autozam AZ-1"],
+      "pop": 3
+    },
+    {
+      "id": "verisa",
+      "display": "Verisa",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "biante",
+      "display": "Biante",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mpv",
+      "display": "MPV",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tribute",
+      "display": "Tribute",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lantis",
+      "display": "Lantis",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sentia",
+      "display": "Sentia",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "millenia",
+      "display": "Millenia",
+      "aliases": ["Eunos 800"],
+      "pop": 4
+    },
+    {
+      "id": "eunos-500",
+      "display": "Eunos 500",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "eunos-presso",
+      "display": "Eunos Presso",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "eunos-100",
+      "display": "Eunos 100",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "eunos-300",
+      "display": "Eunos 300",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ms-6",
+      "display": "MS-6",
+      "aliases": ["Efini MS-6"],
+      "pop": 5
+    },
+    {
+      "id": "ms-8",
+      "display": "MS-8",
+      "aliases": ["Efini MS-8"],
+      "pop": 5
+    },
+    {
+      "id": "ms-9",
+      "display": "MS-9",
+      "aliases": ["Efini MS-9"],
+      "pop": 5
+    },
+    {
+      "id": "clef",
+      "display": "Clef",
+      "aliases": ["Autozam Clef"],
+      "pop": 5
+    },
+    {
+      "id": "revue",
+      "display": "Revue",
+      "aliases": ["Autozam Revue"],
+      "pop": 5
+    },
+    {
+      "id": "persona",
+      "display": "Persona",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "chantez",
+      "display": "Chantez",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "porter",
+      "display": "Porter",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "r360",
+      "display": "R360",
+      "aliases": ["R360 Coupe"],
+      "pop": 4
+    },
+    {
+      "id": "proceed",
+      "display": "Proceed",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "laputa",
+      "display": "Laputa",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spiano",
+      "display": "Spiano",
+      "aliases": [],
+      "pop": 5
+    }
+  ]
+}

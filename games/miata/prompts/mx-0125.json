@@ -1,0 +1,217 @@
+{
+  "id": "mx-0125",
+  "text": "Name a cost of owning a Miata",
+  "tags": ["ownership", "costs"],
+  "answers": [
+    {
+      "id": "insurance",
+      "display": "Insurance",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "gas",
+      "display": "Gas",
+      "aliases": ["fuel", "petrol", "gasoline"],
+      "pop": 1
+    },
+    {
+      "id": "registration",
+      "display": "Registration",
+      "aliases": ["tags", "license plates"],
+      "pop": 1
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "oil-changes",
+      "display": "Oil changes",
+      "aliases": ["oil"],
+      "pop": 1
+    },
+    {
+      "id": "maintenance",
+      "display": "Maintenance",
+      "aliases": ["service"],
+      "pop": 1
+    },
+    {
+      "id": "repairs",
+      "display": "Repairs",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "parts",
+      "display": "Parts",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "mods",
+      "display": "Mods",
+      "aliases": ["modifications", "upgrades"],
+      "pop": 2
+    },
+    {
+      "id": "track-day-fees",
+      "display": "Track day fees",
+      "aliases": ["track days"],
+      "pop": 2
+    },
+    {
+      "id": "autocross-entry-fees",
+      "display": "Autocross entry fees",
+      "aliases": ["autocross", "entry fees"],
+      "pop": 3
+    },
+    {
+      "id": "emissions-test",
+      "display": "Emissions test",
+      "aliases": ["smog check", "inspection", "MOT"],
+      "pop": 3
+    },
+    {
+      "id": "parking",
+      "display": "Parking",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tolls",
+      "display": "Tolls",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "car-washes",
+      "display": "Car washes",
+      "aliases": ["car wash"],
+      "pop": 2
+    },
+    {
+      "id": "storage",
+      "display": "Storage",
+      "aliases": ["garage rent"],
+      "pop": 3
+    },
+    {
+      "id": "depreciation",
+      "display": "Depreciation",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "car-payment",
+      "display": "Car payment",
+      "aliases": ["loan", "monthly payment", "financing"],
+      "pop": 2
+    },
+    {
+      "id": "sales-tax",
+      "display": "Sales tax",
+      "aliases": ["taxes"],
+      "pop": 3
+    },
+    {
+      "id": "property-tax",
+      "display": "Property tax",
+      "aliases": ["excise tax"],
+      "pop": 3
+    },
+    {
+      "id": "road-tax",
+      "display": "Road tax",
+      "aliases": ["VED"],
+      "pop": 3
+    },
+    {
+      "id": "club-dues",
+      "display": "Club dues",
+      "aliases": ["membership"],
+      "pop": 3
+    },
+    {
+      "id": "brakes",
+      "display": "Brakes",
+      "aliases": ["brake pads"],
+      "pop": 2
+    },
+    {
+      "id": "new-soft-top",
+      "display": "New soft top",
+      "aliases": ["soft top", "top replacement"],
+      "pop": 2
+    },
+    {
+      "id": "roadside-assistance",
+      "display": "Roadside assistance",
+      "aliases": ["AAA"],
+      "pop": 3
+    },
+    {
+      "id": "title-fees",
+      "display": "Title fees",
+      "aliases": ["title"],
+      "pop": 4
+    },
+    {
+      "id": "detailing",
+      "display": "Detailing",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "helmet",
+      "display": "Helmet",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "safety-gear",
+      "display": "Safety gear",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "travel-to-events",
+      "display": "Travel to events",
+      "aliases": ["hotels"],
+      "pop": 4
+    },
+    {
+      "id": "alignment",
+      "display": "Alignment",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "towing",
+      "display": "Towing",
+      "aliases": ["tow"],
+      "pop": 3
+    },
+    {
+      "id": "speeding-tickets",
+      "display": "Speeding tickets",
+      "aliases": ["tickets"],
+      "pop": 2
+    },
+    {
+      "id": "timing-belt",
+      "display": "Timing belt",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": [],
+      "pop": 3
+    }
+  ]
+}

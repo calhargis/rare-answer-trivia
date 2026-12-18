@@ -1,0 +1,91 @@
+{
+  "id": "mx-0157",
+  "text": "Name a Gran Turismo game",
+  "tags": ["media", "gran-turismo", "video-games"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "gran-turismo",
+      "display": "Gran Turismo",
+      "aliases": ["Gran Turismo 1", "GT1"],
+      "pop": 1,
+      "note": "1997"
+    },
+    {
+      "id": "gran-turismo-2",
+      "display": "Gran Turismo 2",
+      "aliases": ["GT2"],
+      "pop": 1
+    },
+    {
+      "id": "gran-turismo-3-a-spec",
+      "display": "Gran Turismo 3: A-Spec",
+      "aliases": ["Gran Turismo 3", "GT3", "GT3 A-Spec"],
+      "pop": 1
+    },
+    {
+      "id": "gran-turismo-4",
+      "display": "Gran Turismo 4",
+      "aliases": ["GT4"],
+      "pop": 1
+    },
+    {
+      "id": "gran-turismo-5",
+      "display": "Gran Turismo 5",
+      "aliases": ["GT5"],
+      "pop": 1
+    },
+    {
+      "id": "gran-turismo-6",
+      "display": "Gran Turismo 6",
+      "aliases": ["GT6"],
+      "pop": 2
+    },
+    {
+      "id": "gran-turismo-sport",
+      "display": "Gran Turismo Sport",
+      "aliases": ["GT Sport"],
+      "pop": 1
+    },
+    {
+      "id": "gran-turismo-7",
+      "display": "Gran Turismo 7",
+      "aliases": ["GT7"],
+      "pop": 1
+    },
+    {
+      "id": "gran-turismo-psp",
+      "display": "Gran Turismo PSP",
+      "aliases": ["GT PSP", "Gran Turismo Portable"],
+      "pop": 3
+    },
+    {
+      "id": "gran-turismo-5-prologue",
+      "display": "Gran Turismo 5 Prologue",
+      "aliases": ["GT5 Prologue", "GT5P"],
+      "pop": 3
+    },
+    {
+      "id": "gran-turismo-4-prologue",
+      "display": "Gran Turismo 4 Prologue",
+      "aliases": ["GT4 Prologue"],
+      "pop": 4
+    },
+    {
+      "id": "gran-turismo-concept",
+      "display": "Gran Turismo Concept",
+      "aliases": [
+        "GT Concept",
+        "Gran Turismo Concept 2001 Tokyo",
+        "Gran Turismo Concept 2002 Tokyo-Geneva"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gran-turismo-hd-concept",
+      "display": "Gran Turismo HD Concept",
+      "aliases": ["GT HD", "Gran Turismo HD"],
+      "pop": 5
+    }
+  ]
+}

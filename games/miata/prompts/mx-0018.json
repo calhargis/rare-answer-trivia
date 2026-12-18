@@ -1,0 +1,99 @@
+{
+  "id": "mx-0018",
+  "text": "Name a UK special edition of the Mk1 (NA) MX-5",
+  "tags": ["markets", "editions", "uk", "na"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "le-mans",
+      "display": "Le Mans",
+      "aliases": [],
+      "pop": 2,
+      "note": "1991, BBR turbo, 24 built"
+    },
+    {
+      "id": "bbr-turbo",
+      "display": "BBR Turbo",
+      "aliases": [],
+      "pop": 2,
+      "note": "1991"
+    },
+    {
+      "id": "uk-launch-edition",
+      "display": "UK Launch Edition",
+      "aliases": ["launch edition", "1991 limited edition"],
+      "pop": 3,
+      "note": "1991, British Racing Green, 250 built"
+    },
+    {
+      "id": "se",
+      "display": "SE",
+      "aliases": ["special edition"],
+      "pop": 4,
+      "note": "1992, Brilliant Black"
+    },
+    {
+      "id": "california",
+      "display": "California",
+      "aliases": [],
+      "pop": 2,
+      "note": "1995, Sunburst Yellow"
+    },
+    {
+      "id": "gleneagles",
+      "display": "Gleneagles",
+      "aliases": [],
+      "pop": 3,
+      "note": "1995"
+    },
+    {
+      "id": "monaco",
+      "display": "Monaco",
+      "aliases": [],
+      "pop": 3,
+      "note": "1996"
+    },
+    {
+      "id": "merlot",
+      "display": "Merlot",
+      "aliases": [],
+      "pop": 3,
+      "note": "1996"
+    },
+    {
+      "id": "dakar",
+      "display": "Dakar",
+      "aliases": [],
+      "pop": 4,
+      "note": "1997, Twilight Blue"
+    },
+    {
+      "id": "harvard",
+      "display": "Harvard",
+      "aliases": [],
+      "pop": 4,
+      "note": "1997, Silver Stone"
+    },
+    {
+      "id": "monza",
+      "display": "Monza",
+      "aliases": [],
+      "pop": 3,
+      "note": "1997"
+    },
+    {
+      "id": "classic",
+      "display": "Classic",
+      "aliases": [],
+      "pop": 4,
+      "note": "1997, Brilliant Black"
+    },
+    {
+      "id": "berkeley",
+      "display": "Berkeley",
+      "aliases": ["berkely"],
+      "pop": 4,
+      "note": "1998, Sparkle Green"
+    }
+  ]
+}

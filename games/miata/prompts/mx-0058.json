@@ -1,0 +1,56 @@
+{
+  "id": "mx-0058",
+  "text": "Name a US model year of the NA (first-gen) Miata",
+  "tags": ["years", "na"],
+  "answers": [
+    {
+      "id": "1990",
+      "display": "1990",
+      "aliases": ["'90"],
+      "pop": 1
+    },
+    {
+      "id": "1991",
+      "display": "1991",
+      "aliases": ["'91"],
+      "pop": 2
+    },
+    {
+      "id": "1992",
+      "display": "1992",
+      "aliases": ["'92"],
+      "pop": 2
+    },
+    {
+      "id": "1993",
+      "display": "1993",
+      "aliases": ["'93"],
+      "pop": 2
+    },
+    {
+      "id": "1994",
+      "display": "1994",
+      "aliases": ["'94"],
+      "pop": 2
+    },
+    {
+      "id": "1995",
+      "display": "1995",
+      "aliases": ["'95"],
+      "pop": 2
+    },
+    {
+      "id": "1996",
+      "display": "1996",
+      "aliases": ["'96"],
+      "pop": 2
+    },
+    {
+      "id": "1997",
+      "display": "1997",
+      "aliases": ["'97"],
+      "pop": 2
+    }
+  ],
+  "smallSet": true
+}

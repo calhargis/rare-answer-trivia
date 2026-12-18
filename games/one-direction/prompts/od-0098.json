@@ -1,0 +1,51 @@
+{
+  "id": "od-0098",
+  "text": "Name a One Direction single that a band member co-wrote",
+  "tags": ["member-credits", "singles"],
+  "smallSet": true,
+  "rejects": ["Drag Me Down", "Best Song Ever"],
+  "answers": [
+    {
+      "id": "story-of-my-life",
+      "display": "Story of My Life",
+      "aliases": ["SOML"],
+      "pop": 1
+    },
+    {
+      "id": "midnight-memories",
+      "display": "Midnight Memories",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "you-and-i",
+      "display": "You & I",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "steal-my-girl",
+      "display": "Steal My Girl",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "night-changes",
+      "display": "Night Changes",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "perfect",
+      "display": "Perfect",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "history",
+      "display": "History",
+      "aliases": [],
+      "pop": 1
+    }
+  ]
+}

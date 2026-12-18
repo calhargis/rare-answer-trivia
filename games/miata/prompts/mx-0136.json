@@ -1,0 +1,68 @@
+{
+  "id": "mx-0136",
+  "text": "Name a BMW Z-car (any Z model or version)",
+  "tags": ["rivals", "bmw"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "z3",
+      "display": "Z3",
+      "aliases": ["BMW Z3"],
+      "pop": 1
+    },
+    {
+      "id": "z4",
+      "display": "Z4",
+      "aliases": ["BMW Z4"],
+      "pop": 1
+    },
+    {
+      "id": "z8",
+      "display": "Z8",
+      "aliases": ["BMW Z8"],
+      "pop": 2
+    },
+    {
+      "id": "z1",
+      "display": "Z1",
+      "aliases": ["BMW Z1"],
+      "pop": 3
+    },
+    {
+      "id": "z3-coupe",
+      "display": "Z3 Coupe",
+      "aliases": ["BMW Z3 Coupe"],
+      "pop": 3
+    },
+    {
+      "id": "z4-coupe",
+      "display": "Z4 Coupe",
+      "aliases": ["BMW Z4 Coupe"],
+      "pop": 3
+    },
+    {
+      "id": "m-roadster",
+      "display": "M Roadster",
+      "aliases": ["Z3 M Roadster", "BMW M Roadster", "Z4 M Roadster"],
+      "pop": 3
+    },
+    {
+      "id": "m-coupe",
+      "display": "M Coupe",
+      "aliases": ["Z3 M Coupe", "Clown Shoe", "Breadvan", "Z4 M Coupe"],
+      "pop": 3
+    },
+    {
+      "id": "z4-m40i",
+      "display": "Z4 M40i",
+      "aliases": ["M40i"],
+      "pop": 4
+    },
+    {
+      "id": "z4-sdrive35is",
+      "display": "Z4 sDrive35is",
+      "aliases": ["35is"],
+      "pop": 5
+    }
+  ]
+}

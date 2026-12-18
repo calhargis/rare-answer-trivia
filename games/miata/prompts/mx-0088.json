@@ -1,0 +1,199 @@
+{
+  "id": "mx-0088",
+  "text": "Name a car lighting or headlight brand",
+  "tags": ["lighting", "brands"],
+  "answers": [
+    {
+      "id": "philips",
+      "display": "Philips",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "sylvania",
+      "display": "Sylvania",
+      "aliases": ["Osram Sylvania"],
+      "pop": 1
+    },
+    {
+      "id": "hella",
+      "display": "Hella",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "osram",
+      "display": "Osram",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "morimoto",
+      "display": "Morimoto",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "diode-dynamics",
+      "display": "Diode Dynamics",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "piaa",
+      "display": "PIAA",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ge",
+      "display": "GE",
+      "aliases": ["General Electric"],
+      "pop": 2
+    },
+    {
+      "id": "kc-hilites",
+      "display": "KC HiLites",
+      "aliases": ["KC"],
+      "pop": 2
+    },
+    {
+      "id": "cibie",
+      "display": "Cibie",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lucas",
+      "display": "Lucas",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bosch",
+      "display": "Bosch",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "koito",
+      "display": "Koito",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "baja-designs",
+      "display": "Baja Designs",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rigid-industries",
+      "display": "Rigid Industries",
+      "aliases": ["Rigid"],
+      "pop": 3
+    },
+    {
+      "id": "spyder-auto",
+      "display": "Spyder Auto",
+      "aliases": ["Spyder"],
+      "pop": 3
+    },
+    {
+      "id": "anzo",
+      "display": "Anzo",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "oracle-lighting",
+      "display": "Oracle Lighting",
+      "aliases": ["Oracle"],
+      "pop": 3
+    },
+    {
+      "id": "ipf",
+      "display": "IPF",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "marchal",
+      "display": "Marchal",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "narva",
+      "display": "Narva",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stanley",
+      "display": "Stanley",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lasfit",
+      "display": "Lasfit",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "beamtech",
+      "display": "Beamtech",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "auxbeam",
+      "display": "Auxbeam",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sealight",
+      "display": "Sealight",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nilight",
+      "display": "Nilight",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jw-speaker",
+      "display": "JW Speaker",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "depo",
+      "display": "Depo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tyc",
+      "display": "TYC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "recon",
+      "display": "Recon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "truck-lite",
+      "display": "Truck-Lite",
+      "aliases": ["Truck Lite"],
+      "pop": 4
+    }
+  ]
+}

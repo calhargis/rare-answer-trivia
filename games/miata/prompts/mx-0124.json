@@ -1,0 +1,241 @@
+{
+  "id": "mx-0124",
+  "text": "Name a product or step for detailing a Miata",
+  "tags": ["detailing", "ownership"],
+  "answers": [
+    {
+      "id": "car-wash-soap",
+      "display": "Car wash soap",
+      "aliases": ["soap", "car soap"],
+      "pop": 1
+    },
+    {
+      "id": "wax",
+      "display": "Wax",
+      "aliases": ["carnauba"],
+      "pop": 1
+    },
+    {
+      "id": "ceramic-coating",
+      "display": "Ceramic coating",
+      "aliases": ["ceramic"],
+      "pop": 2
+    },
+    {
+      "id": "clay-bar",
+      "display": "Clay bar",
+      "aliases": ["clay"],
+      "pop": 2
+    },
+    {
+      "id": "microfiber-towels",
+      "display": "Microfiber towels",
+      "aliases": ["microfiber"],
+      "pop": 1
+    },
+    {
+      "id": "quick-detailer",
+      "display": "Quick detailer",
+      "aliases": ["detail spray"],
+      "pop": 2
+    },
+    {
+      "id": "tire-shine",
+      "display": "Tire shine",
+      "aliases": ["tire dressing"],
+      "pop": 2
+    },
+    {
+      "id": "wheel-cleaner",
+      "display": "Wheel cleaner",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "glass-cleaner",
+      "display": "Glass cleaner",
+      "aliases": ["windex"],
+      "pop": 1
+    },
+    {
+      "id": "vinyl-protectant",
+      "display": "Vinyl protectant",
+      "aliases": ["303", "303 aerospace protectant"],
+      "pop": 3
+    },
+    {
+      "id": "soft-top-cleaner",
+      "display": "Soft top cleaner",
+      "aliases": ["top cleaner", "convertible top cleaner"],
+      "pop": 2
+    },
+    {
+      "id": "fabric-protectant",
+      "display": "Fabric protectant",
+      "aliases": ["fabric guard", "top protectant"],
+      "pop": 3
+    },
+    {
+      "id": "leather-conditioner",
+      "display": "Leather conditioner",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "vacuum",
+      "display": "Vacuum",
+      "aliases": ["vacuuming"],
+      "pop": 1
+    },
+    {
+      "id": "bug-remover",
+      "display": "Bug remover",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "polish",
+      "display": "Polish",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "compound",
+      "display": "Compound",
+      "aliases": ["rubbing compound"],
+      "pop": 3
+    },
+    {
+      "id": "da-polisher",
+      "display": "DA polisher",
+      "aliases": ["buffer", "dual action polisher", "orbital polisher"],
+      "pop": 3
+    },
+    {
+      "id": "chamois",
+      "display": "Chamois",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "drying-towel",
+      "display": "Drying towel",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "foam-cannon",
+      "display": "Foam cannon",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pressure-washer",
+      "display": "Pressure washer",
+      "aliases": ["power washer"],
+      "pop": 2
+    },
+    {
+      "id": "two-bucket-method",
+      "display": "Two-bucket method",
+      "aliases": ["two buckets", "2 bucket method"],
+      "pop": 3
+    },
+    {
+      "id": "grit-guard",
+      "display": "Grit guard",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "iron-remover",
+      "display": "Iron remover",
+      "aliases": ["fallout remover"],
+      "pop": 4
+    },
+    {
+      "id": "tar-remover",
+      "display": "Tar remover",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "plastic-polish",
+      "display": "Plastic polish",
+      "aliases": ["plastx", "plastic window polish"],
+      "pop": 3
+    },
+    {
+      "id": "headlight-restoration",
+      "display": "Headlight restoration",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "interior-detailer",
+      "display": "Interior detailer",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "air-freshener",
+      "display": "Air freshener",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "paint-sealant",
+      "display": "Paint sealant",
+      "aliases": ["sealant"],
+      "pop": 3
+    },
+    {
+      "id": "spray-wax",
+      "display": "Spray wax",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rinseless-wash",
+      "display": "Rinseless wash",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "waterless-wash",
+      "display": "Waterless wash",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wash-mitt",
+      "display": "Wash mitt",
+      "aliases": ["mitt"],
+      "pop": 2
+    },
+    {
+      "id": "detail-brushes",
+      "display": "Detail brushes",
+      "aliases": ["brushes"],
+      "pop": 3
+    },
+    {
+      "id": "touch-up-paint",
+      "display": "Touch-up paint",
+      "aliases": ["touch up"],
+      "pop": 3
+    },
+    {
+      "id": "trim-restorer",
+      "display": "Trim restorer",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "paint-protection-film",
+      "display": "Paint protection film",
+      "aliases": ["PPF", "clear bra"],
+      "pop": 3
+    }
+  ]
+}

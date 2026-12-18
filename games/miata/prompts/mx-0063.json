@@ -1,0 +1,198 @@
+{
+  "id": "mx-0063",
+  "text": "Name a part of a Miata cooling, heating or AC system",
+  "tags": ["climate", "parts"],
+  "answers": [
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "thermostat",
+      "display": "Thermostat",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze"],
+      "pop": 1
+    },
+    {
+      "id": "radiator-hoses",
+      "display": "Radiator hoses",
+      "aliases": ["hoses", "coolant hoses"],
+      "pop": 2
+    },
+    {
+      "id": "radiator-fan",
+      "display": "Radiator fan",
+      "aliases": ["cooling fan", "electric fan", "fan"],
+      "pop": 2
+    },
+    {
+      "id": "radiator-cap",
+      "display": "Radiator cap",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "coolant-reservoir",
+      "display": "Coolant reservoir",
+      "aliases": [
+        "overflow tank",
+        "expansion tank",
+        "coolant tank",
+        "overflow bottle"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "heater-core",
+      "display": "Heater core",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "blower-motor",
+      "display": "Blower motor",
+      "aliases": ["heater fan"],
+      "pop": 3
+    },
+    {
+      "id": "ac-compressor",
+      "display": "AC compressor",
+      "aliases": ["compressor"],
+      "pop": 2
+    },
+    {
+      "id": "ac-condenser",
+      "display": "AC condenser",
+      "aliases": ["condenser"],
+      "pop": 3
+    },
+    {
+      "id": "evaporator",
+      "display": "Evaporator",
+      "aliases": ["evaporator core"],
+      "pop": 3
+    },
+    {
+      "id": "receiver-drier",
+      "display": "Receiver drier",
+      "aliases": ["receiver dryer", "accumulator"],
+      "pop": 4
+    },
+    {
+      "id": "refrigerant",
+      "display": "Refrigerant",
+      "aliases": ["freon", "r134a", "r-12"],
+      "pop": 3
+    },
+    {
+      "id": "heater-hoses",
+      "display": "Heater hoses",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "heater-control-valve",
+      "display": "Heater control valve",
+      "aliases": ["heater valve"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-temperature-sensor",
+      "display": "Coolant temperature sensor",
+      "aliases": ["temp sensor", "coolant sensor"],
+      "pop": 3
+    },
+    {
+      "id": "temperature-gauge",
+      "display": "Temperature gauge",
+      "aliases": ["temp gauge"],
+      "pop": 2
+    },
+    {
+      "id": "cabin-air-filter",
+      "display": "Cabin air filter",
+      "aliases": ["cabin filter"],
+      "pop": 3
+    },
+    {
+      "id": "air-vents",
+      "display": "Air vents",
+      "aliases": ["vents"],
+      "pop": 2
+    },
+    {
+      "id": "defroster",
+      "display": "Defroster",
+      "aliases": ["defrost"],
+      "pop": 2
+    },
+    {
+      "id": "heated-seats",
+      "display": "Heated seats",
+      "aliases": ["seat heaters"],
+      "pop": 3
+    },
+    {
+      "id": "climate-control-knobs",
+      "display": "Climate control knobs",
+      "aliases": ["hvac controls", "climate controls", "heater controls"],
+      "pop": 2
+    },
+    {
+      "id": "fan-relay",
+      "display": "Fan relay",
+      "aliases": ["radiator fan relay"],
+      "pop": 4
+    },
+    {
+      "id": "thermostat-housing",
+      "display": "Thermostat housing",
+      "aliases": ["coolant filler neck"],
+      "pop": 4
+    },
+    {
+      "id": "ac-belt",
+      "display": "AC belt",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fan-shroud",
+      "display": "Fan shroud",
+      "aliases": ["radiator shroud"],
+      "pop": 4
+    },
+    {
+      "id": "bleeder-screw",
+      "display": "Bleeder screw",
+      "aliases": ["bleed screw", "air bleed"],
+      "pop": 4
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "recirculation-door",
+      "display": "Recirculation door",
+      "aliases": ["recirc flap", "blend door"],
+      "pop": 4
+    }
+  ]
+}

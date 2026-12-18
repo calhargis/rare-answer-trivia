@@ -1,0 +1,47 @@
+{
+  "id": "mx-0042",
+  "text": "Name a type of differential fitted to a factory Miata",
+  "tags": ["drivetrain", "diffs"],
+  "answers": [
+    {
+      "id": "open-differential",
+      "display": "Open differential",
+      "aliases": ["open diff", "open"],
+      "pop": 2
+    },
+    {
+      "id": "viscous-lsd",
+      "display": "Viscous LSD",
+      "aliases": ["viscous", "viscous limited slip"],
+      "pop": 3,
+      "note": "NA 1.6"
+    },
+    {
+      "id": "torsen-lsd",
+      "display": "Torsen LSD",
+      "aliases": ["torsen", "torsen limited slip"],
+      "pop": 2,
+      "note": "NA 1.8 and NB"
+    },
+    {
+      "id": "limited-slip-differential",
+      "display": "Limited-slip differential",
+      "aliases": ["lsd", "limited slip"],
+      "pop": 1
+    },
+    {
+      "id": "asymmetric-lsd",
+      "display": "Asymmetric LSD",
+      "aliases": [
+        "asymmetric",
+        "asymmetric limited slip",
+        "clutch type lsd",
+        "clutch lsd",
+        "clutch-pack lsd"
+      ],
+      "pop": 4,
+      "note": "ND clutch-type LSD"
+    }
+  ],
+  "smallSet": true
+}

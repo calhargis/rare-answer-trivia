@@ -1,0 +1,219 @@
+{
+  "id": "mx-0108",
+  "text": "Name a well-known Miata weak spot or common issue",
+  "tags": ["problems", "known-issues"],
+  "answers": [
+    {
+      "id": "crank-pulley-wobble",
+      "display": "Crank pulley wobble",
+      "aliases": ["short nose crank", "crank keyway"],
+      "pop": 2,
+      "note": "Early 1990–91 1.6 engines"
+    },
+    {
+      "id": "sill-rust",
+      "display": "Sill rust",
+      "aliases": ["rocker rust", "rust in the sills", "rust"],
+      "pop": 1
+    },
+    {
+      "id": "rear-wheel-arch-rust",
+      "display": "Rear wheel arch rust",
+      "aliases": ["wheel arch rust", "rear quarter rust"],
+      "pop": 2
+    },
+    {
+      "id": "clogged-drain-tubes",
+      "display": "Clogged drain tubes",
+      "aliases": ["drain tubes"],
+      "pop": 2
+    },
+    {
+      "id": "torn-rear-window",
+      "display": "Torn rear window",
+      "aliases": ["rear window", "cracked rear window"],
+      "pop": 1
+    },
+    {
+      "id": "leaking-soft-top",
+      "display": "Leaking soft top",
+      "aliases": ["soft top leaks", "leaky top"],
+      "pop": 1
+    },
+    {
+      "id": "pop-up-headlight-motor-failure",
+      "display": "Pop-up headlight motor failure",
+      "aliases": ["headlight motors"],
+      "pop": 2
+    },
+    {
+      "id": "lifter-tick",
+      "display": "Lifter tick",
+      "aliases": ["lifter noise", "ticking lifters"],
+      "pop": 2
+    },
+    {
+      "id": "valve-cover-gasket-leak",
+      "display": "Valve cover gasket leak",
+      "aliases": ["valve cover leak"],
+      "pop": 2
+    },
+    {
+      "id": "cam-angle-sensor-o-ring-leak",
+      "display": "Cam angle sensor O-ring leak",
+      "aliases": ["CAS o-ring"],
+      "pop": 4
+    },
+    {
+      "id": "sloppy-shifter",
+      "display": "Sloppy shifter",
+      "aliases": ["shifter bushings"],
+      "pop": 3
+    },
+    {
+      "id": "front-frame-rail-rust",
+      "display": "Front frame rail rust",
+      "aliases": ["frame rail rust"],
+      "pop": 3,
+      "note": "Mostly NB"
+    },
+    {
+      "id": "fake-oil-pressure-gauge",
+      "display": "Fake oil pressure gauge",
+      "aliases": ["oil gauge", "dummy oil gauge"],
+      "pop": 4,
+      "note": "NB gauge runs off a pressure switch, so it barely moves"
+    },
+    {
+      "id": "cracked-radiator-end-tank",
+      "display": "Cracked radiator end tank",
+      "aliases": ["plastic radiator", "radiator crack"],
+      "pop": 3
+    },
+    {
+      "id": "cracked-coolant-expansion-tank",
+      "display": "Cracked coolant expansion tank",
+      "aliases": ["expansion tank", "coolant tank"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "nd1-transmission-failure",
+      "display": "ND1 transmission failure",
+      "aliases": ["nd transmission", "nd gearbox"],
+      "pop": 3,
+      "note": "Early ND cars"
+    },
+    {
+      "id": "slow-power-windows",
+      "display": "Slow power windows",
+      "aliases": ["window regulator"],
+      "pop": 3
+    },
+    {
+      "id": "power-antenna-failure",
+      "display": "Power antenna failure",
+      "aliases": ["antenna"],
+      "pop": 4,
+      "note": "NA"
+    },
+    {
+      "id": "battery-box-rust",
+      "display": "Battery box rust",
+      "aliases": ["trunk rust"],
+      "pop": 4,
+      "note": "NA and NB keep the battery in the trunk"
+    },
+    {
+      "id": "broken-interior-door-handle",
+      "display": "Broken interior door handle",
+      "aliases": ["door handle"],
+      "pop": 4
+    },
+    {
+      "id": "heat-shield-rattle",
+      "display": "Heat shield rattle",
+      "aliases": ["rattles"],
+      "pop": 3
+    },
+    {
+      "id": "thermostat-housing-leak",
+      "display": "Thermostat housing leak",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "worn-seat-bolsters",
+      "display": "Worn seat bolsters",
+      "aliases": ["seat bolsters"],
+      "pop": 3
+    },
+    {
+      "id": "oil-starvation-on-track",
+      "display": "Oil starvation on track",
+      "aliases": ["oil starvation"],
+      "pop": 3
+    },
+    {
+      "id": "grinding-second-or-third-gear",
+      "display": "Grinding second or third gear",
+      "aliases": ["synchro wear", "synchros", "gear grind"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-slave-leak",
+      "display": "Clutch slave leak",
+      "aliases": ["slave cylinder"],
+      "pop": 3
+    },
+    {
+      "id": "seized-brake-calipers",
+      "display": "Seized brake calipers",
+      "aliases": ["sticking calipers"],
+      "pop": 3
+    },
+    {
+      "id": "weak-ac",
+      "display": "Weak AC",
+      "aliases": ["ac failure"],
+      "pop": 3
+    },
+    {
+      "id": "wet-carpets",
+      "display": "Wet carpets",
+      "aliases": ["water in the footwells", "wet floor"],
+      "pop": 2
+    },
+    {
+      "id": "wind-noise",
+      "display": "Wind noise",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "squeaks-and-rattles",
+      "display": "Squeaks and rattles",
+      "aliases": ["squeaks"],
+      "pop": 2
+    },
+    {
+      "id": "cowl-shake",
+      "display": "Cowl shake",
+      "aliases": ["scuttle shake", "body flex"],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-rack-leak",
+      "display": "Power steering rack leak",
+      "aliases": ["steering rack leak"],
+      "pop": 3
+    },
+    {
+      "id": "rear-window-zipper-failure",
+      "display": "Rear window zipper failure",
+      "aliases": ["zipper"],
+      "pop": 4,
+      "note": "NA zip-out vinyl rear window"
+    }
+  ]
+}

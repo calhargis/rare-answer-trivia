@@ -1,0 +1,113 @@
+{
+  "id": "mx-0002",
+  "text": "Name a factory paint color of the NA Miata (1990–1997)",
+  "tags": ["colors", "na"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "classic-red",
+      "display": "Classic Red",
+      "aliases": ["red"],
+      "pop": 1,
+      "note": "NA, 1990-1997; also NB"
+    },
+    {
+      "id": "mariner-blue",
+      "display": "Mariner Blue",
+      "aliases": ["mariner"],
+      "pop": 1,
+      "note": "NA, 1990-1993"
+    },
+    {
+      "id": "crystal-white",
+      "display": "Crystal White",
+      "aliases": ["white"],
+      "pop": 2,
+      "note": "NA, 1990-1997; also NB"
+    },
+    {
+      "id": "silver-stone-metallic",
+      "display": "Silver Stone Metallic",
+      "aliases": ["silverstone", "silver stone"],
+      "pop": 2,
+      "note": "NA, 1990-1993"
+    },
+    {
+      "id": "british-racing-green",
+      "display": "British Racing Green",
+      "aliases": ["brg", "neo green"],
+      "pop": 2,
+      "note": "NA 1991 Special Edition (Neo Green in Japan); NB 2001"
+    },
+    {
+      "id": "sunburst-yellow",
+      "display": "Sunburst Yellow",
+      "aliases": ["sunburst"],
+      "pop": 2,
+      "note": "NA 1992 Sunburst edition; Japan J-Limited"
+    },
+    {
+      "id": "brilliant-black",
+      "display": "Brilliant Black",
+      "aliases": ["black"],
+      "pop": 2,
+      "note": "NA from 1992"
+    },
+    {
+      "id": "montego-blue-mica",
+      "display": "Montego Blue Mica",
+      "aliases": ["montego blue", "montego"],
+      "pop": 3,
+      "note": "NA, 1994 M-Edition"
+    },
+    {
+      "id": "laguna-blue-mica",
+      "display": "Laguna Blue Mica",
+      "aliases": ["laguna blue", "laguna"],
+      "pop": 3,
+      "note": "NA, 1994-1995"
+    },
+    {
+      "id": "merlot-mica",
+      "display": "Merlot Mica",
+      "aliases": ["merlot", "vin rouge"],
+      "pop": 3,
+      "note": "NA, 1995 M-Edition; UK Merlot edition"
+    },
+    {
+      "id": "starlight-blue-mica",
+      "display": "Starlight Blue Mica",
+      "aliases": ["starlight blue", "starlight mica", "starlight"],
+      "pop": 4,
+      "note": "NA, 1996 M-Edition"
+    },
+    {
+      "id": "marina-green-mica",
+      "display": "Marina Green Mica",
+      "aliases": ["marina green", "marina"],
+      "pop": 3,
+      "note": "NA, 1997 M-Edition"
+    },
+    {
+      "id": "twilight-blue-mica",
+      "display": "Twilight Blue Mica",
+      "aliases": ["twilight blue", "twilight"],
+      "pop": 4,
+      "note": "NA 1997 STO; also early NB"
+    },
+    {
+      "id": "chaste-white",
+      "display": "Chaste White",
+      "aliases": [],
+      "pop": 5,
+      "note": "NA, Japan market"
+    },
+    {
+      "id": "sparkle-green-metallic",
+      "display": "Sparkle Green Metallic",
+      "aliases": ["sparkle green"],
+      "pop": 5,
+      "note": "NA, UK Berkeley edition, 1998"
+    }
+  ]
+}

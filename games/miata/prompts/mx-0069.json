@@ -1,0 +1,199 @@
+{
+  "id": "mx-0069",
+  "text": "Name a place to buy Miata parts",
+  "tags": ["vendors", "shopping"],
+  "answers": [
+    {
+      "id": "flyin-miata",
+      "display": "Flyin' Miata",
+      "aliases": ["FM", "Flying Miata"],
+      "pop": 1
+    },
+    {
+      "id": "ebay",
+      "display": "eBay",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "amazon",
+      "display": "Amazon",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "mazda-dealer",
+      "display": "Mazda dealer",
+      "aliases": ["dealership", "Mazda dealership", "the dealer"],
+      "pop": 1
+    },
+    {
+      "id": "junkyard",
+      "display": "Junkyard",
+      "aliases": ["salvage yard", "scrapyard", "pick-n-pull", "you-pull-it"],
+      "pop": 1
+    },
+    {
+      "id": "rockauto",
+      "display": "RockAuto",
+      "aliases": ["Rock Auto"],
+      "pop": 2
+    },
+    {
+      "id": "autozone",
+      "display": "AutoZone",
+      "aliases": ["Auto Zone"],
+      "pop": 2
+    },
+    {
+      "id": "moss-motors",
+      "display": "Moss Motors",
+      "aliases": ["Moss"],
+      "pop": 2
+    },
+    {
+      "id": "facebook-marketplace",
+      "display": "Facebook Marketplace",
+      "aliases": ["Marketplace", "Facebook"],
+      "pop": 2
+    },
+    {
+      "id": "craigslist",
+      "display": "Craigslist",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "oreilly-auto-parts",
+      "display": "O'Reilly Auto Parts",
+      "aliases": ["O'Reilly"],
+      "pop": 2
+    },
+    {
+      "id": "advance-auto-parts",
+      "display": "Advance Auto Parts",
+      "aliases": ["Advance Auto", "Advance"],
+      "pop": 2
+    },
+    {
+      "id": "napa",
+      "display": "NAPA",
+      "aliases": ["NAPA Auto Parts"],
+      "pop": 2
+    },
+    {
+      "id": "summit-racing",
+      "display": "Summit Racing",
+      "aliases": ["Summit"],
+      "pop": 2
+    },
+    {
+      "id": "tire-rack",
+      "display": "Tire Rack",
+      "aliases": ["TireRack"],
+      "pop": 2
+    },
+    {
+      "id": "good-win-racing",
+      "display": "Good-Win Racing",
+      "aliases": ["Goodwin"],
+      "pop": 2
+    },
+    {
+      "id": "miata-net-classifieds",
+      "display": "Miata.net classifieds",
+      "aliases": ["Miata.net", "Miata net"],
+      "pop": 3
+    },
+    {
+      "id": "pep-boys",
+      "display": "Pep Boys",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "jegs",
+      "display": "Jegs",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mazda-motorsports",
+      "display": "Mazda Motorsports",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "949-racing",
+      "display": "949 Racing",
+      "aliases": ["949"],
+      "pop": 3
+    },
+    {
+      "id": "aliexpress",
+      "display": "AliExpress",
+      "aliases": ["Ali Express"],
+      "pop": 3
+    },
+    {
+      "id": "lkq",
+      "display": "LKQ",
+      "aliases": ["LKQ Pick Your Part"],
+      "pop": 3
+    },
+    {
+      "id": "walmart",
+      "display": "Walmart",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "corksport",
+      "display": "CorkSport",
+      "aliases": ["Cork Sport"],
+      "pop": 3
+    },
+    {
+      "id": "discount-tire",
+      "display": "Discount Tire",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "racing-beat",
+      "display": "Racing Beat",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "car-part-com",
+      "display": "Car-Part.com",
+      "aliases": ["car-part"],
+      "pop": 4
+    },
+    {
+      "id": "harbor-freight",
+      "display": "Harbor Freight",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "enjuku-racing",
+      "display": "Enjuku Racing",
+      "aliases": ["Enjuku"],
+      "pop": 4
+    },
+    {
+      "id": "vivid-racing",
+      "display": "Vivid Racing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "swap-meet",
+      "display": "Swap meet",
+      "aliases": ["swap meets"],
+      "pop": 4
+    }
+  ]
+}

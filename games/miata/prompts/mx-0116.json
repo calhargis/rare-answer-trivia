@@ -1,0 +1,96 @@
+{
+  "id": "mx-0116",
+  "text": "Name a flag used at a race or track day",
+  "tags": ["flags", "racing"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "green-flag",
+      "display": "Green flag",
+      "aliases": ["green"],
+      "pop": 1
+    },
+    {
+      "id": "yellow-flag",
+      "display": "Yellow flag",
+      "aliases": ["yellow", "standing yellow", "waving yellow"],
+      "pop": 1
+    },
+    {
+      "id": "red-flag",
+      "display": "Red flag",
+      "aliases": ["red"],
+      "pop": 1
+    },
+    {
+      "id": "black-flag",
+      "display": "Black flag",
+      "aliases": ["black"],
+      "pop": 1
+    },
+    {
+      "id": "checkered-flag",
+      "display": "Checkered flag",
+      "aliases": ["checkered", "chequered"],
+      "pop": 1
+    },
+    {
+      "id": "white-flag",
+      "display": "White flag",
+      "aliases": ["white"],
+      "pop": 2
+    },
+    {
+      "id": "blue-flag",
+      "display": "Blue flag",
+      "aliases": ["blue", "passing flag"],
+      "pop": 2
+    },
+    {
+      "id": "meatball-flag",
+      "display": "Meatball flag",
+      "aliases": [
+        "meatball",
+        "mechanical black flag",
+        "black flag with orange circle"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "debris-flag",
+      "display": "Debris flag",
+      "aliases": ["surface flag", "oil flag", "red and yellow striped flag"],
+      "pop": 3
+    },
+    {
+      "id": "double-yellow",
+      "display": "Double yellow",
+      "aliases": ["double waving yellow"],
+      "pop": 3
+    },
+    {
+      "id": "black-and-white-flag",
+      "display": "Black and white flag",
+      "aliases": ["warning flag", "diagonal black and white"],
+      "pop": 3
+    },
+    {
+      "id": "furled-black-flag",
+      "display": "Furled black flag",
+      "aliases": ["rolled black flag"],
+      "pop": 4
+    },
+    {
+      "id": "red-cross-flag",
+      "display": "Red cross flag",
+      "aliases": ["white flag with red cross", "emergency vehicle flag"],
+      "pop": 4
+    },
+    {
+      "id": "purple-flag",
+      "display": "Purple flag",
+      "aliases": ["code 60"],
+      "pop": 5
+    }
+  ]
+}

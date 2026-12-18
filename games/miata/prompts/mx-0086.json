@@ -1,0 +1,196 @@
+{
+  "id": "mx-0086",
+  "text": "Name an engine someone has swapped into a Miata",
+  "tags": ["swaps", "engines"],
+  "answers": [
+    {
+      "id": "ls",
+      "display": "LS",
+      "aliases": [
+        "GM LS",
+        "LS1",
+        "LS3",
+        "LS2",
+        "LQ4",
+        "LQ9",
+        "LS V8",
+        "Chevy LS"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "k24",
+      "display": "K24",
+      "aliases": ["Honda K24", "K-series", "K series", "K swap"],
+      "pop": 1
+    },
+    {
+      "id": "13b",
+      "display": "13B",
+      "aliases": ["Mazda 13B", "rotary", "RX-7 engine", "13B-REW"],
+      "pop": 1
+    },
+    {
+      "id": "k20",
+      "display": "K20",
+      "aliases": ["Honda K20", "K20A", "K20Z"],
+      "pop": 2
+    },
+    {
+      "id": "renesis",
+      "display": "Renesis",
+      "aliases": ["RX-8 engine", "13B-MSP"],
+      "pop": 2
+    },
+    {
+      "id": "j35",
+      "display": "J35",
+      "aliases": ["Honda J35", "Honda V6", "J-series"],
+      "pop": 2
+    },
+    {
+      "id": "ford-ecoboost-2-3",
+      "display": "Ford EcoBoost 2.3",
+      "aliases": ["EcoBoost", "2.3 EcoBoost", "Ford 2.3"],
+      "pop": 2
+    },
+    {
+      "id": "ford-302",
+      "display": "Ford 302",
+      "aliases": ["302", "Ford 5.0", "Windsor", "small-block Ford"],
+      "pop": 2
+    },
+    {
+      "id": "sr20det",
+      "display": "SR20DET",
+      "aliases": ["SR20", "Nissan SR20"],
+      "pop": 2
+    },
+    {
+      "id": "2jz",
+      "display": "2JZ",
+      "aliases": ["Toyota 2JZ", "2JZ-GTE", "2JZ-GE"],
+      "pop": 2
+    },
+    {
+      "id": "skyactiv",
+      "display": "Skyactiv",
+      "aliases": ["Skyactiv 2.0", "Skyactiv 2.5", "PE", "ND engine"],
+      "pop": 2
+    },
+    {
+      "id": "20b",
+      "display": "20B",
+      "aliases": ["Mazda 20B", "three-rotor"],
+      "pop": 3
+    },
+    {
+      "id": "ford-coyote",
+      "display": "Ford Coyote",
+      "aliases": ["Coyote", "5.0 Coyote", "Coyote V8"],
+      "pop": 3
+    },
+    {
+      "id": "rover-v8",
+      "display": "Rover V8",
+      "aliases": ["Rover", "Buick 215", "Rover 3.5"],
+      "pop": 3
+    },
+    {
+      "id": "1jz",
+      "display": "1JZ",
+      "aliases": ["Toyota 1JZ"],
+      "pop": 3
+    },
+    {
+      "id": "mazda-mzr-2-0",
+      "display": "Mazda MZR 2.0",
+      "aliases": ["MZR", "LF", "Mazda 2.0"],
+      "pop": 3
+    },
+    {
+      "id": "mazda-mzr-2-3-disi",
+      "display": "Mazda MZR 2.3 DISI",
+      "aliases": ["DISI", "Mazdaspeed3 engine", "MZR DISI", "L3-VDT"],
+      "pop": 3
+    },
+    {
+      "id": "mazda-kl-v6",
+      "display": "Mazda KL V6",
+      "aliases": ["KL", "KLZE", "KLDE", "Mazda V6"],
+      "pop": 3
+    },
+    {
+      "id": "honda-f20c",
+      "display": "Honda F20C",
+      "aliases": ["F20C", "S2000 engine", "F22C"],
+      "pop": 3
+    },
+    {
+      "id": "subaru-ej",
+      "display": "Subaru EJ",
+      "aliases": ["EJ25", "EJ257", "EJ20", "Subaru boxer"],
+      "pop": 3
+    },
+    {
+      "id": "gm-ecotec",
+      "display": "GM Ecotec",
+      "aliases": ["Ecotec", "LNF", "LSJ", "LE5"],
+      "pop": 3
+    },
+    {
+      "id": "electric-motor",
+      "display": "Electric motor",
+      "aliases": ["EV swap", "electric", "Tesla motor", "EV"],
+      "pop": 3
+    },
+    {
+      "id": "gm-lfx-v6",
+      "display": "GM LFX V6",
+      "aliases": ["LFX", "Camaro V6"],
+      "pop": 4
+    },
+    {
+      "id": "12a",
+      "display": "12A",
+      "aliases": ["Mazda 12A"],
+      "pop": 4
+    },
+    {
+      "id": "j32",
+      "display": "J32",
+      "aliases": ["Honda J32"],
+      "pop": 4
+    },
+    {
+      "id": "mazda-fs",
+      "display": "Mazda FS",
+      "aliases": ["FS", "FS-DE", "FS-ZE"],
+      "pop": 4
+    },
+    {
+      "id": "mitsubishi-4g63",
+      "display": "Mitsubishi 4G63",
+      "aliases": ["4G63", "Evo engine"],
+      "pop": 4
+    },
+    {
+      "id": "hellcat",
+      "display": "Hellcat",
+      "aliases": ["Hemi Hellcat", "Hellcat V8", "Hemi"],
+      "pop": 5
+    },
+    {
+      "id": "toyota-1gz-v12",
+      "display": "Toyota 1GZ V12",
+      "aliases": ["1GZ", "1GZ-FE", "V12"],
+      "pop": 5
+    },
+    {
+      "id": "cummins-diesel",
+      "display": "Cummins diesel",
+      "aliases": ["Cummins", "diesel"],
+      "pop": 5
+    }
+  ]
+}

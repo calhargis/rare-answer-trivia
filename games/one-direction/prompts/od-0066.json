@@ -1,0 +1,180 @@
+{
+  "id": "od-0066",
+  "text": "Name a US state where One Direction played a concert",
+  "tags": ["states", "usa"],
+  "smallSet": true,
+  "rejects": ["Washington DC"],
+  "answers": [
+    {
+      "id": "california",
+      "display": "California",
+      "aliases": ["CA"],
+      "pop": 1
+    },
+    {
+      "id": "new-york",
+      "display": "New York",
+      "aliases": ["NY"],
+      "pop": 1
+    },
+    {
+      "id": "texas",
+      "display": "Texas",
+      "aliases": ["TX"],
+      "pop": 1
+    },
+    {
+      "id": "florida",
+      "display": "Florida",
+      "aliases": ["FL"],
+      "pop": 1
+    },
+    {
+      "id": "illinois",
+      "display": "Illinois",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "new-jersey",
+      "display": "New Jersey",
+      "aliases": ["NJ"],
+      "pop": 2
+    },
+    {
+      "id": "massachusetts",
+      "display": "Massachusetts",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pennsylvania",
+      "display": "Pennsylvania",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "michigan",
+      "display": "Michigan",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "georgia",
+      "display": "Georgia",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "tennessee",
+      "display": "Tennessee",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "washington",
+      "display": "Washington",
+      "aliases": [],
+      "pop": 2,
+      "note": "Seattle"
+    },
+    {
+      "id": "nevada",
+      "display": "Nevada",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ohio",
+      "display": "Ohio",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "arizona",
+      "display": "Arizona",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "colorado",
+      "display": "Colorado",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "minnesota",
+      "display": "Minnesota",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "missouri",
+      "display": "Missouri",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "north-carolina",
+      "display": "North Carolina",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "indiana",
+      "display": "Indiana",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "maryland",
+      "display": "Maryland",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wisconsin",
+      "display": "Wisconsin",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "louisiana",
+      "display": "Louisiana",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kentucky",
+      "display": "Kentucky",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "oklahoma",
+      "display": "Oklahoma",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "utah",
+      "display": "Utah",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "connecticut",
+      "display": "Connecticut",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mohegan Sun Arena, 2012"
+    },
+    {
+      "id": "virginia",
+      "display": "Virginia",
+      "aliases": [],
+      "pop": 4,
+      "note": "Patriot Center, Fairfax, 2012"
+    }
+  ]
+}

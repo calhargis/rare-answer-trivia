@@ -1,0 +1,424 @@
+{
+  "id": "od-0063",
+  "text": "Name a city on One Direction's Take Me Home Tour (2013)",
+  "tags": ["cities", "take-me-home-tour"],
+  "answers": [
+    {
+      "id": "london",
+      "display": "London",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "glasgow",
+      "display": "Glasgow",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cardiff",
+      "display": "Cardiff",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "dublin",
+      "display": "Dublin",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "belfast",
+      "display": "Belfast",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "manchester",
+      "display": "Manchester",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "liverpool",
+      "display": "Liverpool",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "sheffield",
+      "display": "Sheffield",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "nottingham",
+      "display": "Nottingham",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "birmingham",
+      "display": "Birmingham",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "newcastle",
+      "display": "Newcastle",
+      "aliases": ["Newcastle upon Tyne"],
+      "pop": 2
+    },
+    {
+      "id": "paris",
+      "display": "Paris",
+      "aliases": ["Saint-Denis"],
+      "pop": 1
+    },
+    {
+      "id": "metz",
+      "display": "Metz",
+      "aliases": ["Amneville"],
+      "pop": 5,
+      "note": "Galaxie Amneville, 2013"
+    },
+    {
+      "id": "antwerp",
+      "display": "Antwerp",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "amsterdam",
+      "display": "Amsterdam",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "oberhausen",
+      "display": "Oberhausen",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "herning",
+      "display": "Herning",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "baerum",
+      "display": "Baerum",
+      "aliases": ["Fornebu", "Oslo"],
+      "pop": 5,
+      "note": "Telenor Arena, 2013"
+    },
+    {
+      "id": "stockholm",
+      "display": "Stockholm",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "copenhagen",
+      "display": "Copenhagen",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "berlin",
+      "display": "Berlin",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hamburg",
+      "display": "Hamburg",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "zurich",
+      "display": "Zurich",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "munich",
+      "display": "Munich",
+      "aliases": ["Munchen"],
+      "pop": 3
+    },
+    {
+      "id": "verona",
+      "display": "Verona",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "milan",
+      "display": "Milan",
+      "aliases": ["Milano"],
+      "pop": 2
+    },
+    {
+      "id": "badalona",
+      "display": "Badalona",
+      "aliases": ["Barcelona"],
+      "pop": 5,
+      "note": "Pavello Olimpic, 2013"
+    },
+    {
+      "id": "madrid",
+      "display": "Madrid",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "lisbon",
+      "display": "Lisbon",
+      "aliases": ["Lisboa"],
+      "pop": 2
+    },
+    {
+      "id": "mexico-city",
+      "display": "Mexico City",
+      "aliases": ["Ciudad de Mexico", "CDMX"],
+      "pop": 1
+    },
+    {
+      "id": "sunrise",
+      "display": "Sunrise",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "miami",
+      "display": "Miami",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "louisville",
+      "display": "Louisville",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "columbus",
+      "display": "Columbus",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "nashville",
+      "display": "Nashville",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "atlanta",
+      "display": "Atlanta",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "raleigh",
+      "display": "Raleigh",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "washington-d-c",
+      "display": "Washington, D.C.",
+      "aliases": ["DC"],
+      "pop": 2
+    },
+    {
+      "id": "philadelphia",
+      "display": "Philadelphia",
+      "aliases": ["Philly"],
+      "pop": 2
+    },
+    {
+      "id": "mansfield",
+      "display": "Mansfield",
+      "aliases": ["Boston"],
+      "pop": 5,
+      "note": "Comcast Center, 2013"
+    },
+    {
+      "id": "wantagh",
+      "display": "Wantagh",
+      "aliases": ["Jones Beach"],
+      "pop": 5,
+      "note": "Jones Beach Theater, 2013"
+    },
+    {
+      "id": "east-rutherford",
+      "display": "East Rutherford",
+      "aliases": ["New Jersey", "New York"],
+      "pop": 3,
+      "note": "MetLife Stadium and Izod Center"
+    },
+    {
+      "id": "montreal",
+      "display": "Montreal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hershey",
+      "display": "Hershey",
+      "aliases": ["Hersheypark"],
+      "pop": 4
+    },
+    {
+      "id": "pittsburgh",
+      "display": "Pittsburgh",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "toronto",
+      "display": "Toronto",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "auburn-hills",
+      "display": "Auburn Hills",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tinley-park",
+      "display": "Tinley Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "minneapolis",
+      "display": "Minneapolis",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kansas-city",
+      "display": "Kansas City",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "houston",
+      "display": "Houston",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "dallas",
+      "display": "Dallas",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "denver",
+      "display": "Denver",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "west-valley-city",
+      "display": "West Valley City",
+      "aliases": ["Salt Lake City"],
+      "pop": 5,
+      "note": "Maverik Center, 2013"
+    },
+    {
+      "id": "vancouver",
+      "display": "Vancouver",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "san-jose",
+      "display": "San Jose",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "oakland",
+      "display": "Oakland",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "las-vegas",
+      "display": "Las Vegas",
+      "aliases": ["Vegas"],
+      "pop": 2
+    },
+    {
+      "id": "chula-vista",
+      "display": "Chula Vista",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "los-angeles",
+      "display": "Los Angeles",
+      "aliases": ["LA"],
+      "pop": 1
+    },
+    {
+      "id": "adelaide",
+      "display": "Adelaide",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "perth",
+      "display": "Perth",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "melbourne",
+      "display": "Melbourne",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "sydney",
+      "display": "Sydney",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "christchurch",
+      "display": "Christchurch",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "auckland",
+      "display": "Auckland",
+      "aliases": ["Henderson"],
+      "pop": 1,
+      "note": "Trusts Arena (Henderson) 2012; Vector Arena 2013"
+    },
+    {
+      "id": "brisbane",
+      "display": "Brisbane",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "chiba",
+      "display": "Chiba",
+      "aliases": ["Makuhari"],
+      "pop": 4,
+      "note": "Makuhari Messe, 2013"
+    }
+  ]
+}

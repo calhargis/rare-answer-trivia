@@ -1,0 +1,237 @@
+{
+  "id": "mx-0003",
+  "text": "Name a factory paint color of the NB Miata (1999–2005)",
+  "tags": ["colors", "nb"],
+  "answers": [
+    {
+      "id": "classic-red",
+      "display": "Classic Red",
+      "aliases": ["red"],
+      "pop": 1,
+      "note": "NB; also NA"
+    },
+    {
+      "id": "crystal-white",
+      "display": "Crystal White",
+      "aliases": ["white"],
+      "pop": 2,
+      "note": "NB; also NA"
+    },
+    {
+      "id": "brilliant-black",
+      "display": "Brilliant Black",
+      "aliases": ["black"],
+      "pop": 2
+    },
+    {
+      "id": "highlight-silver-metallic",
+      "display": "Highlight Silver Metallic",
+      "aliases": ["highlight silver", "hilight silver"],
+      "pop": 3,
+      "note": "NB, 1999-2000"
+    },
+    {
+      "id": "twilight-blue-mica",
+      "display": "Twilight Blue Mica",
+      "aliases": ["twilight blue"],
+      "pop": 3,
+      "note": "NB, 1999"
+    },
+    {
+      "id": "emerald-mica",
+      "display": "Emerald Mica",
+      "aliases": ["emerald green", "emerald"],
+      "pop": 3,
+      "note": "NB, 1999-2003"
+    },
+    {
+      "id": "sapphire-blue-mica",
+      "display": "Sapphire Blue Mica",
+      "aliases": ["sapphire blue", "innocent blue"],
+      "pop": 2,
+      "note": "NB, 1999 10th Anniversary"
+    },
+    {
+      "id": "evolution-orange-mica",
+      "display": "Evolution Orange Mica",
+      "aliases": ["evolution orange", "evo orange"],
+      "pop": 3,
+      "note": "NB, 2000"
+    },
+    {
+      "id": "mahogany-mica",
+      "display": "Mahogany Mica",
+      "aliases": ["mahogany"],
+      "pop": 3,
+      "note": "NB, 2000 Special Edition"
+    },
+    {
+      "id": "british-racing-green",
+      "display": "British Racing Green",
+      "aliases": ["brg", "racing green"],
+      "pop": 2,
+      "note": "NB, 2001 Special Edition"
+    },
+    {
+      "id": "sunlight-silver-metallic",
+      "display": "Sunlight Silver Metallic",
+      "aliases": ["sunlight silver"],
+      "pop": 3,
+      "note": "NB, 2001-2005"
+    },
+    {
+      "id": "midnight-blue-mica",
+      "display": "Midnight Blue Mica",
+      "aliases": ["midnight blue"],
+      "pop": 4,
+      "note": "NB, 2001-2003"
+    },
+    {
+      "id": "crystal-blue-metallic",
+      "display": "Crystal Blue Metallic",
+      "aliases": ["crystal blue"],
+      "pop": 4,
+      "note": "NB, 2001-2002"
+    },
+    {
+      "id": "titanium-gray-metallic",
+      "display": "Titanium Gray Metallic",
+      "aliases": ["titanium gray", "titanium grey"],
+      "pop": 2,
+      "note": "NB, 2002 SE, Shinsen, Mazdaspeed"
+    },
+    {
+      "id": "blazing-yellow-mica",
+      "display": "Blazing Yellow Mica",
+      "aliases": ["blazing yellow", "blaze yellow"],
+      "pop": 3,
+      "note": "NB, 2002 Special Edition"
+    },
+    {
+      "id": "vivid-yellow",
+      "display": "Vivid Yellow",
+      "aliases": [],
+      "pop": 4,
+      "note": "NB, 2002 special order"
+    },
+    {
+      "id": "laser-blue-mica",
+      "display": "Laser Blue Mica",
+      "aliases": ["laser blue", "starry blue"],
+      "pop": 4,
+      "note": "NB, 2002 special order"
+    },
+    {
+      "id": "strato-blue-mica",
+      "display": "Strato Blue Mica",
+      "aliases": ["strato blue"],
+      "pop": 3,
+      "note": "NB, 2003 Special Edition"
+    },
+    {
+      "id": "garnet-red-mica",
+      "display": "Garnet Red Mica",
+      "aliases": ["garnet red"],
+      "pop": 4,
+      "note": "NB, 2003"
+    },
+    {
+      "id": "splash-green-mica",
+      "display": "Splash Green Mica",
+      "aliases": ["splash green"],
+      "pop": 4,
+      "note": "NB, 2003"
+    },
+    {
+      "id": "velocity-red-mica",
+      "display": "Velocity Red Mica",
+      "aliases": ["velocity red"],
+      "pop": 2,
+      "note": "NB, Mazdaspeed MX-5"
+    },
+    {
+      "id": "black-mica",
+      "display": "Black Mica",
+      "aliases": [],
+      "pop": 3,
+      "note": "NB, 2005 Mazdaspeed MX-5"
+    },
+    {
+      "id": "lava-orange-mica",
+      "display": "Lava Orange Mica",
+      "aliases": ["lava orange", "chilli orange"],
+      "pop": 3,
+      "note": "NB, 2005 Mazdaspeed MX-5 (Chilli Orange in Europe)"
+    },
+    {
+      "id": "pure-white",
+      "display": "Pure White",
+      "aliases": [],
+      "pop": 4,
+      "note": "NB, 2003 Club Sport"
+    },
+    {
+      "id": "art-vin-red-mica",
+      "display": "Art Vin Red Mica",
+      "aliases": ["art vin red"],
+      "pop": 5,
+      "note": "NB, UK Icon 2000"
+    },
+    {
+      "id": "cerion-silver-metallic",
+      "display": "Cerion Silver Metallic",
+      "aliases": ["cerion silver", "cerrion silver"],
+      "pop": 5,
+      "note": "NB, Europe"
+    },
+    {
+      "id": "eternal-red",
+      "display": "Eternal Red",
+      "aliases": [],
+      "pop": 5,
+      "note": "NB, Japan and Europe"
+    },
+    {
+      "id": "radiant-ebony-mica",
+      "display": "Radiant Ebony Mica",
+      "aliases": ["radiant ebony"],
+      "pop": 5,
+      "note": "NB, Japan"
+    },
+    {
+      "id": "grace-green-mica",
+      "display": "Grace Green Mica",
+      "aliases": ["grace green"],
+      "pop": 5,
+      "note": "NB, Japan"
+    },
+    {
+      "id": "supreme-blue-mica",
+      "display": "Supreme Blue Mica",
+      "aliases": ["supreme blue"],
+      "pop": 5,
+      "note": "NB, Japan"
+    },
+    {
+      "id": "chaste-white",
+      "display": "Chaste White",
+      "aliases": [],
+      "pop": 5,
+      "note": "NB, Japan"
+    },
+    {
+      "id": "lightning-yellow",
+      "display": "Lightning Yellow",
+      "aliases": [],
+      "pop": 5,
+      "note": "NB, Japan, rare"
+    },
+    {
+      "id": "nordic-green-mica",
+      "display": "Nordic Green Mica",
+      "aliases": ["nordic green"],
+      "pop": 5,
+      "note": "NB, late, mostly Japan"
+    }
+  ]
+}

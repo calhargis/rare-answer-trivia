@@ -1,0 +1,58 @@
+{
+  "id": "od-0112",
+  "text": "Name a One Direction album, tour or film that fans shorten to initials",
+  "tags": ["fandom", "eras"],
+  "smallSet": true,
+  "rejects": ["FOUR"],
+  "answers": [
+    {
+      "id": "uan",
+      "display": "UAN",
+      "aliases": ["Up All Night"],
+      "pop": 2,
+      "note": "Album and tour"
+    },
+    {
+      "id": "tmh",
+      "display": "TMH",
+      "aliases": ["Take Me Home"],
+      "pop": 2,
+      "note": "Album and tour"
+    },
+    {
+      "id": "mm",
+      "display": "MM",
+      "aliases": ["Midnight Memories"],
+      "pop": 2,
+      "note": "Album"
+    },
+    {
+      "id": "mitam",
+      "display": "MITAM",
+      "aliases": ["Made in the A.M."],
+      "pop": 2,
+      "note": "Album"
+    },
+    {
+      "id": "wwat",
+      "display": "WWAT",
+      "aliases": ["Where We Are Tour", "WWA", "Where We Are"],
+      "pop": 3,
+      "note": "Tour and concert film"
+    },
+    {
+      "id": "otra",
+      "display": "OTRA",
+      "aliases": ["On the Road Again", "On the Road Again Tour", "OTRAT"],
+      "pop": 2,
+      "note": "Tour"
+    },
+    {
+      "id": "tiu",
+      "display": "TIU",
+      "aliases": ["This Is Us"],
+      "pop": 3,
+      "note": "Film, 2013"
+    }
+  ]
+}

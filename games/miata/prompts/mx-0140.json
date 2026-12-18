@@ -1,0 +1,281 @@
+{
+  "id": "mx-0140",
+  "text": "Name a car brand, other than Mazda, that has built a roadster",
+  "tags": ["rivals", "brands", "roadsters"],
+  "rejects": ["Mazda", "Eunos"],
+  "answers": [
+    {
+      "id": "bmw",
+      "display": "BMW",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "porsche",
+      "display": "Porsche",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "mercedes-benz",
+      "display": "Mercedes-Benz",
+      "aliases": ["Mercedes"],
+      "pop": 1
+    },
+    {
+      "id": "honda",
+      "display": "Honda",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "fiat",
+      "display": "Fiat",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "alfa-romeo",
+      "display": "Alfa Romeo",
+      "aliases": ["Alfa"],
+      "pop": 1
+    },
+    {
+      "id": "mg",
+      "display": "MG",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "triumph",
+      "display": "Triumph",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "lotus",
+      "display": "Lotus",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "chevrolet",
+      "display": "Chevrolet",
+      "aliases": ["Chevy"],
+      "pop": 1
+    },
+    {
+      "id": "audi",
+      "display": "Audi",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "toyota",
+      "display": "Toyota",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "nissan",
+      "display": "Nissan",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "jaguar",
+      "display": "Jaguar",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pontiac",
+      "display": "Pontiac",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "saturn",
+      "display": "Saturn",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "dodge",
+      "display": "Dodge",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ferrari",
+      "display": "Ferrari",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "austin-healey",
+      "display": "Austin-Healey",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "plymouth",
+      "display": "Plymouth",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "tesla",
+      "display": "Tesla",
+      "aliases": [],
+      "pop": 2,
+      "note": "the 2008 Roadster"
+    },
+    {
+      "id": "lamborghini",
+      "display": "Lamborghini",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "aston-martin",
+      "display": "Aston Martin",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "maserati",
+      "display": "Maserati",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "morgan",
+      "display": "Morgan",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "caterham",
+      "display": "Caterham",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tvr",
+      "display": "TVR",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ac",
+      "display": "AC",
+      "aliases": ["AC Cars"],
+      "pop": 3
+    },
+    {
+      "id": "shelby",
+      "display": "Shelby",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "chrysler",
+      "display": "Chrysler",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ford",
+      "display": "Ford",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "suzuki",
+      "display": "Suzuki",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "daihatsu",
+      "display": "Daihatsu",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "datsun",
+      "display": "Datsun",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lancia",
+      "display": "Lancia",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sunbeam",
+      "display": "Sunbeam",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "opel",
+      "display": "Opel",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "smart",
+      "display": "Smart",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ariel",
+      "display": "Ariel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bugatti",
+      "display": "Bugatti",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "pagani",
+      "display": "Pagani",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mclaren",
+      "display": "McLaren",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kia",
+      "display": "Kia",
+      "aliases": [],
+      "pop": 5,
+      "note": "the Kia Elan"
+    },
+    {
+      "id": "renault",
+      "display": "Renault",
+      "aliases": [],
+      "pop": 4,
+      "note": "Renault Sport Spider"
+    },
+    {
+      "id": "mitsuoka",
+      "display": "Mitsuoka",
+      "aliases": [],
+      "pop": 5
+    }
+  ]
+}

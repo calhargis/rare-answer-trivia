@@ -1,0 +1,99 @@
+{
+  "id": "mx-0006",
+  "text": "Name a red factory Miata paint color",
+  "tags": ["colors", "red"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "classic-red",
+      "display": "Classic Red",
+      "aliases": ["red"],
+      "pop": 1,
+      "note": "NA and NB"
+    },
+    {
+      "id": "soul-red-crystal-metallic",
+      "display": "Soul Red Crystal Metallic",
+      "aliases": ["soul red crystal", "src"],
+      "pop": 1,
+      "note": "ND, from 2018"
+    },
+    {
+      "id": "soul-red-metallic",
+      "display": "Soul Red Metallic",
+      "aliases": ["soul red"],
+      "pop": 2,
+      "note": "NC 25th Anniversary; ND 2016-2017"
+    },
+    {
+      "id": "velocity-red-mica",
+      "display": "Velocity Red Mica",
+      "aliases": ["velocity red"],
+      "pop": 2,
+      "note": "NB Mazdaspeed and NC"
+    },
+    {
+      "id": "true-red",
+      "display": "True Red",
+      "aliases": [],
+      "pop": 2,
+      "note": "NC"
+    },
+    {
+      "id": "copper-red-mica",
+      "display": "Copper Red Mica",
+      "aliases": ["copper red"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "artisan-red-metallic",
+      "display": "Artisan Red Metallic",
+      "aliases": ["artisan red"],
+      "pop": 3,
+      "note": "ND 35th Anniversary"
+    },
+    {
+      "id": "merlot-mica",
+      "display": "Merlot Mica",
+      "aliases": ["merlot", "vin rouge"],
+      "pop": 3,
+      "note": "NA 1995 M-Edition"
+    },
+    {
+      "id": "mahogany-mica",
+      "display": "Mahogany Mica",
+      "aliases": ["mahogany"],
+      "pop": 4,
+      "note": "NB 2000 Special Edition"
+    },
+    {
+      "id": "garnet-red-mica",
+      "display": "Garnet Red Mica",
+      "aliases": ["garnet red"],
+      "pop": 4,
+      "note": "NB 2003"
+    },
+    {
+      "id": "zeal-red-mica",
+      "display": "Zeal Red Mica",
+      "aliases": ["zeal red"],
+      "pop": 4,
+      "note": "late NC"
+    },
+    {
+      "id": "art-vin-red-mica",
+      "display": "Art Vin Red Mica",
+      "aliases": ["art vin red"],
+      "pop": 5,
+      "note": "NB, UK Icon 2000"
+    },
+    {
+      "id": "eternal-red",
+      "display": "Eternal Red",
+      "aliases": [],
+      "pop": 5,
+      "note": "NB, Japan and Europe"
+    }
+  ]
+}

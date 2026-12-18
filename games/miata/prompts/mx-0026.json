@@ -1,0 +1,85 @@
+{
+  "id": "mx-0026",
+  "text": "Name a paint color of a US NB Miata special edition",
+  "tags": ["colors", "editions", "nb"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "sapphire-blue-mica",
+      "display": "Sapphire Blue Mica",
+      "aliases": ["sapphire blue"],
+      "pop": 1,
+      "note": "1999 10th Anniversary"
+    },
+    {
+      "id": "mahogany-mica",
+      "display": "Mahogany Mica",
+      "aliases": ["mahogany"],
+      "pop": 2,
+      "note": "2000 Special Edition"
+    },
+    {
+      "id": "british-racing-green",
+      "display": "British Racing Green",
+      "aliases": ["brg"],
+      "pop": 2,
+      "note": "2001 Special Edition"
+    },
+    {
+      "id": "titanium-gray-metallic",
+      "display": "Titanium Gray Metallic",
+      "aliases": ["titanium gray", "titanium grey"],
+      "pop": 2,
+      "note": "2002 SE, Shinsen, Mazdaspeed"
+    },
+    {
+      "id": "velocity-red-mica",
+      "display": "Velocity Red Mica",
+      "aliases": ["velocity red"],
+      "pop": 2,
+      "note": "Mazdaspeed MX-5"
+    },
+    {
+      "id": "classic-red",
+      "display": "Classic Red",
+      "aliases": ["red"],
+      "pop": 2,
+      "note": "2003 Club Sport"
+    },
+    {
+      "id": "blazing-yellow-mica",
+      "display": "Blazing Yellow Mica",
+      "aliases": ["blazing yellow"],
+      "pop": 3,
+      "note": "2002 Special Edition"
+    },
+    {
+      "id": "strato-blue-mica",
+      "display": "Strato Blue Mica",
+      "aliases": ["strato blue"],
+      "pop": 3,
+      "note": "2003 Special Edition"
+    },
+    {
+      "id": "lava-orange-mica",
+      "display": "Lava Orange Mica",
+      "aliases": ["lava orange"],
+      "pop": 3,
+      "note": "2005 Mazdaspeed MX-5"
+    },
+    {
+      "id": "black-mica",
+      "display": "Black Mica",
+      "aliases": [],
+      "pop": 4,
+      "note": "2005 Mazdaspeed MX-5"
+    },
+    {
+      "id": "pure-white",
+      "display": "Pure White",
+      "aliases": [],
+      "pop": 4,
+      "note": "2003 Club Sport"
+    }
+  ]
+}

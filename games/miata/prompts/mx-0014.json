@@ -1,0 +1,70 @@
+{
+  "id": "mx-0014",
+  "text": "Name a US special edition of the NA Miata (1990–1997)",
+  "tags": ["editions", "na", "us"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "m-edition",
+      "display": "M-Edition",
+      "aliases": ["m edition", "m-edition miata"],
+      "pop": 1,
+      "note": "1994-1997, about 3,000 a year"
+    },
+    {
+      "id": "1991-british-racing-green-special-edition",
+      "display": "1991 British Racing Green Special Edition",
+      "aliases": [
+        "brg special edition",
+        "british racing green special edition",
+        "1991 special edition",
+        "brg se"
+      ],
+      "pop": 1,
+      "note": "3,997 built"
+    },
+    {
+      "id": "sunburst-yellow-edition",
+      "display": "Sunburst Yellow Edition",
+      "aliases": [
+        "sunburst",
+        "sunburst edition",
+        "sunburst yellow special edition"
+      ],
+      "pop": 2,
+      "note": "1992, 1,519 built"
+    },
+    {
+      "id": "1993-limited-edition",
+      "display": "1993 Limited Edition",
+      "aliases": [
+        "limited edition",
+        "93 limited edition",
+        "black limited edition"
+      ],
+      "pop": 2,
+      "note": "Brilliant Black with red interior, 1,505 built"
+    },
+    {
+      "id": "special-touring-option",
+      "display": "Special Touring Option",
+      "aliases": ["sto"],
+      "pop": 3,
+      "note": "1997, Twilight Blue Mica, 1,500 built"
+    },
+    {
+      "id": "black-miata",
+      "display": "Black Miata",
+      "aliases": ["1992 black miata", "black edition"],
+      "pop": 3,
+      "note": "1992, Brilliant Black, 4,625 built"
+    },
+    {
+      "id": "laguna-blue-and-tan",
+      "display": "Laguna Blue and Tan",
+      "aliases": ["laguna blue edition"],
+      "pop": 4,
+      "note": "1994-1995"
+    }
+  ]
+}

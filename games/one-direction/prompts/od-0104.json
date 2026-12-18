@@ -1,0 +1,263 @@
+{
+  "id": "od-0104",
+  "text": "Name an award show or ceremony where One Direction won an award",
+  "tags": ["awards", "ceremonies"],
+  "rejects": ["Grammy Awards", "Grammys"],
+  "answers": [
+    {
+      "id": "brit-awards",
+      "display": "Brit Awards",
+      "aliases": ["Brits", "Brit Award"],
+      "pop": 1,
+      "note": "British Single, 2012"
+    },
+    {
+      "id": "mtv-video-music-awards",
+      "display": "MTV Video Music Awards",
+      "aliases": ["VMAs", "VMA", "MTV VMAs"],
+      "pop": 1,
+      "note": "Best New Artist, 2012"
+    },
+    {
+      "id": "american-music-awards",
+      "display": "American Music Awards",
+      "aliases": ["AMAs", "AMA"],
+      "pop": 1
+    },
+    {
+      "id": "teen-choice-awards",
+      "display": "Teen Choice Awards",
+      "aliases": ["Teen Choice", "TCAs"],
+      "pop": 1
+    },
+    {
+      "id": "kids-choice-awards",
+      "display": "Kids' Choice Awards",
+      "aliases": ["Nickelodeon Kids' Choice Awards", "KCAs", "KCA"],
+      "pop": 1,
+      "note": "Favorite Music Group, 2013"
+    },
+    {
+      "id": "billboard-music-awards",
+      "display": "Billboard Music Awards",
+      "aliases": ["BBMAs", "Billboard Awards"],
+      "pop": 2
+    },
+    {
+      "id": "mtv-europe-music-awards",
+      "display": "MTV Europe Music Awards",
+      "aliases": ["EMAs", "MTV EMAs"],
+      "pop": 2
+    },
+    {
+      "id": "peoples-choice-awards",
+      "display": "People's Choice Awards",
+      "aliases": ["People's Choice"],
+      "pop": 2,
+      "note": "Favorite Album and Favorite Song, 2013"
+    },
+    {
+      "id": "radio-disney-music-awards",
+      "display": "Radio Disney Music Awards",
+      "aliases": ["RDMAs"],
+      "pop": 3
+    },
+    {
+      "id": "bbc-radio-1-teen-awards",
+      "display": "BBC Radio 1 Teen Awards",
+      "aliases": ["Radio 1 Teen Awards", "Teen Awards"],
+      "pop": 3
+    },
+    {
+      "id": "aria-music-awards",
+      "display": "ARIA Music Awards",
+      "aliases": ["ARIAs", "ARIA Awards"],
+      "pop": 3,
+      "note": "Best International Artist, 2012"
+    },
+    {
+      "id": "nrj-music-awards",
+      "display": "NRJ Music Awards",
+      "aliases": ["NRJ"],
+      "pop": 4
+    },
+    {
+      "id": "muchmusic-video-awards",
+      "display": "MuchMusic Video Awards",
+      "aliases": ["MMVAs", "iHeartRadio MMVAs"],
+      "pop": 4
+    },
+    {
+      "id": "bravo-otto",
+      "display": "Bravo Otto",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bambi-awards",
+      "display": "Bambi Awards",
+      "aliases": ["Bambi"],
+      "pop": 4
+    },
+    {
+      "id": "japan-gold-disc-awards",
+      "display": "Japan Gold Disc Awards",
+      "aliases": ["Japan Gold Disc"],
+      "pop": 4
+    },
+    {
+      "id": "world-music-awards",
+      "display": "World Music Awards",
+      "aliases": [],
+      "pop": 4,
+      "note": "World's Best Selling Group, 2014"
+    },
+    {
+      "id": "nme-awards",
+      "display": "NME Awards",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "meus-pr-mios-nick",
+      "display": "Meus Prêmios Nick",
+      "aliases": ["Nickelodeon Brazil Kids' Choice Awards"],
+      "pop": 4
+    },
+    {
+      "id": "kids-choice-awards-mexico",
+      "display": "Kids' Choice Awards Mexico",
+      "aliases": ["Nickelodeon Mexico Kids' Choice Awards"],
+      "pop": 4
+    },
+    {
+      "id": "kids-choice-awards-australia",
+      "display": "Kids' Choice Awards Australia",
+      "aliases": [
+        "Nickelodeon Australian Kids' Choice Awards",
+        "Aussie Kids' Choice Awards"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nickelodeon-uk-kids-choice-awards",
+      "display": "Nickelodeon UK Kids' Choice Awards",
+      "aliases": ["UK Kids' Choice Awards"],
+      "pop": 4
+    },
+    {
+      "id": "kids-choice-awards-argentina",
+      "display": "Kids' Choice Awards Argentina",
+      "aliases": ["Nickelodeon Argentina Kids' Choice Awards"],
+      "pop": 5
+    },
+    {
+      "id": "kids-choice-awards-colombia",
+      "display": "Kids' Choice Awards Colombia",
+      "aliases": ["Nickelodeon Colombia Kids' Choice Awards"],
+      "pop": 5
+    },
+    {
+      "id": "los-premios-40-principales",
+      "display": "Los Premios 40 Principales",
+      "aliases": ["Premios 40 Principales", "LOS40 Music Awards"],
+      "pop": 4
+    },
+    {
+      "id": "mtv-video-music-brazil",
+      "display": "MTV Video Music Brazil",
+      "aliases": ["VMB", "MTV VMB"],
+      "pop": 5
+    },
+    {
+      "id": "mtv-italian-music-awards",
+      "display": "MTV Italian Music Awards",
+      "aliases": ["MTV Awards Italy", "MTV Music Awards Italy"],
+      "pop": 4
+    },
+    {
+      "id": "4music-video-honours",
+      "display": "4Music Video Honours",
+      "aliases": ["4Music Awards"],
+      "pop": 5
+    },
+    {
+      "id": "billboard-touring-awards",
+      "display": "Billboard Touring Awards",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fifi-awards",
+      "display": "FiFi Awards",
+      "aliases": ["FiFis"],
+      "pop": 5,
+      "note": "For the fragrance Our Moment"
+    },
+    {
+      "id": "pure-beauty-awards",
+      "display": "Pure Beauty Awards",
+      "aliases": [],
+      "pop": 5,
+      "note": "For the fragrance Our Moment"
+    },
+    {
+      "id": "ifpi-global-recording-artist-of-the-year",
+      "display": "IFPI Global Recording Artist of the Year",
+      "aliases": ["IFPI Award", "IFPI"],
+      "pop": 4,
+      "note": "For 2013"
+    },
+    {
+      "id": "jim-awards",
+      "display": "JIM Awards",
+      "aliases": [],
+      "pop": 5,
+      "note": "Belgium"
+    },
+    {
+      "id": "myx-music-awards",
+      "display": "Myx Music Awards",
+      "aliases": ["Myx"],
+      "pop": 4,
+      "note": "Philippines"
+    },
+    {
+      "id": "newnownext-awards",
+      "display": "NewNowNext Awards",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "shorty-awards",
+      "display": "Shorty Awards",
+      "aliases": ["Shortys"],
+      "pop": 4
+    },
+    {
+      "id": "telehit-awards",
+      "display": "Telehit Awards",
+      "aliases": ["Premios Telehit"],
+      "pop": 5
+    },
+    {
+      "id": "united-by-pop-awards",
+      "display": "United By Pop Awards",
+      "aliases": [],
+      "pop": 5,
+      "note": "Fandom of the Year, 2018"
+    },
+    {
+      "id": "youth-rock-awards",
+      "display": "Youth Rock Awards",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "youtube-music-awards",
+      "display": "YouTube Music Awards",
+      "aliases": ["YTMAs"],
+      "pop": 4
+    }
+  ]
+}

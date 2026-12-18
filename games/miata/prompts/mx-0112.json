@@ -1,0 +1,194 @@
+{
+  "id": "mx-0112",
+  "text": "Name a racing series or organization where Miatas compete",
+  "tags": ["racing", "series"],
+  "answers": [
+    {
+      "id": "spec-miata",
+      "display": "Spec Miata",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "global-mx-5-cup",
+      "display": "Global MX-5 Cup",
+      "aliases": [
+        "MX-5 Cup",
+        "Mazda MX-5 Cup",
+        "Battery Tender Global MX-5 Cup"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "scca",
+      "display": "SCCA",
+      "aliases": ["Sports Car Club of America"],
+      "pop": 1
+    },
+    {
+      "id": "nasa",
+      "display": "NASA",
+      "aliases": ["National Auto Sport Association"],
+      "pop": 2
+    },
+    {
+      "id": "24-hours-of-lemons",
+      "display": "24 Hours of Lemons",
+      "aliases": ["Lemons", "Lemons racing"],
+      "pop": 2
+    },
+    {
+      "id": "champcar",
+      "display": "ChampCar",
+      "aliases": ["ChampCar Endurance Series", "ChumpCar"],
+      "pop": 3
+    },
+    {
+      "id": "world-racing-league",
+      "display": "World Racing League",
+      "aliases": ["WRL"],
+      "pop": 4
+    },
+    {
+      "id": "american-endurance-racing",
+      "display": "American Endurance Racing",
+      "aliases": ["AER"],
+      "pop": 4
+    },
+    {
+      "id": "lucky-dog-racing-league",
+      "display": "Lucky Dog Racing League",
+      "aliases": ["lucky dog"],
+      "pop": 4
+    },
+    {
+      "id": "gridlife",
+      "display": "Gridlife",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "global-time-attack",
+      "display": "Global Time Attack",
+      "aliases": ["GTA"],
+      "pop": 4
+    },
+    {
+      "id": "super-lap-battle",
+      "display": "Super Lap Battle",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "track-night-in-america",
+      "display": "Track Night in America",
+      "aliases": ["track night"],
+      "pop": 4
+    },
+    {
+      "id": "scca-solo-nationals",
+      "display": "SCCA Solo Nationals",
+      "aliases": ["solo nationals", "tire rack solo nationals"],
+      "pop": 3
+    },
+    {
+      "id": "scca-runoffs",
+      "display": "SCCA Runoffs",
+      "aliases": ["runoffs"],
+      "pop": 3
+    },
+    {
+      "id": "scca-time-trials",
+      "display": "SCCA Time Trials",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "prosolo",
+      "display": "ProSolo",
+      "aliases": ["SCCA ProSolo"],
+      "pop": 4
+    },
+    {
+      "id": "2000-challenge",
+      "display": "$2000 Challenge",
+      "aliases": ["grassroots motorsports challenge", "challenge"],
+      "pop": 5
+    },
+    {
+      "id": "imsa",
+      "display": "IMSA",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mazda-road-to-24",
+      "display": "Mazda Road to 24",
+      "aliases": ["road to 24"],
+      "pop": 4
+    },
+    {
+      "id": "25-hours-of-thunderhill",
+      "display": "25 Hours of Thunderhill",
+      "aliases": ["thunderhill 25"],
+      "pop": 4
+    },
+    {
+      "id": "super-taikyu",
+      "display": "Super Taikyu",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "roadster-party-race",
+      "display": "Roadster Party Race",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan's one-make Roadster series"
+    },
+    {
+      "id": "media-roadster-4-hour-endurance",
+      "display": "Media Roadster 4-Hour Endurance",
+      "aliases": ["media 4 hours"],
+      "pop": 5,
+      "note": "Tsukuba"
+    },
+    {
+      "id": "brscc-mx-5-championship",
+      "display": "BRSCC MX-5 Championship",
+      "aliases": ["Mazda MX-5 Championship"],
+      "pop": 5,
+      "note": "UK"
+    },
+    {
+      "id": "spec-mx-5",
+      "display": "Spec MX-5",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mazda-motorsports",
+      "display": "Mazda Motorsports",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hooked-on-driving",
+      "display": "Hooked on Driving",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "chin-track-days",
+      "display": "Chin Track Days",
+      "aliases": ["chin motorsports"],
+      "pop": 4
+    },
+    {
+      "id": "speed-ventures",
+      "display": "Speed Ventures",
+      "aliases": [],
+      "pop": 5
+    }
+  ]
+}

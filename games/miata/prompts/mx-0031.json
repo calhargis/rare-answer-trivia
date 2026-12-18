@@ -1,0 +1,58 @@
+{
+  "id": "mx-0031",
+  "text": "Name a Miata special edition with a Japanese-word name",
+  "tags": ["editions", "names"],
+  "smallSet": true,
+  "rejects": ["Homura"],
+  "answers": [
+    {
+      "id": "shinsen",
+      "display": "Shinsen",
+      "aliases": ["shinsen version"],
+      "pop": 1,
+      "note": "US NB, 2003"
+    },
+    {
+      "id": "kuro",
+      "display": "Kuro",
+      "aliases": [],
+      "pop": 2,
+      "note": "UK NC, 2012"
+    },
+    {
+      "id": "niseko",
+      "display": "Niseko",
+      "aliases": [],
+      "pop": 2,
+      "note": "UK and Germany NC, 2008"
+    },
+    {
+      "id": "kizuna",
+      "display": "Kizuna",
+      "aliases": [],
+      "pop": 2,
+      "note": "UK ND, 2023"
+    },
+    {
+      "id": "miyako",
+      "display": "Miyako",
+      "aliases": [],
+      "pop": 3,
+      "note": "UK NC, 2010"
+    },
+    {
+      "id": "kendo",
+      "display": "Kendo",
+      "aliases": [],
+      "pop": 3,
+      "note": "UK NC, 2011"
+    },
+    {
+      "id": "senshu",
+      "display": "Senshu",
+      "aliases": [],
+      "pop": 4,
+      "note": "Germany NC, 2012"
+    }
+  ]
+}

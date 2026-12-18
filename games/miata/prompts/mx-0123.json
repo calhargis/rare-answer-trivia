@@ -1,0 +1,217 @@
+{
+  "id": "mx-0123",
+  "text": "Name something that can go wrong at a track day",
+  "tags": ["track-day", "problems"],
+  "answers": [
+    {
+      "id": "spin",
+      "display": "Spin",
+      "aliases": ["spin out", "spun"],
+      "pop": 1
+    },
+    {
+      "id": "off-track",
+      "display": "Off track",
+      "aliases": ["off", "two wheels off", "agricultural excursion"],
+      "pop": 1
+    },
+    {
+      "id": "crash",
+      "display": "Crash",
+      "aliases": ["wreck", "accident", "hit the wall"],
+      "pop": 1
+    },
+    {
+      "id": "brake-fade",
+      "display": "Brake fade",
+      "aliases": ["fade"],
+      "pop": 2
+    },
+    {
+      "id": "overheating",
+      "display": "Overheating",
+      "aliases": ["overheat"],
+      "pop": 1
+    },
+    {
+      "id": "flat-tire",
+      "display": "Flat tire",
+      "aliases": ["puncture", "blowout"],
+      "pop": 2
+    },
+    {
+      "id": "black-flag",
+      "display": "Black flag",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "blown-engine",
+      "display": "Blown engine",
+      "aliases": ["engine failure", "blew the engine"],
+      "pop": 1
+    },
+    {
+      "id": "out-of-gas",
+      "display": "Out of gas",
+      "aliases": ["out of fuel"],
+      "pop": 2
+    },
+    {
+      "id": "oil-leak",
+      "display": "Oil leak",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "red-flag",
+      "display": "Red flag",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "contact",
+      "display": "Contact",
+      "aliases": ["rubbing", "bumped"],
+      "pop": 3
+    },
+    {
+      "id": "boiled-brake-fluid",
+      "display": "Boiled brake fluid",
+      "aliases": ["long pedal"],
+      "pop": 3
+    },
+    {
+      "id": "lost-wheel",
+      "display": "Lost wheel",
+      "aliases": ["wheel came off"],
+      "pop": 3
+    },
+    {
+      "id": "sunburn",
+      "display": "Sunburn",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dehydration",
+      "display": "Dehydration",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": ["wet track"],
+      "pop": 2
+    },
+    {
+      "id": "broken-axle",
+      "display": "Broken axle",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "burned-clutch",
+      "display": "Burned clutch",
+      "aliases": ["clutch failure"],
+      "pop": 3
+    },
+    {
+      "id": "oil-starvation",
+      "display": "Oil starvation",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "corded-tires",
+      "display": "Corded tires",
+      "aliases": ["chunked tire", "tire wear"],
+      "pop": 3
+    },
+    {
+      "id": "out-of-brake-pads",
+      "display": "Out of brake pads",
+      "aliases": ["worn out pads"],
+      "pop": 3
+    },
+    {
+      "id": "money-shift",
+      "display": "Money shift",
+      "aliases": ["missed shift", "broken transmission"],
+      "pop": 3
+    },
+    {
+      "id": "rollover",
+      "display": "Rollover",
+      "aliases": ["rolled over", "flip"],
+      "pop": 3
+    },
+    {
+      "id": "cracked-rotor",
+      "display": "Cracked rotor",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "burst-coolant-hose",
+      "display": "Burst coolant hose",
+      "aliases": ["coolant leak"],
+      "pop": 3
+    },
+    {
+      "id": "noise-violation",
+      "display": "Noise violation",
+      "aliases": ["too loud", "sound limit"],
+      "pop": 3
+    },
+    {
+      "id": "passing-violation",
+      "display": "Passing violation",
+      "aliases": ["passing in a no-passing zone"],
+      "pop": 4
+    },
+    {
+      "id": "failed-tech",
+      "display": "Failed tech",
+      "aliases": ["tech failure"],
+      "pop": 4
+    },
+    {
+      "id": "dead-battery",
+      "display": "Dead battery",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "car-fire",
+      "display": "Car fire",
+      "aliases": ["fire"],
+      "pop": 3
+    },
+    {
+      "id": "brake-failure",
+      "display": "Brake failure",
+      "aliases": ["brakes failed"],
+      "pop": 2
+    },
+    {
+      "id": "mechanical-failure",
+      "display": "Mechanical failure",
+      "aliases": ["breakdown", "broke down"],
+      "pop": 2
+    },
+    {
+      "id": "stuck-in-the-gravel",
+      "display": "Stuck in the gravel",
+      "aliases": ["beached", "stuck in gravel"],
+      "pop": 2
+    },
+    {
+      "id": "oil-on-track",
+      "display": "Oil on track",
+      "aliases": ["oil spill"],
+      "pop": 2
+    }
+  ]
+}

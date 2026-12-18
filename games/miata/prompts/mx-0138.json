@@ -1,0 +1,107 @@
+{
+  "id": "mx-0138",
+  "text": "Name a Nissan or Datsun Z-car model",
+  "tags": ["rivals", "nissan"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "240z",
+      "display": "240Z",
+      "aliases": ["Datsun 240Z"],
+      "pop": 1
+    },
+    {
+      "id": "260z",
+      "display": "260Z",
+      "aliases": ["Datsun 260Z"],
+      "pop": 2
+    },
+    {
+      "id": "280z",
+      "display": "280Z",
+      "aliases": ["Datsun 280Z"],
+      "pop": 2
+    },
+    {
+      "id": "280zx",
+      "display": "280ZX",
+      "aliases": ["Datsun 280ZX"],
+      "pop": 2
+    },
+    {
+      "id": "300zx",
+      "display": "300ZX",
+      "aliases": ["Nissan 300ZX"],
+      "pop": 1
+    },
+    {
+      "id": "350z",
+      "display": "350Z",
+      "aliases": ["Nissan 350Z"],
+      "pop": 1
+    },
+    {
+      "id": "370z",
+      "display": "370Z",
+      "aliases": ["Nissan 370Z"],
+      "pop": 1
+    },
+    {
+      "id": "z",
+      "display": "Z",
+      "aliases": ["Nissan Z", "2023 Z", "RZ34"],
+      "pop": 2,
+      "note": "2023 on"
+    },
+    {
+      "id": "fairlady-z",
+      "display": "Fairlady Z",
+      "aliases": [],
+      "pop": 2,
+      "note": "Japanese-market name for all Z generations"
+    },
+    {
+      "id": "z-nismo",
+      "display": "Z Nismo",
+      "aliases": ["Nissan Z Nismo"],
+      "pop": 3
+    },
+    {
+      "id": "370z-nismo",
+      "display": "370Z Nismo",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "300zx-twin-turbo",
+      "display": "300ZX Twin Turbo",
+      "aliases": ["300ZX TT"],
+      "pop": 3
+    },
+    {
+      "id": "350z-roadster",
+      "display": "350Z Roadster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "370z-roadster",
+      "display": "370Z Roadster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "z432",
+      "display": "Z432",
+      "aliases": ["Fairlady Z432"],
+      "pop": 4,
+      "note": "1969, Skyline GT-R engine"
+    },
+    {
+      "id": "240zg",
+      "display": "240ZG",
+      "aliases": ["Fairlady 240ZG"],
+      "pop": 4
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "mx-0147",
+  "text": "Name a classic Italian sports car (made before 1990)",
+  "tags": ["classics", "italian"],
+  "answers": [
+    {
+      "id": "lamborghini-countach",
+      "display": "Lamborghini Countach",
+      "aliases": ["Countach"],
+      "pop": 1
+    },
+    {
+      "id": "lamborghini-miura",
+      "display": "Lamborghini Miura",
+      "aliases": ["Miura"],
+      "pop": 1
+    },
+    {
+      "id": "ferrari-testarossa",
+      "display": "Ferrari Testarossa",
+      "aliases": ["Testarossa"],
+      "pop": 1
+    },
+    {
+      "id": "ferrari-f40",
+      "display": "Ferrari F40",
+      "aliases": ["F40"],
+      "pop": 1
+    },
+    {
+      "id": "ferrari-250-gto",
+      "display": "Ferrari 250 GTO",
+      "aliases": ["250 GTO"],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-308",
+      "display": "Ferrari 308",
+      "aliases": ["308 GTS", "308 GTB"],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-daytona",
+      "display": "Ferrari Daytona",
+      "aliases": ["Daytona", "365 GTB/4"],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-275-gtb",
+      "display": "Ferrari 275 GTB",
+      "aliases": ["275 GTB", "275"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-250-gt-california",
+      "display": "Ferrari 250 GT California",
+      "aliases": ["250 California", "California Spyder"],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-288-gto",
+      "display": "Ferrari 288 GTO",
+      "aliases": ["288 GTO"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-328",
+      "display": "Ferrari 328",
+      "aliases": ["328 GTS", "328 GTB"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-512-bb",
+      "display": "Ferrari 512 BB",
+      "aliases": ["512 BB", "Berlinetta Boxer"],
+      "pop": 3
+    },
+    {
+      "id": "dino-246",
+      "display": "Dino 246",
+      "aliases": ["Ferrari Dino", "Dino 246 GT", "246 GTS"],
+      "pop": 2
+    },
+    {
+      "id": "fiat-dino",
+      "display": "Fiat Dino",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "alfa-romeo-spider",
+      "display": "Alfa Romeo Spider",
+      "aliases": ["Alfa Spider", "Duetto"],
+      "pop": 1
+    },
+    {
+      "id": "alfa-romeo-montreal",
+      "display": "Alfa Romeo Montreal",
+      "aliases": ["Montreal"],
+      "pop": 3
+    },
+    {
+      "id": "alfa-romeo-33-stradale",
+      "display": "Alfa Romeo 33 Stradale",
+      "aliases": ["33 Stradale"],
+      "pop": 3
+    },
+    {
+      "id": "alfa-romeo-giulia-sprint-gta",
+      "display": "Alfa Romeo Giulia Sprint GTA",
+      "aliases": ["Giulia GTA", "GTA"],
+      "pop": 3
+    },
+    {
+      "id": "alfa-romeo-giulietta-spider",
+      "display": "Alfa Romeo Giulietta Spider",
+      "aliases": ["Giulietta Spider"],
+      "pop": 3
+    },
+    {
+      "id": "fiat-124-spider",
+      "display": "Fiat 124 Spider",
+      "aliases": ["124 Spider", "Fiat 124 Sport Spider"],
+      "pop": 1
+    },
+    {
+      "id": "fiat-x1-9",
+      "display": "Fiat X1/9",
+      "aliases": ["X1/9"],
+      "pop": 2
+    },
+    {
+      "id": "fiat-850-spider",
+      "display": "Fiat 850 Spider",
+      "aliases": ["850 Spider"],
+      "pop": 3
+    },
+    {
+      "id": "lancia-stratos",
+      "display": "Lancia Stratos",
+      "aliases": ["Stratos"],
+      "pop": 2
+    },
+    {
+      "id": "lancia-fulvia",
+      "display": "Lancia Fulvia",
+      "aliases": ["Fulvia", "Fulvia Coupe"],
+      "pop": 3
+    },
+    {
+      "id": "lancia-aurelia-b24-spider",
+      "display": "Lancia Aurelia B24 Spider",
+      "aliases": ["Aurelia", "Aurelia Spider"],
+      "pop": 4
+    },
+    {
+      "id": "lancia-037",
+      "display": "Lancia 037",
+      "aliases": ["037"],
+      "pop": 4
+    },
+    {
+      "id": "maserati-ghibli",
+      "display": "Maserati Ghibli",
+      "aliases": ["Ghibli"],
+      "pop": 3
+    },
+    {
+      "id": "maserati-bora",
+      "display": "Maserati Bora",
+      "aliases": ["Bora"],
+      "pop": 3
+    },
+    {
+      "id": "maserati-merak",
+      "display": "Maserati Merak",
+      "aliases": ["Merak"],
+      "pop": 3
+    },
+    {
+      "id": "maserati-khamsin",
+      "display": "Maserati Khamsin",
+      "aliases": ["Khamsin"],
+      "pop": 4
+    },
+    {
+      "id": "maserati-3500-gt",
+      "display": "Maserati 3500 GT",
+      "aliases": ["3500 GT"],
+      "pop": 4
+    },
+    {
+      "id": "maserati-mistral",
+      "display": "Maserati Mistral",
+      "aliases": ["Mistral"],
+      "pop": 4
+    },
+    {
+      "id": "de-tomaso-pantera",
+      "display": "De Tomaso Pantera",
+      "aliases": ["Pantera"],
+      "pop": 2
+    },
+    {
+      "id": "de-tomaso-mangusta",
+      "display": "De Tomaso Mangusta",
+      "aliases": ["Mangusta"],
+      "pop": 3
+    },
+    {
+      "id": "iso-grifo",
+      "display": "Iso Grifo",
+      "aliases": ["Grifo"],
+      "pop": 4
+    },
+    {
+      "id": "bizzarrini-5300-gt-strada",
+      "display": "Bizzarrini 5300 GT Strada",
+      "aliases": ["Bizzarrini Strada", "5300 GT"],
+      "pop": 5
+    },
+    {
+      "id": "lamborghini-350-gt",
+      "display": "Lamborghini 350 GT",
+      "aliases": ["350 GT"],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-espada",
+      "display": "Lamborghini Espada",
+      "aliases": ["Espada"],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-jalpa",
+      "display": "Lamborghini Jalpa",
+      "aliases": ["Jalpa"],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-urraco",
+      "display": "Lamborghini Urraco",
+      "aliases": ["Urraco"],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-lm002",
+      "display": "Lamborghini LM002",
+      "aliases": ["LM002"],
+      "pop": 4
+    },
+    {
+      "id": "cisitalia-202",
+      "display": "Cisitalia 202",
+      "aliases": ["202"],
+      "pop": 5
+    },
+    {
+      "id": "fiat-8v",
+      "display": "Fiat 8V",
+      "aliases": ["8V", "Otto Vu"],
+      "pop": 5
+    },
+    {
+      "id": "abarth-750-zagato",
+      "display": "Abarth 750 Zagato",
+      "aliases": ["Fiat Abarth 750"],
+      "pop": 5
+    }
+  ]
+}

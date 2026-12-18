@@ -1,0 +1,40 @@
+{
+  "id": "od-0018",
+  "text": "Name a single from One Direction's album Made in the A.M.",
+  "tags": ["singles", "made-in-the-am"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "drag-me-down",
+      "display": "Drag Me Down",
+      "aliases": ["DMD"],
+      "pop": 1
+    },
+    {
+      "id": "perfect",
+      "display": "Perfect",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "history",
+      "display": "History",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "infinity",
+      "display": "Infinity",
+      "aliases": [],
+      "pop": 3,
+      "note": "promotional single"
+    },
+    {
+      "id": "what-a-feeling",
+      "display": "What a Feeling",
+      "aliases": [],
+      "pop": 4,
+      "note": "promotional single"
+    }
+  ]
+}

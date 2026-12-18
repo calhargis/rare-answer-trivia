@@ -1,0 +1,64 @@
+{
+  "id": "mx-0041",
+  "text": "Name a transmission offered in a factory Miata",
+  "tags": ["drivetrain", "specs"],
+  "answers": [
+    {
+      "id": "5-speed-manual",
+      "display": "5-speed manual",
+      "aliases": [
+        "5 speed",
+        "5speed",
+        "5mt",
+        "5 speed manual",
+        "five speed",
+        "five speed manual",
+        "5spd"
+      ],
+      "pop": 1,
+      "note": "All NA, most NB, base NC"
+    },
+    {
+      "id": "6-speed-manual",
+      "display": "6-speed manual",
+      "aliases": [
+        "6 speed",
+        "6speed",
+        "6mt",
+        "6 speed manual",
+        "six speed",
+        "six speed manual",
+        "6spd"
+      ],
+      "pop": 1,
+      "note": "NB option, NC, ND"
+    },
+    {
+      "id": "4-speed-automatic",
+      "display": "4-speed automatic",
+      "aliases": [
+        "4 speed auto",
+        "4 speed automatic",
+        "4at",
+        "four speed automatic",
+        "4spd auto"
+      ],
+      "pop": 2,
+      "note": "NA and NB"
+    },
+    {
+      "id": "6-speed-automatic",
+      "display": "6-speed automatic",
+      "aliases": [
+        "6 speed auto",
+        "6 speed automatic",
+        "6at",
+        "six speed automatic",
+        "6spd auto"
+      ],
+      "pop": 2,
+      "note": "NC and ND"
+    }
+  ],
+  "smallSet": true
+}

@@ -1,0 +1,211 @@
+{
+  "id": "mx-0082",
+  "text": "Name a turbo or supercharger brand",
+  "tags": ["power", "forced-induction"],
+  "answers": [
+    {
+      "id": "garrett",
+      "display": "Garrett",
+      "aliases": ["Garrett Motion", "Honeywell Garrett"],
+      "pop": 1
+    },
+    {
+      "id": "borgwarner",
+      "display": "BorgWarner",
+      "aliases": ["Borg Warner", "KKK"],
+      "pop": 2
+    },
+    {
+      "id": "precision",
+      "display": "Precision",
+      "aliases": ["Precision Turbo"],
+      "pop": 2
+    },
+    {
+      "id": "rotrex",
+      "display": "Rotrex",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "eaton",
+      "display": "Eaton",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "procharger",
+      "display": "ProCharger",
+      "aliases": ["Pro Charger"],
+      "pop": 2
+    },
+    {
+      "id": "whipple",
+      "display": "Whipple",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "jackson-racing",
+      "display": "Jackson Racing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "greddy",
+      "display": "Greddy",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hks",
+      "display": "HKS",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "flyin-miata",
+      "display": "Flyin' Miata",
+      "aliases": ["FM", "Flying Miata"],
+      "pop": 2
+    },
+    {
+      "id": "holset",
+      "display": "Holset",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ihi",
+      "display": "IHI",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mitsubishi",
+      "display": "Mitsubishi",
+      "aliases": ["Mitsubishi Heavy Industries", "MHI"],
+      "pop": 3
+    },
+    {
+      "id": "vortech",
+      "display": "Vortech",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "paxton",
+      "display": "Paxton",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "magnuson",
+      "display": "Magnuson",
+      "aliases": ["Magnacharger"],
+      "pop": 3
+    },
+    {
+      "id": "edelbrock",
+      "display": "Edelbrock",
+      "aliases": ["E-Force"],
+      "pop": 3
+    },
+    {
+      "id": "kraftwerks",
+      "display": "Kraftwerks",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "turbonetics",
+      "display": "Turbonetics",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "begi",
+      "display": "BEGi",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rev9",
+      "display": "Rev9",
+      "aliases": ["Rev9 Autosport"],
+      "pop": 3
+    },
+    {
+      "id": "moss-motors",
+      "display": "Moss Motors",
+      "aliases": ["Moss"],
+      "pop": 3
+    },
+    {
+      "id": "weiand",
+      "display": "Weiand",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mazdaspeed",
+      "display": "Mazdaspeed",
+      "aliases": ["Mazda Speed"],
+      "pop": 3
+    },
+    {
+      "id": "xona-rotor",
+      "display": "Xona Rotor",
+      "aliases": ["Xona"],
+      "pop": 4
+    },
+    {
+      "id": "pulsar",
+      "display": "Pulsar",
+      "aliases": ["Pulsar Turbo"],
+      "pop": 4
+    },
+    {
+      "id": "comp-turbo",
+      "display": "Comp Turbo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "forced-performance",
+      "display": "Forced Performance",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "maxpeedingrods",
+      "display": "Maxpeedingrods",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hellion",
+      "display": "Hellion",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "kinugawa",
+      "display": "Kinugawa",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tial",
+      "display": "Tial",
+      "aliases": ["TiAL Sport"],
+      "pop": 4
+    },
+    {
+      "id": "blouch",
+      "display": "Blouch",
+      "aliases": [],
+      "pop": 5
+    }
+  ]
+}

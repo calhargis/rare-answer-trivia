@@ -1,0 +1,153 @@
+{
+  "id": "mx-0104",
+  "text": "Name a reason a Miata might overheat",
+  "tags": ["problems", "cooling"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "low-coolant",
+      "display": "Low coolant",
+      "aliases": ["coolant leak", "no coolant"],
+      "pop": 1
+    },
+    {
+      "id": "bad-thermostat",
+      "display": "Bad thermostat",
+      "aliases": ["thermostat", "stuck thermostat"],
+      "pop": 1
+    },
+    {
+      "id": "failed-water-pump",
+      "display": "Failed water pump",
+      "aliases": ["water pump"],
+      "pop": 1
+    },
+    {
+      "id": "clogged-radiator",
+      "display": "Clogged radiator",
+      "aliases": ["radiator", "cracked radiator"],
+      "pop": 2
+    },
+    {
+      "id": "broken-radiator-fan",
+      "display": "Broken radiator fan",
+      "aliases": ["fan", "cooling fan"],
+      "pop": 1
+    },
+    {
+      "id": "fan-relay",
+      "display": "Fan relay",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fan-switch",
+      "display": "Fan switch",
+      "aliases": ["thermo switch", "fan sensor"],
+      "pop": 4
+    },
+    {
+      "id": "blown-head-gasket",
+      "display": "Blown head gasket",
+      "aliases": ["head gasket"],
+      "pop": 2
+    },
+    {
+      "id": "air-pocket-in-the-cooling-system",
+      "display": "Air pocket in the cooling system",
+      "aliases": ["air pocket", "air bubble", "needs burping"],
+      "pop": 3
+    },
+    {
+      "id": "bad-radiator-cap",
+      "display": "Bad radiator cap",
+      "aliases": ["radiator cap"],
+      "pop": 3
+    },
+    {
+      "id": "burst-hose",
+      "display": "Burst hose",
+      "aliases": ["leaking hose", "radiator hose", "coolant hose"],
+      "pop": 2
+    },
+    {
+      "id": "collapsed-hose",
+      "display": "Collapsed hose",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "broken-timing-belt",
+      "display": "Broken timing belt",
+      "aliases": ["timing belt"],
+      "pop": 4,
+      "note": "The NA and NB timing belt drives the water pump"
+    },
+    {
+      "id": "broken-drive-belt",
+      "display": "Broken drive belt",
+      "aliases": ["belt"],
+      "pop": 3
+    },
+    {
+      "id": "hot-day-in-traffic",
+      "display": "Hot day in traffic",
+      "aliases": ["traffic", "stuck in traffic"],
+      "pop": 2
+    },
+    {
+      "id": "hard-track-use",
+      "display": "Hard track use",
+      "aliases": ["track day", "racing"],
+      "pop": 3
+    },
+    {
+      "id": "debris-blocking-the-radiator",
+      "display": "Debris blocking the radiator",
+      "aliases": ["bugs in the radiator", "leaves"],
+      "pop": 3
+    },
+    {
+      "id": "wrong-coolant-mix",
+      "display": "Wrong coolant mix",
+      "aliases": ["too much water"],
+      "pop": 3
+    },
+    {
+      "id": "faulty-temperature-sensor",
+      "display": "Faulty temperature sensor",
+      "aliases": ["temp sensor", "gauge"],
+      "pop": 3
+    },
+    {
+      "id": "cracked-expansion-tank",
+      "display": "Cracked expansion tank",
+      "aliases": ["expansion tank", "overflow tank"],
+      "pop": 3
+    },
+    {
+      "id": "low-oil",
+      "display": "Low oil",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "heater-core-leak",
+      "display": "Heater core leak",
+      "aliases": ["heater core"],
+      "pop": 4
+    },
+    {
+      "id": "clogged-coolant-passages",
+      "display": "Clogged coolant passages",
+      "aliases": ["rust in the cooling system", "scale"],
+      "pop": 4
+    },
+    {
+      "id": "missing-air-dam-or-ducting",
+      "display": "Missing air dam or ducting",
+      "aliases": ["air dam", "radiator ducting"],
+      "pop": 5
+    }
+  ]
+}

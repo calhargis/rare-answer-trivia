@@ -1,0 +1,64 @@
+{
+  "id": "mx-0023",
+  "text": "Name a paint color used on a Miata anniversary edition",
+  "tags": ["colors", "editions", "anniversary"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "sapphire-blue-mica",
+      "display": "Sapphire Blue Mica",
+      "aliases": ["sapphire blue", "innocent blue"],
+      "pop": 2,
+      "note": "10th Anniversary"
+    },
+    {
+      "id": "racing-orange",
+      "display": "Racing Orange",
+      "aliases": [],
+      "pop": 1,
+      "note": "30th Anniversary"
+    },
+    {
+      "id": "soul-red-metallic",
+      "display": "Soul Red Metallic",
+      "aliases": ["soul red"],
+      "pop": 1,
+      "note": "25th Anniversary"
+    },
+    {
+      "id": "artisan-red-metallic",
+      "display": "Artisan Red Metallic",
+      "aliases": ["artisan red"],
+      "pop": 2,
+      "note": "35th Anniversary"
+    },
+    {
+      "id": "snowflake-white-pearl-mica",
+      "display": "Snowflake White Pearl Mica",
+      "aliases": ["snowflake white"],
+      "pop": 3,
+      "note": "100th Anniversary"
+    },
+    {
+      "id": "true-red",
+      "display": "True Red",
+      "aliases": [],
+      "pop": 3,
+      "note": "20th Anniversary, Europe"
+    },
+    {
+      "id": "crystal-white-pearl",
+      "display": "Crystal White Pearl",
+      "aliases": ["crystal white pearlescent"],
+      "pop": 3,
+      "note": "20th Anniversary, Europe"
+    },
+    {
+      "id": "aurora-blue-mica",
+      "display": "Aurora Blue Mica",
+      "aliases": ["aurora blue"],
+      "pop": 3,
+      "note": "20th Anniversary, Europe"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "mx-0099",
+  "text": "Name something you'd use to change a Miata's oil",
+  "tags": ["maintenance", "oil-change"],
+  "answers": [
+    {
+      "id": "motor-oil",
+      "display": "Motor oil",
+      "aliases": ["oil", "engine oil"],
+      "pop": 1
+    },
+    {
+      "id": "oil-filter",
+      "display": "Oil filter",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "drain-pan",
+      "display": "Drain pan",
+      "aliases": ["oil drain pan"],
+      "pop": 1
+    },
+    {
+      "id": "wrench",
+      "display": "Wrench",
+      "aliases": ["spanner"],
+      "pop": 1
+    },
+    {
+      "id": "ratchet",
+      "display": "Ratchet",
+      "aliases": ["socket"],
+      "pop": 2
+    },
+    {
+      "id": "funnel",
+      "display": "Funnel",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "oil-filter-wrench",
+      "display": "Oil filter wrench",
+      "aliases": ["filter wrench", "oil filter pliers"],
+      "pop": 2
+    },
+    {
+      "id": "jack",
+      "display": "Jack",
+      "aliases": ["floor jack"],
+      "pop": 2
+    },
+    {
+      "id": "jack-stands",
+      "display": "Jack stands",
+      "aliases": ["axle stands"],
+      "pop": 2
+    },
+    {
+      "id": "ramps",
+      "display": "Ramps",
+      "aliases": ["car ramps"],
+      "pop": 2
+    },
+    {
+      "id": "crush-washer",
+      "display": "Crush washer",
+      "aliases": ["drain plug washer", "drain plug gasket"],
+      "pop": 3
+    },
+    {
+      "id": "gloves",
+      "display": "Gloves",
+      "aliases": ["nitrile gloves", "rubber gloves"],
+      "pop": 2
+    },
+    {
+      "id": "rags",
+      "display": "Rags",
+      "aliases": ["shop towels", "paper towels"],
+      "pop": 2
+    },
+    {
+      "id": "torque-wrench",
+      "display": "Torque wrench",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "creeper",
+      "display": "Creeper",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wheel-chocks",
+      "display": "Wheel chocks",
+      "aliases": ["chocks"],
+      "pop": 3
+    },
+    {
+      "id": "flashlight",
+      "display": "Flashlight",
+      "aliases": ["torch"],
+      "pop": 3
+    },
+    {
+      "id": "cardboard",
+      "display": "Cardboard",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kitty-litter",
+      "display": "Kitty litter",
+      "aliases": ["cat litter"],
+      "pop": 4
+    },
+    {
+      "id": "empty-oil-jug",
+      "display": "Empty oil jug",
+      "aliases": ["recycling container", "oil container"],
+      "pop": 3
+    },
+    {
+      "id": "safety-glasses",
+      "display": "Safety glasses",
+      "aliases": ["goggles"],
+      "pop": 4
+    },
+    {
+      "id": "brake-cleaner",
+      "display": "Brake cleaner",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dipstick",
+      "display": "Dipstick",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hand-cleaner",
+      "display": "Hand cleaner",
+      "aliases": ["gojo"],
+      "pop": 4
+    },
+    {
+      "id": "fender-cover",
+      "display": "Fender cover",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pliers",
+      "display": "Pliers",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "breaker-bar",
+      "display": "Breaker bar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "service-manual",
+      "display": "Service manual",
+      "aliases": ["shop manual", "factory service manual"],
+      "pop": 4
+    },
+    {
+      "id": "magnetic-drain-plug",
+      "display": "Magnetic drain plug",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "oil-change-sticker",
+      "display": "Oil change sticker",
+      "aliases": ["reminder sticker"],
+      "pop": 4
+    }
+  ]
+}

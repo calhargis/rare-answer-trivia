@@ -1,0 +1,278 @@
+{
+  "id": "mx-0152",
+  "text": "Name a car, other than the Miata, that had pop-up headlights",
+  "tags": ["community", "pop-ups"],
+  "rejects": ["Miata", "MX-5", "Mazda MX-5", "Mazda Miata", "Eunos Roadster"],
+  "answers": [
+    {
+      "id": "chevrolet-corvette",
+      "display": "Chevrolet Corvette",
+      "aliases": [
+        "Corvette",
+        "C4 Corvette",
+        "C5 Corvette",
+        "C3 Corvette",
+        "C2 Corvette"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "mazda-rx-7",
+      "display": "Mazda RX-7",
+      "aliases": ["RX-7"],
+      "pop": 1
+    },
+    {
+      "id": "toyota-mr2",
+      "display": "Toyota MR2",
+      "aliases": ["MR2"],
+      "pop": 2
+    },
+    {
+      "id": "lamborghini-countach",
+      "display": "Lamborghini Countach",
+      "aliases": ["Countach"],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-testarossa",
+      "display": "Ferrari Testarossa",
+      "aliases": ["Testarossa"],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-fiero",
+      "display": "Pontiac Fiero",
+      "aliases": ["Fiero"],
+      "pop": 2
+    },
+    {
+      "id": "mitsubishi-3000gt",
+      "display": "Mitsubishi 3000GT",
+      "aliases": ["3000GT", "GTO"],
+      "pop": 2
+    },
+    {
+      "id": "honda-nsx",
+      "display": "Honda NSX",
+      "aliases": ["NSX", "Acura NSX"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-ae86",
+      "display": "Toyota AE86",
+      "aliases": ["AE86", "Sprinter Trueno", "Trueno", "Corolla GT-S"],
+      "pop": 2
+    },
+    {
+      "id": "lotus-esprit",
+      "display": "Lotus Esprit",
+      "aliases": ["Esprit"],
+      "pop": 2
+    },
+    {
+      "id": "porsche-944",
+      "display": "Porsche 944",
+      "aliases": ["944"],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-firebird",
+      "display": "Pontiac Firebird",
+      "aliases": ["Firebird", "Trans Am"],
+      "pop": 2
+    },
+    {
+      "id": "ferrari-f40",
+      "display": "Ferrari F40",
+      "aliases": ["F40"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-celica",
+      "display": "Toyota Celica",
+      "aliases": ["Celica"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-supra",
+      "display": "Toyota Supra",
+      "aliases": ["Supra", "MkIII Supra", "A70"],
+      "pop": 2
+    },
+    {
+      "id": "honda-prelude",
+      "display": "Honda Prelude",
+      "aliases": ["Prelude"],
+      "pop": 2
+    },
+    {
+      "id": "nissan-240sx",
+      "display": "Nissan 240SX",
+      "aliases": ["240SX", "S13"],
+      "pop": 2
+    },
+    {
+      "id": "nissan-300zx",
+      "display": "Nissan 300ZX",
+      "aliases": ["300ZX", "Z31"],
+      "pop": 3
+    },
+    {
+      "id": "mitsubishi-eclipse",
+      "display": "Mitsubishi Eclipse",
+      "aliases": ["Eclipse"],
+      "pop": 2
+    },
+    {
+      "id": "lamborghini-diablo",
+      "display": "Lamborghini Diablo",
+      "aliases": ["Diablo"],
+      "pop": 3
+    },
+    {
+      "id": "porsche-928",
+      "display": "Porsche 928",
+      "aliases": ["928"],
+      "pop": 3
+    },
+    {
+      "id": "porsche-924",
+      "display": "Porsche 924",
+      "aliases": ["924"],
+      "pop": 3
+    },
+    {
+      "id": "acura-integra",
+      "display": "Acura Integra",
+      "aliases": ["Integra"],
+      "pop": 3
+    },
+    {
+      "id": "opel-gt",
+      "display": "Opel GT",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "triumph-tr7",
+      "display": "Triumph TR7",
+      "aliases": ["TR7"],
+      "pop": 3
+    },
+    {
+      "id": "fiat-x1-9",
+      "display": "Fiat X1/9",
+      "aliases": ["X1/9"],
+      "pop": 3
+    },
+    {
+      "id": "ford-probe",
+      "display": "Ford Probe",
+      "aliases": ["Probe"],
+      "pop": 3
+    },
+    {
+      "id": "lancia-stratos",
+      "display": "Lancia Stratos",
+      "aliases": ["Stratos"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-308",
+      "display": "Ferrari 308",
+      "aliases": ["308"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-328",
+      "display": "Ferrari 328",
+      "aliases": ["328"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-348",
+      "display": "Ferrari 348",
+      "aliases": ["348"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-8-series",
+      "display": "BMW 8 Series",
+      "aliases": ["850i", "E31"],
+      "pop": 3
+    },
+    {
+      "id": "bmw-m1",
+      "display": "BMW M1",
+      "aliases": ["M1"],
+      "pop": 3
+    },
+    {
+      "id": "nissan-180sx",
+      "display": "Nissan 180SX",
+      "aliases": ["180SX"],
+      "pop": 3
+    },
+    {
+      "id": "mitsubishi-starion",
+      "display": "Mitsubishi Starion",
+      "aliases": ["Starion", "Chrysler Conquest", "Conquest"],
+      "pop": 4
+    },
+    {
+      "id": "volvo-480",
+      "display": "Volvo 480",
+      "aliases": ["480"],
+      "pop": 4
+    },
+    {
+      "id": "buick-reatta",
+      "display": "Buick Reatta",
+      "aliases": ["Reatta"],
+      "pop": 4
+    },
+    {
+      "id": "saab-sonett-iii",
+      "display": "Saab Sonett III",
+      "aliases": ["Sonett"],
+      "pop": 4
+    },
+    {
+      "id": "cord-810",
+      "display": "Cord 810",
+      "aliases": ["Cord"],
+      "pop": 4
+    },
+    {
+      "id": "lotus-elan",
+      "display": "Lotus Elan",
+      "aliases": ["Elan"],
+      "pop": 4
+    },
+    {
+      "id": "dodge-daytona",
+      "display": "Dodge Daytona",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mazda-323f",
+      "display": "Mazda 323F",
+      "aliases": ["323F", "Astina", "Familia Astina"],
+      "pop": 5
+    },
+    {
+      "id": "lotus-elan-m100",
+      "display": "Lotus Elan M100",
+      "aliases": ["Elan M100", "Kia Elan"],
+      "pop": 5
+    },
+    {
+      "id": "honda-accord",
+      "display": "Honda Accord",
+      "aliases": ["Accord"],
+      "pop": 3
+    }
+  ]
+}

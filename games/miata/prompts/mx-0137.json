@@ -1,0 +1,259 @@
+{
+  "id": "mx-0137",
+  "text": "Name a Porsche model (any era)",
+  "tags": ["rivals", "porsche"],
+  "answers": [
+    {
+      "id": "911",
+      "display": "911",
+      "aliases": ["Nine Eleven", "Porsche 911"],
+      "pop": 1
+    },
+    {
+      "id": "boxster",
+      "display": "Boxster",
+      "aliases": ["Porsche Boxster"],
+      "pop": 1
+    },
+    {
+      "id": "cayman",
+      "display": "Cayman",
+      "aliases": ["Porsche Cayman"],
+      "pop": 1
+    },
+    {
+      "id": "cayenne",
+      "display": "Cayenne",
+      "aliases": ["Porsche Cayenne"],
+      "pop": 1
+    },
+    {
+      "id": "macan",
+      "display": "Macan",
+      "aliases": ["Porsche Macan"],
+      "pop": 1
+    },
+    {
+      "id": "panamera",
+      "display": "Panamera",
+      "aliases": ["Porsche Panamera"],
+      "pop": 1
+    },
+    {
+      "id": "taycan",
+      "display": "Taycan",
+      "aliases": ["Porsche Taycan"],
+      "pop": 1
+    },
+    {
+      "id": "918-spyder",
+      "display": "918 Spyder",
+      "aliases": ["918", "Porsche 918 Spyder"],
+      "pop": 2
+    },
+    {
+      "id": "carrera-gt",
+      "display": "Carrera GT",
+      "aliases": ["Porsche Carrera GT"],
+      "pop": 2
+    },
+    {
+      "id": "944",
+      "display": "944",
+      "aliases": ["Porsche 944"],
+      "pop": 2
+    },
+    {
+      "id": "928",
+      "display": "928",
+      "aliases": ["Porsche 928"],
+      "pop": 2
+    },
+    {
+      "id": "924",
+      "display": "924",
+      "aliases": ["Porsche 924"],
+      "pop": 2
+    },
+    {
+      "id": "356",
+      "display": "356",
+      "aliases": ["Porsche 356"],
+      "pop": 2
+    },
+    {
+      "id": "914",
+      "display": "914",
+      "aliases": ["Porsche 914"],
+      "pop": 2
+    },
+    {
+      "id": "959",
+      "display": "959",
+      "aliases": ["Porsche 959"],
+      "pop": 3
+    },
+    {
+      "id": "968",
+      "display": "968",
+      "aliases": ["Porsche 968"],
+      "pop": 3
+    },
+    {
+      "id": "718",
+      "display": "718",
+      "aliases": ["718 Boxster", "718 Cayman", "Porsche 718"],
+      "pop": 2
+    },
+    {
+      "id": "550-spyder",
+      "display": "550 Spyder",
+      "aliases": ["550", "Porsche 550 Spyder"],
+      "pop": 3
+    },
+    {
+      "id": "912",
+      "display": "912",
+      "aliases": ["Porsche 912"],
+      "pop": 3
+    },
+    {
+      "id": "carrera",
+      "display": "Carrera",
+      "aliases": ["911 Carrera", "Porsche Carrera"],
+      "pop": 2
+    },
+    {
+      "id": "911-turbo",
+      "display": "911 Turbo",
+      "aliases": ["Turbo", "Porsche 911 Turbo"],
+      "pop": 2
+    },
+    {
+      "id": "911-gt3",
+      "display": "911 GT3",
+      "aliases": ["GT3", "Porsche 911 GT3"],
+      "pop": 2
+    },
+    {
+      "id": "911-gt2",
+      "display": "911 GT2",
+      "aliases": ["GT2", "Porsche 911 GT2"],
+      "pop": 3
+    },
+    {
+      "id": "targa",
+      "display": "Targa",
+      "aliases": ["911 Targa", "Porsche Targa"],
+      "pop": 2
+    },
+    {
+      "id": "speedster",
+      "display": "Speedster",
+      "aliases": ["356 Speedster", "911 Speedster", "Porsche Speedster"],
+      "pop": 3
+    },
+    {
+      "id": "917",
+      "display": "917",
+      "aliases": ["Porsche 917"],
+      "pop": 3
+    },
+    {
+      "id": "962",
+      "display": "962",
+      "aliases": ["Porsche 962"],
+      "pop": 4
+    },
+    {
+      "id": "935",
+      "display": "935",
+      "aliases": ["Porsche 935"],
+      "pop": 4
+    },
+    {
+      "id": "956",
+      "display": "956",
+      "aliases": ["Porsche 956"],
+      "pop": 4
+    },
+    {
+      "id": "904",
+      "display": "904",
+      "aliases": ["Porsche 904"],
+      "pop": 4
+    },
+    {
+      "id": "906",
+      "display": "906",
+      "aliases": ["Porsche 906"],
+      "pop": 5
+    },
+    {
+      "id": "boxster-spyder",
+      "display": "Boxster Spyder",
+      "aliases": ["Porsche Boxster Spyder"],
+      "pop": 3
+    },
+    {
+      "id": "cayman-gt4",
+      "display": "Cayman GT4",
+      "aliases": ["GT4", "Porsche Cayman GT4"],
+      "pop": 3
+    },
+    {
+      "id": "964",
+      "display": "964",
+      "aliases": ["Porsche 964"],
+      "pop": 4,
+      "note": "911 generation"
+    },
+    {
+      "id": "993",
+      "display": "993",
+      "aliases": ["Porsche 993"],
+      "pop": 3,
+      "note": "911 generation"
+    },
+    {
+      "id": "996",
+      "display": "996",
+      "aliases": ["Porsche 996"],
+      "pop": 3,
+      "note": "911 generation"
+    },
+    {
+      "id": "997",
+      "display": "997",
+      "aliases": ["Porsche 997"],
+      "pop": 3,
+      "note": "911 generation"
+    },
+    {
+      "id": "991",
+      "display": "991",
+      "aliases": ["Porsche 991"],
+      "pop": 4,
+      "note": "911 generation"
+    },
+    {
+      "id": "992",
+      "display": "992",
+      "aliases": ["Porsche 992"],
+      "pop": 4,
+      "note": "911 generation"
+    },
+    {
+      "id": "911-dakar",
+      "display": "911 Dakar",
+      "aliases": ["Dakar", "Porsche 911 Dakar"],
+      "pop": 4
+    },
+    {
+      "id": "911-s-t",
+      "display": "911 S/T",
+      "aliases": ["Porsche 911 S/T"],
+      "pop": 5
+    }
+  ]
+}

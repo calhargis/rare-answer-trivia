@@ -1,0 +1,217 @@
+{
+  "id": "mx-0053",
+  "text": "Name something you'd find inside a Miata's cabin",
+  "tags": ["interior", "cabin"],
+  "answers": [
+    {
+      "id": "seats",
+      "display": "Seats",
+      "aliases": ["seat", "bucket seats"],
+      "pop": 1
+    },
+    {
+      "id": "seatbelts",
+      "display": "Seatbelts",
+      "aliases": ["seat belts", "seatbelt"],
+      "pop": 1
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "dashboard",
+      "display": "Dashboard",
+      "aliases": ["dash"],
+      "pop": 1
+    },
+    {
+      "id": "gauge-cluster",
+      "display": "Gauge cluster",
+      "aliases": ["gauges", "instrument cluster", "cluster"],
+      "pop": 1
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["stereo", "head unit"],
+      "pop": 1
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": ["speaker"],
+      "pop": 1
+    },
+    {
+      "id": "cupholders",
+      "display": "Cupholders",
+      "aliases": ["cup holders", "cupholder"],
+      "pop": 1
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": ["gear knob"],
+      "pop": 1
+    },
+    {
+      "id": "center-console",
+      "display": "Center console",
+      "aliases": ["console"],
+      "pop": 2
+    },
+    {
+      "id": "armrest",
+      "display": "Armrest",
+      "aliases": ["arm rest"],
+      "pop": 2
+    },
+    {
+      "id": "airbag",
+      "display": "Airbag",
+      "aliases": ["airbags"],
+      "pop": 2
+    },
+    {
+      "id": "air-vents",
+      "display": "Air vents",
+      "aliases": ["vents", "vent"],
+      "pop": 2
+    },
+    {
+      "id": "rearview-mirror",
+      "display": "Rearview mirror",
+      "aliases": ["rear view mirror"],
+      "pop": 2
+    },
+    {
+      "id": "sun-visors",
+      "display": "Sun visors",
+      "aliases": ["visors", "sun visor"],
+      "pop": 2
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["mats", "floor mat"],
+      "pop": 2
+    },
+    {
+      "id": "carpet",
+      "display": "Carpet",
+      "aliases": ["carpets"],
+      "pop": 2
+    },
+    {
+      "id": "door-panels",
+      "display": "Door panels",
+      "aliases": ["door cards", "door panel"],
+      "pop": 2
+    },
+    {
+      "id": "door-pockets",
+      "display": "Door pockets",
+      "aliases": ["door pocket", "door bins"],
+      "pop": 3
+    },
+    {
+      "id": "headrests",
+      "display": "Headrests",
+      "aliases": ["head rests", "headrest"],
+      "pop": 2
+    },
+    {
+      "id": "shift-boot",
+      "display": "Shift boot",
+      "aliases": ["gear boot"],
+      "pop": 2
+    },
+    {
+      "id": "e-brake-boot",
+      "display": "E-brake boot",
+      "aliases": ["parking brake boot", "handbrake boot"],
+      "pop": 3
+    },
+    {
+      "id": "pedals",
+      "display": "Pedals",
+      "aliases": ["pedal"],
+      "pop": 1
+    },
+    {
+      "id": "inside-door-handles",
+      "display": "Inside door handles",
+      "aliases": ["door handles", "interior door handle"],
+      "pop": 3
+    },
+    {
+      "id": "ashtray",
+      "display": "Ashtray",
+      "aliases": ["ash tray"],
+      "pop": 3
+    },
+    {
+      "id": "cigarette-lighter",
+      "display": "Cigarette lighter",
+      "aliases": ["lighter", "12v socket", "power outlet"],
+      "pop": 3
+    },
+    {
+      "id": "storage-bins",
+      "display": "Storage bins",
+      "aliases": ["storage cubbies", "cubby", "storage compartment"],
+      "pop": 3
+    },
+    {
+      "id": "kick-panels",
+      "display": "Kick panels",
+      "aliases": ["kick panel"],
+      "pop": 4
+    },
+    {
+      "id": "sill-plates",
+      "display": "Sill plates",
+      "aliases": ["scuff plates", "door sill plates"],
+      "pop": 4
+    },
+    {
+      "id": "touchscreen",
+      "display": "Touchscreen",
+      "aliases": ["screen", "infotainment screen", "display"],
+      "pop": 2
+    },
+    {
+      "id": "wind-blocker",
+      "display": "Wind blocker",
+      "aliases": ["wind deflector"],
+      "pop": 3
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hazard-button",
+      "display": "Hazard button",
+      "aliases": ["hazard switch"],
+      "pop": 3
+    },
+    {
+      "id": "seat-rails",
+      "display": "Seat rails",
+      "aliases": ["seat tracks"],
+      "pop": 4
+    },
+    {
+      "id": "glovebox",
+      "display": "Glovebox",
+      "aliases": ["glove box", "glove compartment"],
+      "pop": 3
+    }
+  ]
+}

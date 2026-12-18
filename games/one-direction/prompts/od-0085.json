@@ -1,0 +1,546 @@
+{
+  "id": "od-0085",
+  "text": "Name a songwriter credited on a One Direction studio album song",
+  "tags": ["credits", "songwriters"],
+  "answers": [
+    {
+      "id": "alaina-beaton",
+      "display": "Alaina Beaton",
+      "aliases": ["Porcelain Black"],
+      "pop": 5,
+      "note": "Save You Tonight"
+    },
+    {
+      "id": "albin-nedler",
+      "display": "Albin Nedler",
+      "aliases": [],
+      "pop": 5,
+      "note": "Kiss You; Last First Kiss; Back for You"
+    },
+    {
+      "id": "alexander-gowers",
+      "display": "Alexander Gowers",
+      "aliases": [],
+      "pop": 5,
+      "note": "Over Again"
+    },
+    {
+      "id": "ali-tamposi",
+      "display": "Ali Tamposi",
+      "aliases": [],
+      "pop": 5,
+      "note": "Where Do Broken Hearts Go"
+    },
+    {
+      "id": "ammar-malik",
+      "display": "Ammar Malik",
+      "aliases": [],
+      "pop": 5,
+      "note": "I Want to Write You a Song"
+    },
+    {
+      "id": "andrew-haas",
+      "display": "Andrew Haas",
+      "aliases": [],
+      "pop": 5,
+      "note": "Wolves"
+    },
+    {
+      "id": "august-rigo",
+      "display": "August Rigo",
+      "aliases": [],
+      "pop": 5,
+      "note": "Gotta Be You"
+    },
+    {
+      "id": "beatgeek",
+      "display": "BeatGeek",
+      "aliases": [],
+      "pop": 5,
+      "note": "Save You Tonight"
+    },
+    {
+      "id": "bilal-hajji",
+      "display": "Bilal Hajji",
+      "aliases": [],
+      "pop": 5,
+      "note": "Another World"
+    },
+    {
+      "id": "carl-falk",
+      "display": "Carl Falk",
+      "aliases": [],
+      "pop": 4,
+      "note": "What Makes You Beautiful; One Thing; I Wish"
+    },
+    {
+      "id": "cirkut",
+      "display": "Cirkut",
+      "aliases": ["Henry Walter"],
+      "pop": 5,
+      "note": "Rock Me"
+    },
+    {
+      "id": "claude-kelly",
+      "display": "Claude Kelly",
+      "aliases": [],
+      "pop": 5,
+      "note": "Why Don't We Go There"
+    },
+    {
+      "id": "daniel-bryer",
+      "display": "Daniel Bryer",
+      "aliases": [],
+      "pop": 5,
+      "note": "What a Feeling"
+    },
+    {
+      "id": "danny-jones",
+      "display": "Danny Jones",
+      "aliases": [],
+      "pop": 4,
+      "note": "I Would; Irresistible; Don't Forget Where You Belong"
+    },
+    {
+      "id": "dougie-poynter",
+      "display": "Dougie Poynter",
+      "aliases": [],
+      "pop": 4,
+      "note": "I Would; Irresistible; Don't Forget Where You Belong"
+    },
+    {
+      "id": "dr-luke",
+      "display": "Dr. Luke",
+      "aliases": ["Lukasz Gottwald"],
+      "pop": 4,
+      "note": "Rock Me"
+    },
+    {
+      "id": "ed-drewett",
+      "display": "Ed Drewett",
+      "aliases": [],
+      "pop": 4,
+      "note": "Best Song Ever; Little White Lies; Half a Heart"
+    },
+    {
+      "id": "ed-sheeran",
+      "display": "Ed Sheeran",
+      "aliases": [],
+      "pop": 1,
+      "note": "Moments; Little Things; Over Again"
+    },
+    {
+      "id": "fiona-bevan",
+      "display": "Fiona Bevan",
+      "aliases": [],
+      "pop": 4,
+      "note": "Little Things"
+    },
+    {
+      "id": "gary-lightbody",
+      "display": "Gary Lightbody",
+      "aliases": [],
+      "pop": 4,
+      "note": "Something Great"
+    },
+    {
+      "id": "harry-styles",
+      "display": "Harry Styles",
+      "aliases": ["Harry"],
+      "pop": 1,
+      "note": "Taken; Everything About You; Same Mistakes"
+    },
+    {
+      "id": "iain-james",
+      "display": "Iain James",
+      "aliases": [],
+      "pop": 5,
+      "note": "Na Na Na"
+    },
+    {
+      "id": "ian-franzino",
+      "display": "Ian Franzino",
+      "aliases": [],
+      "pop": 5,
+      "note": "Wolves"
+    },
+    {
+      "id": "ina-wroldsen",
+      "display": "Ina Wroldsen",
+      "aliases": [],
+      "pop": 5,
+      "note": "I Should've Kissed You"
+    },
+    {
+      "id": "jacknife-lee",
+      "display": "Jacknife Lee",
+      "aliases": [],
+      "pop": 5,
+      "note": "Something Great"
+    },
+    {
+      "id": "jacob-kasher",
+      "display": "Jacob Kasher",
+      "aliases": ["Jacob Kasher Hindlin", "JKash"],
+      "pop": 5,
+      "note": "Perfect; End of the Day; Love You Goodbye"
+    },
+    {
+      "id": "jamie-scott",
+      "display": "Jamie Scott",
+      "aliases": [],
+      "pop": 3,
+      "note": "More Than This; Stole My Heart; C'mon, C'mon"
+    },
+    {
+      "id": "jesse-shatkin",
+      "display": "Jesse Shatkin",
+      "aliases": [],
+      "pop": 5,
+      "note": "Perfect"
+    },
+    {
+      "id": "jimmy-joker",
+      "display": "Jimmy Joker",
+      "aliases": [],
+      "pop": 5,
+      "note": "Save You Tonight"
+    },
+    {
+      "id": "johan-carlsson",
+      "display": "Johan Carlsson",
+      "aliases": [],
+      "pop": 5,
+      "note": "Stockholm Syndrome; If I Could Fly"
+    },
+    {
+      "id": "john-ryan",
+      "display": "John Ryan",
+      "aliases": [],
+      "pop": 3,
+      "note": "C'mon, C'mon; She's Not Afraid; Loved You First"
+    },
+    {
+      "id": "josh-wilkinson",
+      "display": "Josh Wilkinson",
+      "aliases": [],
+      "pop": 5,
+      "note": "Stand Up"
+    },
+    {
+      "id": "julian-bunetta",
+      "display": "Julian Bunetta",
+      "aliases": ["Bunetta"],
+      "pop": 3,
+      "note": "C'mon, C'mon; She's Not Afraid; Loved You First"
+    },
+    {
+      "id": "kelly-clarkson",
+      "display": "Kelly Clarkson",
+      "aliases": [],
+      "pop": 3,
+      "note": "Tell Me a Lie"
+    },
+    {
+      "id": "kool-kojak",
+      "display": "Kool Kojak",
+      "aliases": ["Allan Grigg"],
+      "pop": 5,
+      "note": "Rock Me"
+    },
+    {
+      "id": "kristian-lundin",
+      "display": "Kristian Lundin",
+      "aliases": [],
+      "pop": 5,
+      "note": "Kiss You; Heart Attack"
+    },
+    {
+      "id": "kristoffer-fogelmark",
+      "display": "Kristoffer Fogelmark",
+      "aliases": [],
+      "pop": 5,
+      "note": "Kiss You; Last First Kiss; Back for You"
+    },
+    {
+      "id": "liam-payne",
+      "display": "Liam Payne",
+      "aliases": ["Liam"],
+      "pop": 2,
+      "note": "Taken; Everything About You; Same Mistakes"
+    },
+    {
+      "id": "lindy-robbins",
+      "display": "Lindy Robbins",
+      "aliases": [],
+      "pop": 5,
+      "note": "Taken; Summer Love; Truly Madly Deeply"
+    },
+    {
+      "id": "louis-tomlinson",
+      "display": "Louis Tomlinson",
+      "aliases": ["Louis"],
+      "pop": 1,
+      "note": "Taken; Everything About You; Same Mistakes"
+    },
+    {
+      "id": "lunchmoney-lewis",
+      "display": "LunchMoney Lewis",
+      "aliases": ["Gamal Lewis"],
+      "pop": 5,
+      "note": "End of the Day"
+    },
+    {
+      "id": "matt-squire",
+      "display": "Matt Squire",
+      "aliases": [],
+      "pop": 5,
+      "note": "Up All Night; Na Na Na"
+    },
+    {
+      "id": "maureen-mcdonald",
+      "display": "Maureen McDonald",
+      "aliases": ["Mozella"],
+      "pop": 5,
+      "note": "Fool's Gold; Perfect"
+    },
+    {
+      "id": "mike-needle",
+      "display": "Mike Needle",
+      "aliases": [],
+      "pop": 5,
+      "note": "What a Feeling"
+    },
+    {
+      "id": "niall-horan",
+      "display": "Niall Horan",
+      "aliases": ["Niall"],
+      "pop": 2,
+      "note": "Taken; Everything About You; Same Mistakes"
+    },
+    {
+      "id": "oliver-frank",
+      "display": "Oliver Frank",
+      "aliases": [],
+      "pop": 5,
+      "note": "18"
+    },
+    {
+      "id": "paul-meehan",
+      "display": "Paul Meehan",
+      "aliases": [],
+      "pop": 5,
+      "note": "Stole My Heart"
+    },
+    {
+      "id": "peter-svensson",
+      "display": "Peter Svensson",
+      "aliases": [],
+      "pop": 5,
+      "note": "Rock Me"
+    },
+    {
+      "id": "peter-wallevik",
+      "display": "Peter Wallevik",
+      "aliases": [],
+      "pop": 5,
+      "note": "They Don't Know About Us"
+    },
+    {
+      "id": "rami-yacoub",
+      "display": "Rami Yacoub",
+      "aliases": [],
+      "pop": 4,
+      "note": "What Makes You Beautiful; One Thing; I Wish"
+    },
+    {
+      "id": "redone",
+      "display": "RedOne",
+      "aliases": [],
+      "pop": 4,
+      "note": "Save You Tonight; Another World"
+    },
+    {
+      "id": "robert-conlon",
+      "display": "Robert Conlon",
+      "aliases": [],
+      "pop": 5,
+      "note": "Over Again"
+    },
+    {
+      "id": "ross-golan",
+      "display": "Ross Golan",
+      "aliases": [],
+      "pop": 5,
+      "note": "If I Could Fly"
+    },
+    {
+      "id": "roy-stride",
+      "display": "Roy Stride",
+      "aliases": [],
+      "pop": 5,
+      "note": "Stand Up"
+    },
+    {
+      "id": "ruth-anne-cunningham",
+      "display": "Ruth-Anne Cunningham",
+      "aliases": [],
+      "pop": 5,
+      "note": "Where Do Broken Hearts Go; No Control"
+    },
+    {
+      "id": "ryan-tedder",
+      "display": "Ryan Tedder",
+      "aliases": [],
+      "pop": 4,
+      "note": "Right Now"
+    },
+    {
+      "id": "sam-hollander",
+      "display": "Sam Hollander",
+      "aliases": [],
+      "pop": 5,
+      "note": "Rock Me"
+    },
+    {
+      "id": "sam-martin",
+      "display": "Sam Martin",
+      "aliases": [],
+      "pop": 5,
+      "note": "Change Your Ticket"
+    },
+    {
+      "id": "savan-kotecha",
+      "display": "Savan Kotecha",
+      "aliases": ["Kotecha"],
+      "pop": 3,
+      "note": "What Makes You Beautiful; One Thing; Up All Night"
+    },
+    {
+      "id": "shellback",
+      "display": "Shellback",
+      "aliases": [],
+      "pop": 4,
+      "note": "Kiss You; Heart Attack; Nobody Compares"
+    },
+    {
+      "id": "shep-solomon",
+      "display": "Shep Solomon",
+      "aliases": [],
+      "pop": 5,
+      "note": "Tell Me a Lie"
+    },
+    {
+      "id": "si-hulbert",
+      "display": "Si Hulbert",
+      "aliases": [],
+      "pop": 5,
+      "note": "Moments"
+    },
+    {
+      "id": "steve-mac",
+      "display": "Steve Mac",
+      "aliases": [],
+      "pop": 4,
+      "note": "Gotta Be You"
+    },
+    {
+      "id": "steve-robson",
+      "display": "Steve Robson",
+      "aliases": [],
+      "pop": 5,
+      "note": "Everything About You; Same Mistakes; I Should've Kissed You"
+    },
+    {
+      "id": "tebey",
+      "display": "Tebey",
+      "aliases": ["Tebey Ottoh"],
+      "pop": 5,
+      "note": "They Don't Know About Us; Loved You First"
+    },
+    {
+      "id": "teddy-geiger",
+      "display": "Teddy Geiger",
+      "aliases": [],
+      "pop": 4,
+      "note": "Little Black Dress; Where Do Broken Hearts Go"
+    },
+    {
+      "id": "teddy-sky",
+      "display": "Teddy Sky",
+      "aliases": [],
+      "pop": 5,
+      "note": "Save You Tonight; Another World"
+    },
+    {
+      "id": "toby-gad",
+      "display": "Toby Gad",
+      "aliases": [],
+      "pop": 5,
+      "note": "Taken; Truly Madly Deeply"
+    },
+    {
+      "id": "toby-smith",
+      "display": "Toby Smith",
+      "aliases": [],
+      "pop": 5,
+      "note": "Through the Dark"
+    },
+    {
+      "id": "tom-fletcher",
+      "display": "Tom Fletcher",
+      "aliases": [],
+      "pop": 3,
+      "note": "I Want; I Would; Irresistible"
+    },
+    {
+      "id": "tom-meredith",
+      "display": "Tom Meredith",
+      "aliases": [],
+      "pop": 5,
+      "note": "Tell Me a Lie"
+    },
+    {
+      "id": "tommy-lee-james",
+      "display": "Tommy Lee James",
+      "aliases": [],
+      "pop": 5,
+      "note": "They Don't Know About Us; Loved You First"
+    },
+    {
+      "id": "tommy-p-gregersen",
+      "display": "Tommy P. Gregersen",
+      "aliases": [],
+      "pop": 5,
+      "note": "They Don't Know About Us"
+    },
+    {
+      "id": "trevor-dahl",
+      "display": "Trevor Dahl",
+      "aliases": [],
+      "pop": 5,
+      "note": "Truly Madly Deeply"
+    },
+    {
+      "id": "wayne-hector",
+      "display": "Wayne Hector",
+      "aliases": [],
+      "pop": 4,
+      "note": "Everything About You; Same Mistakes; Summer Love"
+    },
+    {
+      "id": "will-champlin",
+      "display": "Will Champlin",
+      "aliases": [],
+      "pop": 5,
+      "note": "Wolves"
+    },
+    {
+      "id": "zayn-malik",
+      "display": "Zayn Malik",
+      "aliases": ["Zayn", "Zayn Malik"],
+      "pop": 2,
+      "note": "Taken; Everything About You; Same Mistakes"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mx-0034",
+  "text": "Name a Miata chassis model code, like NA6CE",
+  "tags": ["codes", "chassis"],
+  "answers": [
+    {
+      "id": "na6ce",
+      "display": "NA6CE",
+      "aliases": [],
+      "pop": 2,
+      "note": "NA with 1.6 B6 engine"
+    },
+    {
+      "id": "na8c",
+      "display": "NA8C",
+      "aliases": [],
+      "pop": 3,
+      "note": "NA with 1.8 BP engine"
+    },
+    {
+      "id": "nb6c",
+      "display": "NB6C",
+      "aliases": [],
+      "pop": 4,
+      "note": "NB with 1.6, non-US"
+    },
+    {
+      "id": "nb8c",
+      "display": "NB8C",
+      "aliases": [],
+      "pop": 3,
+      "note": "NB with 1.8"
+    },
+    {
+      "id": "ncec",
+      "display": "NCEC",
+      "aliases": [],
+      "pop": 4,
+      "note": "NC"
+    },
+    {
+      "id": "nd5rc",
+      "display": "ND5RC",
+      "aliases": [],
+      "pop": 4,
+      "note": "ND 1.5 soft top"
+    },
+    {
+      "id": "nderc",
+      "display": "NDERC",
+      "aliases": [],
+      "pop": 4,
+      "note": "ND RF"
+    }
+  ],
+  "smallSet": true,
+  "strictSpelling": true
+}

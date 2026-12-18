@@ -1,0 +1,319 @@
+{
+  "id": "mx-0160",
+  "text": "Name an American sports car or muscle car",
+  "tags": ["rivals", "american"],
+  "answers": [
+    {
+      "id": "chevrolet-corvette",
+      "display": "Chevrolet Corvette",
+      "aliases": ["Corvette", "Vette"],
+      "pop": 1
+    },
+    {
+      "id": "ford-mustang",
+      "display": "Ford Mustang",
+      "aliases": ["Mustang"],
+      "pop": 1
+    },
+    {
+      "id": "chevrolet-camaro",
+      "display": "Chevrolet Camaro",
+      "aliases": ["Camaro"],
+      "pop": 1
+    },
+    {
+      "id": "dodge-challenger",
+      "display": "Dodge Challenger",
+      "aliases": ["Challenger"],
+      "pop": 1
+    },
+    {
+      "id": "dodge-charger",
+      "display": "Dodge Charger",
+      "aliases": ["Charger"],
+      "pop": 1
+    },
+    {
+      "id": "pontiac-firebird",
+      "display": "Pontiac Firebird",
+      "aliases": ["Firebird"],
+      "pop": 1
+    },
+    {
+      "id": "pontiac-trans-am",
+      "display": "Pontiac Trans Am",
+      "aliases": ["Trans Am"],
+      "pop": 1
+    },
+    {
+      "id": "pontiac-gto",
+      "display": "Pontiac GTO",
+      "aliases": ["GTO", "Goat"],
+      "pop": 1
+    },
+    {
+      "id": "dodge-viper",
+      "display": "Dodge Viper",
+      "aliases": ["Viper"],
+      "pop": 1
+    },
+    {
+      "id": "ford-gt",
+      "display": "Ford GT",
+      "aliases": ["GT40", "Ford GT40"],
+      "pop": 1
+    },
+    {
+      "id": "shelby-cobra",
+      "display": "Shelby Cobra",
+      "aliases": ["Cobra", "Shelby"],
+      "pop": 1
+    },
+    {
+      "id": "shelby-gt500",
+      "display": "Shelby GT500",
+      "aliases": ["GT500"],
+      "pop": 2
+    },
+    {
+      "id": "shelby-gt350",
+      "display": "Shelby GT350",
+      "aliases": ["GT350"],
+      "pop": 2
+    },
+    {
+      "id": "chevrolet-chevelle",
+      "display": "Chevrolet Chevelle",
+      "aliases": ["Chevelle", "Chevelle SS"],
+      "pop": 1
+    },
+    {
+      "id": "plymouth-barracuda",
+      "display": "Plymouth Barracuda",
+      "aliases": ["Barracuda", "Cuda", "Hemi Cuda"],
+      "pop": 2
+    },
+    {
+      "id": "plymouth-road-runner",
+      "display": "Plymouth Road Runner",
+      "aliases": ["Road Runner"],
+      "pop": 2
+    },
+    {
+      "id": "chevrolet-nova",
+      "display": "Chevrolet Nova",
+      "aliases": ["Nova", "Nova SS"],
+      "pop": 2
+    },
+    {
+      "id": "buick-grand-national",
+      "display": "Buick Grand National",
+      "aliases": ["Grand National", "GNX"],
+      "pop": 2
+    },
+    {
+      "id": "oldsmobile-442",
+      "display": "Oldsmobile 442",
+      "aliases": ["442", "Olds 442"],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-fiero",
+      "display": "Pontiac Fiero",
+      "aliases": ["Fiero"],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-solstice",
+      "display": "Pontiac Solstice",
+      "aliases": ["Solstice"],
+      "pop": 2
+    },
+    {
+      "id": "saturn-sky",
+      "display": "Saturn Sky",
+      "aliases": ["Sky"],
+      "pop": 2
+    },
+    {
+      "id": "plymouth-prowler",
+      "display": "Plymouth Prowler",
+      "aliases": ["Prowler"],
+      "pop": 2
+    },
+    {
+      "id": "ford-thunderbird",
+      "display": "Ford Thunderbird",
+      "aliases": ["Thunderbird", "T-Bird"],
+      "pop": 2
+    },
+    {
+      "id": "amc-javelin",
+      "display": "AMC Javelin",
+      "aliases": ["Javelin"],
+      "pop": 3
+    },
+    {
+      "id": "amc-amx",
+      "display": "AMC AMX",
+      "aliases": ["AMX"],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-superbird",
+      "display": "Plymouth Superbird",
+      "aliases": ["Superbird"],
+      "pop": 2
+    },
+    {
+      "id": "dodge-charger-daytona",
+      "display": "Dodge Charger Daytona",
+      "aliases": ["Charger Daytona"],
+      "pop": 3
+    },
+    {
+      "id": "mercury-cougar",
+      "display": "Mercury Cougar",
+      "aliases": ["Cougar"],
+      "pop": 3
+    },
+    {
+      "id": "dodge-dart",
+      "display": "Dodge Dart",
+      "aliases": ["Dart"],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-duster",
+      "display": "Plymouth Duster",
+      "aliases": ["Duster"],
+      "pop": 3
+    },
+    {
+      "id": "chevrolet-impala-ss",
+      "display": "Chevrolet Impala SS",
+      "aliases": ["Impala", "Impala SS"],
+      "pop": 2
+    },
+    {
+      "id": "chevrolet-el-camino",
+      "display": "Chevrolet El Camino",
+      "aliases": ["El Camino"],
+      "pop": 2
+    },
+    {
+      "id": "ford-torino",
+      "display": "Ford Torino",
+      "aliases": ["Torino", "Gran Torino"],
+      "pop": 2
+    },
+    {
+      "id": "ford-fairlane",
+      "display": "Ford Fairlane",
+      "aliases": ["Fairlane"],
+      "pop": 3
+    },
+    {
+      "id": "pontiac-gto-judge",
+      "display": "Pontiac GTO Judge",
+      "aliases": ["The Judge", "GTO Judge"],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-gtx",
+      "display": "Plymouth GTX",
+      "aliases": ["GTX"],
+      "pop": 3
+    },
+    {
+      "id": "dodge-coronet",
+      "display": "Dodge Coronet",
+      "aliases": ["Coronet", "Super Bee"],
+      "pop": 3
+    },
+    {
+      "id": "mercury-cyclone",
+      "display": "Mercury Cyclone",
+      "aliases": ["Cyclone"],
+      "pop": 4
+    },
+    {
+      "id": "buick-gsx",
+      "display": "Buick GSX",
+      "aliases": ["GSX", "Buick GS"],
+      "pop": 3
+    },
+    {
+      "id": "chevrolet-monte-carlo-ss",
+      "display": "Chevrolet Monte Carlo SS",
+      "aliases": ["Monte Carlo"],
+      "pop": 3
+    },
+    {
+      "id": "tesla-roadster",
+      "display": "Tesla Roadster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "saleen-s7",
+      "display": "Saleen S7",
+      "aliases": ["S7", "Saleen"],
+      "pop": 3
+    },
+    {
+      "id": "hennessey-venom-gt",
+      "display": "Hennessey Venom GT",
+      "aliases": ["Venom GT", "Venom F5", "Hennessey"],
+      "pop": 3
+    },
+    {
+      "id": "ssc-tuatara",
+      "display": "SSC Tuatara",
+      "aliases": ["Tuatara", "SSC Ultimate Aero", "SSC"],
+      "pop": 4
+    },
+    {
+      "id": "delorean-dmc-12",
+      "display": "DeLorean DMC-12",
+      "aliases": ["DeLorean", "DMC-12"],
+      "pop": 2
+    },
+    {
+      "id": "cadillac-cts-v",
+      "display": "Cadillac CTS-V",
+      "aliases": ["CTS-V"],
+      "pop": 3
+    },
+    {
+      "id": "ford-probe",
+      "display": "Ford Probe",
+      "aliases": ["Probe"],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-crossfire",
+      "display": "Chrysler Crossfire",
+      "aliases": ["Crossfire"],
+      "pop": 3
+    },
+    {
+      "id": "panoz-esperante",
+      "display": "Panoz Esperante",
+      "aliases": ["Panoz"],
+      "pop": 4
+    },
+    {
+      "id": "vector-w8",
+      "display": "Vector W8",
+      "aliases": ["Vector"],
+      "pop": 4
+    },
+    {
+      "id": "studebaker-avanti",
+      "display": "Studebaker Avanti",
+      "aliases": ["Avanti"],
+      "pop": 4
+    }
+  ]
+}

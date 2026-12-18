@@ -1,0 +1,51 @@
+{
+  "id": "od-0106",
+  "text": "Name a country whose Nickelodeon Kids' Choice Awards gave One Direction a win",
+  "tags": ["awards", "kids-choice"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "united-states",
+      "display": "United States",
+      "aliases": ["US", "USA", "America"],
+      "pop": 1
+    },
+    {
+      "id": "united-kingdom",
+      "display": "United Kingdom",
+      "aliases": ["UK", "Britain", "England"],
+      "pop": 2
+    },
+    {
+      "id": "mexico",
+      "display": "Mexico",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "brazil",
+      "display": "Brazil",
+      "aliases": [],
+      "pop": 4,
+      "note": "Meus Prêmios Nick"
+    },
+    {
+      "id": "australia",
+      "display": "Australia",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "argentina",
+      "display": "Argentina",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "colombia",
+      "display": "Colombia",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

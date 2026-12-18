@@ -1,0 +1,50 @@
+{
+  "id": "mx-0059",
+  "text": "Name a US model year of the NB (second-gen) Miata",
+  "tags": ["years", "nb"],
+  "answers": [
+    {
+      "id": "1999",
+      "display": "1999",
+      "aliases": ["'99"],
+      "pop": 1
+    },
+    {
+      "id": "2000",
+      "display": "2000",
+      "aliases": ["'00"],
+      "pop": 2
+    },
+    {
+      "id": "2001",
+      "display": "2001",
+      "aliases": ["'01"],
+      "pop": 2
+    },
+    {
+      "id": "2002",
+      "display": "2002",
+      "aliases": ["'02"],
+      "pop": 2
+    },
+    {
+      "id": "2003",
+      "display": "2003",
+      "aliases": ["'03"],
+      "pop": 2
+    },
+    {
+      "id": "2004",
+      "display": "2004",
+      "aliases": ["'04"],
+      "pop": 2
+    },
+    {
+      "id": "2005",
+      "display": "2005",
+      "aliases": ["'05"],
+      "pop": 2
+    }
+  ],
+  "smallSet": true
+}

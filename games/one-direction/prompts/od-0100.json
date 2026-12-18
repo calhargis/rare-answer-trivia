@@ -1,0 +1,51 @@
+{
+  "id": "od-0100",
+  "text": "Name a One Direction single that reached the top 10 of the US Billboard Hot 100",
+  "tags": ["charts", "us"],
+  "smallSet": true,
+  "rejects": ["Steal My Girl", "Night Changes", "Little Things", "One Thing"],
+  "answers": [
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 1,
+      "note": "Hot 100 peak No. 4"
+    },
+    {
+      "id": "live-while-were-young",
+      "display": "Live While We're Young",
+      "aliases": ["LWWY"],
+      "pop": 1,
+      "note": "Hot 100 peak No. 3"
+    },
+    {
+      "id": "best-song-ever",
+      "display": "Best Song Ever",
+      "aliases": ["BSE"],
+      "pop": 1,
+      "note": "Hot 100 peak No. 2"
+    },
+    {
+      "id": "story-of-my-life",
+      "display": "Story of My Life",
+      "aliases": ["SOML"],
+      "pop": 1,
+      "note": "Hot 100 peak No. 6"
+    },
+    {
+      "id": "drag-me-down",
+      "display": "Drag Me Down",
+      "aliases": ["DMD"],
+      "pop": 1,
+      "note": "Hot 100 peak No. 3"
+    },
+    {
+      "id": "perfect",
+      "display": "Perfect",
+      "aliases": [],
+      "pop": 2,
+      "note": "Hot 100 peak No. 10"
+    }
+  ]
+}

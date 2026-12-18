@@ -1,0 +1,100 @@
+{
+  "id": "mx-0033",
+  "text": "Name a Miata generation or sub-generation code",
+  "tags": ["codes", "all-gens"],
+  "answers": [
+    {
+      "id": "na",
+      "display": "NA",
+      "aliases": ["first gen", "mk1"],
+      "pop": 1,
+      "note": "1989-1997"
+    },
+    {
+      "id": "nb",
+      "display": "NB",
+      "aliases": ["second gen", "mk2"],
+      "pop": 1,
+      "note": "1998-2005"
+    },
+    {
+      "id": "nc",
+      "display": "NC",
+      "aliases": ["third gen", "mk3"],
+      "pop": 1,
+      "note": "2005-2015"
+    },
+    {
+      "id": "nd",
+      "display": "ND",
+      "aliases": ["fourth gen", "mk4"],
+      "pop": 1,
+      "note": "2015-present"
+    },
+    {
+      "id": "na6",
+      "display": "NA6",
+      "aliases": [],
+      "pop": 3,
+      "note": "1.6-liter NA"
+    },
+    {
+      "id": "na8",
+      "display": "NA8",
+      "aliases": ["na8c"],
+      "pop": 3,
+      "note": "1.8-liter NA"
+    },
+    {
+      "id": "nb1",
+      "display": "NB1",
+      "aliases": ["nb pre-facelift"],
+      "pop": 3,
+      "note": "1999-2000 NB"
+    },
+    {
+      "id": "nb2",
+      "display": "NB2",
+      "aliases": ["nbfl", "nb facelift", "mk2.5"],
+      "pop": 3,
+      "note": "2001-2005 NB facelift"
+    },
+    {
+      "id": "nc1",
+      "display": "NC1",
+      "aliases": [],
+      "pop": 3,
+      "note": "2006-2008 NC"
+    },
+    {
+      "id": "nc2",
+      "display": "NC2",
+      "aliases": [],
+      "pop": 3,
+      "note": "2009-2012 NC facelift"
+    },
+    {
+      "id": "nc3",
+      "display": "NC3",
+      "aliases": [],
+      "pop": 4,
+      "note": "2013-2015 NC"
+    },
+    {
+      "id": "nd1",
+      "display": "ND1",
+      "aliases": [],
+      "pop": 3,
+      "note": "2016-2018 ND"
+    },
+    {
+      "id": "nd2",
+      "display": "ND2",
+      "aliases": [],
+      "pop": 3,
+      "note": "2019+ ND, 181 hp"
+    }
+  ],
+  "smallSet": true,
+  "strictSpelling": true
+}

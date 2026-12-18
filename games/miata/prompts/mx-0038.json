@@ -1,0 +1,269 @@
+{
+  "id": "mx-0038",
+  "text": "Name a part of a Miata engine",
+  "tags": ["engines", "parts"],
+  "answers": [
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["spark plug", "plugs"],
+      "pop": 1
+    },
+    {
+      "id": "pistons",
+      "display": "Pistons",
+      "aliases": ["piston"],
+      "pop": 1
+    },
+    {
+      "id": "cylinder-head",
+      "display": "Cylinder head",
+      "aliases": ["head"],
+      "pop": 1
+    },
+    {
+      "id": "engine-block",
+      "display": "Engine block",
+      "aliases": ["block"],
+      "pop": 2
+    },
+    {
+      "id": "crankshaft",
+      "display": "Crankshaft",
+      "aliases": ["crank"],
+      "pop": 2
+    },
+    {
+      "id": "camshaft",
+      "display": "Camshaft",
+      "aliases": ["cams", "cam", "camshafts"],
+      "pop": 2
+    },
+    {
+      "id": "valves",
+      "display": "Valves",
+      "aliases": ["valve"],
+      "pop": 2
+    },
+    {
+      "id": "connecting-rods",
+      "display": "Connecting rods",
+      "aliases": ["rods", "con rods"],
+      "pop": 2
+    },
+    {
+      "id": "timing-belt",
+      "display": "Timing belt",
+      "aliases": [],
+      "pop": 1,
+      "note": "NA and NB"
+    },
+    {
+      "id": "timing-chain",
+      "display": "Timing chain",
+      "aliases": [],
+      "pop": 3,
+      "note": "NC and ND"
+    },
+    {
+      "id": "valve-cover",
+      "display": "Valve cover",
+      "aliases": ["cam cover"],
+      "pop": 2
+    },
+    {
+      "id": "oil-pan",
+      "display": "Oil pan",
+      "aliases": ["sump"],
+      "pop": 2
+    },
+    {
+      "id": "oil-filter",
+      "display": "Oil filter",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "head-gasket",
+      "display": "Head gasket",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "intake-manifold",
+      "display": "Intake manifold",
+      "aliases": ["intake"],
+      "pop": 2
+    },
+    {
+      "id": "exhaust-manifold",
+      "display": "Exhaust manifold",
+      "aliases": ["header", "headers"],
+      "pop": 2
+    },
+    {
+      "id": "throttle-body",
+      "display": "Throttle body",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fuel-injectors",
+      "display": "Fuel injectors",
+      "aliases": ["injectors", "injector"],
+      "pop": 2
+    },
+    {
+      "id": "ignition-coils",
+      "display": "Ignition coils",
+      "aliases": ["coil packs", "coils", "coil pack"],
+      "pop": 2
+    },
+    {
+      "id": "spark-plug-wires",
+      "display": "Spark plug wires",
+      "aliases": ["plug wires"],
+      "pop": 3,
+      "note": "NA and NB"
+    },
+    {
+      "id": "alternator",
+      "display": "Alternator",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "starter",
+      "display": "Starter",
+      "aliases": ["starter motor"],
+      "pop": 2
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "thermostat",
+      "display": "Thermostat",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "oil-pump",
+      "display": "Oil pump",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "crank-pulley",
+      "display": "Crank pulley",
+      "aliases": ["crankshaft pulley", "harmonic balancer"],
+      "pop": 3
+    },
+    {
+      "id": "drive-belts",
+      "display": "Drive belts",
+      "aliases": [
+        "serpentine belt",
+        "accessory belt",
+        "fan belt",
+        "drive belt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "mass-airflow-sensor",
+      "display": "Mass airflow sensor",
+      "aliases": ["maf", "maf sensor"],
+      "pop": 3
+    },
+    {
+      "id": "air-flow-meter",
+      "display": "Air flow meter",
+      "aliases": ["afm", "vane meter", "flapper"],
+      "pop": 4,
+      "note": "NA"
+    },
+    {
+      "id": "cam-angle-sensor",
+      "display": "Cam angle sensor",
+      "aliases": ["cas"],
+      "pop": 4,
+      "note": "NA and NB"
+    },
+    {
+      "id": "oxygen-sensor",
+      "display": "Oxygen sensor",
+      "aliases": ["o2 sensor", "lambda sensor"],
+      "pop": 3
+    },
+    {
+      "id": "knock-sensor",
+      "display": "Knock sensor",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "idle-air-control-valve",
+      "display": "Idle air control valve",
+      "aliases": ["iac", "iac valve"],
+      "pop": 4
+    },
+    {
+      "id": "pcv-valve",
+      "display": "PCV valve",
+      "aliases": ["pcv"],
+      "pop": 4
+    },
+    {
+      "id": "hydraulic-lifters",
+      "display": "Hydraulic lifters",
+      "aliases": ["lifters", "lash adjusters", "tappets"],
+      "pop": 4
+    },
+    {
+      "id": "flywheel",
+      "display": "Flywheel",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "throttle-position-sensor",
+      "display": "Throttle position sensor",
+      "aliases": ["tps"],
+      "pop": 4
+    },
+    {
+      "id": "cam-gears",
+      "display": "Cam gears",
+      "aliases": ["cam gear", "cam sprockets"],
+      "pop": 4
+    },
+    {
+      "id": "timing-belt-tensioner",
+      "display": "Timing belt tensioner",
+      "aliases": ["tensioner"],
+      "pop": 4
+    }
+  ]
+}

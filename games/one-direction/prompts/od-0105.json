@@ -1,0 +1,36 @@
+{
+  "id": "od-0105",
+  "text": "Name a One Direction song or video that won a BRIT Award",
+  "tags": ["awards", "brits"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 1,
+      "note": "British Single, 2012"
+    },
+    {
+      "id": "best-song-ever",
+      "display": "Best Song Ever",
+      "aliases": ["BSE"],
+      "pop": 2,
+      "note": "British Video, 2014"
+    },
+    {
+      "id": "you-and-i",
+      "display": "You & I",
+      "aliases": [],
+      "pop": 2,
+      "note": "British Video, 2015"
+    },
+    {
+      "id": "drag-me-down",
+      "display": "Drag Me Down",
+      "aliases": ["DMD"],
+      "pop": 2,
+      "note": "British Video, 2016"
+    }
+  ]
+}

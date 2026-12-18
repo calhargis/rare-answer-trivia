@@ -1,0 +1,199 @@
+{
+  "id": "mx-0091",
+  "text": "Name an engine upgrade for more Miata power",
+  "tags": ["power", "mods"],
+  "answers": [
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["turbo kit", "turbocharger", "turbocharged"],
+      "pop": 1
+    },
+    {
+      "id": "supercharger",
+      "display": "Supercharger",
+      "aliases": ["supercharger kit", "supercharged"],
+      "pop": 1
+    },
+    {
+      "id": "intake",
+      "display": "Intake",
+      "aliases": ["cold air intake", "air intake", "CAI"],
+      "pop": 1
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": ["cat-back exhaust", "catback", "cat back"],
+      "pop": 1
+    },
+    {
+      "id": "headers",
+      "display": "Headers",
+      "aliases": ["header", "exhaust manifold"],
+      "pop": 2
+    },
+    {
+      "id": "ecu-tune",
+      "display": "ECU tune",
+      "aliases": ["tune", "tuning", "ecu", "reflash", "standalone ECU"],
+      "pop": 2
+    },
+    {
+      "id": "engine-swap",
+      "display": "Engine swap",
+      "aliases": ["swap", "motor swap"],
+      "pop": 2
+    },
+    {
+      "id": "camshafts",
+      "display": "Camshafts",
+      "aliases": ["cams", "cam", "camshaft"],
+      "pop": 2
+    },
+    {
+      "id": "intercooler",
+      "display": "Intercooler",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "nitrous",
+      "display": "Nitrous",
+      "aliases": ["NOS", "nitrous oxide"],
+      "pop": 2
+    },
+    {
+      "id": "itbs",
+      "display": "ITBs",
+      "aliases": ["individual throttle bodies", "itb"],
+      "pop": 2
+    },
+    {
+      "id": "bigger-injectors",
+      "display": "Bigger injectors",
+      "aliases": ["injectors", "fuel injectors"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "throttle-body",
+      "display": "Throttle body",
+      "aliases": ["big throttle body"],
+      "pop": 2
+    },
+    {
+      "id": "intake-manifold",
+      "display": "Intake manifold",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ported-head",
+      "display": "Ported head",
+      "aliases": ["head porting", "porting"],
+      "pop": 2
+    },
+    {
+      "id": "high-compression-pistons",
+      "display": "High-compression pistons",
+      "aliases": ["pistons", "forged pistons"],
+      "pop": 3
+    },
+    {
+      "id": "lightweight-flywheel",
+      "display": "Lightweight flywheel",
+      "aliases": ["flywheel"],
+      "pop": 2
+    },
+    {
+      "id": "downpipe",
+      "display": "Downpipe",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "high-flow-cat",
+      "display": "High-flow cat",
+      "aliases": ["cat", "test pipe", "catless"],
+      "pop": 2
+    },
+    {
+      "id": "boost-controller",
+      "display": "Boost controller",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "blow-off-valve",
+      "display": "Blow-off valve",
+      "aliases": ["BOV"],
+      "pop": 2
+    },
+    {
+      "id": "e85",
+      "display": "E85",
+      "aliases": ["flex fuel", "ethanol"],
+      "pop": 2
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["plugs"],
+      "pop": 3
+    },
+    {
+      "id": "forged-rods",
+      "display": "Forged rods",
+      "aliases": ["rods", "connecting rods"],
+      "pop": 4
+    },
+    {
+      "id": "stroker-kit",
+      "display": "Stroker kit",
+      "aliases": ["stroker"],
+      "pop": 4
+    },
+    {
+      "id": "underdrive-pulley",
+      "display": "Underdrive pulley",
+      "aliases": ["pulley", "crank pulley"],
+      "pop": 4
+    },
+    {
+      "id": "wastegate",
+      "display": "Wastegate",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "methanol-injection",
+      "display": "Methanol injection",
+      "aliases": ["water-meth", "water methanol injection"],
+      "pop": 4
+    },
+    {
+      "id": "coil-packs",
+      "display": "Coil packs",
+      "aliases": ["coils", "ignition coils"],
+      "pop": 4
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bigger-radiator",
+      "display": "Bigger radiator",
+      "aliases": ["radiator", "aluminum radiator"],
+      "pop": 4
+    }
+  ]
+}

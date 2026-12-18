@@ -1,0 +1,211 @@
+{
+  "id": "mx-0084",
+  "text": "Name a cold air intake or air filter brand",
+  "tags": ["intake", "brands"],
+  "answers": [
+    {
+      "id": "k-and-n",
+      "display": "K&N",
+      "aliases": ["KN"],
+      "pop": 1
+    },
+    {
+      "id": "aem",
+      "display": "AEM",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "injen",
+      "display": "Injen",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "airaid",
+      "display": "Airaid",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "afe",
+      "display": "aFe",
+      "aliases": ["aFe Power", "Advanced Flow Engineering"],
+      "pop": 2
+    },
+    {
+      "id": "spectre",
+      "display": "Spectre",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "mishimoto",
+      "display": "Mishimoto",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fram",
+      "display": "Fram",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "wix",
+      "display": "Wix",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "bosch",
+      "display": "Bosch",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "purolator",
+      "display": "Purolator",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "acdelco",
+      "display": "ACDelco",
+      "aliases": ["AC Delco"],
+      "pop": 2
+    },
+    {
+      "id": "bmc",
+      "display": "BMC",
+      "aliases": ["BMC Air Filters"],
+      "pop": 2
+    },
+    {
+      "id": "green-filter",
+      "display": "Green Filter",
+      "aliases": ["Green"],
+      "pop": 2
+    },
+    {
+      "id": "apexi",
+      "display": "Apexi",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hks",
+      "display": "HKS",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "greddy",
+      "display": "Greddy",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "eventuri",
+      "display": "Eventuri",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "corksport",
+      "display": "CorkSport",
+      "aliases": ["Cork Sport"],
+      "pop": 3
+    },
+    {
+      "id": "takeda",
+      "display": "Takeda",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "volant",
+      "display": "Volant",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "s-and-b",
+      "display": "S&B",
+      "aliases": ["S&B Filters"],
+      "pop": 2
+    },
+    {
+      "id": "mann",
+      "display": "Mann",
+      "aliases": ["Mann-Filter", "Mann Filter"],
+      "pop": 2
+    },
+    {
+      "id": "motorcraft",
+      "display": "Motorcraft",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "racing-beat",
+      "display": "Racing Beat",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "flyin-miata",
+      "display": "Flyin' Miata",
+      "aliases": ["FM", "Flying Miata"],
+      "pop": 2
+    },
+    {
+      "id": "banks",
+      "display": "Banks",
+      "aliases": ["Banks Power"],
+      "pop": 2
+    },
+    {
+      "id": "pipercross",
+      "display": "Pipercross",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "itg",
+      "display": "ITG",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "simota",
+      "display": "Simota",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cold-air-inductions",
+      "display": "Cold Air Inductions",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "moroso",
+      "display": "Moroso",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mazdaspeed",
+      "display": "Mazdaspeed",
+      "aliases": ["Mazda Speed"],
+      "pop": 3
+    },
+    {
+      "id": "blitz",
+      "display": "Blitz",
+      "aliases": [],
+      "pop": 3
+    }
+  ]
+}

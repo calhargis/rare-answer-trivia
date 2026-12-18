@@ -1,0 +1,50 @@
+{
+  "id": "od-0082",
+  "text": "Name a city in Canada or Mexico where One Direction played a concert",
+  "tags": ["cities", "north-america"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "toronto",
+      "display": "Toronto",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "montreal",
+      "display": "Montreal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "vancouver",
+      "display": "Vancouver",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ottawa",
+      "display": "Ottawa",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "edmonton",
+      "display": "Edmonton",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "winnipeg",
+      "display": "Winnipeg",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mexico-city",
+      "display": "Mexico City",
+      "aliases": ["Ciudad de Mexico", "CDMX"],
+      "pop": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "od-0031",
+  "text": "Name a headlining solo tour by a One Direction member",
+  "tags": ["solo-tours", "tours"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "harry-styles-live-on-tour",
+      "display": "Harry Styles: Live on Tour",
+      "aliases": ["HSLOT"],
+      "pop": 2,
+      "note": "Harry Styles, 2017–2018"
+    },
+    {
+      "id": "love-on-tour",
+      "display": "Love On Tour",
+      "aliases": ["LOT"],
+      "pop": 1,
+      "note": "Harry Styles, 2021–2023"
+    },
+    {
+      "id": "together-together",
+      "display": "Together, Together",
+      "aliases": [],
+      "pop": 2,
+      "note": "Harry Styles, 2026–2027"
+    },
+    {
+      "id": "flicker-sessions",
+      "display": "Flicker Sessions",
+      "aliases": [],
+      "pop": 4,
+      "note": "Niall Horan, 2017"
+    },
+    {
+      "id": "flicker-world-tour",
+      "display": "Flicker World Tour",
+      "aliases": ["Flicker Tour"],
+      "pop": 2,
+      "note": "Niall Horan, 2018"
+    },
+    {
+      "id": "the-show-live-on-tour",
+      "display": "The Show: Live on Tour",
+      "aliases": ["The Show Tour"],
+      "pop": 2,
+      "note": "Niall Horan, 2024"
+    },
+    {
+      "id": "dinner-party-live-on-tour",
+      "display": "Dinner Party: Live on Tour",
+      "aliases": ["Dinner Party Tour"],
+      "pop": 3,
+      "note": "Niall Horan"
+    },
+    {
+      "id": "louis-tomlinson-world-tour",
+      "display": "Louis Tomlinson World Tour",
+      "aliases": ["LTWT"],
+      "pop": 2,
+      "note": "Louis Tomlinson"
+    },
+    {
+      "id": "faith-in-the-future-world-tour",
+      "display": "Faith in the Future World Tour",
+      "aliases": ["FITF Tour", "Faith in the Future Tour"],
+      "pop": 2,
+      "note": "Louis Tomlinson, 2023"
+    },
+    {
+      "id": "how-did-we-get-here-world-tour",
+      "display": "How Did We Get Here? World Tour",
+      "aliases": ["How Did We Get Here Tour"],
+      "pop": 3,
+      "note": "Louis Tomlinson, 2026"
+    },
+    {
+      "id": "stairway-to-the-sky-tour",
+      "display": "Stairway to the Sky Tour",
+      "aliases": ["Stairway to the Sky"],
+      "pop": 3,
+      "note": "Zayn, 2024–2025"
+    },
+    {
+      "id": "the-konnakol-tour",
+      "display": "The Konnakol Tour",
+      "aliases": [],
+      "pop": 3,
+      "note": "Zayn, 2026"
+    }
+  ]
+}
