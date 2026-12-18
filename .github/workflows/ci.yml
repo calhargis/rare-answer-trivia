@@ -30,10 +30,9 @@ jobs:
       - run: pnpm content:validate
       - run: pnpm content:validate --root tests/fixtures/games --today 2027-01-10
       - run: pnpm build
+      - run: pnpm e2e:build
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm e2e
-        env:
-          REDIS_MOCK: "1"
 
   preview:
     # Fork PRs get no secrets, so they get no preview.

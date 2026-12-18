@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Route handlers read game content from disk at request time; ship it with them.
+  outputFileTracingIncludes: {
+    "/api/**/*": ["./games/**/*.json"],
+  },
   turbopack: {
     rules: {
       "*.css": {

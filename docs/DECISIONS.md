@@ -84,3 +84,27 @@ So every estimate lands in some tier.
 
 `pnpm test:coverage` fails under 95% line coverage on `src/lib`. CI runs it in
 place of `pnpm test`.
+
+## 2026-12-18 — Cache Components off
+
+The scaffold turned on `cacheComponents` and `partialPrefetching`. With them on,
+a dynamic route's `generateStaticParams` must return at least one param, so the
+build fails while `games/` is empty, and `dynamicParams` is not available. The
+plan caches at the CDN with `Cache-Control` headers, so plain static pages plus
+dynamic route handlers are simpler. Both flags are off.
+
+## 2026-12-18 — Route handlers read `games/` at request time
+
+`next.config.ts` traces `games/**/*.json` into the API functions
+(`outputFileTracingIncludes`). Pages read content at build time.
+
+## 2026-12-18 — Test mode: `REDIS_MOCK=1` and `TEST_NOW`
+
+`REDIS_MOCK=1` swaps Upstash for an in-memory store. Only then does the server
+read `TEST_NOW` (an ISO time) as its clock, so e2e tests can play the demo
+fixture's dates. Production never sets either.
+
+## 2026-12-18 — e2e builds from the fixture games
+
+CI runs `pnpm build` on the real `games/`, then a second build with
+`GAMES_DIR=tests/fixtures/games` for Playwright (`pnpm e2e:build`).
