@@ -159,3 +159,16 @@ deploys only when it committed something.
 - Horsepower answers accept the bare number ("116") as an alias: with exact
   digits and no edits on short strings, "116" would otherwise miss "116 hp".
 - Before launch, a game page says when the first puzzle arrives.
+
+## 2026-12-18 — Launch moved to 2026-12-22; content reworked (owner: "go with your recommendations")
+
+- Both games launch 2026-12-22 so the owner can play 3 days on a phone before
+  sign-off. No one had played, so both schedules were rebuilt from scratch
+  (30 days each). After launch, schedules are only ever extended.
+- Miata: 12 general car-trivia prompts were rewritten in place (same ids) as
+  Miata-specific open lists. About half are opinion-style ("a word you associate
+  with the Miata"); expect weekly triage to fill their gaps.
+- One Direction: 28 new open-list prompts (od-0113..od-0140), so the game is
+  140 prompts and 4,423 answers, and no longer mostly closed lists.
+- Names stay "Pop-Up" and "Midnight Memories"; local-date day boundary, public
+  content and no custom domains stay as they are.

@@ -1,323 +1,236 @@
 {
   "id": "mx-0156",
-  "text": "Name a racing video game series",
-  "tags": ["media", "video-games"],
+  "text": "Name a sound you might hear in or from a Miata",
+  "tags": ["sounds"],
   "answers": [
     {
-      "id": "gran-turismo",
-      "display": "Gran Turismo",
-      "aliases": ["GT"],
+      "id": "exhaust-note",
+      "display": "Exhaust note",
+      "aliases": ["exhaust", "exhaust sound"],
       "pop": 1
     },
     {
-      "id": "forza",
-      "display": "Forza",
-      "aliases": ["Forza Motorsport", "Forza Horizon"],
+      "id": "engine-revving",
+      "display": "Engine revving",
+      "aliases": ["revving", "engine", "engine noise", "revs"],
       "pop": 1
     },
     {
-      "id": "need-for-speed",
-      "display": "Need for Speed",
-      "aliases": ["NFS"],
+      "id": "wind-noise",
+      "display": "Wind noise",
+      "aliases": ["wind"],
       "pop": 1
     },
     {
-      "id": "mario-kart",
-      "display": "Mario Kart",
-      "aliases": [],
+      "id": "rattles",
+      "display": "Rattles",
+      "aliases": ["rattle", "rattling"],
       "pop": 1
     },
     {
-      "id": "burnout",
-      "display": "Burnout",
-      "aliases": [],
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["music", "stereo"],
+      "pop": 1
+    },
+    {
+      "id": "squeaks",
+      "display": "Squeaks",
+      "aliases": ["squeak", "squeaking"],
       "pop": 2
     },
     {
-      "id": "project-gotham-racing",
-      "display": "Project Gotham Racing",
-      "aliases": ["PGR"],
+      "id": "pop-up-headlight-motor",
+      "display": "Pop-up headlight motor",
+      "aliases": ["headlights popping up", "pop-up whir", "headlight motor"],
       "pop": 2
     },
     {
-      "id": "ridge-racer",
-      "display": "Ridge Racer",
-      "aliases": [],
+      "id": "tire-squeal",
+      "display": "Tire squeal",
+      "aliases": ["squealing tires", "screeching tires"],
       "pop": 2
     },
     {
-      "id": "dirt",
-      "display": "Dirt",
-      "aliases": ["Colin McRae Dirt"],
+      "id": "rain-on-the-soft-top",
+      "display": "Rain on the soft top",
+      "aliases": ["rain on the roof", "rain"],
       "pop": 2
     },
     {
-      "id": "colin-mcrae-rally",
-      "display": "Colin McRae Rally",
-      "aliases": [],
+      "id": "turbo-whistle",
+      "display": "Turbo whistle",
+      "aliases": ["turbo spool", "spool", "turbo"],
+      "pop": 2
+    },
+    {
+      "id": "pops-and-bangs",
+      "display": "Pops and bangs",
+      "aliases": ["backfire", "pops", "crackles", "burbles", "backfires"],
+      "pop": 2
+    },
+    {
+      "id": "turn-signal-clicking",
+      "display": "Turn signal clicking",
+      "aliases": ["blinker", "turn signal", "clicking blinker"],
+      "pop": 2
+    },
+    {
+      "id": "horn",
+      "display": "Horn",
+      "aliases": ["beep"],
+      "pop": 2
+    },
+    {
+      "id": "rev-limiter",
+      "display": "Rev limiter",
+      "aliases": ["bouncing off the limiter", "limiter"],
+      "pop": 2
+    },
+    {
+      "id": "lifter-tick",
+      "display": "Lifter tick",
+      "aliases": ["ticking", "tick", "lifter noise"],
       "pop": 3
     },
     {
-      "id": "f1",
-      "display": "F1",
-      "aliases": ["F1 games", "Formula 1"],
-      "pop": 2
-    },
-    {
-      "id": "grid",
-      "display": "Grid",
-      "aliases": ["Race Driver Grid", "TOCA"],
+      "id": "soft-top-flapping",
+      "display": "Soft top flapping",
+      "aliases": ["top flapping", "flapping"],
       "pop": 3
     },
     {
-      "id": "assetto-corsa",
-      "display": "Assetto Corsa",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "iracing",
-      "display": "iRacing",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "project-cars",
-      "display": "Project CARS",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "midnight-club",
-      "display": "Midnight Club",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "cruis-n",
-      "display": "Cruis'n",
-      "aliases": ["Cruis'n USA", "Cruisin"],
-      "pop": 2
-    },
-    {
-      "id": "daytona-usa",
-      "display": "Daytona USA",
-      "aliases": [],
+      "id": "intake-roar",
+      "display": "Intake roar",
+      "aliases": ["intake noise", "intake sound", "intake"],
       "pop": 3
     },
     {
-      "id": "outrun",
-      "display": "OutRun",
-      "aliases": ["Out Run"],
-      "pop": 2
-    },
-    {
-      "id": "pole-position",
-      "display": "Pole Position",
-      "aliases": [],
+      "id": "blow-off-valve",
+      "display": "Blow-off valve",
+      "aliases": ["BOV", "pssh"],
       "pop": 3
     },
     {
-      "id": "san-francisco-rush",
-      "display": "San Francisco Rush",
-      "aliases": ["Rush"],
+      "id": "gear-whine",
+      "display": "Gear whine",
+      "aliases": ["transmission whine"],
       "pop": 3
     },
     {
-      "id": "wipeout",
-      "display": "Wipeout",
-      "aliases": [],
+      "id": "seatbelt-chime",
+      "display": "Seatbelt chime",
+      "aliases": ["seatbelt warning", "chime"],
       "pop": 3
     },
     {
-      "id": "f-zero",
-      "display": "F-Zero",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "test-drive",
-      "display": "Test Drive",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "the-crew",
-      "display": "The Crew",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "motorstorm",
-      "display": "MotorStorm",
-      "aliases": [],
+      "id": "key-reminder-chime",
+      "display": "Key reminder chime",
+      "aliases": ["key chime", "door chime"],
       "pop": 3
     },
     {
-      "id": "sega-rally",
-      "display": "Sega Rally",
-      "aliases": [],
+      "id": "belt-squeal",
+      "display": "Belt squeal",
+      "aliases": ["squealing belt", "serpentine belt squeal"],
       "pop": 3
     },
     {
-      "id": "crash-team-racing",
-      "display": "Crash Team Racing",
-      "aliases": ["CTR", "Crash Racing"],
-      "pop": 2
-    },
-    {
-      "id": "diddy-kong-racing",
-      "display": "Diddy Kong Racing",
-      "aliases": [],
+      "id": "brake-squeal",
+      "display": "Brake squeal",
+      "aliases": ["squeaky brakes", "squealing brakes"],
       "pop": 3
     },
     {
-      "id": "trackmania",
-      "display": "TrackMania",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "real-racing",
-      "display": "Real Racing",
-      "aliases": [],
+      "id": "cooling-fan",
+      "display": "Cooling fan",
+      "aliases": ["radiator fan", "fan"],
       "pop": 3
     },
     {
-      "id": "asphalt",
-      "display": "Asphalt",
-      "aliases": [],
-      "pop": 2
-    },
-    {
-      "id": "csr-racing",
-      "display": "CSR Racing",
-      "aliases": ["CSR"],
+      "id": "roof-motor",
+      "display": "Roof motor",
+      "aliases": ["RF roof motor", "PRHT motor", "retractable hardtop motor"],
       "pop": 3
     },
     {
-      "id": "initial-d-arcade-stage",
-      "display": "Initial D Arcade Stage",
-      "aliases": ["Initial D"],
+      "id": "cold-start-idle",
+      "display": "Cold start idle",
+      "aliases": ["high idle", "cold idle", "cold start"],
       "pop": 3
     },
     {
-      "id": "wangan-midnight-maximum-tune",
-      "display": "Wangan Midnight Maximum Tune",
-      "aliases": ["Wangan Midnight"],
+      "id": "starter-cranking",
+      "display": "Starter cranking",
+      "aliases": ["starter", "cranking", "starter motor"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-drone",
+      "display": "Exhaust drone",
+      "aliases": ["drone"],
+      "pop": 3
+    },
+    {
+      "id": "road-noise",
+      "display": "Road noise",
+      "aliases": ["tire noise", "tire roar"],
+      "pop": 3
+    },
+    {
+      "id": "induction-sound-enhancer",
+      "display": "Induction Sound Enhancer",
+      "aliases": ["ISE", "sound enhancer"],
+      "pop": 4,
+      "note": "NC"
+    },
+    {
+      "id": "differential-whine",
+      "display": "Differential whine",
+      "aliases": ["diff whine"],
       "pop": 4
     },
     {
-      "id": "tokyo-xtreme-racer",
-      "display": "Tokyo Xtreme Racer",
-      "aliases": ["Shutokou Battle"],
-      "pop": 4
-    },
-    {
-      "id": "juiced",
-      "display": "Juiced",
+      "id": "clutch-chatter",
+      "display": "Clutch chatter",
       "aliases": [],
       "pop": 4
     },
     {
-      "id": "flatout",
-      "display": "FlatOut",
-      "aliases": [],
-      "pop": 3
-    },
-    {
-      "id": "split-second",
-      "display": "Split/Second",
-      "aliases": [],
+      "id": "heat-shield-rattle",
+      "display": "Heat shield rattle",
+      "aliases": ["heat shield"],
       "pop": 4
     },
     {
-      "id": "blur",
-      "display": "Blur",
-      "aliases": [],
+      "id": "fuel-pump-hum",
+      "display": "Fuel pump hum",
+      "aliases": ["fuel pump", "fuel pump whine"],
       "pop": 4
     },
     {
-      "id": "wrc",
-      "display": "WRC",
-      "aliases": [],
-      "pop": 3
-    },
-    {
-      "id": "richard-burns-rally",
-      "display": "Richard Burns Rally",
-      "aliases": [],
+      "id": "ac-compressor-click",
+      "display": "AC compressor click",
+      "aliases": ["AC click", "compressor click"],
       "pop": 4
     },
     {
-      "id": "rfactor",
-      "display": "rFactor",
-      "aliases": [],
+      "id": "power-antenna-motor",
+      "display": "Power antenna motor",
+      "aliases": ["power antenna", "antenna motor"],
       "pop": 4
     },
     {
-      "id": "automobilista",
-      "display": "Automobilista",
-      "aliases": [],
+      "id": "window-motor",
+      "display": "Window motor",
+      "aliases": ["power window motor", "power windows"],
       "pop": 4
     },
     {
-      "id": "driveclub",
-      "display": "Driveclub",
-      "aliases": [],
-      "pop": 3
-    },
-    {
-      "id": "hot-wheels-unleashed",
-      "display": "Hot Wheels Unleashed",
-      "aliases": ["Hot Wheels"],
-      "pop": 3
-    },
-    {
-      "id": "nascar",
-      "display": "NASCAR",
-      "aliases": ["NASCAR Heat", "NASCAR Racing", "NASCAR Thunder"],
-      "pop": 2
-    },
-    {
-      "id": "sonic-racing",
-      "display": "Sonic Racing",
-      "aliases": [
-        "Sonic & Sega All-Stars Racing",
-        "Team Sonic Racing",
-        "Sonic Riders"
-      ],
-      "pop": 3
-    },
-    {
-      "id": "excite",
-      "display": "Excite",
-      "aliases": ["Excitebike", "Excitetruck"],
-      "pop": 3
-    },
-    {
-      "id": "wreckfest",
-      "display": "Wreckfest",
-      "aliases": [],
-      "pop": 3
-    },
-    {
-      "id": "rad-racer",
-      "display": "Rad Racer",
-      "aliases": [],
+      "id": "soft-top-latch-click",
+      "display": "Soft top latch click",
+      "aliases": ["top latch", "latch click"],
       "pop": 4
-    },
-    {
-      "id": "enthusia",
-      "display": "Enthusia",
-      "aliases": ["Enthusia Professional Racing"],
-      "pop": 5
-    },
-    {
-      "id": "auto-modellista",
-      "display": "Auto Modellista",
-      "aliases": [],
-      "pop": 5
     }
   ]
 }

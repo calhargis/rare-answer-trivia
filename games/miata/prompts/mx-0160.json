@@ -1,318 +1,204 @@
 {
   "id": "mx-0160",
-  "text": "Name an American sports car or muscle car",
-  "tags": ["rivals", "american"],
+  "text": "Name a feeling people say they get from driving a Miata",
+  "tags": ["feelings", "driving"],
   "answers": [
     {
-      "id": "chevrolet-corvette",
-      "display": "Chevrolet Corvette",
-      "aliases": ["Corvette", "Vette"],
+      "id": "joy",
+      "display": "Joy",
+      "aliases": ["joyful", "joyous"],
       "pop": 1
     },
     {
-      "id": "ford-mustang",
-      "display": "Ford Mustang",
-      "aliases": ["Mustang"],
+      "id": "happiness",
+      "display": "Happiness",
+      "aliases": ["happy"],
       "pop": 1
     },
     {
-      "id": "chevrolet-camaro",
-      "display": "Chevrolet Camaro",
-      "aliases": ["Camaro"],
+      "id": "freedom",
+      "display": "Freedom",
+      "aliases": ["free"],
       "pop": 1
     },
     {
-      "id": "dodge-challenger",
-      "display": "Dodge Challenger",
-      "aliases": ["Challenger"],
+      "id": "fun",
+      "display": "Fun",
+      "aliases": [],
       "pop": 1
     },
     {
-      "id": "dodge-charger",
-      "display": "Dodge Charger",
-      "aliases": ["Charger"],
+      "id": "smiles",
+      "display": "Smiles",
+      "aliases": ["smile", "grin", "grinning", "Miata grin"],
       "pop": 1
     },
     {
-      "id": "pontiac-firebird",
-      "display": "Pontiac Firebird",
-      "aliases": ["Firebird"],
-      "pop": 1
-    },
-    {
-      "id": "pontiac-trans-am",
-      "display": "Pontiac Trans Am",
-      "aliases": ["Trans Am"],
-      "pop": 1
-    },
-    {
-      "id": "pontiac-gto",
-      "display": "Pontiac GTO",
-      "aliases": ["GTO", "Goat"],
-      "pop": 1
-    },
-    {
-      "id": "dodge-viper",
-      "display": "Dodge Viper",
-      "aliases": ["Viper"],
-      "pop": 1
-    },
-    {
-      "id": "ford-gt",
-      "display": "Ford GT",
-      "aliases": ["GT40", "Ford GT40"],
-      "pop": 1
-    },
-    {
-      "id": "shelby-cobra",
-      "display": "Shelby Cobra",
-      "aliases": ["Cobra", "Shelby"],
-      "pop": 1
-    },
-    {
-      "id": "shelby-gt500",
-      "display": "Shelby GT500",
-      "aliases": ["GT500"],
+      "id": "excitement",
+      "display": "Excitement",
+      "aliases": ["excited", "exciting"],
       "pop": 2
     },
     {
-      "id": "shelby-gt350",
-      "display": "Shelby GT350",
-      "aliases": ["GT350"],
+      "id": "thrill",
+      "display": "Thrill",
+      "aliases": ["thrilled", "thrilling"],
       "pop": 2
     },
     {
-      "id": "chevrolet-chevelle",
-      "display": "Chevrolet Chevelle",
-      "aliases": ["Chevelle", "Chevelle SS"],
-      "pop": 1
-    },
-    {
-      "id": "plymouth-barracuda",
-      "display": "Plymouth Barracuda",
-      "aliases": ["Barracuda", "Cuda", "Hemi Cuda"],
+      "id": "relaxation",
+      "display": "Relaxation",
+      "aliases": ["relaxed", "relaxing"],
       "pop": 2
     },
     {
-      "id": "plymouth-road-runner",
-      "display": "Plymouth Road Runner",
-      "aliases": ["Road Runner"],
+      "id": "calm",
+      "display": "Calm",
+      "aliases": ["calmness"],
       "pop": 2
     },
     {
-      "id": "chevrolet-nova",
-      "display": "Chevrolet Nova",
-      "aliases": ["Nova", "Nova SS"],
+      "id": "nostalgia",
+      "display": "Nostalgia",
+      "aliases": ["nostalgic"],
       "pop": 2
     },
     {
-      "id": "buick-grand-national",
-      "display": "Buick Grand National",
-      "aliases": ["Grand National", "GNX"],
+      "id": "feeling-young",
+      "display": "Feeling young",
+      "aliases": ["young again", "youthful", "younger"],
       "pop": 2
     },
     {
-      "id": "oldsmobile-442",
-      "display": "Oldsmobile 442",
-      "aliases": ["442", "Olds 442"],
+      "id": "adrenaline",
+      "display": "Adrenaline",
+      "aliases": ["adrenaline rush", "rush"],
       "pop": 2
     },
     {
-      "id": "pontiac-fiero",
-      "display": "Pontiac Fiero",
-      "aliases": ["Fiero"],
+      "id": "connection",
+      "display": "Connection",
+      "aliases": ["connected", "one with the car", "connected to the car"],
       "pop": 2
     },
     {
-      "id": "pontiac-solstice",
-      "display": "Pontiac Solstice",
-      "aliases": ["Solstice"],
+      "id": "carefree",
+      "display": "Carefree",
+      "aliases": [],
       "pop": 2
     },
     {
-      "id": "saturn-sky",
-      "display": "Saturn Sky",
-      "aliases": ["Sky"],
+      "id": "alive",
+      "display": "Alive",
+      "aliases": ["feel alive", "feeling alive"],
       "pop": 2
     },
     {
-      "id": "plymouth-prowler",
-      "display": "Plymouth Prowler",
-      "aliases": ["Prowler"],
-      "pop": 2
-    },
-    {
-      "id": "ford-thunderbird",
-      "display": "Ford Thunderbird",
-      "aliases": ["Thunderbird", "T-Bird"],
-      "pop": 2
-    },
-    {
-      "id": "amc-javelin",
-      "display": "AMC Javelin",
-      "aliases": ["Javelin"],
+      "id": "jinba-ittai",
+      "display": "Jinba Ittai",
+      "aliases": ["horse and rider as one"],
       "pop": 3
     },
     {
-      "id": "amc-amx",
-      "display": "AMC AMX",
-      "aliases": ["AMX"],
+      "id": "confidence",
+      "display": "Confidence",
+      "aliases": ["confident"],
       "pop": 3
     },
     {
-      "id": "plymouth-superbird",
-      "display": "Plymouth Superbird",
-      "aliases": ["Superbird"],
-      "pop": 2
-    },
-    {
-      "id": "dodge-charger-daytona",
-      "display": "Dodge Charger Daytona",
-      "aliases": ["Charger Daytona"],
+      "id": "pride",
+      "display": "Pride",
+      "aliases": ["proud"],
       "pop": 3
     },
     {
-      "id": "mercury-cougar",
-      "display": "Mercury Cougar",
-      "aliases": ["Cougar"],
+      "id": "peace",
+      "display": "Peace",
+      "aliases": ["peaceful"],
       "pop": 3
     },
     {
-      "id": "dodge-dart",
-      "display": "Dodge Dart",
-      "aliases": ["Dart"],
+      "id": "bliss",
+      "display": "Bliss",
+      "aliases": ["blissful"],
       "pop": 3
     },
     {
-      "id": "plymouth-duster",
-      "display": "Plymouth Duster",
-      "aliases": ["Duster"],
+      "id": "euphoria",
+      "display": "Euphoria",
+      "aliases": ["euphoric"],
       "pop": 3
     },
     {
-      "id": "chevrolet-impala-ss",
-      "display": "Chevrolet Impala SS",
-      "aliases": ["Impala", "Impala SS"],
-      "pop": 2
-    },
-    {
-      "id": "chevrolet-el-camino",
-      "display": "Chevrolet El Camino",
-      "aliases": ["El Camino"],
-      "pop": 2
-    },
-    {
-      "id": "ford-torino",
-      "display": "Ford Torino",
-      "aliases": ["Torino", "Gran Torino"],
-      "pop": 2
-    },
-    {
-      "id": "ford-fairlane",
-      "display": "Ford Fairlane",
-      "aliases": ["Fairlane"],
+      "id": "exhilaration",
+      "display": "Exhilaration",
+      "aliases": ["exhilarated", "exhilarating"],
       "pop": 3
     },
     {
-      "id": "pontiac-gto-judge",
-      "display": "Pontiac GTO Judge",
-      "aliases": ["The Judge", "GTO Judge"],
+      "id": "delight",
+      "display": "Delight",
+      "aliases": ["delighted"],
       "pop": 3
     },
     {
-      "id": "plymouth-gtx",
-      "display": "Plymouth GTX",
-      "aliases": ["GTX"],
+      "id": "focus",
+      "display": "Focus",
+      "aliases": ["focused", "flow"],
       "pop": 3
     },
     {
-      "id": "dodge-coronet",
-      "display": "Dodge Coronet",
-      "aliases": ["Coronet", "Super Bee"],
-      "pop": 3
-    },
-    {
-      "id": "mercury-cyclone",
-      "display": "Mercury Cyclone",
-      "aliases": ["Cyclone"],
-      "pop": 4
-    },
-    {
-      "id": "buick-gsx",
-      "display": "Buick GSX",
-      "aliases": ["GSX", "Buick GS"],
-      "pop": 3
-    },
-    {
-      "id": "chevrolet-monte-carlo-ss",
-      "display": "Chevrolet Monte Carlo SS",
-      "aliases": ["Monte Carlo"],
-      "pop": 3
-    },
-    {
-      "id": "tesla-roadster",
-      "display": "Tesla Roadster",
+      "id": "zen",
+      "display": "Zen",
       "aliases": [],
       "pop": 3
     },
     {
-      "id": "saleen-s7",
-      "display": "Saleen S7",
-      "aliases": ["S7", "Saleen"],
+      "id": "escape",
+      "display": "Escape",
+      "aliases": ["escapism"],
       "pop": 3
     },
     {
-      "id": "hennessey-venom-gt",
-      "display": "Hennessey Venom GT",
-      "aliases": ["Venom GT", "Venom F5", "Hennessey"],
+      "id": "playfulness",
+      "display": "Playfulness",
+      "aliases": ["playful"],
       "pop": 3
     },
     {
-      "id": "ssc-tuatara",
-      "display": "SSC Tuatara",
-      "aliases": ["Tuatara", "SSC Ultimate Aero", "SSC"],
-      "pop": 4
-    },
-    {
-      "id": "delorean-dmc-12",
-      "display": "DeLorean DMC-12",
-      "aliases": ["DeLorean", "DMC-12"],
-      "pop": 2
-    },
-    {
-      "id": "cadillac-cts-v",
-      "display": "Cadillac CTS-V",
-      "aliases": ["CTS-V"],
+      "id": "giddiness",
+      "display": "Giddiness",
+      "aliases": ["giddy"],
       "pop": 3
     },
     {
-      "id": "ford-probe",
-      "display": "Ford Probe",
-      "aliases": ["Probe"],
-      "pop": 4
-    },
-    {
-      "id": "chrysler-crossfire",
-      "display": "Chrysler Crossfire",
-      "aliases": ["Crossfire"],
+      "id": "satisfaction",
+      "display": "Satisfaction",
+      "aliases": ["satisfied"],
       "pop": 3
     },
     {
-      "id": "panoz-esperante",
-      "display": "Panoz Esperante",
-      "aliases": ["Panoz"],
+      "id": "exposed",
+      "display": "Exposed",
+      "aliases": ["vulnerable"],
+      "pop": 3
+    },
+    {
+      "id": "contentment",
+      "display": "Contentment",
+      "aliases": ["content"],
       "pop": 4
     },
     {
-      "id": "vector-w8",
-      "display": "Vector W8",
-      "aliases": ["Vector"],
+      "id": "wonder",
+      "display": "Wonder",
+      "aliases": [],
       "pop": 4
     },
     {
-      "id": "studebaker-avanti",
-      "display": "Studebaker Avanti",
-      "aliases": ["Avanti"],
+      "id": "fear",
+      "display": "Fear",
+      "aliases": ["scared", "nervous"],
       "pop": 4
     }
   ]

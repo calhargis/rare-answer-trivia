@@ -1,350 +1,234 @@
 {
   "id": "mx-0151",
-  "text": "Name a convertible car other than the Miata (any make, any year)",
-  "tags": ["rivals", "convertibles"],
-  "rejects": [
-    "Miata",
-    "MX-5",
-    "Mazda MX-5",
-    "Mazda Miata",
-    "Eunos Roadster",
-    "MX-5 RF"
-  ],
+  "text": "Name a reason people give for buying a Miata",
+  "tags": ["buying", "ownership"],
   "answers": [
     {
-      "id": "ford-mustang-convertible",
-      "display": "Ford Mustang Convertible",
-      "aliases": ["Mustang", "Ford Mustang"],
+      "id": "fun-to-drive",
+      "display": "Fun to drive",
+      "aliases": ["fun"],
       "pop": 1
     },
     {
-      "id": "chevrolet-camaro-convertible",
-      "display": "Chevrolet Camaro Convertible",
-      "aliases": ["Camaro"],
+      "id": "convertible",
+      "display": "Convertible",
+      "aliases": ["top down", "open top", "drop top", "open-air driving"],
       "pop": 1
     },
     {
-      "id": "chevrolet-corvette",
-      "display": "Chevrolet Corvette",
-      "aliases": ["Corvette"],
+      "id": "reliable",
+      "display": "Reliable",
+      "aliases": ["reliability"],
       "pop": 1
     },
     {
-      "id": "volkswagen-beetle-convertible",
-      "display": "Volkswagen Beetle Convertible",
-      "aliases": ["Beetle", "VW Beetle", "Bug"],
+      "id": "affordable",
+      "display": "Affordable",
+      "aliases": ["cheap", "price", "inexpensive"],
       "pop": 1
     },
     {
-      "id": "jeep-wrangler",
-      "display": "Jeep Wrangler",
-      "aliases": ["Wrangler"],
+      "id": "handling",
+      "display": "Handling",
+      "aliases": ["great handling"],
       "pop": 1
     },
     {
-      "id": "mini-convertible",
-      "display": "Mini Convertible",
-      "aliases": ["Mini", "Mini Cooper Convertible"],
+      "id": "manual-transmission",
+      "display": "Manual transmission",
+      "aliases": ["stick shift", "manual", "stick"],
       "pop": 1
     },
     {
-      "id": "bmw-z4",
-      "display": "BMW Z4",
-      "aliases": ["Z4"],
+      "id": "rear-wheel-drive",
+      "display": "Rear-wheel drive",
+      "aliases": ["RWD", "rear wheel drive"],
       "pop": 1
     },
     {
-      "id": "bmw-z3",
-      "display": "BMW Z3",
-      "aliases": ["Z3"],
-      "pop": 1
-    },
-    {
-      "id": "porsche-boxster",
-      "display": "Porsche Boxster",
-      "aliases": ["Boxster"],
-      "pop": 1
-    },
-    {
-      "id": "porsche-911-cabriolet",
-      "display": "Porsche 911 Cabriolet",
-      "aliases": ["911 Cabriolet", "911 Convertible"],
+      "id": "lightweight",
+      "display": "Lightweight",
+      "aliases": ["light"],
       "pop": 2
     },
     {
-      "id": "honda-s2000",
-      "display": "Honda S2000",
-      "aliases": ["S2000"],
-      "pop": 1
-    },
-    {
-      "id": "chrysler-sebring-convertible",
-      "display": "Chrysler Sebring Convertible",
-      "aliases": ["Sebring"],
+      "id": "cheap-parts",
+      "display": "Cheap parts",
+      "aliases": ["parts are cheap", "cheap to fix"],
       "pop": 2
     },
     {
-      "id": "chrysler-pt-cruiser-convertible",
-      "display": "Chrysler PT Cruiser Convertible",
-      "aliases": ["PT Cruiser"],
+      "id": "easy-to-work-on",
+      "display": "Easy to work on",
+      "aliases": ["DIY friendly", "simple to work on"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-economy",
+      "display": "Fuel economy",
+      "aliases": ["gas mileage", "mpg", "good mileage"],
+      "pop": 2
+    },
+    {
+      "id": "looks",
+      "display": "Looks",
+      "aliases": ["looks good", "styling", "cute"],
+      "pop": 2
+    },
+    {
+      "id": "pop-up-headlights",
+      "display": "Pop-up headlights",
+      "aliases": ["pop-ups"],
+      "pop": 2
+    },
+    {
+      "id": "aftermarket-support",
+      "display": "Aftermarket support",
+      "aliases": ["mods", "lots of mods", "aftermarket"],
+      "pop": 2
+    },
+    {
+      "id": "track-days",
+      "display": "Track days",
+      "aliases": ["track", "track car"],
+      "pop": 2
+    },
+    {
+      "id": "autocross",
+      "display": "Autocross",
+      "aliases": ["autox"],
+      "pop": 2
+    },
+    {
+      "id": "community",
+      "display": "Community",
+      "aliases": ["owners clubs", "Miata community", "car club"],
+      "pop": 2
+    },
+    {
+      "id": "weekend-car",
+      "display": "Weekend car",
+      "aliases": ["fun car", "toy", "second car"],
+      "pop": 2
+    },
+    {
+      "id": "low-running-costs",
+      "display": "Low running costs",
+      "aliases": ["cheap to run", "cheap to own"],
+      "pop": 2
+    },
+    {
+      "id": "small-size",
+      "display": "Small size",
+      "aliases": ["small", "compact"],
+      "pop": 2
+    },
+    {
+      "id": "miata-is-always-the-answer",
+      "display": "Miata is always the answer",
+      "aliases": ["MIATA"],
+      "pop": 2
+    },
+    {
+      "id": "nostalgia",
+      "display": "Nostalgia",
+      "aliases": ["grew up with one"],
       "pop": 3
     },
     {
-      "id": "toyota-solara-convertible",
-      "display": "Toyota Solara Convertible",
-      "aliases": ["Solara"],
-      "pop": 2
-    },
-    {
-      "id": "mitsubishi-eclipse-spyder",
-      "display": "Mitsubishi Eclipse Spyder",
-      "aliases": ["Eclipse Spyder", "Eclipse"],
-      "pop": 2
-    },
-    {
-      "id": "toyota-mr2-spyder",
-      "display": "Toyota MR2 Spyder",
-      "aliases": ["MR2 Spyder", "MR2"],
-      "pop": 2
-    },
-    {
-      "id": "audi-a4-cabriolet",
-      "display": "Audi A4 Cabriolet",
-      "aliases": ["A4 Cabriolet"],
+      "id": "learning-to-drive-stick",
+      "display": "Learning to drive stick",
+      "aliases": ["learn stick", "learn manual"],
       "pop": 3
     },
     {
-      "id": "audi-a5-cabriolet",
-      "display": "Audi A5 Cabriolet",
-      "aliases": ["A5 Cabriolet"],
+      "id": "low-insurance",
+      "display": "Low insurance",
+      "aliases": ["cheap insurance"],
       "pop": 3
     },
     {
-      "id": "audi-tt-roadster",
-      "display": "Audi TT Roadster",
-      "aliases": ["Audi TT", "TT"],
-      "pop": 2
-    },
-    {
-      "id": "bmw-3-series-convertible",
-      "display": "BMW 3 Series Convertible",
-      "aliases": ["3 Series Convertible"],
-      "pop": 2
-    },
-    {
-      "id": "bmw-4-series-convertible",
-      "display": "BMW 4 Series Convertible",
-      "aliases": ["4 Series Convertible"],
+      "id": "resale-value",
+      "display": "Resale value",
+      "aliases": ["holds its value"],
       "pop": 3
     },
     {
-      "id": "mercedes-benz-slk",
-      "display": "Mercedes-Benz SLK",
-      "aliases": ["SLK"],
-      "pop": 2
-    },
-    {
-      "id": "mercedes-benz-sl",
-      "display": "Mercedes-Benz SL",
-      "aliases": ["SL"],
-      "pop": 2
-    },
-    {
-      "id": "mercedes-benz-e-class-cabriolet",
-      "display": "Mercedes-Benz E-Class Cabriolet",
-      "aliases": ["E-Class Cabriolet"],
+      "id": "easy-to-park",
+      "display": "Easy to park",
+      "aliases": [],
       "pop": 3
     },
     {
-      "id": "fiat-124-spider",
-      "display": "Fiat 124 Spider",
-      "aliases": ["124 Spider"],
-      "pop": 2
-    },
-    {
-      "id": "fiat-500c",
-      "display": "Fiat 500C",
-      "aliases": ["500C", "Fiat 500 Convertible"],
+      "id": "spec-miata-racing",
+      "display": "Spec Miata racing",
+      "aliases": ["Spec Miata"],
       "pop": 3
     },
     {
-      "id": "alfa-romeo-spider",
-      "display": "Alfa Romeo Spider",
-      "aliases": ["Alfa Spider"],
-      "pop": 2
-    },
-    {
-      "id": "pontiac-solstice",
-      "display": "Pontiac Solstice",
-      "aliases": ["Solstice"],
-      "pop": 2
-    },
-    {
-      "id": "saturn-sky",
-      "display": "Saturn Sky",
-      "aliases": ["Sky"],
-      "pop": 2
-    },
-    {
-      "id": "dodge-viper",
-      "display": "Dodge Viper",
-      "aliases": ["Viper"],
-      "pop": 2
-    },
-    {
-      "id": "plymouth-prowler",
-      "display": "Plymouth Prowler",
-      "aliases": ["Prowler"],
-      "pop": 2
-    },
-    {
-      "id": "ford-thunderbird",
-      "display": "Ford Thunderbird",
-      "aliases": ["Thunderbird"],
-      "pop": 2
-    },
-    {
-      "id": "cadillac-eldorado",
-      "display": "Cadillac Eldorado",
-      "aliases": ["Eldorado"],
+      "id": "simplicity",
+      "display": "Simplicity",
+      "aliases": ["simple"],
       "pop": 3
     },
     {
-      "id": "chevrolet-bel-air",
-      "display": "Chevrolet Bel Air",
-      "aliases": ["Bel Air"],
+      "id": "steering-feel",
+      "display": "Steering feel",
+      "aliases": ["steering"],
       "pop": 3
     },
     {
-      "id": "nissan-350z-roadster",
-      "display": "Nissan 350Z Roadster",
-      "aliases": ["350Z Roadster"],
+      "id": "shifter-feel",
+      "display": "Shifter feel",
+      "aliases": ["shifter", "short shifter"],
       "pop": 3
     },
     {
-      "id": "nissan-370z-roadster",
-      "display": "Nissan 370Z Roadster",
-      "aliases": ["370Z Roadster"],
+      "id": "50-50-weight-distribution",
+      "display": "50:50 weight distribution",
+      "aliases": ["50/50", "weight distribution"],
       "pop": 3
     },
     {
-      "id": "nissan-murano-crosscabriolet",
-      "display": "Nissan Murano CrossCabriolet",
-      "aliases": ["CrossCabriolet"],
+      "id": "two-seats",
+      "display": "Two seats",
+      "aliases": ["two-seater"],
+      "pop": 3
+    },
+    {
+      "id": "learning-car-control",
+      "display": "Learning car control",
+      "aliases": ["learn to drive fast", "learning to drive fast"],
+      "pop": 3
+    },
+    {
+      "id": "momentum-driving",
+      "display": "Momentum driving",
+      "aliases": ["slow car fast"],
       "pop": 4
     },
     {
-      "id": "volkswagen-cabrio",
-      "display": "Volkswagen Cabrio",
-      "aliases": ["Cabrio", "VW Cabriolet", "Rabbit Convertible"],
-      "pop": 3
-    },
-    {
-      "id": "volkswagen-eos",
-      "display": "Volkswagen Eos",
-      "aliases": ["Eos"],
-      "pop": 3
-    },
-    {
-      "id": "saab-900-convertible",
-      "display": "Saab 900 Convertible",
-      "aliases": ["Saab 900"],
-      "pop": 3
-    },
-    {
-      "id": "volvo-c70",
-      "display": "Volvo C70",
-      "aliases": ["C70"],
-      "pop": 3
-    },
-    {
-      "id": "lexus-sc-430",
-      "display": "Lexus SC 430",
-      "aliases": ["SC 430", "SC430"],
-      "pop": 3
-    },
-    {
-      "id": "jaguar-f-type",
-      "display": "Jaguar F-Type",
-      "aliases": ["F-Type"],
-      "pop": 2
-    },
-    {
-      "id": "jaguar-e-type",
-      "display": "Jaguar E-Type",
-      "aliases": ["E-Type"],
-      "pop": 2
-    },
-    {
-      "id": "rolls-royce-dawn",
-      "display": "Rolls-Royce Dawn",
-      "aliases": ["Dawn"],
+      "id": "jinba-ittai",
+      "display": "Jinba Ittai",
+      "aliases": ["horse and rider"],
       "pop": 4
     },
     {
-      "id": "bentley-continental-gtc",
-      "display": "Bentley Continental GTC",
-      "aliases": ["Continental GTC"],
-      "pop": 3
-    },
-    {
-      "id": "ferrari-california",
-      "display": "Ferrari California",
-      "aliases": ["California"],
-      "pop": 3
-    },
-    {
-      "id": "triumph-spitfire",
-      "display": "Triumph Spitfire",
-      "aliases": ["Spitfire"],
-      "pop": 2
-    },
-    {
-      "id": "mg-mgb",
-      "display": "MG MGB",
-      "aliases": ["MGB"],
-      "pop": 2
-    },
-    {
-      "id": "lotus-elise",
-      "display": "Lotus Elise",
-      "aliases": ["Elise"],
-      "pop": 2
-    },
-    {
-      "id": "suzuki-vitara-convertible",
-      "display": "Suzuki Vitara Convertible",
-      "aliases": ["Vitara"],
+      "id": "reviews",
+      "display": "Reviews",
+      "aliases": ["car magazines", "good reviews"],
       "pop": 4
     },
     {
-      "id": "ford-bronco",
-      "display": "Ford Bronco",
-      "aliases": ["Bronco"],
-      "pop": 2
-    },
-    {
-      "id": "smart-fortwo-cabrio",
-      "display": "Smart Fortwo Cabrio",
-      "aliases": ["Smart Cabrio"],
+      "id": "easy-to-find",
+      "display": "Easy to find",
+      "aliases": ["plenty for sale", "availability"],
       "pop": 4
     },
     {
-      "id": "buick-cascada",
-      "display": "Buick Cascada",
-      "aliases": ["Cascada"],
-      "pop": 3
-    },
-    {
-      "id": "chrysler-200-convertible",
-      "display": "Chrysler 200 Convertible",
-      "aliases": ["200 Convertible"],
-      "pop": 4
-    },
-    {
-      "id": "pontiac-g6-convertible",
-      "display": "Pontiac G6 Convertible",
-      "aliases": ["G6 Convertible"],
+      "id": "road-trips",
+      "display": "Road trips",
+      "aliases": ["road trip"],
       "pop": 4
     }
   ]
