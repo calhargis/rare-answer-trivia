@@ -98,13 +98,28 @@ dynamic route handlers are simpler. Both flags are off.
 `next.config.ts` traces `games/**/*.json` into the API functions
 (`outputFileTracingIncludes`). Pages read content at build time.
 
-## 2026-12-18 — Test mode: `REDIS_MOCK=1` and `TEST_NOW`
+## 2026-12-18 — Test mode: `REDIS_MOCK=1`, `ALLOW_TEST_CLOCK=1` and `TEST_NOW`
 
-`REDIS_MOCK=1` swaps Upstash for an in-memory store. Only then does the server
-read `TEST_NOW` (an ISO time) as its clock, so e2e tests can play the demo
-fixture's dates. Production never sets either.
+`REDIS_MOCK=1` swaps Upstash for an in-memory store. With
+`ALLOW_TEST_CLOCK=1` the server reads `TEST_NOW` (an ISO time) as its clock, so
+e2e tests can play the demo fixture's dates; the Redis-down e2e server uses the
+clock without the mock. Production sets none of these.
 
 ## 2026-12-18 — e2e builds from the fixture games
 
 CI runs `pnpm build` on the real `games/`, then a second build with
 `GAMES_DIR=tests/fixtures/games` for Playwright (`pnpm e2e:build`).
+
+## 2026-12-18 — Submit details
+
+- Every failure answers HTTP 200 `{ ok: false, error }` (plan: the client ignores it).
+- Repeated prompt indexes in one body count once; indexes past the day's prompts are ignored.
+- Rejected inputs are counted in the misses hash when their normalized form is
+  2-40 characters.
+
+## 2026-12-18 — Upstash replies are read raw
+
+The client runs with `automaticDeserialization: false`, so values stay strings
+and HGETALL comes back as `[field, value, …]`. `hashEntries()` reads both that
+and object replies. `pnpm ops:redis-check` (run against the real database on
+2026-12-18: 7/7 PASS) caught this; the in-memory mock could not.

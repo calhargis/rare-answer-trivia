@@ -25,10 +25,11 @@ afterEach(() => {
 });
 
 describe("clock", () => {
-  it("uses TEST_NOW only in mock mode", () => {
+  it("uses TEST_NOW only when ALLOW_TEST_CLOCK=1", () => {
     vi.stubEnv("TEST_NOW", "2027-01-10T15:00:00Z");
-    expect(serverNow().toISOString()).not.toBe("2027-01-10T15:00:00.000Z");
     vi.stubEnv("REDIS_MOCK", "1");
+    expect(serverNow().toISOString()).not.toBe("2027-01-10T15:00:00.000Z");
+    vi.stubEnv("ALLOW_TEST_CLOCK", "1");
     expect(serverNow().toISOString()).toBe("2027-01-10T15:00:00.000Z");
     vi.stubEnv("TEST_NOW", "garbage");
     expect(Number.isNaN(serverNow().getTime())).toBe(false);
@@ -215,6 +216,23 @@ describe("UpstashStore", () => {
     expect(await new UpstashStore(fakeRedis(1, null).redis).hash("x")).toEqual(
       {},
     );
+  });
+
+  it("reads the flat [field, value, …] reply real Upstash sends", async () => {
+    const { redis } = fakeRedis(1, [
+      "plays",
+      "2",
+      "0:red",
+      "1",
+    ] as unknown as Record<string, unknown>);
+    expect(await new UpstashStore(redis).snapshot("g", "d")).toEqual({
+      plays: 2,
+      counts: { "0:red": 1 },
+    });
+    expect(toSnapshot(["plays", "3", "dangling"])).toEqual({
+      plays: 3,
+      counts: {},
+    });
   });
 
   it("toSnapshot ignores bad values", () => {
