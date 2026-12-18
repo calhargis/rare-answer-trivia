@@ -1,0 +1,21 @@
+{
+  "id": "__PREFIX__-0003",
+  "text": "Name an example thing (3)",
+  "tags": ["example-3"],
+  "draft": true,
+  "answers": [
+    {
+      "id": "first-answer",
+      "display": "First answer",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "deep-cut",
+      "display": "Deep cut",
+      "aliases": [],
+      "pop": 5,
+      "note": "Replace these examples."
+    }
+  ]
+}
