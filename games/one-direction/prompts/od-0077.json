@@ -1,0 +1,36 @@
+{
+  "id": "od-0077",
+  "text": "Name an official One Direction book",
+  "tags": ["books"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "dare-to-dream-life-as-one-direction",
+      "display": "Dare to Dream: Life as One Direction",
+      "aliases": ["Dare to Dream"],
+      "pop": 3,
+      "note": "2011"
+    },
+    {
+      "id": "forever-young-our-official-x-factor-story",
+      "display": "Forever Young: Our Official X Factor Story",
+      "aliases": ["Forever Young"],
+      "pop": 4,
+      "note": "2011"
+    },
+    {
+      "id": "where-we-are-our-band-our-story",
+      "display": "Where We Are: Our Band, Our Story",
+      "aliases": ["Where We Are"],
+      "pop": 3,
+      "note": "2013"
+    },
+    {
+      "id": "who-we-are-our-official-autobiography",
+      "display": "Who We Are: Our Official Autobiography",
+      "aliases": ["Who We Are"],
+      "pop": 3,
+      "note": "2014"
+    }
+  ]
+}

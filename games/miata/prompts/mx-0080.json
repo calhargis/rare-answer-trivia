@@ -1,0 +1,193 @@
+{
+  "id": "mx-0080",
+  "text": "Name an aero or body part people add to a Miata",
+  "tags": ["aero", "parts"],
+  "answers": [
+    {
+      "id": "wing",
+      "display": "Wing",
+      "aliases": ["rear wing", "GT wing"],
+      "pop": 1
+    },
+    {
+      "id": "spoiler",
+      "display": "Spoiler",
+      "aliases": ["rear spoiler", "trunk spoiler", "lip spoiler"],
+      "pop": 1
+    },
+    {
+      "id": "front-lip",
+      "display": "Front lip",
+      "aliases": ["lip", "chin spoiler"],
+      "pop": 1
+    },
+    {
+      "id": "splitter",
+      "display": "Splitter",
+      "aliases": ["front splitter"],
+      "pop": 2
+    },
+    {
+      "id": "diffuser",
+      "display": "Diffuser",
+      "aliases": ["rear diffuser"],
+      "pop": 2
+    },
+    {
+      "id": "canards",
+      "display": "Canards",
+      "aliases": ["canard", "dive planes"],
+      "pop": 2
+    },
+    {
+      "id": "side-skirts",
+      "display": "Side skirts",
+      "aliases": ["side skirt", "skirts"],
+      "pop": 2
+    },
+    {
+      "id": "fender-flares",
+      "display": "Fender flares",
+      "aliases": ["flares", "overfenders", "over fenders"],
+      "pop": 2
+    },
+    {
+      "id": "widebody-kit",
+      "display": "Widebody kit",
+      "aliases": ["widebody", "wide body", "body kit"],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["hard top"],
+      "pop": 2
+    },
+    {
+      "id": "front-bumper",
+      "display": "Front bumper",
+      "aliases": ["bumper"],
+      "pop": 2
+    },
+    {
+      "id": "ducktail",
+      "display": "Ducktail",
+      "aliases": ["duck tail"],
+      "pop": 3
+    },
+    {
+      "id": "duckbill",
+      "display": "Duckbill",
+      "aliases": ["duck bill"],
+      "pop": 3
+    },
+    {
+      "id": "air-dam",
+      "display": "Air dam",
+      "aliases": ["front air dam"],
+      "pop": 3
+    },
+    {
+      "id": "hood-vents",
+      "display": "Hood vents",
+      "aliases": ["vented hood", "hood louvers"],
+      "pop": 3
+    },
+    {
+      "id": "rear-bumper",
+      "display": "Rear bumper",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "carbon-hood",
+      "display": "Carbon hood",
+      "aliases": ["hood", "carbon fiber hood"],
+      "pop": 3
+    },
+    {
+      "id": "tow-hook",
+      "display": "Tow hook",
+      "aliases": ["tow hooks", "tow strap"],
+      "pop": 3
+    },
+    {
+      "id": "wind-blocker",
+      "display": "Wind blocker",
+      "aliases": ["wind deflector", "windblocker"],
+      "pop": 3
+    },
+    {
+      "id": "racing-stripes",
+      "display": "Racing stripes",
+      "aliases": ["stripes"],
+      "pop": 3
+    },
+    {
+      "id": "decals",
+      "display": "Decals",
+      "aliases": ["stickers", "livery"],
+      "pop": 3
+    },
+    {
+      "id": "headlight-covers",
+      "display": "Headlight covers",
+      "aliases": ["headlight cover"],
+      "pop": 4
+    },
+    {
+      "id": "brake-ducts",
+      "display": "Brake ducts",
+      "aliases": ["brake duct"],
+      "pop": 4
+    },
+    {
+      "id": "undertray",
+      "display": "Undertray",
+      "aliases": ["flat bottom", "belly pan"],
+      "pop": 4
+    },
+    {
+      "id": "mirror-caps",
+      "display": "Mirror caps",
+      "aliases": ["side mirrors", "mirrors"],
+      "pop": 4
+    },
+    {
+      "id": "fastback",
+      "display": "Fastback",
+      "aliases": ["fastback hardtop"],
+      "pop": 4
+    },
+    {
+      "id": "side-vents",
+      "display": "Side vents",
+      "aliases": ["fender vents"],
+      "pop": 4
+    },
+    {
+      "id": "license-plate-relocation",
+      "display": "License plate relocation",
+      "aliases": ["plate relocation"],
+      "pop": 4
+    },
+    {
+      "id": "rear-fenders",
+      "display": "Rear fenders",
+      "aliases": ["rear quarter panels"],
+      "pop": 5
+    },
+    {
+      "id": "gurney-flap",
+      "display": "Gurney flap",
+      "aliases": ["gurney"],
+      "pop": 5
+    },
+    {
+      "id": "rear-bumper-delete",
+      "display": "Rear bumper delete",
+      "aliases": ["bumper delete"],
+      "pop": 5
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "mx-0073",
+  "text": "Name a performance tire model (brand plus model)",
+  "tags": ["tires", "models"],
+  "answers": [
+    {
+      "id": "bridgestone-potenza-re-71rs",
+      "display": "Bridgestone Potenza RE-71RS",
+      "aliases": ["RE-71RS", "RE-71R", "71RS", "71R"],
+      "pop": 1
+    },
+    {
+      "id": "michelin-pilot-sport-4s",
+      "display": "Michelin Pilot Sport 4S",
+      "aliases": ["Pilot Sport 4S", "PS4S"],
+      "pop": 1
+    },
+    {
+      "id": "falken-azenis-rt615k-plus",
+      "display": "Falken Azenis RT615K+",
+      "aliases": ["RT615K+", "RT615K", "RT615", "615K"],
+      "pop": 2
+    },
+    {
+      "id": "yokohama-advan-a052",
+      "display": "Yokohama Advan A052",
+      "aliases": ["A052"],
+      "pop": 2
+    },
+    {
+      "id": "hankook-ventus-rs4",
+      "display": "Hankook Ventus RS4",
+      "aliases": ["RS4", "Ventus RS4"],
+      "pop": 2
+    },
+    {
+      "id": "toyo-proxes-r888r",
+      "display": "Toyo Proxes R888R",
+      "aliases": ["R888R", "R888", "888"],
+      "pop": 2
+    },
+    {
+      "id": "dunlop-direzza-zii-star-spec",
+      "display": "Dunlop Direzza ZII Star Spec",
+      "aliases": ["ZII Star Spec", "Direzza ZII", "Z2 Star Spec", "Z2"],
+      "pop": 2
+    },
+    {
+      "id": "michelin-pilot-sport-4",
+      "display": "Michelin Pilot Sport 4",
+      "aliases": ["PS4", "Pilot Sport 4"],
+      "pop": 2
+    },
+    {
+      "id": "continental-extremecontact-sport",
+      "display": "Continental ExtremeContact Sport",
+      "aliases": ["ExtremeContact Sport", "ECS", "Extreme Contact Sport"],
+      "pop": 2
+    },
+    {
+      "id": "pirelli-p-zero",
+      "display": "Pirelli P Zero",
+      "aliases": ["P Zero", "PZero"],
+      "pop": 2
+    },
+    {
+      "id": "nitto-nt01",
+      "display": "Nitto NT01",
+      "aliases": ["NT01"],
+      "pop": 3
+    },
+    {
+      "id": "yokohama-advan-neova-ad08r",
+      "display": "Yokohama Advan Neova AD08R",
+      "aliases": ["AD08R", "AD08", "Neova"],
+      "pop": 3
+    },
+    {
+      "id": "hoosier-a7",
+      "display": "Hoosier A7",
+      "aliases": ["A7"],
+      "pop": 3
+    },
+    {
+      "id": "hoosier-r7",
+      "display": "Hoosier R7",
+      "aliases": ["R7"],
+      "pop": 3
+    },
+    {
+      "id": "michelin-pilot-sport-cup-2",
+      "display": "Michelin Pilot Sport Cup 2",
+      "aliases": ["Cup 2", "Pilot Sport Cup 2", "PSC2"],
+      "pop": 3
+    },
+    {
+      "id": "michelin-pilot-super-sport",
+      "display": "Michelin Pilot Super Sport",
+      "aliases": ["Pilot Super Sport", "PSS"],
+      "pop": 3
+    },
+    {
+      "id": "kumho-ecsta-v730",
+      "display": "Kumho Ecsta V730",
+      "aliases": ["V730"],
+      "pop": 3
+    },
+    {
+      "id": "nankang-cr-s",
+      "display": "Nankang CR-S",
+      "aliases": ["CR-S"],
+      "pop": 3
+    },
+    {
+      "id": "nankang-ns-2r",
+      "display": "Nankang NS-2R",
+      "aliases": ["NS-2R"],
+      "pop": 3
+    },
+    {
+      "id": "achilles-atr-sport-2",
+      "display": "Achilles ATR Sport 2",
+      "aliases": ["ATR Sport 2", "ATR Sport"],
+      "pop": 3
+    },
+    {
+      "id": "falken-azenis-rt660",
+      "display": "Falken Azenis RT660",
+      "aliases": ["RT660"],
+      "pop": 3
+    },
+    {
+      "id": "toyo-proxes-r1r",
+      "display": "Toyo Proxes R1R",
+      "aliases": ["R1R"],
+      "pop": 3
+    },
+    {
+      "id": "toyo-proxes-rr",
+      "display": "Toyo Proxes RR",
+      "aliases": ["Proxes RR"],
+      "pop": 4
+    },
+    {
+      "id": "yokohama-advan-a048",
+      "display": "Yokohama Advan A048",
+      "aliases": ["A048"],
+      "pop": 4
+    },
+    {
+      "id": "dunlop-direzza-03g",
+      "display": "Dunlop Direzza 03G",
+      "aliases": ["03G"],
+      "pop": 4
+    },
+    {
+      "id": "kumho-ecsta-v720",
+      "display": "Kumho Ecsta V720",
+      "aliases": ["V720"],
+      "pop": 4
+    },
+    {
+      "id": "federal-595rs-rr",
+      "display": "Federal 595RS-RR",
+      "aliases": ["595RS-RR", "595 RS-RR"],
+      "pop": 4
+    },
+    {
+      "id": "federal-595rs-pro",
+      "display": "Federal 595RS-PRO",
+      "aliases": ["595RS-PRO", "RSPro"],
+      "pop": 4
+    },
+    {
+      "id": "nankang-ar-1",
+      "display": "Nankang AR-1",
+      "aliases": ["AR-1"],
+      "pop": 4
+    },
+    {
+      "id": "falken-azenis-fk510",
+      "display": "Falken Azenis FK510",
+      "aliases": ["FK510", "Azenis FK510"],
+      "pop": 4
+    },
+    {
+      "id": "bridgestone-potenza-sport",
+      "display": "Bridgestone Potenza Sport",
+      "aliases": ["Potenza Sport"],
+      "pop": 4
+    },
+    {
+      "id": "goodyear-eagle-f1-supercar-3",
+      "display": "Goodyear Eagle F1 SuperCar 3",
+      "aliases": ["Supercar 3", "F1 Supercar 3"],
+      "pop": 4
+    },
+    {
+      "id": "pirelli-p-zero-trofeo-r",
+      "display": "Pirelli P Zero Trofeo R",
+      "aliases": ["Trofeo R"],
+      "pop": 4
+    },
+    {
+      "id": "yokohama-advan-fleva-v701",
+      "display": "Yokohama Advan Fleva V701",
+      "aliases": ["Fleva", "V701"],
+      "pop": 4
+    },
+    {
+      "id": "toyo-proxes-sport",
+      "display": "Toyo Proxes Sport",
+      "aliases": ["Proxes Sport"],
+      "pop": 4
+    },
+    {
+      "id": "hoosier-sm7",
+      "display": "Hoosier SM7",
+      "aliases": ["SM7"],
+      "pop": 4
+    },
+    {
+      "id": "continental-extremecontact-force",
+      "display": "Continental ExtremeContact Force",
+      "aliases": ["ExtremeContact Force"],
+      "pop": 5
+    }
+  ]
+}

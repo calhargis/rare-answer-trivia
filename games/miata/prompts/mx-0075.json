@@ -1,0 +1,187 @@
+{
+  "id": "mx-0075",
+  "text": "Name a suspension part people upgrade on a Miata",
+  "tags": ["suspension", "parts"],
+  "answers": [
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": ["coilover", "coils"],
+      "pop": 1
+    },
+    {
+      "id": "springs",
+      "display": "Springs",
+      "aliases": ["lowering springs", "spring"],
+      "pop": 1
+    },
+    {
+      "id": "shocks",
+      "display": "Shocks",
+      "aliases": ["shock absorbers", "dampers", "shock"],
+      "pop": 1
+    },
+    {
+      "id": "sway-bars",
+      "display": "Sway bars",
+      "aliases": ["sway bar", "anti-roll bar", "swaybar", "stabilizer bar"],
+      "pop": 1
+    },
+    {
+      "id": "struts",
+      "display": "Struts",
+      "aliases": ["strut"],
+      "pop": 2
+    },
+    {
+      "id": "end-links",
+      "display": "End links",
+      "aliases": ["sway bar end links", "endlinks"],
+      "pop": 2
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["poly bushings", "polyurethane bushings", "bushing"],
+      "pop": 2
+    },
+    {
+      "id": "strut-tower-bar",
+      "display": "Strut tower bar",
+      "aliases": ["strut bar", "strut brace", "tower brace"],
+      "pop": 2
+    },
+    {
+      "id": "control-arms",
+      "display": "Control arms",
+      "aliases": ["control arm", "a-arms", "upper control arms"],
+      "pop": 2
+    },
+    {
+      "id": "lowering-kit",
+      "display": "Lowering kit",
+      "aliases": ["lowering"],
+      "pop": 2
+    },
+    {
+      "id": "frame-rails",
+      "display": "Frame rails",
+      "aliases": ["frame rail", "subframe connectors"],
+      "pop": 3
+    },
+    {
+      "id": "camber-plates",
+      "display": "Camber plates",
+      "aliases": ["camber plate"],
+      "pop": 3
+    },
+    {
+      "id": "bump-stops",
+      "display": "Bump stops",
+      "aliases": ["bump stop"],
+      "pop": 3
+    },
+    {
+      "id": "top-mounts",
+      "display": "Top mounts",
+      "aliases": ["top hats", "shock mounts"],
+      "pop": 3
+    },
+    {
+      "id": "ball-joints",
+      "display": "Ball joints",
+      "aliases": ["ball joint"],
+      "pop": 3
+    },
+    {
+      "id": "tie-rods",
+      "display": "Tie rods",
+      "aliases": ["tie rod ends", "tie rod"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["hub bearings", "hubs"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-spacers",
+      "display": "Wheel spacers",
+      "aliases": ["spacers"],
+      "pop": 3
+    },
+    {
+      "id": "air-suspension",
+      "display": "Air suspension",
+      "aliases": ["air ride", "bags", "air bags"],
+      "pop": 3
+    },
+    {
+      "id": "butterfly-brace",
+      "display": "Butterfly brace",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "camber-bolts",
+      "display": "Camber bolts",
+      "aliases": ["eccentric bolts", "offset bolts"],
+      "pop": 4
+    },
+    {
+      "id": "roll-center-adjusters",
+      "display": "Roll center adjusters",
+      "aliases": ["roll center adjuster"],
+      "pop": 4
+    },
+    {
+      "id": "steering-rack",
+      "display": "Steering rack",
+      "aliases": ["power steering rack", "manual rack"],
+      "pop": 4
+    },
+    {
+      "id": "subframe-brace",
+      "display": "Subframe brace",
+      "aliases": ["subframe", "subframe bushings"],
+      "pop": 4
+    },
+    {
+      "id": "rear-toe-arms",
+      "display": "Rear toe arms",
+      "aliases": ["toe arms", "toe links"],
+      "pop": 4
+    },
+    {
+      "id": "bump-steer-kit",
+      "display": "Bump steer kit",
+      "aliases": ["bumpsteer"],
+      "pop": 5
+    },
+    {
+      "id": "diff-mount-bushings",
+      "display": "Diff mount bushings",
+      "aliases": ["diff mount", "differential mount"],
+      "pop": 4
+    },
+    {
+      "id": "ppf-bushings",
+      "display": "PPF bushings",
+      "aliases": ["power plant frame bushings", "PPF"],
+      "pop": 4
+    },
+    {
+      "id": "steering-rack-bushings",
+      "display": "Steering rack bushings",
+      "aliases": ["rack bushings"],
+      "pop": 4
+    },
+    {
+      "id": "coilover-sleeves",
+      "display": "Coilover sleeves",
+      "aliases": ["slip-on coilovers"],
+      "pop": 4
+    }
+  ]
+}

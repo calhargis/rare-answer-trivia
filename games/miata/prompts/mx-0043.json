@@ -1,0 +1,265 @@
+{
+  "id": "mx-0043",
+  "text": "Name a factory option or package you could get on a Miata",
+  "tags": ["options", "all-gens"],
+  "answers": [
+    {
+      "id": "removable-hardtop",
+      "display": "Removable hardtop",
+      "aliases": ["hardtop", "hard top", "factory hardtop"],
+      "pop": 1
+    },
+    {
+      "id": "air-conditioning",
+      "display": "Air conditioning",
+      "aliases": ["ac", "air con"],
+      "pop": 1
+    },
+    {
+      "id": "automatic-transmission",
+      "display": "Automatic transmission",
+      "aliases": ["automatic", "auto"],
+      "pop": 1
+    },
+    {
+      "id": "limited-slip-differential",
+      "display": "Limited-slip differential",
+      "aliases": ["lsd", "limited slip"],
+      "pop": 2
+    },
+    {
+      "id": "power-steering",
+      "display": "Power steering",
+      "aliases": [],
+      "pop": 2,
+      "note": "Option on early NA cars"
+    },
+    {
+      "id": "power-windows",
+      "display": "Power windows",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": ["cruise"],
+      "pop": 2
+    },
+    {
+      "id": "leather-seats",
+      "display": "Leather seats",
+      "aliases": ["leather"],
+      "pop": 2
+    },
+    {
+      "id": "alloy-wheels",
+      "display": "Alloy wheels",
+      "aliases": ["alloys"],
+      "pop": 2
+    },
+    {
+      "id": "anti-lock-brakes",
+      "display": "Anti-lock brakes",
+      "aliases": ["abs"],
+      "pop": 3
+    },
+    {
+      "id": "bose-stereo",
+      "display": "Bose stereo",
+      "aliases": ["bose", "bose audio", "bose sound system"],
+      "pop": 2
+    },
+    {
+      "id": "heated-seats",
+      "display": "Heated seats",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "navigation",
+      "display": "Navigation",
+      "aliases": ["nav", "gps"],
+      "pop": 3
+    },
+    {
+      "id": "rear-spoiler",
+      "display": "Rear spoiler",
+      "aliases": ["spoiler", "wing", "rear lip"],
+      "pop": 3
+    },
+    {
+      "id": "fog-lights",
+      "display": "Fog lights",
+      "aliases": ["fogs", "fog lamps"],
+      "pop": 3
+    },
+    {
+      "id": "bilstein-shocks",
+      "display": "Bilstein shocks",
+      "aliases": ["bilsteins", "bilstein"],
+      "pop": 3
+    },
+    {
+      "id": "brembo-brakes",
+      "display": "Brembo brakes",
+      "aliases": ["brembos", "brembo"],
+      "pop": 3
+    },
+    {
+      "id": "bbs-wheels",
+      "display": "BBS wheels",
+      "aliases": ["bbs"],
+      "pop": 3
+    },
+    {
+      "id": "recaro-seats",
+      "display": "Recaro seats",
+      "aliases": ["recaros", "recaro"],
+      "pop": 3
+    },
+    {
+      "id": "6-speed-manual",
+      "display": "6-speed manual",
+      "aliases": ["6 speed", "6speed", "six speed"],
+      "pop": 3,
+      "note": "NB option"
+    },
+    {
+      "id": "wind-blocker",
+      "display": "Wind blocker",
+      "aliases": ["wind deflector", "windblocker"],
+      "pop": 3
+    },
+    {
+      "id": "cd-player",
+      "display": "CD player",
+      "aliases": ["cd"],
+      "pop": 3
+    },
+    {
+      "id": "power-mirrors",
+      "display": "Power mirrors",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "keyless-entry",
+      "display": "Keyless entry",
+      "aliases": ["remote keyless entry"],
+      "pop": 3
+    },
+    {
+      "id": "power-retractable-hard-top",
+      "display": "Power Retractable Hard Top",
+      "aliases": ["prht", "retractable hardtop", "rht"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "strut-tower-brace",
+      "display": "Strut tower brace",
+      "aliases": ["strut bar", "front brace"],
+      "pop": 4
+    },
+    {
+      "id": "front-air-dam",
+      "display": "Front air dam",
+      "aliases": ["air dam", "front lip"],
+      "pop": 4
+    },
+    {
+      "id": "package-a",
+      "display": "Package A",
+      "aliases": ["a package"],
+      "pop": 4,
+      "note": "NA, US"
+    },
+    {
+      "id": "package-b",
+      "display": "Package B",
+      "aliases": ["b package"],
+      "pop": 4,
+      "note": "NA, US"
+    },
+    {
+      "id": "package-c",
+      "display": "Package C",
+      "aliases": ["c package"],
+      "pop": 4,
+      "note": "NA, US"
+    },
+    {
+      "id": "r-package",
+      "display": "R Package",
+      "aliases": ["r pkg"],
+      "pop": 4,
+      "note": "NA, US"
+    },
+    {
+      "id": "touring-package",
+      "display": "Touring Package",
+      "aliases": [],
+      "pop": 4,
+      "note": "NB, US"
+    },
+    {
+      "id": "leather-package",
+      "display": "Leather Package",
+      "aliases": [],
+      "pop": 4,
+      "note": "NB, US"
+    },
+    {
+      "id": "sport-package",
+      "display": "Sport Package",
+      "aliases": [],
+      "pop": 4,
+      "note": "US"
+    },
+    {
+      "id": "suspension-package",
+      "display": "Suspension Package",
+      "aliases": ["suspension pack"],
+      "pop": 4,
+      "note": "NB and NC, US"
+    },
+    {
+      "id": "premium-package",
+      "display": "Premium Package",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "convenience-package",
+      "display": "Convenience Package",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "appearance-package",
+      "display": "Appearance Package",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "i-activsense-package",
+      "display": "i-ACTIVSENSE Package",
+      "aliases": ["iactivsense"],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "brembo-bbs-recaro-package",
+      "display": "Brembo/BBS/Recaro Package",
+      "aliases": [
+        "bbs brembo package",
+        "brembo bbs package",
+        "brembo bbs recaro package",
+        "bbr package"
+      ],
+      "pop": 4,
+      "note": "ND Club option"
+    }
+  ]
+}

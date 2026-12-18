@@ -1,0 +1,288 @@
+{
+  "id": "mx-0065",
+  "text": "Name a popular Miata modification",
+  "tags": ["aftermarket", "mods"],
+  "answers": [
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": ["coilover", "coils"],
+      "pop": 1
+    },
+    {
+      "id": "wheels",
+      "display": "Wheels",
+      "aliases": ["aftermarket wheels", "new wheels", "rims"],
+      "pop": 1
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": ["cat-back exhaust", "catback", "cat back"],
+      "pop": 1
+    },
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["turbo kit", "turbocharger", "turbocharged"],
+      "pop": 1
+    },
+    {
+      "id": "intake",
+      "display": "Intake",
+      "aliases": ["cold air intake", "air intake", "CAI"],
+      "pop": 2
+    },
+    {
+      "id": "supercharger",
+      "display": "Supercharger",
+      "aliases": ["supercharger kit", "supercharged"],
+      "pop": 2
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": ["roll hoop", "rollbar"],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["hard top"],
+      "pop": 2
+    },
+    {
+      "id": "lowering-springs",
+      "display": "Lowering springs",
+      "aliases": ["lowering", "lowered", "springs", "drop springs"],
+      "pop": 2
+    },
+    {
+      "id": "sway-bars",
+      "display": "Sway bars",
+      "aliases": ["sway bar", "anti-roll bar", "swaybar", "anti-roll bars"],
+      "pop": 2
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": ["aftermarket steering wheel", "new steering wheel"],
+      "pop": 2
+    },
+    {
+      "id": "short-shifter",
+      "display": "Short shifter",
+      "aliases": ["short throw shifter", "shifter"],
+      "pop": 2
+    },
+    {
+      "id": "engine-swap",
+      "display": "Engine swap",
+      "aliases": ["swap", "motor swap"],
+      "pop": 2
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": ["sticky tires", "new tires", "performance tires"],
+      "pop": 2
+    },
+    {
+      "id": "seats",
+      "display": "Seats",
+      "aliases": ["racing seats", "bucket seats", "race seat"],
+      "pop": 2
+    },
+    {
+      "id": "lsd",
+      "display": "LSD",
+      "aliases": [
+        "limited slip differential",
+        "limited-slip diff",
+        "limited slip"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "headers",
+      "display": "Headers",
+      "aliases": ["header", "exhaust manifold"],
+      "pop": 3
+    },
+    {
+      "id": "ecu-tune",
+      "display": "ECU tune",
+      "aliases": ["tune", "tuning", "ecu", "reflash"],
+      "pop": 3
+    },
+    {
+      "id": "brake-pads",
+      "display": "Brake pads",
+      "aliases": ["brakes", "brake upgrade", "performance brake pads"],
+      "pop": 3
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": ["shifter knob", "weighted shift knob"],
+      "pop": 3
+    },
+    {
+      "id": "ls-swap",
+      "display": "LS swap",
+      "aliases": ["V8 swap", "LS"],
+      "pop": 3
+    },
+    {
+      "id": "strut-tower-bar",
+      "display": "Strut tower bar",
+      "aliases": ["strut bar", "strut brace"],
+      "pop": 3
+    },
+    {
+      "id": "wing",
+      "display": "Wing",
+      "aliases": ["rear wing", "spoiler"],
+      "pop": 3
+    },
+    {
+      "id": "front-lip",
+      "display": "Front lip",
+      "aliases": ["lip", "front splitter", "splitter", "air dam"],
+      "pop": 3
+    },
+    {
+      "id": "body-kit",
+      "display": "Body kit",
+      "aliases": ["aero kit"],
+      "pop": 3
+    },
+    {
+      "id": "widebody",
+      "display": "Widebody",
+      "aliases": ["wide body", "widebody kit", "wide body kit"],
+      "pop": 3
+    },
+    {
+      "id": "wind-blocker",
+      "display": "Wind blocker",
+      "aliases": ["wind deflector", "windblocker", "wind screen"],
+      "pop": 3
+    },
+    {
+      "id": "led-headlights",
+      "display": "LED headlights",
+      "aliases": ["headlights", "led lights", "headlight upgrade"],
+      "pop": 3
+    },
+    {
+      "id": "weight-reduction",
+      "display": "Weight reduction",
+      "aliases": ["weight savings", "stripped interior", "gutted interior"],
+      "pop": 3
+    },
+    {
+      "id": "lightweight-flywheel",
+      "display": "Lightweight flywheel",
+      "aliases": ["flywheel"],
+      "pop": 3
+    },
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": ["clutch upgrade", "performance clutch"],
+      "pop": 3
+    },
+    {
+      "id": "k-swap",
+      "display": "K swap",
+      "aliases": ["K24 swap", "K-series swap", "K24"],
+      "pop": 3
+    },
+    {
+      "id": "big-brake-kit",
+      "display": "Big brake kit",
+      "aliases": ["bbk"],
+      "pop": 4
+    },
+    {
+      "id": "frame-rails",
+      "display": "Frame rails",
+      "aliases": ["frame rail"],
+      "pop": 4
+    },
+    {
+      "id": "harness",
+      "display": "Harness",
+      "aliases": ["harnesses", "racing harness", "4-point harness"],
+      "pop": 4
+    },
+    {
+      "id": "polyurethane-bushings",
+      "display": "Polyurethane bushings",
+      "aliases": ["bushings", "poly bushings"],
+      "pop": 4
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": ["engine oil cooler"],
+      "pop": 4
+    },
+    {
+      "id": "aluminum-radiator",
+      "display": "Aluminum radiator",
+      "aliases": ["radiator"],
+      "pop": 4
+    },
+    {
+      "id": "gauges",
+      "display": "Gauges",
+      "aliases": ["gauge pod", "boost gauge", "aftermarket gauges"],
+      "pop": 4
+    },
+    {
+      "id": "stereo",
+      "display": "Stereo",
+      "aliases": ["head unit", "radio", "aftermarket stereo"],
+      "pop": 4
+    },
+    {
+      "id": "fender-flares",
+      "display": "Fender flares",
+      "aliases": ["flares", "overfenders"],
+      "pop": 4
+    },
+    {
+      "id": "sleepy-eyes",
+      "display": "Sleepy eyes",
+      "aliases": ["sleepy eye", "sleepy eye mod", "half-open headlights"],
+      "pop": 4,
+      "note": "NA pop-up trick: lights parked part-way up"
+    },
+    {
+      "id": "hood-vents",
+      "display": "Hood vents",
+      "aliases": ["vented hood"],
+      "pop": 4
+    },
+    {
+      "id": "tow-hook",
+      "display": "Tow hook",
+      "aliases": ["tow hooks"],
+      "pop": 4
+    },
+    {
+      "id": "itbs",
+      "display": "ITBs",
+      "aliases": ["individual throttle bodies", "itb"],
+      "pop": 4
+    },
+    {
+      "id": "battery-relocation",
+      "display": "Battery relocation",
+      "aliases": ["relocated battery"],
+      "pop": 5
+    }
+  ]
+}

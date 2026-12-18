@@ -1,0 +1,215 @@
+{
+  "id": "mx-0062",
+  "text": "Name a part of a Miata intake, exhaust or fuel system",
+  "tags": ["intake", "parts"],
+  "answers": [
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "airbox",
+      "display": "Airbox",
+      "aliases": ["air box"],
+      "pop": 2
+    },
+    {
+      "id": "intake-pipe",
+      "display": "Intake pipe",
+      "aliases": ["intake tube", "intake hose", "intake"],
+      "pop": 2
+    },
+    {
+      "id": "throttle-body",
+      "display": "Throttle body",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "intake-manifold",
+      "display": "Intake manifold",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "mass-airflow-sensor",
+      "display": "Mass airflow sensor",
+      "aliases": ["maf", "maf sensor"],
+      "pop": 3
+    },
+    {
+      "id": "air-flow-meter",
+      "display": "Air flow meter",
+      "aliases": ["afm", "vane meter", "flapper"],
+      "pop": 4,
+      "note": "NA"
+    },
+    {
+      "id": "idle-air-control-valve",
+      "display": "Idle air control valve",
+      "aliases": ["iac", "iac valve"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-manifold",
+      "display": "Exhaust manifold",
+      "aliases": ["header", "headers"],
+      "pop": 2
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat", "catalyst"],
+      "pop": 1
+    },
+    {
+      "id": "muffler",
+      "display": "Muffler",
+      "aliases": ["silencer"],
+      "pop": 1
+    },
+    {
+      "id": "mid-pipe",
+      "display": "Mid-pipe",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "downpipe",
+      "display": "Downpipe",
+      "aliases": ["down pipe"],
+      "pop": 3
+    },
+    {
+      "id": "resonator",
+      "display": "Resonator",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tailpipe",
+      "display": "Tailpipe",
+      "aliases": ["exhaust tip", "exhaust tips"],
+      "pop": 2
+    },
+    {
+      "id": "exhaust-hangers",
+      "display": "Exhaust hangers",
+      "aliases": ["hangers"],
+      "pop": 3
+    },
+    {
+      "id": "heat-shield",
+      "display": "Heat shield",
+      "aliases": ["heat shields"],
+      "pop": 3
+    },
+    {
+      "id": "oxygen-sensor",
+      "display": "Oxygen sensor",
+      "aliases": ["o2 sensor", "lambda sensor"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-tank",
+      "display": "Fuel tank",
+      "aliases": ["gas tank"],
+      "pop": 1
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["gas pump"],
+      "pop": 1
+    },
+    {
+      "id": "fuel-filter",
+      "display": "Fuel filter",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fuel-lines",
+      "display": "Fuel lines",
+      "aliases": ["fuel line", "fuel hoses"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-rail",
+      "display": "Fuel rail",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fuel-injectors",
+      "display": "Fuel injectors",
+      "aliases": ["injectors", "injector"],
+      "pop": 1
+    },
+    {
+      "id": "fuel-pressure-regulator",
+      "display": "Fuel pressure regulator",
+      "aliases": ["fpr"],
+      "pop": 3
+    },
+    {
+      "id": "gas-cap",
+      "display": "Gas cap",
+      "aliases": ["fuel cap"],
+      "pop": 2
+    },
+    {
+      "id": "filler-neck",
+      "display": "Filler neck",
+      "aliases": ["fuel filler neck"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-sending-unit",
+      "display": "Fuel sending unit",
+      "aliases": ["fuel level sender", "sending unit"],
+      "pop": 4
+    },
+    {
+      "id": "charcoal-canister",
+      "display": "Charcoal canister",
+      "aliases": ["evap canister", "evap"],
+      "pop": 4
+    },
+    {
+      "id": "pcv-valve",
+      "display": "PCV valve",
+      "aliases": ["pcv"],
+      "pop": 4
+    },
+    {
+      "id": "turbocharger",
+      "display": "Turbocharger",
+      "aliases": ["turbo"],
+      "pop": 3,
+      "note": "Mazdaspeed MX-5"
+    },
+    {
+      "id": "intercooler",
+      "display": "Intercooler",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mazdaspeed MX-5"
+    },
+    {
+      "id": "throttle-cable",
+      "display": "Throttle cable",
+      "aliases": [],
+      "pop": 3,
+      "note": "NA and NB"
+    },
+    {
+      "id": "exhaust-gaskets",
+      "display": "Exhaust gaskets",
+      "aliases": ["exhaust gasket"],
+      "pop": 4
+    }
+  ]
+}

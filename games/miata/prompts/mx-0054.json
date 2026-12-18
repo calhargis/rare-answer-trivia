@@ -1,0 +1,211 @@
+{
+  "id": "mx-0054",
+  "text": "Name a gauge, warning light or readout in a Miata instrument cluster",
+  "tags": ["interior", "gauges"],
+  "answers": [
+    {
+      "id": "tachometer",
+      "display": "Tachometer",
+      "aliases": ["tach", "rev counter"],
+      "pop": 1
+    },
+    {
+      "id": "speedometer",
+      "display": "Speedometer",
+      "aliases": ["speedo"],
+      "pop": 1
+    },
+    {
+      "id": "odometer",
+      "display": "Odometer",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "fuel-gauge",
+      "display": "Fuel gauge",
+      "aliases": ["gas gauge"],
+      "pop": 1
+    },
+    {
+      "id": "coolant-temperature-gauge",
+      "display": "Coolant temperature gauge",
+      "aliases": ["temp gauge", "temperature gauge", "water temp gauge"],
+      "pop": 1
+    },
+    {
+      "id": "oil-pressure-gauge",
+      "display": "Oil pressure gauge",
+      "aliases": ["oil gauge"],
+      "pop": 2
+    },
+    {
+      "id": "trip-meter",
+      "display": "Trip meter",
+      "aliases": ["trip odometer", "trip"],
+      "pop": 2
+    },
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": ["cel", "engine light", "malfunction indicator lamp"],
+      "pop": 1
+    },
+    {
+      "id": "oil-pressure-warning-light",
+      "display": "Oil pressure warning light",
+      "aliases": ["oil light", "low oil pressure light"],
+      "pop": 2
+    },
+    {
+      "id": "battery-light",
+      "display": "Battery light",
+      "aliases": ["charging light", "charge warning light"],
+      "pop": 2
+    },
+    {
+      "id": "brake-warning-light",
+      "display": "Brake warning light",
+      "aliases": ["brake light", "parking brake light"],
+      "pop": 2
+    },
+    {
+      "id": "abs-light",
+      "display": "ABS light",
+      "aliases": ["abs warning"],
+      "pop": 2
+    },
+    {
+      "id": "airbag-light",
+      "display": "Airbag light",
+      "aliases": ["srs light", "airbag warning light"],
+      "pop": 2
+    },
+    {
+      "id": "seatbelt-warning-light",
+      "display": "Seatbelt warning light",
+      "aliases": ["seatbelt light", "seat belt reminder"],
+      "pop": 2
+    },
+    {
+      "id": "turn-signal-indicators",
+      "display": "Turn signal indicators",
+      "aliases": ["turn signal arrows", "blinker lights", "turn signals"],
+      "pop": 1
+    },
+    {
+      "id": "high-beam-indicator",
+      "display": "High beam indicator",
+      "aliases": ["high beam light", "brights indicator"],
+      "pop": 2
+    },
+    {
+      "id": "low-fuel-light",
+      "display": "Low fuel light",
+      "aliases": ["low fuel warning", "fuel light"],
+      "pop": 2
+    },
+    {
+      "id": "door-ajar-light",
+      "display": "Door ajar light",
+      "aliases": ["door open light"],
+      "pop": 3
+    },
+    {
+      "id": "trunk-open-light",
+      "display": "Trunk open light",
+      "aliases": ["trunk ajar light"],
+      "pop": 3
+    },
+    {
+      "id": "dsc-light",
+      "display": "DSC light",
+      "aliases": [
+        "traction control light",
+        "tcs light",
+        "stability control light"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cruise-control-indicator",
+      "display": "Cruise control indicator",
+      "aliases": ["cruise light"],
+      "pop": 3
+    },
+    {
+      "id": "tpms-light",
+      "display": "TPMS light",
+      "aliases": ["tire pressure light", "low tire pressure warning"],
+      "pop": 3
+    },
+    {
+      "id": "gear-position-indicator",
+      "display": "Gear position indicator",
+      "aliases": ["prnd", "gear indicator"],
+      "pop": 3
+    },
+    {
+      "id": "shift-indicator",
+      "display": "Shift indicator",
+      "aliases": ["upshift indicator", "shift light"],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "outside-temperature",
+      "display": "Outside temperature",
+      "aliases": ["outside temp", "ambient temperature"],
+      "pop": 3
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fuel-economy-readout",
+      "display": "Fuel economy readout",
+      "aliases": ["mpg", "fuel economy", "average fuel economy"],
+      "pop": 3
+    },
+    {
+      "id": "distance-to-empty",
+      "display": "Distance to empty",
+      "aliases": ["range", "miles to empty"],
+      "pop": 3
+    },
+    {
+      "id": "security-light",
+      "display": "Security light",
+      "aliases": ["immobilizer light", "key light"],
+      "pop": 4
+    },
+    {
+      "id": "headlights-on-indicator",
+      "display": "Headlights on indicator",
+      "aliases": ["headlight indicator", "lights on indicator"],
+      "pop": 3
+    },
+    {
+      "id": "fog-light-indicator",
+      "display": "Fog light indicator",
+      "aliases": ["fog light light"],
+      "pop": 4
+    },
+    {
+      "id": "low-coolant-temperature-light",
+      "display": "Low coolant temperature light",
+      "aliases": ["blue temp light", "cold engine light"],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "master-warning-light",
+      "display": "Master warning light",
+      "aliases": ["master warning"],
+      "pop": 4
+    }
+  ]
+}

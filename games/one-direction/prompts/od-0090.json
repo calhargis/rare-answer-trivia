@@ -1,0 +1,32 @@
+{
+  "id": "od-0090",
+  "text": "Name a One Direction song that Ed Sheeran wrote or co-wrote",
+  "tags": ["credits", "ed-sheeran"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "moments",
+      "display": "Moments",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "little-things",
+      "display": "Little Things",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "over-again",
+      "display": "Over Again",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "eighteen",
+      "display": "18",
+      "aliases": ["Eighteen"],
+      "pop": 2
+    }
+  ]
+}

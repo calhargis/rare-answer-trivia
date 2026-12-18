@@ -1,0 +1,250 @@
+{
+  "id": "mx-0050",
+  "text": "Name a switch, knob, lever or pedal in a Miata cabin",
+  "tags": ["interior", "controls"],
+  "answers": [
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "gear-shifter",
+      "display": "Gear shifter",
+      "aliases": ["shifter", "gear stick", "shift lever", "stick"],
+      "pop": 1
+    },
+    {
+      "id": "gas-pedal",
+      "display": "Gas pedal",
+      "aliases": ["accelerator", "throttle pedal", "accelerator pedal"],
+      "pop": 1
+    },
+    {
+      "id": "brake-pedal",
+      "display": "Brake pedal",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "clutch-pedal",
+      "display": "Clutch pedal",
+      "aliases": ["clutch"],
+      "pop": 1
+    },
+    {
+      "id": "parking-brake-lever",
+      "display": "Parking brake lever",
+      "aliases": ["handbrake", "e-brake", "emergency brake", "parking brake"],
+      "pop": 1
+    },
+    {
+      "id": "horn",
+      "display": "Horn",
+      "aliases": ["horn button"],
+      "pop": 1
+    },
+    {
+      "id": "turn-signal-stalk",
+      "display": "Turn signal stalk",
+      "aliases": ["turn signal", "blinker stalk", "indicator stalk"],
+      "pop": 2
+    },
+    {
+      "id": "wiper-stalk",
+      "display": "Wiper stalk",
+      "aliases": ["wiper switch", "wipers"],
+      "pop": 2
+    },
+    {
+      "id": "headlight-switch",
+      "display": "Headlight switch",
+      "aliases": ["light switch", "headlights"],
+      "pop": 2
+    },
+    {
+      "id": "pop-up-retract-button",
+      "display": "Pop-up retract button",
+      "aliases": [
+        "retract button",
+        "pop-up button",
+        "headlight retractor switch"
+      ],
+      "pop": 4,
+      "note": "NA"
+    },
+    {
+      "id": "hazard-switch",
+      "display": "Hazard switch",
+      "aliases": ["hazards", "hazard lights", "hazard button"],
+      "pop": 2
+    },
+    {
+      "id": "window-switches",
+      "display": "Window switches",
+      "aliases": ["power window switch", "window switch"],
+      "pop": 2
+    },
+    {
+      "id": "window-crank",
+      "display": "Window crank",
+      "aliases": ["window cranks", "crank windows"],
+      "pop": 3,
+      "note": "NA without power windows"
+    },
+    {
+      "id": "mirror-adjuster",
+      "display": "Mirror adjuster",
+      "aliases": ["mirror switch", "mirror control"],
+      "pop": 3
+    },
+    {
+      "id": "ignition",
+      "display": "Ignition",
+      "aliases": ["ignition switch", "key"],
+      "pop": 2
+    },
+    {
+      "id": "start-button",
+      "display": "Start button",
+      "aliases": ["push button start", "start stop button"],
+      "pop": 2
+    },
+    {
+      "id": "fan-speed-knob",
+      "display": "Fan speed knob",
+      "aliases": ["fan knob", "blower switch", "fan control"],
+      "pop": 2
+    },
+    {
+      "id": "temperature-knob",
+      "display": "Temperature knob",
+      "aliases": ["temp knob", "temperature control"],
+      "pop": 2
+    },
+    {
+      "id": "ac-button",
+      "display": "AC button",
+      "aliases": ["ac switch"],
+      "pop": 2
+    },
+    {
+      "id": "recirculation-button",
+      "display": "Recirculation button",
+      "aliases": ["recirc", "recirculation"],
+      "pop": 3
+    },
+    {
+      "id": "rear-defrost-button",
+      "display": "Rear defrost button",
+      "aliases": ["defrost button", "defroster switch"],
+      "pop": 3
+    },
+    {
+      "id": "radio-volume-knob",
+      "display": "Radio volume knob",
+      "aliases": ["volume knob", "volume"],
+      "pop": 2
+    },
+    {
+      "id": "cruise-control-buttons",
+      "display": "Cruise control buttons",
+      "aliases": ["cruise control", "cruise buttons"],
+      "pop": 2
+    },
+    {
+      "id": "trunk-release",
+      "display": "Trunk release",
+      "aliases": ["trunk opener", "trunk button"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-door-release",
+      "display": "Fuel door release",
+      "aliases": ["gas door release", "fuel lid opener"],
+      "pop": 3
+    },
+    {
+      "id": "hood-release",
+      "display": "Hood release",
+      "aliases": ["hood latch", "bonnet release"],
+      "pop": 3
+    },
+    {
+      "id": "top-latches",
+      "display": "Top latches",
+      "aliases": ["roof latches", "soft top latches", "latch"],
+      "pop": 2
+    },
+    {
+      "id": "seat-adjuster-lever",
+      "display": "Seat adjuster lever",
+      "aliases": ["seat lever", "seat slider", "seat adjust"],
+      "pop": 3
+    },
+    {
+      "id": "seatback-recline-lever",
+      "display": "Seatback recline lever",
+      "aliases": ["recline lever", "seat recline"],
+      "pop": 3
+    },
+    {
+      "id": "seat-heater-switches",
+      "display": "Seat heater switches",
+      "aliases": ["heated seat switch", "seat heater"],
+      "pop": 3
+    },
+    {
+      "id": "dsc-off-button",
+      "display": "DSC off button",
+      "aliases": ["traction control button", "dsc off", "tcs off"],
+      "pop": 3
+    },
+    {
+      "id": "trip-meter-reset",
+      "display": "Trip meter reset",
+      "aliases": ["trip reset", "odometer button"],
+      "pop": 3
+    },
+    {
+      "id": "dimmer-switch",
+      "display": "Dimmer switch",
+      "aliases": ["dash dimmer", "brightness knob"],
+      "pop": 4
+    },
+    {
+      "id": "paddle-shifters",
+      "display": "Paddle shifters",
+      "aliases": ["paddles"],
+      "pop": 3,
+      "note": "Automatic NC and ND"
+    },
+    {
+      "id": "commander-knob",
+      "display": "Commander knob",
+      "aliases": ["mazda connect knob", "infotainment knob"],
+      "pop": 3,
+      "note": "ND"
+    },
+    {
+      "id": "rf-roof-switch",
+      "display": "RF roof switch",
+      "aliases": ["roof switch", "top button"],
+      "pop": 3,
+      "note": "RF and PRHT"
+    },
+    {
+      "id": "steering-wheel-audio-buttons",
+      "display": "Steering wheel audio buttons",
+      "aliases": ["audio controls"],
+      "pop": 3
+    },
+    {
+      "id": "dead-pedal",
+      "display": "Dead pedal",
+      "aliases": ["footrest"],
+      "pop": 4
+    }
+  ]
+}

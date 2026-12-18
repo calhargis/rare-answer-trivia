@@ -1,0 +1,131 @@
+{
+  "id": "od-0081",
+  "text": "Name a city in the UK or Ireland where One Direction played a headline show",
+  "tags": ["cities", "uk-ireland"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "london",
+      "display": "London",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "manchester",
+      "display": "Manchester",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "dublin",
+      "display": "Dublin",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "glasgow",
+      "display": "Glasgow",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "edinburgh",
+      "display": "Edinburgh",
+      "aliases": [],
+      "pop": 2,
+      "note": "Murrayfield, 2014"
+    },
+    {
+      "id": "cardiff",
+      "display": "Cardiff",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "belfast",
+      "display": "Belfast",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "birmingham",
+      "display": "Birmingham",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "liverpool",
+      "display": "Liverpool",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "sheffield",
+      "display": "Sheffield",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "newcastle",
+      "display": "Newcastle",
+      "aliases": ["Newcastle upon Tyne"],
+      "pop": 2
+    },
+    {
+      "id": "nottingham",
+      "display": "Nottingham",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sunderland",
+      "display": "Sunderland",
+      "aliases": [],
+      "pop": 3,
+      "note": "Stadium of Light, 2014"
+    },
+    {
+      "id": "brighton",
+      "display": "Brighton",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bournemouth",
+      "display": "Bournemouth",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "plymouth",
+      "display": "Plymouth",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "blackpool",
+      "display": "Blackpool",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "watford",
+      "display": "Watford",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wolverhampton",
+      "display": "Wolverhampton",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "westcliff-on-sea",
+      "display": "Westcliff-on-Sea",
+      "aliases": ["Southend", "Southend-on-Sea", "Westcliff"],
+      "pop": 5,
+      "note": "Cliffs Pavilion, 2011"
+    }
+  ]
+}

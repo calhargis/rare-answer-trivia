@@ -1,0 +1,303 @@
+{
+  "id": "mx-0135",
+  "text": "Name a Japanese sports car",
+  "tags": ["rivals", "japan", "sports-cars"],
+  "rejects": ["Miata", "MX-5", "Mazda MX-5", "Mazda Miata", "Roadster"],
+  "answers": [
+    {
+      "id": "mazda-rx-7",
+      "display": "Mazda RX-7",
+      "aliases": ["RX-7", "FD", "FC"],
+      "pop": 1
+    },
+    {
+      "id": "toyota-supra",
+      "display": "Toyota Supra",
+      "aliases": ["Supra"],
+      "pop": 1
+    },
+    {
+      "id": "nissan-gt-r",
+      "display": "Nissan GT-R",
+      "aliases": ["GT-R", "R35"],
+      "pop": 1
+    },
+    {
+      "id": "honda-nsx",
+      "display": "Honda NSX",
+      "aliases": ["NSX", "Acura NSX"],
+      "pop": 1
+    },
+    {
+      "id": "nissan-skyline",
+      "display": "Nissan Skyline",
+      "aliases": ["Skyline", "Skyline GT-R", "R34", "R33", "R32"],
+      "pop": 1
+    },
+    {
+      "id": "honda-s2000",
+      "display": "Honda S2000",
+      "aliases": ["S2000"],
+      "pop": 1
+    },
+    {
+      "id": "toyota-mr2",
+      "display": "Toyota MR2",
+      "aliases": ["MR2"],
+      "pop": 1
+    },
+    {
+      "id": "nissan-350z",
+      "display": "Nissan 350Z",
+      "aliases": ["350Z"],
+      "pop": 1
+    },
+    {
+      "id": "mazda-rx-8",
+      "display": "Mazda RX-8",
+      "aliases": ["RX-8"],
+      "pop": 1
+    },
+    {
+      "id": "nissan-370z",
+      "display": "Nissan 370Z",
+      "aliases": ["370Z"],
+      "pop": 2
+    },
+    {
+      "id": "nissan-240sx",
+      "display": "Nissan 240SX",
+      "aliases": ["240SX"],
+      "pop": 2
+    },
+    {
+      "id": "nissan-silvia",
+      "display": "Nissan Silvia",
+      "aliases": ["Silvia", "S13", "S14", "S15"],
+      "pop": 2
+    },
+    {
+      "id": "nissan-300zx",
+      "display": "Nissan 300ZX",
+      "aliases": ["300ZX"],
+      "pop": 2
+    },
+    {
+      "id": "datsun-240z",
+      "display": "Datsun 240Z",
+      "aliases": ["240Z"],
+      "pop": 2
+    },
+    {
+      "id": "nissan-z",
+      "display": "Nissan Z",
+      "aliases": ["Fairlady Z"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-gr86",
+      "display": "Toyota GR86",
+      "aliases": ["GR86", "Toyota 86", "86", "FT86"],
+      "pop": 1
+    },
+    {
+      "id": "subaru-brz",
+      "display": "Subaru BRZ",
+      "aliases": ["BRZ"],
+      "pop": 2
+    },
+    {
+      "id": "scion-fr-s",
+      "display": "Scion FR-S",
+      "aliases": ["FR-S"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-celica",
+      "display": "Toyota Celica",
+      "aliases": ["Celica"],
+      "pop": 2
+    },
+    {
+      "id": "toyota-ae86",
+      "display": "Toyota AE86",
+      "aliases": [
+        "AE86",
+        "Corolla AE86",
+        "Sprinter Trueno",
+        "Trueno",
+        "Corolla Levin",
+        "Levin"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "mitsubishi-lancer-evolution",
+      "display": "Mitsubishi Lancer Evolution",
+      "aliases": ["Lancer Evolution", "Evo", "Lancer Evo"],
+      "pop": 2
+    },
+    {
+      "id": "subaru-impreza-wrx-sti",
+      "display": "Subaru Impreza WRX STI",
+      "aliases": ["WRX", "WRX STI", "STI", "Impreza WRX"],
+      "pop": 2
+    },
+    {
+      "id": "mitsubishi-3000gt",
+      "display": "Mitsubishi 3000GT",
+      "aliases": ["3000GT", "GTO", "Mitsubishi GTO"],
+      "pop": 2
+    },
+    {
+      "id": "mitsubishi-eclipse",
+      "display": "Mitsubishi Eclipse",
+      "aliases": ["Eclipse"],
+      "pop": 2
+    },
+    {
+      "id": "honda-integra-type-r",
+      "display": "Honda Integra Type R",
+      "aliases": ["Integra Type R", "ITR", "Acura Integra Type R"],
+      "pop": 2
+    },
+    {
+      "id": "honda-civic-type-r",
+      "display": "Honda Civic Type R",
+      "aliases": ["Civic Type R", "CTR"],
+      "pop": 2
+    },
+    {
+      "id": "honda-prelude",
+      "display": "Honda Prelude",
+      "aliases": ["Prelude"],
+      "pop": 2
+    },
+    {
+      "id": "honda-cr-x",
+      "display": "Honda CR-X",
+      "aliases": ["CR-X"],
+      "pop": 3
+    },
+    {
+      "id": "lexus-lfa",
+      "display": "Lexus LFA",
+      "aliases": ["LFA"],
+      "pop": 2
+    },
+    {
+      "id": "lexus-lc-500",
+      "display": "Lexus LC 500",
+      "aliases": ["LC 500", "LC500", "Lexus LC"],
+      "pop": 3
+    },
+    {
+      "id": "toyota-2000gt",
+      "display": "Toyota 2000GT",
+      "aliases": ["2000GT"],
+      "pop": 3
+    },
+    {
+      "id": "nissan-180sx",
+      "display": "Nissan 180SX",
+      "aliases": ["180SX"],
+      "pop": 3
+    },
+    {
+      "id": "mitsubishi-starion",
+      "display": "Mitsubishi Starion",
+      "aliases": ["Starion"],
+      "pop": 3
+    },
+    {
+      "id": "suzuki-cappuccino",
+      "display": "Suzuki Cappuccino",
+      "aliases": ["Cappuccino"],
+      "pop": 3
+    },
+    {
+      "id": "honda-beat",
+      "display": "Honda Beat",
+      "aliases": ["Beat"],
+      "pop": 3
+    },
+    {
+      "id": "autozam-az-1",
+      "display": "Autozam AZ-1",
+      "aliases": ["AZ-1"],
+      "pop": 4
+    },
+    {
+      "id": "honda-s660",
+      "display": "Honda S660",
+      "aliases": ["S660"],
+      "pop": 4
+    },
+    {
+      "id": "daihatsu-copen",
+      "display": "Daihatsu Copen",
+      "aliases": ["Copen"],
+      "pop": 4
+    },
+    {
+      "id": "mazda-cosmo-sport",
+      "display": "Mazda Cosmo Sport",
+      "aliases": ["Cosmo", "Cosmo Sport", "Cosmo 110S"],
+      "pop": 3
+    },
+    {
+      "id": "honda-s800",
+      "display": "Honda S800",
+      "aliases": ["S800"],
+      "pop": 4
+    },
+    {
+      "id": "toyota-sports-800",
+      "display": "Toyota Sports 800",
+      "aliases": ["Sports 800", "Yota Hachi"],
+      "pop": 4
+    },
+    {
+      "id": "datsun-fairlady-roadster",
+      "display": "Datsun Fairlady Roadster",
+      "aliases": ["Fairlady Roadster", "Datsun Roadster"],
+      "pop": 4
+    },
+    {
+      "id": "honda-del-sol",
+      "display": "Honda del Sol",
+      "aliases": ["del Sol"],
+      "pop": 3
+    },
+    {
+      "id": "toyota-gr-yaris",
+      "display": "Toyota GR Yaris",
+      "aliases": ["GR Yaris"],
+      "pop": 3
+    },
+    {
+      "id": "lexus-rc-f",
+      "display": "Lexus RC F",
+      "aliases": ["RC F", "RCF"],
+      "pop": 3
+    },
+    {
+      "id": "mitsubishi-fto",
+      "display": "Mitsubishi FTO",
+      "aliases": ["FTO"],
+      "pop": 4
+    },
+    {
+      "id": "toyota-soarer",
+      "display": "Toyota Soarer",
+      "aliases": ["Soarer"],
+      "pop": 4
+    },
+    {
+      "id": "nissan-skyline-2000gt-r",
+      "display": "Nissan Skyline 2000GT-R",
+      "aliases": ["Hakosuka", "KPGC10"],
+      "pop": 4
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mx-0046",
+  "text": "Name a US Miata trim level from any generation",
+  "tags": ["trims", "us"],
+  "answers": [
+    {
+      "id": "base",
+      "display": "Base",
+      "aliases": ["standard"],
+      "pop": 2,
+      "note": "NA, NB"
+    },
+    {
+      "id": "ls",
+      "display": "LS",
+      "aliases": [],
+      "pop": 3,
+      "note": "NB"
+    },
+    {
+      "id": "sv",
+      "display": "SV",
+      "aliases": [],
+      "pop": 4,
+      "note": "NC"
+    },
+    {
+      "id": "sport",
+      "display": "Sport",
+      "aliases": [],
+      "pop": 1,
+      "note": "NC, ND"
+    },
+    {
+      "id": "touring",
+      "display": "Touring",
+      "aliases": [],
+      "pop": 2,
+      "note": "NC"
+    },
+    {
+      "id": "grand-touring",
+      "display": "Grand Touring",
+      "aliases": [],
+      "pop": 1,
+      "note": "NC, ND"
+    },
+    {
+      "id": "club",
+      "display": "Club",
+      "aliases": [],
+      "pop": 2,
+      "note": "NC, ND"
+    }
+  ],
+  "smallSet": true,
+  "strictSpelling": true
+}

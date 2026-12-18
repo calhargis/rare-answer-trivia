@@ -1,0 +1,193 @@
+{
+  "id": "mx-0100",
+  "text": "Name a spray, chemical or compound you'd use in a garage",
+  "tags": ["supplies", "garage"],
+  "answers": [
+    {
+      "id": "wd-40",
+      "display": "WD-40",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "brake-cleaner",
+      "display": "Brake cleaner",
+      "aliases": ["brakleen"],
+      "pop": 1
+    },
+    {
+      "id": "penetrating-oil",
+      "display": "Penetrating oil",
+      "aliases": ["PB Blaster", "Kroil", "Liquid Wrench"],
+      "pop": 2
+    },
+    {
+      "id": "threadlocker",
+      "display": "Threadlocker",
+      "aliases": ["Loctite", "blue loctite", "red loctite"],
+      "pop": 2
+    },
+    {
+      "id": "rtv-silicone",
+      "display": "RTV silicone",
+      "aliases": ["RTV", "gasket maker", "silicone sealant"],
+      "pop": 2
+    },
+    {
+      "id": "anti-seize",
+      "display": "Anti-seize",
+      "aliases": ["copper grease", "copper slip"],
+      "pop": 2
+    },
+    {
+      "id": "dielectric-grease",
+      "display": "Dielectric grease",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "carb-cleaner",
+      "display": "Carb cleaner",
+      "aliases": ["carburetor cleaner"],
+      "pop": 2
+    },
+    {
+      "id": "throttle-body-cleaner",
+      "display": "Throttle body cleaner",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "degreaser",
+      "display": "Degreaser",
+      "aliases": ["engine degreaser", "Simple Green"],
+      "pop": 2
+    },
+    {
+      "id": "hand-cleaner",
+      "display": "Hand cleaner",
+      "aliases": ["Gojo", "Fast Orange"],
+      "pop": 3
+    },
+    {
+      "id": "starting-fluid",
+      "display": "Starting fluid",
+      "aliases": ["ether"],
+      "pop": 3
+    },
+    {
+      "id": "silicone-spray",
+      "display": "Silicone spray",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "white-lithium-grease",
+      "display": "White lithium grease",
+      "aliases": ["lithium grease", "grease"],
+      "pop": 3
+    },
+    {
+      "id": "jb-weld",
+      "display": "JB Weld",
+      "aliases": ["epoxy"],
+      "pop": 2
+    },
+    {
+      "id": "thread-seal-tape",
+      "display": "Thread seal tape",
+      "aliases": ["teflon tape", "plumber's tape"],
+      "pop": 4
+    },
+    {
+      "id": "battery-terminal-protector",
+      "display": "Battery terminal protector",
+      "aliases": ["terminal spray"],
+      "pop": 4
+    },
+    {
+      "id": "rust-converter",
+      "display": "Rust converter",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "undercoating",
+      "display": "Undercoating",
+      "aliases": ["rubberized undercoating"],
+      "pop": 3
+    },
+    {
+      "id": "fluid-film",
+      "display": "Fluid Film",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "por-15",
+      "display": "POR-15",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "primer",
+      "display": "Primer",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spray-paint",
+      "display": "Spray paint",
+      "aliases": ["rattle can"],
+      "pop": 2
+    },
+    {
+      "id": "maf-cleaner",
+      "display": "MAF cleaner",
+      "aliases": ["mass air flow cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-injector-cleaner",
+      "display": "Fuel injector cleaner",
+      "aliases": ["Techron"],
+      "pop": 3
+    },
+    {
+      "id": "sea-foam",
+      "display": "Sea Foam",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "octane-booster",
+      "display": "Octane booster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "contact-cleaner",
+      "display": "Contact cleaner",
+      "aliases": ["electrical contact cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "assembly-lube",
+      "display": "Assembly lube",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "super-glue",
+      "display": "Super glue",
+      "aliases": ["CA glue"],
+      "pop": 3
+    },
+    {
+      "id": "rubber-seal-conditioner",
+      "display": "Rubber seal conditioner",
+      "aliases": ["Gummi Pflege"],
+      "pop": 5
+    }
+  ]
+}

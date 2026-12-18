@@ -1,0 +1,33 @@
+{
+  "id": "od-0102",
+  "text": "Name a One Direction album that hit No. 1 on the US Billboard 200",
+  "tags": ["charts", "albums", "us"],
+  "smallSet": true,
+  "rejects": ["Made in the A.M."],
+  "answers": [
+    {
+      "id": "up-all-night",
+      "display": "Up All Night",
+      "aliases": ["UAN"],
+      "pop": 1
+    },
+    {
+      "id": "take-me-home",
+      "display": "Take Me Home",
+      "aliases": ["TMH"],
+      "pop": 1
+    },
+    {
+      "id": "midnight-memories",
+      "display": "Midnight Memories",
+      "aliases": ["MM"],
+      "pop": 1
+    },
+    {
+      "id": "four",
+      "display": "Four",
+      "aliases": ["4"],
+      "pop": 1
+    }
+  ]
+}

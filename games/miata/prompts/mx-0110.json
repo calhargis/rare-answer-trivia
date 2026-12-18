@@ -1,0 +1,235 @@
+{
+  "id": "mx-0110",
+  "text": "Name something a Miata owner might keep in the car",
+  "tags": ["ownership", "kit"],
+  "answers": [
+    {
+      "id": "tire-inflator",
+      "display": "Tire inflator",
+      "aliases": ["portable compressor", "air pump"],
+      "pop": 2
+    },
+    {
+      "id": "tire-repair-kit",
+      "display": "Tire repair kit",
+      "aliases": ["plug kit", "tire plugs"],
+      "pop": 2
+    },
+    {
+      "id": "spare-tire",
+      "display": "Spare tire",
+      "aliases": ["spare"],
+      "pop": 1
+    },
+    {
+      "id": "jack",
+      "display": "Jack",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "lug-wrench",
+      "display": "Lug wrench",
+      "aliases": ["tire iron"],
+      "pop": 2
+    },
+    {
+      "id": "jumper-cables",
+      "display": "Jumper cables",
+      "aliases": ["jump leads"],
+      "pop": 1
+    },
+    {
+      "id": "jump-starter",
+      "display": "Jump starter",
+      "aliases": ["jump pack"],
+      "pop": 2
+    },
+    {
+      "id": "flashlight",
+      "display": "Flashlight",
+      "aliases": ["torch"],
+      "pop": 1
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First aid kit",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fire-extinguisher",
+      "display": "Fire extinguisher",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sunglasses",
+      "display": "Sunglasses",
+      "aliases": ["shades"],
+      "pop": 1
+    },
+    {
+      "id": "hat",
+      "display": "Hat",
+      "aliases": ["baseball cap", "cap"],
+      "pop": 1
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": ["sunblock"],
+      "pop": 2
+    },
+    {
+      "id": "umbrella",
+      "display": "Umbrella",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rain-jacket",
+      "display": "Rain jacket",
+      "aliases": ["windbreaker", "jacket"],
+      "pop": 3
+    },
+    {
+      "id": "phone-charger",
+      "display": "Phone charger",
+      "aliases": ["charger"],
+      "pop": 2
+    },
+    {
+      "id": "tow-strap",
+      "display": "Tow strap",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "gloves",
+      "display": "Gloves",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "multi-tool",
+      "display": "Multi-tool",
+      "aliases": ["leatherman"],
+      "pop": 3
+    },
+    {
+      "id": "zip-ties",
+      "display": "Zip ties",
+      "aliases": ["cable ties"],
+      "pop": 3
+    },
+    {
+      "id": "duct-tape",
+      "display": "Duct tape",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "paper-towels",
+      "display": "Paper towels",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "water-bottle",
+      "display": "Water bottle",
+      "aliases": ["water"],
+      "pop": 2
+    },
+    {
+      "id": "snacks",
+      "display": "Snacks",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "registration",
+      "display": "Registration",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "insurance-card",
+      "display": "Insurance card",
+      "aliases": ["proof of insurance"],
+      "pop": 2
+    },
+    {
+      "id": "owner-s-manual",
+      "display": "Owner's manual",
+      "aliases": ["manual"],
+      "pop": 2
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "display": "Tire pressure gauge",
+      "aliases": ["tire gauge"],
+      "pop": 2
+    },
+    {
+      "id": "bungee-cords",
+      "display": "Bungee cords",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "quick-detailer",
+      "display": "Quick detailer",
+      "aliases": ["detail spray"],
+      "pop": 4
+    },
+    {
+      "id": "microfiber-towels",
+      "display": "Microfiber towels",
+      "aliases": ["microfiber"],
+      "pop": 3
+    },
+    {
+      "id": "car-cover",
+      "display": "Car cover",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "blanket",
+      "display": "Blanket",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hair-tie",
+      "display": "Hair tie",
+      "aliases": ["scrunchie"],
+      "pop": 4
+    },
+    {
+      "id": "spare-fuses",
+      "display": "Spare fuses",
+      "aliases": ["fuses"],
+      "pop": 3
+    },
+    {
+      "id": "tool-kit",
+      "display": "Tool kit",
+      "aliases": ["tools"],
+      "pop": 2
+    },
+    {
+      "id": "quart-of-oil",
+      "display": "Quart of oil",
+      "aliases": ["oil"],
+      "pop": 3
+    },
+    {
+      "id": "ice-scraper",
+      "display": "Ice scraper",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

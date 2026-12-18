@@ -73,8 +73,10 @@ export function Game({
     [game],
   );
 
+  const beforeLaunch = !!date && date < game.launchDate;
+
   useEffect(() => {
-    if (!date) return;
+    if (!date || date < game.launchDate) return;
     let cancelled = false;
     fetch(`/api/${game.slug}/day/${date}`)
       .then(async (r) => {
@@ -96,7 +98,7 @@ export function Game({
     return () => {
       cancelled = true;
     };
-  }, [game.slug, date]);
+  }, [game.slug, game.launchDate, date]);
 
   const closeHowTo = useCallback(() => {
     setHowToAsked(false);
@@ -116,7 +118,26 @@ export function Game({
         </button>
       </div>
       <HowToPlay game={game} open={howTo} onClose={closeHowTo} />
-      {load.status === "loading" && (
+      {beforeLaunch && (
+        <p
+          className="rounded-xl bg-[var(--panel)] p-4 text-lg"
+          data-testid="before-launch"
+        >
+          The first puzzle arrives on{" "}
+          <strong>
+            {new Date(`${game.launchDate}T12:00:00`).toLocaleDateString(
+              "en-US",
+              {
+                month: "long",
+                day: "numeric",
+                year: "numeric",
+              },
+            )}
+          </strong>
+          . Come back then.
+        </p>
+      )}
+      {!beforeLaunch && load.status === "loading" && (
         <p aria-live="polite">Loading today’s puzzle…</p>
       )}
       {load.status === "error" && (

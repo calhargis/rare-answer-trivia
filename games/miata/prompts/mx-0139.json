@@ -1,0 +1,241 @@
+{
+  "id": "mx-0139",
+  "text": "Name a car sold with a folding (retractable) metal hardtop",
+  "tags": ["rivals", "convertibles"],
+  "rejects": ["Fiat 124 Spider"],
+  "answers": [
+    {
+      "id": "mazda-mx-5-rf",
+      "display": "Mazda MX-5 RF",
+      "aliases": ["MX-5 RF", "Miata RF", "RF", "Roadster RF"],
+      "pop": 1
+    },
+    {
+      "id": "mazda-mx-5-prht",
+      "display": "Mazda MX-5 PRHT",
+      "aliases": ["PRHT", "NC PRHT", "Power Retractable Hard Top"],
+      "pop": 2
+    },
+    {
+      "id": "mercedes-benz-slk",
+      "display": "Mercedes-Benz SLK",
+      "aliases": ["SLK"],
+      "pop": 1
+    },
+    {
+      "id": "mercedes-benz-sl",
+      "display": "Mercedes-Benz SL",
+      "aliases": ["SL"],
+      "pop": 2,
+      "note": "R230 onward until the R232"
+    },
+    {
+      "id": "mercedes-benz-slc",
+      "display": "Mercedes-Benz SLC",
+      "aliases": ["SLC"],
+      "pop": 3
+    },
+    {
+      "id": "bmw-z4",
+      "display": "BMW Z4",
+      "aliases": ["Z4"],
+      "pop": 2,
+      "note": "E89, 2009–2016"
+    },
+    {
+      "id": "bmw-3-series-convertible",
+      "display": "BMW 3 Series Convertible",
+      "aliases": ["E93", "335i Convertible"],
+      "pop": 3,
+      "note": "E93"
+    },
+    {
+      "id": "bmw-4-series-convertible",
+      "display": "BMW 4 Series Convertible",
+      "aliases": ["F33"],
+      "pop": 4
+    },
+    {
+      "id": "lexus-sc-430",
+      "display": "Lexus SC 430",
+      "aliases": ["SC430", "SC 430"],
+      "pop": 2
+    },
+    {
+      "id": "lexus-is-c",
+      "display": "Lexus IS C",
+      "aliases": ["IS 250C", "IS 350C"],
+      "pop": 3
+    },
+    {
+      "id": "volvo-c70",
+      "display": "Volvo C70",
+      "aliases": ["C70"],
+      "pop": 3,
+      "note": "second generation"
+    },
+    {
+      "id": "volkswagen-eos",
+      "display": "Volkswagen Eos",
+      "aliases": ["Eos", "VW Eos"],
+      "pop": 2
+    },
+    {
+      "id": "peugeot-206-cc",
+      "display": "Peugeot 206 CC",
+      "aliases": ["206 CC"],
+      "pop": 3
+    },
+    {
+      "id": "peugeot-207-cc",
+      "display": "Peugeot 207 CC",
+      "aliases": ["207 CC"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-307-cc",
+      "display": "Peugeot 307 CC",
+      "aliases": ["307 CC"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-308-cc",
+      "display": "Peugeot 308 CC",
+      "aliases": ["308 CC"],
+      "pop": 4
+    },
+    {
+      "id": "renault-megane-cc",
+      "display": "Renault Megane CC",
+      "aliases": ["Megane CC", "Megane Coupe-Cabriolet"],
+      "pop": 4
+    },
+    {
+      "id": "ford-focus-cc",
+      "display": "Ford Focus CC",
+      "aliases": ["Focus CC"],
+      "pop": 4
+    },
+    {
+      "id": "opel-tigra-twintop",
+      "display": "Opel Tigra TwinTop",
+      "aliases": ["Tigra TwinTop", "Tigra"],
+      "pop": 4
+    },
+    {
+      "id": "opel-astra-twintop",
+      "display": "Opel Astra TwinTop",
+      "aliases": ["Astra TwinTop"],
+      "pop": 4
+    },
+    {
+      "id": "nissan-micra-c-plus-c",
+      "display": "Nissan Micra C+C",
+      "aliases": ["Micra C+C"],
+      "pop": 4
+    },
+    {
+      "id": "mitsubishi-colt-czc",
+      "display": "Mitsubishi Colt CZC",
+      "aliases": ["Colt CZC"],
+      "pop": 5
+    },
+    {
+      "id": "daihatsu-copen",
+      "display": "Daihatsu Copen",
+      "aliases": ["Copen"],
+      "pop": 3
+    },
+    {
+      "id": "pontiac-g6-convertible",
+      "display": "Pontiac G6 Convertible",
+      "aliases": ["G6 Convertible"],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-sebring-convertible",
+      "display": "Chrysler Sebring Convertible",
+      "aliases": ["Sebring Convertible"],
+      "pop": 4,
+      "note": "2008–2010, optional hardtop"
+    },
+    {
+      "id": "cadillac-xlr",
+      "display": "Cadillac XLR",
+      "aliases": ["XLR"],
+      "pop": 3
+    },
+    {
+      "id": "infiniti-g37-convertible",
+      "display": "Infiniti G37 Convertible",
+      "aliases": ["G37 Convertible", "Q60 Convertible"],
+      "pop": 4
+    },
+    {
+      "id": "toyota-soarer",
+      "display": "Toyota Soarer",
+      "aliases": ["Soarer", "Z40 Soarer"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-california",
+      "display": "Ferrari California",
+      "aliases": ["California"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-458-spider",
+      "display": "Ferrari 458 Spider",
+      "aliases": ["458 Spider"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-488-spider",
+      "display": "Ferrari 488 Spider",
+      "aliases": ["488 Spider"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-f8-spider",
+      "display": "Ferrari F8 Spider",
+      "aliases": ["F8 Spider"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-portofino",
+      "display": "Ferrari Portofino",
+      "aliases": ["Portofino"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-sf90-spider",
+      "display": "Ferrari SF90 Spider",
+      "aliases": ["SF90 Spider"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-296-gts",
+      "display": "Ferrari 296 GTS",
+      "aliases": ["296 GTS"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-650s-spider",
+      "display": "McLaren 650S Spider",
+      "aliases": ["650S Spider"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-720s-spider",
+      "display": "McLaren 720S Spider",
+      "aliases": ["720S Spider"],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-corvette-c8-convertible",
+      "display": "Chevrolet Corvette C8 Convertible",
+      "aliases": ["C8 Convertible", "Corvette Convertible"],
+      "pop": 3
+    }
+  ]
+}

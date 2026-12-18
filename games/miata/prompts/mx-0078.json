@@ -1,0 +1,216 @@
+{
+  "id": "mx-0078",
+  "text": "Name an interior part people change in a Miata",
+  "tags": ["interior-mods", "parts"],
+  "answers": [
+    {
+      "id": "seats",
+      "display": "Seats",
+      "aliases": ["seat", "racing seats", "bucket seats"],
+      "pop": 1
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": ["wheel"],
+      "pop": 1
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": ["shifter knob", "knob"],
+      "pop": 1
+    },
+    {
+      "id": "stereo",
+      "display": "Stereo",
+      "aliases": ["head unit", "radio", "deck"],
+      "pop": 1
+    },
+    {
+      "id": "shifter",
+      "display": "Shifter",
+      "aliases": ["short shifter", "short throw shifter"],
+      "pop": 2
+    },
+    {
+      "id": "shift-boot",
+      "display": "Shift boot",
+      "aliases": ["shifter boot"],
+      "pop": 2
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": ["speaker", "headrest speakers"],
+      "pop": 2
+    },
+    {
+      "id": "gauges",
+      "display": "Gauges",
+      "aliases": ["gauge", "gauge pod", "boost gauge"],
+      "pop": 2
+    },
+    {
+      "id": "harness",
+      "display": "Harness",
+      "aliases": ["harnesses", "racing harness"],
+      "pop": 2
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["mats", "carpet mats"],
+      "pop": 2
+    },
+    {
+      "id": "cupholder",
+      "display": "Cupholder",
+      "aliases": ["cup holder", "cup holders"],
+      "pop": 2
+    },
+    {
+      "id": "phone-mount",
+      "display": "Phone mount",
+      "aliases": ["phone holder"],
+      "pop": 2
+    },
+    {
+      "id": "carplay",
+      "display": "CarPlay",
+      "aliases": ["Apple CarPlay", "Android Auto"],
+      "pop": 2
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": ["roll hoop", "rollbar"],
+      "pop": 2
+    },
+    {
+      "id": "gauge-faces",
+      "display": "Gauge faces",
+      "aliases": [
+        "white-face gauges",
+        "white gauges",
+        "gauge cluster",
+        "cluster"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "carpet",
+      "display": "Carpet",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "seat-covers",
+      "display": "Seat covers",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "door-cards",
+      "display": "Door cards",
+      "aliases": ["door panels"],
+      "pop": 2
+    },
+    {
+      "id": "pedals",
+      "display": "Pedals",
+      "aliases": ["pedal covers", "pedal pads"],
+      "pop": 2
+    },
+    {
+      "id": "armrest",
+      "display": "Armrest",
+      "aliases": ["center armrest", "console lid"],
+      "pop": 2
+    },
+    {
+      "id": "e-brake-handle",
+      "display": "E-brake handle",
+      "aliases": ["handbrake handle", "parking brake handle"],
+      "pop": 3
+    },
+    {
+      "id": "wind-blocker",
+      "display": "Wind blocker",
+      "aliases": ["wind deflector", "windblocker"],
+      "pop": 2
+    },
+    {
+      "id": "rearview-mirror",
+      "display": "Rearview mirror",
+      "aliases": ["mirror"],
+      "pop": 2
+    },
+    {
+      "id": "quick-release",
+      "display": "Quick release",
+      "aliases": ["quick release hub", "steering hub"],
+      "pop": 3
+    },
+    {
+      "id": "interior-lights",
+      "display": "Interior lights",
+      "aliases": ["LED interior lights", "dome light"],
+      "pop": 2
+    },
+    {
+      "id": "seat-brackets",
+      "display": "Seat brackets",
+      "aliases": ["seat mounts", "low mounts", "seat rails"],
+      "pop": 3
+    },
+    {
+      "id": "dead-pedal",
+      "display": "Dead pedal",
+      "aliases": ["footrest"],
+      "pop": 4
+    },
+    {
+      "id": "shifter-bushings",
+      "display": "Shifter bushings",
+      "aliases": ["shifter bushing"],
+      "pop": 4
+    },
+    {
+      "id": "sun-visors",
+      "display": "Sun visors",
+      "aliases": ["visors"],
+      "pop": 4
+    },
+    {
+      "id": "wood-trim",
+      "display": "Wood trim",
+      "aliases": ["wood dash", "wood kit"],
+      "pop": 4
+    },
+    {
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["rear camera", "reverse camera"],
+      "pop": 3
+    },
+    {
+      "id": "door-handles",
+      "display": "Door handles",
+      "aliases": ["interior door handles"],
+      "pop": 4
+    },
+    {
+      "id": "window-switches",
+      "display": "Window switches",
+      "aliases": ["window switch"],
+      "pop": 4
+    },
+    {
+      "id": "climate-control-knobs",
+      "display": "Climate control knobs",
+      "aliases": ["HVAC knobs", "AC knobs"],
+      "pop": 4
+    }
+  ]
+}

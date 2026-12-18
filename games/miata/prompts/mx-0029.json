@@ -1,0 +1,479 @@
+{
+  "id": "mx-0029",
+  "text": "Name a Miata special or limited edition (any market)",
+  "tags": ["editions", "all-gens"],
+  "answers": [
+    {
+      "id": "m-edition",
+      "display": "M-Edition",
+      "aliases": ["m edition"],
+      "pop": 2,
+      "note": "US NA, 1994-1997"
+    },
+    {
+      "id": "1991-british-racing-green-special-edition",
+      "display": "1991 British Racing Green Special Edition",
+      "aliases": [
+        "brg special edition",
+        "british racing green special edition"
+      ],
+      "pop": 2,
+      "note": "US NA"
+    },
+    {
+      "id": "sunburst-yellow-edition",
+      "display": "Sunburst Yellow Edition",
+      "aliases": ["sunburst edition"],
+      "pop": 3,
+      "note": "US NA, 1992"
+    },
+    {
+      "id": "1993-limited-edition",
+      "display": "1993 Limited Edition",
+      "aliases": ["93 limited edition"],
+      "pop": 3,
+      "note": "US NA"
+    },
+    {
+      "id": "black-miata",
+      "display": "Black Miata",
+      "aliases": ["1992 black miata"],
+      "pop": 4,
+      "note": "US NA, 1992"
+    },
+    {
+      "id": "special-touring-option",
+      "display": "Special Touring Option",
+      "aliases": ["sto"],
+      "pop": 4,
+      "note": "US NA, 1997"
+    },
+    {
+      "id": "laguna-blue-and-tan",
+      "display": "Laguna Blue and Tan",
+      "aliases": [],
+      "pop": 5,
+      "note": "US NA, 1994-1995"
+    },
+    {
+      "id": "speedster-edition",
+      "display": "Speedster Edition",
+      "aliases": [],
+      "pop": 5,
+      "note": "Canada NA, 1997"
+    },
+    {
+      "id": "j-limited",
+      "display": "J-Limited",
+      "aliases": ["j limited"],
+      "pop": 4,
+      "note": "Japan NA, 1991; J-Limited II 1993"
+    },
+    {
+      "id": "v-special",
+      "display": "V-Special",
+      "aliases": ["v special"],
+      "pop": 4,
+      "note": "Japan NA"
+    },
+    {
+      "id": "rs-limited",
+      "display": "RS-Limited",
+      "aliases": ["rs limited"],
+      "pop": 5,
+      "note": "Japan NA, 1994"
+    },
+    {
+      "id": "m2-1001",
+      "display": "M2-1001",
+      "aliases": ["cafe roadster"],
+      "pop": 4,
+      "note": "Japan NA, 1991"
+    },
+    {
+      "id": "m2-1002",
+      "display": "M2-1002",
+      "aliases": ["vintage roadster"],
+      "pop": 5,
+      "note": "Japan NA, 1992"
+    },
+    {
+      "id": "m2-1028",
+      "display": "M2-1028",
+      "aliases": ["street competition roadster"],
+      "pop": 4,
+      "note": "Japan NA, 1994"
+    },
+    {
+      "id": "10th-anniversary-edition",
+      "display": "10th Anniversary Edition",
+      "aliases": ["10th anniversary", "10ae", "tenth anniversary"],
+      "pop": 1,
+      "note": "NB, 1999"
+    },
+    {
+      "id": "mazdaspeed-mx-5",
+      "display": "Mazdaspeed MX-5",
+      "aliases": ["mazdaspeed miata", "mazdaspeed"],
+      "pop": 1,
+      "note": "US NB, 2004-2005"
+    },
+    {
+      "id": "shinsen",
+      "display": "Shinsen",
+      "aliases": ["shinsen version"],
+      "pop": 3,
+      "note": "US NB, 2003"
+    },
+    {
+      "id": "club-sport",
+      "display": "Club Sport",
+      "aliases": ["miata club sport"],
+      "pop": 4,
+      "note": "US NB, 2003"
+    },
+    {
+      "id": "roadster-turbo",
+      "display": "Roadster Turbo",
+      "aliases": [],
+      "pop": 4,
+      "note": "Japan NB, 2004"
+    },
+    {
+      "id": "roadster-coupe",
+      "display": "Roadster Coupe",
+      "aliases": [],
+      "pop": 4,
+      "note": "Japan NB, 2003"
+    },
+    {
+      "id": "mazdaspeed-roadster",
+      "display": "Mazdaspeed Roadster",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan NB, 2001"
+    },
+    {
+      "id": "mv-limited",
+      "display": "MV Limited",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan NB, 2001"
+    },
+    {
+      "id": "mx-5-sp",
+      "display": "MX-5 SP",
+      "aliases": [],
+      "pop": 4,
+      "note": "Australia NB, 2002"
+    },
+    {
+      "id": "3rd-generation-limited",
+      "display": "3rd Generation Limited",
+      "aliases": ["third generation limited", "3rd gen limited"],
+      "pop": 2,
+      "note": "NC, 2006"
+    },
+    {
+      "id": "20th-anniversary",
+      "display": "20th Anniversary",
+      "aliases": ["twentieth anniversary"],
+      "pop": 3,
+      "note": "NC, 2009-2010"
+    },
+    {
+      "id": "25th-anniversary",
+      "display": "25th Anniversary",
+      "aliases": ["25th anniversary edition"],
+      "pop": 2,
+      "note": "NC and ND, 2014-2015"
+    },
+    {
+      "id": "black-tuned",
+      "display": "Black Tuned",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan NC, 2011"
+    },
+    {
+      "id": "blaze-edition",
+      "display": "Blaze Edition",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan NC, 2006"
+    },
+    {
+      "id": "prestige-edition",
+      "display": "Prestige Edition",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan NC, 2007"
+    },
+    {
+      "id": "senshu",
+      "display": "Senshu",
+      "aliases": [],
+      "pop": 5,
+      "note": "Germany NC, 2012"
+    },
+    {
+      "id": "30th-anniversary-edition",
+      "display": "30th Anniversary Edition",
+      "aliases": ["30th anniversary", "30ae"],
+      "pop": 1,
+      "note": "ND, 2019"
+    },
+    {
+      "id": "35th-anniversary-edition",
+      "display": "35th Anniversary Edition",
+      "aliases": ["35th anniversary"],
+      "pop": 2,
+      "note": "ND, 2024"
+    },
+    {
+      "id": "100th-anniversary-edition",
+      "display": "100th Anniversary Edition",
+      "aliases": ["100th anniversary", "centenary"],
+      "pop": 3,
+      "note": "ND, 2020"
+    },
+    {
+      "id": "launch-edition",
+      "display": "Launch Edition",
+      "aliases": [],
+      "pop": 3,
+      "note": "ND, 2016"
+    },
+    {
+      "id": "rf-launch-edition",
+      "display": "RF Launch Edition",
+      "aliases": ["rf launch"],
+      "pop": 3,
+      "note": "ND, 2017"
+    },
+    {
+      "id": "990s",
+      "display": "990S",
+      "aliases": [],
+      "pop": 4,
+      "note": "Japan ND"
+    },
+    {
+      "id": "eunos-edition",
+      "display": "Eunos Edition",
+      "aliases": [],
+      "pop": 4,
+      "note": "France ND, 2020"
+    },
+    {
+      "id": "red-top",
+      "display": "Red Top",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan ND"
+    },
+    {
+      "id": "navy-top",
+      "display": "Navy Top",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan ND"
+    },
+    {
+      "id": "terracotta-selection",
+      "display": "Terracotta Selection",
+      "aliases": ["terracotta"],
+      "pop": 5,
+      "note": "Japan ND"
+    },
+    {
+      "id": "mazda-spirit-racing-roadster-12r",
+      "display": "Mazda Spirit Racing Roadster 12R",
+      "aliases": ["12r"],
+      "pop": 5,
+      "note": "Japan ND"
+    },
+    {
+      "id": "le-mans",
+      "display": "Le Mans",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NA, 1991"
+    },
+    {
+      "id": "bbr-turbo",
+      "display": "BBR Turbo",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NA, 1991"
+    },
+    {
+      "id": "california",
+      "display": "California",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NA and NB"
+    },
+    {
+      "id": "gleneagles",
+      "display": "Gleneagles",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "monaco",
+      "display": "Monaco",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "merlot",
+      "display": "Merlot",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "monza",
+      "display": "Monza",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "berkeley",
+      "display": "Berkeley",
+      "aliases": ["berkely"],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "harvard",
+      "display": "Harvard",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "dakar",
+      "display": "Dakar",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "icon",
+      "display": "Icon",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NB, NC and ND"
+    },
+    {
+      "id": "jasper-conran",
+      "display": "Jasper Conran",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NB"
+    },
+    {
+      "id": "phoenix",
+      "display": "Phoenix",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "arizona",
+      "display": "Arizona",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "euphonic",
+      "display": "Euphonic",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "arctic",
+      "display": "Arctic",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NB and ND"
+    },
+    {
+      "id": "niseko",
+      "display": "Niseko",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK and Germany NC"
+    },
+    {
+      "id": "miyako",
+      "display": "Miyako",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "kendo",
+      "display": "Kendo",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "kuro",
+      "display": "Kuro",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "venture",
+      "display": "Venture",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "sport-venture",
+      "display": "Sport Venture",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK NC and ND"
+    },
+    {
+      "id": "zsport",
+      "display": "ZSport",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK NC and ND"
+    },
+    {
+      "id": "sport-recaro",
+      "display": "Sport Recaro",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK ND"
+    },
+    {
+      "id": "kizuna",
+      "display": "Kizuna",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK ND"
+    },
+    {
+      "id": "r-sport",
+      "display": "R-Sport",
+      "aliases": [],
+      "pop": 5,
+      "note": "UK ND"
+    }
+  ]
+}

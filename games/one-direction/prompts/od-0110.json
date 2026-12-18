@@ -1,0 +1,43 @@
+{
+  "id": "od-0110",
+  "text": "Name a charity single One Direction sang on",
+  "tags": ["charity", "singles"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "one-way-or-another-teenage-kicks",
+      "display": "One Way or Another (Teenage Kicks)",
+      "aliases": ["One Way or Another", "Teenage Kicks"],
+      "pop": 1,
+      "note": "Comic Relief, 2013"
+    },
+    {
+      "id": "do-they-know-its-christmas",
+      "display": "Do They Know It's Christmas?",
+      "aliases": ["Band Aid 30"],
+      "pop": 2,
+      "note": "Band Aid 30, 2014"
+    },
+    {
+      "id": "heroes",
+      "display": "Heroes",
+      "aliases": [],
+      "pop": 3,
+      "note": "X Factor finalists 2010, for Help for Heroes"
+    },
+    {
+      "id": "wishing-on-a-star",
+      "display": "Wishing on a Star",
+      "aliases": [],
+      "pop": 3,
+      "note": "X Factor finalists 2011 with JLS, for Together for Short Lives"
+    },
+    {
+      "id": "god-only-knows",
+      "display": "God Only Knows",
+      "aliases": [],
+      "pop": 4,
+      "note": "BBC Music, for Children in Need, 2014"
+    }
+  ]
+}

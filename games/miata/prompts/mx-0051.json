@@ -1,0 +1,36 @@
+{
+  "id": "mx-0051",
+  "text": "Name a factory Miata wheel diameter",
+  "tags": ["wheels", "specs"],
+  "answers": [
+    {
+      "id": "14-inch",
+      "display": "14 inch",
+      "aliases": ["14", "14in", "fourteen"],
+      "pop": 1,
+      "note": "NA and early NB"
+    },
+    {
+      "id": "15-inch",
+      "display": "15 inch",
+      "aliases": ["15", "15in", "fifteen"],
+      "pop": 1,
+      "note": "NA and NB"
+    },
+    {
+      "id": "16-inch",
+      "display": "16 inch",
+      "aliases": ["16", "16in", "sixteen"],
+      "pop": 1,
+      "note": "NB, NC, ND"
+    },
+    {
+      "id": "17-inch",
+      "display": "17 inch",
+      "aliases": ["17", "17in", "seventeen"],
+      "pop": 1,
+      "note": "Mazdaspeed, NC, ND"
+    }
+  ],
+  "smallSet": true
+}

@@ -1,0 +1,232 @@
+{
+  "id": "mx-0056",
+  "text": "Name a maintenance job or wear item on a Miata",
+  "tags": ["maintenance", "ownership"],
+  "answers": [
+    {
+      "id": "oil-change",
+      "display": "Oil change",
+      "aliases": ["engine oil", "oil", "change the oil"],
+      "pop": 1
+    },
+    {
+      "id": "oil-filter",
+      "display": "Oil filter",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": ["engine air filter"],
+      "pop": 1
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["plugs"],
+      "pop": 1
+    },
+    {
+      "id": "timing-belt",
+      "display": "Timing belt",
+      "aliases": ["timing belt change"],
+      "pop": 1,
+      "note": "NA and NB"
+    },
+    {
+      "id": "coolant-flush",
+      "display": "Coolant flush",
+      "aliases": ["coolant", "antifreeze"],
+      "pop": 2
+    },
+    {
+      "id": "brake-fluid-flush",
+      "display": "Brake fluid flush",
+      "aliases": ["brake fluid", "brake bleed"],
+      "pop": 2
+    },
+    {
+      "id": "clutch-fluid",
+      "display": "Clutch fluid",
+      "aliases": ["clutch bleed"],
+      "pop": 3
+    },
+    {
+      "id": "transmission-fluid",
+      "display": "Transmission fluid",
+      "aliases": ["gear oil", "transmission oil", "trans fluid"],
+      "pop": 2
+    },
+    {
+      "id": "differential-fluid",
+      "display": "Differential fluid",
+      "aliases": ["diff oil", "diff fluid"],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-fluid",
+      "display": "Power steering fluid",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "brake-pads",
+      "display": "Brake pads",
+      "aliases": ["pads"],
+      "pop": 1
+    },
+    {
+      "id": "brake-rotors",
+      "display": "Brake rotors",
+      "aliases": ["rotors"],
+      "pop": 2
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": ["new tires", "tyres"],
+      "pop": 1
+    },
+    {
+      "id": "tire-rotation",
+      "display": "Tire rotation",
+      "aliases": ["rotate tires"],
+      "pop": 2
+    },
+    {
+      "id": "wheel-alignment",
+      "display": "Wheel alignment",
+      "aliases": ["alignment"],
+      "pop": 2
+    },
+    {
+      "id": "wiper-blades",
+      "display": "Wiper blades",
+      "aliases": ["wipers"],
+      "pop": 2
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": ["new battery"],
+      "pop": 1
+    },
+    {
+      "id": "drive-belts",
+      "display": "Drive belts",
+      "aliases": ["serpentine belt", "accessory belts", "belts"],
+      "pop": 2
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": [],
+      "pop": 2,
+      "note": "Often done with the timing belt"
+    },
+    {
+      "id": "thermostat",
+      "display": "Thermostat",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "radiator-hoses",
+      "display": "Radiator hoses",
+      "aliases": ["coolant hoses", "hoses"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-filter",
+      "display": "Fuel filter",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cabin-air-filter",
+      "display": "Cabin air filter",
+      "aliases": ["cabin filter"],
+      "pop": 3
+    },
+    {
+      "id": "valve-cover-gasket",
+      "display": "Valve cover gasket",
+      "aliases": ["cam cover gasket"],
+      "pop": 3
+    },
+    {
+      "id": "spark-plug-wires",
+      "display": "Spark plug wires",
+      "aliases": ["plug wires"],
+      "pop": 3
+    },
+    {
+      "id": "washer-fluid",
+      "display": "Washer fluid",
+      "aliases": ["windshield washer fluid"],
+      "pop": 2
+    },
+    {
+      "id": "soft-top-drain-tubes",
+      "display": "Soft top drain tubes",
+      "aliases": ["top drains", "drain holes", "drain tubes"],
+      "pop": 3
+    },
+    {
+      "id": "soft-top-replacement",
+      "display": "Soft top replacement",
+      "aliases": ["new top", "convertible top replacement"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-replacement",
+      "display": "Clutch replacement",
+      "aliases": ["clutch"],
+      "pop": 2
+    },
+    {
+      "id": "shocks",
+      "display": "Shocks",
+      "aliases": ["dampers", "struts"],
+      "pop": 3
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ac-recharge",
+      "display": "AC recharge",
+      "aliases": ["refrigerant recharge"],
+      "pop": 3
+    },
+    {
+      "id": "headlight-motor",
+      "display": "Headlight motor",
+      "aliases": ["pop-up motor"],
+      "pop": 4,
+      "note": "NA"
+    },
+    {
+      "id": "cv-boots",
+      "display": "CV boots",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "engine-mounts",
+      "display": "Engine mounts",
+      "aliases": ["motor mounts"],
+      "pop": 4
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "mx-0144",
+  "text": "Name a classic British roadster (pre-1980 model)",
+  "tags": ["classics", "british"],
+  "answers": [
+    {
+      "id": "mgb",
+      "display": "MGB",
+      "aliases": ["MG MGB", "MGB Roadster"],
+      "pop": 1
+    },
+    {
+      "id": "mg-midget",
+      "display": "MG Midget",
+      "aliases": ["Midget"],
+      "pop": 1
+    },
+    {
+      "id": "mga",
+      "display": "MGA",
+      "aliases": ["MG MGA"],
+      "pop": 2
+    },
+    {
+      "id": "mg-tc",
+      "display": "MG TC",
+      "aliases": ["TC"],
+      "pop": 3
+    },
+    {
+      "id": "mg-td",
+      "display": "MG TD",
+      "aliases": ["TD"],
+      "pop": 3
+    },
+    {
+      "id": "mg-tf",
+      "display": "MG TF",
+      "aliases": ["TF"],
+      "pop": 3
+    },
+    {
+      "id": "mgc",
+      "display": "MGC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "triumph-spitfire",
+      "display": "Triumph Spitfire",
+      "aliases": ["Spitfire"],
+      "pop": 1
+    },
+    {
+      "id": "triumph-tr6",
+      "display": "Triumph TR6",
+      "aliases": ["TR6"],
+      "pop": 1
+    },
+    {
+      "id": "triumph-tr3",
+      "display": "Triumph TR3",
+      "aliases": ["TR3"],
+      "pop": 2
+    },
+    {
+      "id": "triumph-tr4",
+      "display": "Triumph TR4",
+      "aliases": ["TR4", "TR4A"],
+      "pop": 2
+    },
+    {
+      "id": "triumph-tr2",
+      "display": "Triumph TR2",
+      "aliases": ["TR2"],
+      "pop": 3
+    },
+    {
+      "id": "triumph-tr5",
+      "display": "Triumph TR5",
+      "aliases": ["TR5"],
+      "pop": 3
+    },
+    {
+      "id": "triumph-tr250",
+      "display": "Triumph TR250",
+      "aliases": ["TR250"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-tr7",
+      "display": "Triumph TR7",
+      "aliases": ["TR7"],
+      "pop": 2
+    },
+    {
+      "id": "triumph-tr8",
+      "display": "Triumph TR8",
+      "aliases": ["TR8"],
+      "pop": 4
+    },
+    {
+      "id": "austin-healey-sprite",
+      "display": "Austin-Healey Sprite",
+      "aliases": [
+        "Sprite",
+        "Bugeye Sprite",
+        "Frogeye Sprite",
+        "Frogeye",
+        "Bugeye"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "austin-healey-3000",
+      "display": "Austin-Healey 3000",
+      "aliases": ["Healey 3000", "Big Healey"],
+      "pop": 1
+    },
+    {
+      "id": "austin-healey-100",
+      "display": "Austin-Healey 100",
+      "aliases": ["Healey 100", "100-4"],
+      "pop": 3
+    },
+    {
+      "id": "austin-healey-100-6",
+      "display": "Austin-Healey 100-6",
+      "aliases": ["Healey 100-6"],
+      "pop": 4
+    },
+    {
+      "id": "lotus-elan",
+      "display": "Lotus Elan",
+      "aliases": ["Elan"],
+      "pop": 1
+    },
+    {
+      "id": "lotus-seven",
+      "display": "Lotus Seven",
+      "aliases": ["Seven", "Lotus 7"],
+      "pop": 2
+    },
+    {
+      "id": "jaguar-e-type",
+      "display": "Jaguar E-Type",
+      "aliases": ["E-Type", "XKE", "Jaguar XKE"],
+      "pop": 1
+    },
+    {
+      "id": "jaguar-xk120",
+      "display": "Jaguar XK120",
+      "aliases": ["XK120"],
+      "pop": 2
+    },
+    {
+      "id": "jaguar-xk140",
+      "display": "Jaguar XK140",
+      "aliases": ["XK140"],
+      "pop": 3
+    },
+    {
+      "id": "jaguar-xk150",
+      "display": "Jaguar XK150",
+      "aliases": ["XK150"],
+      "pop": 3
+    },
+    {
+      "id": "sunbeam-alpine",
+      "display": "Sunbeam Alpine",
+      "aliases": ["Alpine"],
+      "pop": 2
+    },
+    {
+      "id": "sunbeam-tiger",
+      "display": "Sunbeam Tiger",
+      "aliases": ["Tiger"],
+      "pop": 2
+    },
+    {
+      "id": "ac-cobra",
+      "display": "AC Cobra",
+      "aliases": ["Cobra", "Shelby Cobra"],
+      "pop": 1
+    },
+    {
+      "id": "ac-ace",
+      "display": "AC Ace",
+      "aliases": ["Ace"],
+      "pop": 3
+    },
+    {
+      "id": "morgan-plus-4",
+      "display": "Morgan Plus 4",
+      "aliases": ["Plus 4"],
+      "pop": 3
+    },
+    {
+      "id": "morgan-4-4",
+      "display": "Morgan 4/4",
+      "aliases": ["4/4"],
+      "pop": 4
+    },
+    {
+      "id": "morgan-plus-8",
+      "display": "Morgan Plus 8",
+      "aliases": ["Plus 8"],
+      "pop": 3
+    },
+    {
+      "id": "daimler-sp250",
+      "display": "Daimler SP250",
+      "aliases": ["SP250", "Daimler Dart"],
+      "pop": 4
+    },
+    {
+      "id": "jensen-healey",
+      "display": "Jensen-Healey",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "triumph-tr3a",
+      "display": "Triumph TR3A",
+      "aliases": ["TR3A"],
+      "pop": 4
+    },
+    {
+      "id": "lotus-eleven",
+      "display": "Lotus Eleven",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fairthorpe-electron",
+      "display": "Fairthorpe Electron",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "turner-sports",
+      "display": "Turner Sports",
+      "aliases": ["Turner"],
+      "pop": 5
+    },
+    {
+      "id": "elva-courier",
+      "display": "Elva Courier",
+      "aliases": ["Elva"],
+      "pop": 5
+    }
+  ]
+}

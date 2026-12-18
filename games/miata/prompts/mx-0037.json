@@ -1,0 +1,92 @@
+{
+  "id": "mx-0037",
+  "text": "Name a factory US horsepower rating of a Miata",
+  "tags": ["engines", "specs", "us"],
+  "answers": [
+    {
+      "id": "116-hp",
+      "display": "116 hp",
+      "aliases": ["116", "116hp", "116 horsepower"],
+      "pop": 2,
+      "note": "NA 1.6, 1990-1993"
+    },
+    {
+      "id": "128-hp",
+      "display": "128 hp",
+      "aliases": ["128", "128hp", "128 horsepower"],
+      "pop": 3,
+      "note": "NA 1.8, 1994-1995"
+    },
+    {
+      "id": "133-hp",
+      "display": "133 hp",
+      "aliases": ["133", "133hp", "133 horsepower"],
+      "pop": 3,
+      "note": "NA 1.8, 1996-1997"
+    },
+    {
+      "id": "140-hp",
+      "display": "140 hp",
+      "aliases": ["140", "140hp", "140 horsepower"],
+      "pop": 3,
+      "note": "NB, 1999-2000"
+    },
+    {
+      "id": "142-hp",
+      "display": "142 hp",
+      "aliases": ["142", "142hp", "142 horsepower"],
+      "pop": 3,
+      "note": "NB, 2001-2005"
+    },
+    {
+      "id": "178-hp",
+      "display": "178 hp",
+      "aliases": ["178", "178hp", "178 horsepower"],
+      "pop": 3,
+      "note": "Mazdaspeed MX-5"
+    },
+    {
+      "id": "170-hp",
+      "display": "170 hp",
+      "aliases": ["170", "170hp", "170 horsepower"],
+      "pop": 3,
+      "note": "NC manual, 2006-2008"
+    },
+    {
+      "id": "166-hp",
+      "display": "166 hp",
+      "aliases": ["166", "166hp", "166 horsepower"],
+      "pop": 4,
+      "note": "NC automatic, 2006-2008"
+    },
+    {
+      "id": "167-hp",
+      "display": "167 hp",
+      "aliases": ["167", "167hp", "167 horsepower"],
+      "pop": 4,
+      "note": "NC manual, 2009-2015"
+    },
+    {
+      "id": "158-hp",
+      "display": "158 hp",
+      "aliases": ["158", "158hp", "158 horsepower"],
+      "pop": 4,
+      "note": "NC automatic, 2009-2015"
+    },
+    {
+      "id": "155-hp",
+      "display": "155 hp",
+      "aliases": ["155", "155hp", "155 horsepower"],
+      "pop": 2,
+      "note": "ND, 2016-2018"
+    },
+    {
+      "id": "181-hp",
+      "display": "181 hp",
+      "aliases": ["181", "181hp", "181 horsepower"],
+      "pop": 2,
+      "note": "ND, 2019 on"
+    }
+  ],
+  "smallSet": true
+}

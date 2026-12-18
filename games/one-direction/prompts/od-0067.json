@@ -1,0 +1,481 @@
+{
+  "id": "od-0067",
+  "text": "Name a stadium where One Direction played a concert",
+  "tags": ["venues", "stadiums"],
+  "answers": [
+    {
+      "id": "wembley-stadium",
+      "display": "Wembley Stadium",
+      "aliases": ["Wembley"],
+      "pop": 1
+    },
+    {
+      "id": "croke-park",
+      "display": "Croke Park",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "metlife-stadium",
+      "display": "MetLife Stadium",
+      "aliases": ["MetLife"],
+      "pop": 2
+    },
+    {
+      "id": "rose-bowl",
+      "display": "Rose Bowl",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "soldier-field",
+      "display": "Soldier Field",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "gillette-stadium",
+      "display": "Gillette Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stade-de-france",
+      "display": "Stade de France",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "san-siro",
+      "display": "San Siro",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "murrayfield-stadium",
+      "display": "Murrayfield Stadium",
+      "aliases": ["Murrayfield"],
+      "pop": 3
+    },
+    {
+      "id": "etihad-stadium",
+      "display": "Etihad Stadium",
+      "aliases": [
+        "City of Manchester Stadium",
+        "Docklands Stadium",
+        "Marvel Stadium"
+      ],
+      "pop": 3,
+      "note": "Manchester 2014 and Melbourne 2015"
+    },
+    {
+      "id": "stadium-of-light",
+      "display": "Stadium of Light",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "millennium-stadium",
+      "display": "Millennium Stadium",
+      "aliases": ["Principality Stadium"],
+      "pop": 3,
+      "note": "Cardiff, 2015"
+    },
+    {
+      "id": "rogers-centre",
+      "display": "Rogers Centre",
+      "aliases": ["SkyDome"],
+      "pop": 3
+    },
+    {
+      "id": "estadio-el-campin",
+      "display": "Estadio El Campin",
+      "aliases": ["El Campin"],
+      "pop": 4
+    },
+    {
+      "id": "estadio-nacional",
+      "display": "Estadio Nacional",
+      "aliases": [],
+      "pop": 4,
+      "note": "Lima and Santiago, 2014"
+    },
+    {
+      "id": "jose-amalfitani-stadium",
+      "display": "Jose Amalfitani Stadium",
+      "aliases": ["Estadio Jose Amalfitani", "Velez Sarsfield"],
+      "pop": 4
+    },
+    {
+      "id": "estadio-centenario",
+      "display": "Estadio Centenario",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "estadio-do-morumbi",
+      "display": "Estadio do Morumbi",
+      "aliases": ["Morumbi"],
+      "pop": 4
+    },
+    {
+      "id": "parque-dos-atletas",
+      "display": "Parque dos Atletas",
+      "aliases": [],
+      "pop": 5,
+      "note": "Rio de Janeiro, 2014"
+    },
+    {
+      "id": "friends-arena",
+      "display": "Friends Arena",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "parken-stadium",
+      "display": "Parken Stadium",
+      "aliases": ["Parken"],
+      "pop": 4
+    },
+    {
+      "id": "amsterdam-arena",
+      "display": "Amsterdam Arena",
+      "aliases": ["Johan Cruyff Arena"],
+      "pop": 4
+    },
+    {
+      "id": "esprit-arena",
+      "display": "Esprit Arena",
+      "aliases": ["Merkur Spiel-Arena"],
+      "pop": 4,
+      "note": "Dusseldorf, 2014"
+    },
+    {
+      "id": "stade-de-suisse",
+      "display": "Stade de Suisse",
+      "aliases": ["Wankdorf"],
+      "pop": 4
+    },
+    {
+      "id": "stadio-olimpico-di-torino",
+      "display": "Stadio Olimpico di Torino",
+      "aliases": ["Stadio Olimpico Grande Torino"],
+      "pop": 4
+    },
+    {
+      "id": "estadi-olimpic-lluis-companys",
+      "display": "Estadi Olimpic Lluis Companys",
+      "aliases": ["Montjuic Olympic Stadium"],
+      "pop": 4
+    },
+    {
+      "id": "vicente-calderon",
+      "display": "Vicente Calderon",
+      "aliases": ["Estadio Vicente Calderon"],
+      "pop": 4
+    },
+    {
+      "id": "estadio-do-dragao",
+      "display": "Estadio do Dragao",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nationals-park",
+      "display": "Nationals Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lincoln-financial-field",
+      "display": "Lincoln Financial Field",
+      "aliases": ["The Linc"],
+      "pop": 3
+    },
+    {
+      "id": "ford-field",
+      "display": "Ford Field",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lp-field",
+      "display": "LP Field",
+      "aliases": ["Nissan Stadium"],
+      "pop": 4
+    },
+    {
+      "id": "reliant-stadium",
+      "display": "Reliant Stadium",
+      "aliases": ["NRG Stadium"],
+      "pop": 4
+    },
+    {
+      "id": "at-t-stadium",
+      "display": "AT&T Stadium",
+      "aliases": ["Cowboys Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "edward-jones-dome",
+      "display": "Edward Jones Dome",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "university-of-phoenix-stadium",
+      "display": "University of Phoenix Stadium",
+      "aliases": ["State Farm Stadium"],
+      "pop": 4
+    },
+    {
+      "id": "sun-bowl",
+      "display": "Sun Bowl",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "alamodome",
+      "display": "Alamodome",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-superdome",
+      "display": "Mercedes-Benz Superdome",
+      "aliases": ["Superdome", "Caesars Superdome"],
+      "pop": 4
+    },
+    {
+      "id": "georgia-dome",
+      "display": "Georgia Dome",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "raymond-james-stadium",
+      "display": "Raymond James Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sun-life-stadium",
+      "display": "Sun Life Stadium",
+      "aliases": ["Hard Rock Stadium"],
+      "pop": 4
+    },
+    {
+      "id": "allianz-stadium",
+      "display": "Allianz Stadium",
+      "aliases": ["Sydney Football Stadium"],
+      "pop": 4,
+      "note": "Sydney, 2015"
+    },
+    {
+      "id": "suncorp-stadium",
+      "display": "Suncorp Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "aami-stadium",
+      "display": "AAMI Stadium",
+      "aliases": ["Football Park"],
+      "pop": 5
+    },
+    {
+      "id": "domain-stadium",
+      "display": "Domain Stadium",
+      "aliases": ["Subiaco Oval"],
+      "pop": 5
+    },
+    {
+      "id": "osaka-dome",
+      "display": "Osaka Dome",
+      "aliases": ["Kyocera Dome"],
+      "pop": 4
+    },
+    {
+      "id": "singapore-national-stadium",
+      "display": "Singapore National Stadium",
+      "aliases": [],
+      "pop": 4,
+      "note": "2015"
+    },
+    {
+      "id": "rajamangala-stadium",
+      "display": "Rajamangala Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gelora-bung-karno-stadium",
+      "display": "Gelora Bung Karno Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fnb-stadium",
+      "display": "FNB Stadium",
+      "aliases": ["Soccer City"],
+      "pop": 4
+    },
+    {
+      "id": "cape-town-stadium",
+      "display": "Cape Town Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-sevens-stadium",
+      "display": "The Sevens Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ernst-happel-stadion",
+      "display": "Ernst-Happel-Stadion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "king-baudouin-stadium",
+      "display": "King Baudouin Stadium",
+      "aliases": ["Stade Roi Baudouin"],
+      "pop": 5
+    },
+    {
+      "id": "casa-arena-horsens",
+      "display": "CASA Arena Horsens",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ullevaal-stadion",
+      "display": "Ullevaal Stadion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ullevi",
+      "display": "Ullevi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "helsinki-olympic-stadium",
+      "display": "Helsinki Olympic Stadium",
+      "aliases": ["Olympiastadion"],
+      "pop": 5
+    },
+    {
+      "id": "qualcomm-stadium",
+      "display": "Qualcomm Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "levi-s-stadium",
+      "display": "Levi's Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "centurylink-field",
+      "display": "CenturyLink Field",
+      "aliases": ["Lumen Field"],
+      "pop": 4
+    },
+    {
+      "id": "bc-place",
+      "display": "BC Place",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "commonwealth-stadium",
+      "display": "Commonwealth Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "investors-group-field",
+      "display": "Investors Group Field",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tcf-bank-stadium",
+      "display": "TCF Bank Stadium",
+      "aliases": ["Huntington Bank Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "arrowhead-stadium",
+      "display": "Arrowhead Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lucas-oil-stadium",
+      "display": "Lucas Oil Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "heinz-field",
+      "display": "Heinz Field",
+      "aliases": ["Acrisure Stadium"],
+      "pop": 4
+    },
+    {
+      "id": "m-t-bank-stadium",
+      "display": "M&T Bank Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ohio-stadium",
+      "display": "Ohio Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "miller-park",
+      "display": "Miller Park",
+      "aliases": ["American Family Field"],
+      "pop": 5
+    },
+    {
+      "id": "firstenergy-stadium",
+      "display": "FirstEnergy Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ralph-wilson-stadium",
+      "display": "Ralph Wilson Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "olympic-stadium-montreal",
+      "display": "Olympic Stadium (Montreal)",
+      "aliases": ["Stade olympique"],
+      "pop": 4
+    },
+    {
+      "id": "hersheypark-stadium",
+      "display": "Hersheypark Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "foro-sol",
+      "display": "Foro Sol",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mexico City, 2013"
+    }
+  ]
+}

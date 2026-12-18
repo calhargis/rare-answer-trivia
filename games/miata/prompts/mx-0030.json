@@ -1,0 +1,36 @@
+{
+  "id": "mx-0030",
+  "text": "Name a paint color of the Mazdaspeed MX-5 (2004–2005)",
+  "tags": ["colors", "mazdaspeed", "nb"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "velocity-red-mica",
+      "display": "Velocity Red Mica",
+      "aliases": ["velocity red", "red"],
+      "pop": 1,
+      "note": "2004-2005"
+    },
+    {
+      "id": "titanium-gray-metallic",
+      "display": "Titanium Gray Metallic",
+      "aliases": ["titanium gray", "titanium grey", "gray", "grey"],
+      "pop": 1,
+      "note": "2004-2005"
+    },
+    {
+      "id": "black-mica",
+      "display": "Black Mica",
+      "aliases": ["black"],
+      "pop": 2,
+      "note": "2005"
+    },
+    {
+      "id": "lava-orange-mica",
+      "display": "Lava Orange Mica",
+      "aliases": ["lava orange", "orange"],
+      "pop": 2,
+      "note": "2005"
+    }
+  ]
+}

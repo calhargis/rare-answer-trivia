@@ -1,0 +1,51 @@
+{
+  "slug": "one-direction",
+  "name": "Midnight Memories",
+  "tagline": "Daily One Direction trivia. The rarer the answer, the further the tour goes.",
+  "disclaimer": "Unofficial fan game. Not affiliated with One Direction, its members or their labels.",
+  "launchDate": "2027-01-15",
+  "promptsPerDay": 5,
+  "secondsPerPrompt": 25,
+  "reuseCooldownDays": 21,
+  "tiers": [
+    {
+      "name": "Radio play",
+      "points": 10,
+      "maxShare": 1
+    },
+    {
+      "name": "Fan",
+      "points": 30,
+      "maxShare": 0.2
+    },
+    {
+      "name": "Directioner",
+      "points": 60,
+      "maxShare": 0.08
+    },
+    {
+      "name": "Day one",
+      "points": 85,
+      "maxShare": 0.025
+    },
+    {
+      "name": "Infinity",
+      "points": 100,
+      "maxShare": 0.006
+    }
+  ],
+  "progress": {
+    "unit": "cities",
+    "perPoint": 0.01,
+    "label": "on the world tour"
+  },
+  "theme": {
+    "bg": "#0b1d3a",
+    "fg": "#ffffff",
+    "accent": "#f2c14e",
+    "accent2": "#ffe9a8",
+    "font": "system",
+    "motif": "stage"
+  },
+  "domains": []
+}

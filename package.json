@@ -20,7 +20,8 @@
     "e2e:build": "GAMES_DIR=tests/fixtures/games next build",
     "ops:redis-check": "tsx scripts/redis-check.ts",
     "new-game": "tsx scripts/new-game.ts",
-    "ops:export": "tsx scripts/nightly-export.ts"
+    "ops:export": "tsx scripts/nightly-export.ts",
+    "content:stats": "tsx scripts/content-stats.ts"
   },
   "dependencies": {
     "@upstash/redis": "^1.41.1",

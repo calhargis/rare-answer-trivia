@@ -1,0 +1,197 @@
+{
+  "id": "mx-0096",
+  "text": "Name a part of a Miata turbo kit",
+  "tags": ["power", "forced-induction"],
+  "answers": [
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["turbocharger"],
+      "pop": 1
+    },
+    {
+      "id": "intercooler",
+      "display": "Intercooler",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "wastegate",
+      "display": "Wastegate",
+      "aliases": ["external wastegate", "internal wastegate"],
+      "pop": 1
+    },
+    {
+      "id": "blow-off-valve",
+      "display": "Blow-off valve",
+      "aliases": ["BOV", "diverter valve"],
+      "pop": 1
+    },
+    {
+      "id": "exhaust-manifold",
+      "display": "Exhaust manifold",
+      "aliases": ["manifold", "turbo manifold"],
+      "pop": 2
+    },
+    {
+      "id": "downpipe",
+      "display": "Downpipe",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "charge-pipes",
+      "display": "Charge pipes",
+      "aliases": ["charge pipe", "intercooler piping", "boost pipes"],
+      "pop": 2
+    },
+    {
+      "id": "oil-feed-line",
+      "display": "Oil feed line",
+      "aliases": ["oil feed", "oil line"],
+      "pop": 2
+    },
+    {
+      "id": "boost-controller",
+      "display": "Boost controller",
+      "aliases": [
+        "electronic boost controller",
+        "EBC",
+        "manual boost controller"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "boost-gauge",
+      "display": "Boost gauge",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "wideband",
+      "display": "Wideband",
+      "aliases": ["wideband O2", "wideband gauge", "AFR gauge"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-injectors",
+      "display": "Fuel injectors",
+      "aliases": ["injectors", "bigger injectors"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ecu",
+      "display": "ECU",
+      "aliases": ["standalone ECU", "tune", "Megasquirt"],
+      "pop": 2
+    },
+    {
+      "id": "intake-filter",
+      "display": "Intake filter",
+      "aliases": ["air filter", "cone filter", "filter"],
+      "pop": 2
+    },
+    {
+      "id": "oil-return-line",
+      "display": "Oil return line",
+      "aliases": ["oil return", "oil drain line"],
+      "pop": 2
+    },
+    {
+      "id": "coolant-lines",
+      "display": "Coolant lines",
+      "aliases": ["water lines", "coolant line"],
+      "pop": 2
+    },
+    {
+      "id": "silicone-couplers",
+      "display": "Silicone couplers",
+      "aliases": ["couplers", "coupler"],
+      "pop": 2
+    },
+    {
+      "id": "t-bolt-clamps",
+      "display": "T-bolt clamps",
+      "aliases": ["clamps", "hose clamps"],
+      "pop": 3
+    },
+    {
+      "id": "turbo-blanket",
+      "display": "Turbo blanket",
+      "aliases": ["heat wrap"],
+      "pop": 2
+    },
+    {
+      "id": "heat-shield",
+      "display": "Heat shield",
+      "aliases": ["heat shields"],
+      "pop": 2
+    },
+    {
+      "id": "gaskets",
+      "display": "Gaskets",
+      "aliases": ["turbo gasket", "manifold gasket"],
+      "pop": 2
+    },
+    {
+      "id": "vacuum-lines",
+      "display": "Vacuum lines",
+      "aliases": ["vacuum hose", "boost lines"],
+      "pop": 3
+    },
+    {
+      "id": "map-sensor",
+      "display": "MAP sensor",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "intake-air-temp-sensor",
+      "display": "Intake air temp sensor",
+      "aliases": ["IAT sensor", "IAT"],
+      "pop": 4
+    },
+    {
+      "id": "studs",
+      "display": "Studs",
+      "aliases": ["manifold studs", "turbo studs"],
+      "pop": 4
+    },
+    {
+      "id": "oil-restrictor",
+      "display": "Oil restrictor",
+      "aliases": ["restrictor"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pressure-regulator",
+      "display": "Fuel pressure regulator",
+      "aliases": ["FPR"],
+      "pop": 4
+    },
+    {
+      "id": "bypass-valve",
+      "display": "Bypass valve",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bracket",
+      "display": "Bracket",
+      "aliases": ["turbo bracket", "downpipe bracket"],
+      "pop": 4
+    },
+    {
+      "id": "mid-pipe",
+      "display": "Mid-pipe",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

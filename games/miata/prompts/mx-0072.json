@@ -1,0 +1,235 @@
+{
+  "id": "mx-0072",
+  "text": "Name a tire brand",
+  "tags": ["tires", "brands"],
+  "answers": [
+    {
+      "id": "michelin",
+      "display": "Michelin",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "bridgestone",
+      "display": "Bridgestone",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "goodyear",
+      "display": "Goodyear",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "yokohama",
+      "display": "Yokohama",
+      "aliases": ["Advan"],
+      "pop": 1
+    },
+    {
+      "id": "falken",
+      "display": "Falken",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "toyo",
+      "display": "Toyo",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "continental",
+      "display": "Continental",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pirelli",
+      "display": "Pirelli",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hankook",
+      "display": "Hankook",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "dunlop",
+      "display": "Dunlop",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "nitto",
+      "display": "Nitto",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "kumho",
+      "display": "Kumho",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "bfgoodrich",
+      "display": "BFGoodrich",
+      "aliases": ["BF Goodrich", "BFG"],
+      "pop": 2
+    },
+    {
+      "id": "firestone",
+      "display": "Firestone",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cooper",
+      "display": "Cooper",
+      "aliases": ["Cooper Tires"],
+      "pop": 2
+    },
+    {
+      "id": "hoosier",
+      "display": "Hoosier",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "general-tire",
+      "display": "General Tire",
+      "aliases": ["General"],
+      "pop": 2
+    },
+    {
+      "id": "nexen",
+      "display": "Nexen",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "federal",
+      "display": "Federal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "achilles",
+      "display": "Achilles",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "nankang",
+      "display": "Nankang",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "maxxis",
+      "display": "Maxxis",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "vredestein",
+      "display": "Vredestein",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sumitomo",
+      "display": "Sumitomo",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "uniroyal",
+      "display": "Uniroyal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "nokian",
+      "display": "Nokian",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "mickey-thompson",
+      "display": "Mickey Thompson",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "avon",
+      "display": "Avon",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kenda",
+      "display": "Kenda",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "westlake",
+      "display": "Westlake",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "zeta",
+      "display": "Zeta",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "kelly",
+      "display": "Kelly",
+      "aliases": ["Kelly Springfield"],
+      "pop": 3
+    },
+    {
+      "id": "sailun",
+      "display": "Sailun",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "linglong",
+      "display": "Linglong",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "giti",
+      "display": "Giti",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "accelera",
+      "display": "Accelera",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "valino",
+      "display": "Valino",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "shinko",
+      "display": "Shinko",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

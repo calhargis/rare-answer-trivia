@@ -1,0 +1,86 @@
+{
+  "id": "mx-0021",
+  "text": "Name a UK special edition of the Mk4 (ND) MX-5",
+  "tags": ["markets", "editions", "uk", "nd"],
+  "smallSet": true,
+  "rejects": ["Homura", "Exclusive-Line", "Prime-Line"],
+  "answers": [
+    {
+      "id": "sport-recaro",
+      "display": "Sport Recaro",
+      "aliases": [],
+      "pop": 3,
+      "note": "2016"
+    },
+    {
+      "id": "icon",
+      "display": "Icon",
+      "aliases": [],
+      "pop": 2,
+      "note": "2016"
+    },
+    {
+      "id": "arctic",
+      "display": "Arctic",
+      "aliases": [],
+      "pop": 3,
+      "note": "2017"
+    },
+    {
+      "id": "rf-launch-edition",
+      "display": "RF Launch Edition",
+      "aliases": ["launch edition"],
+      "pop": 2,
+      "note": "2017"
+    },
+    {
+      "id": "z-sport",
+      "display": "Z-Sport",
+      "aliases": [],
+      "pop": 3,
+      "note": "2018"
+    },
+    {
+      "id": "rf-sport-black",
+      "display": "RF Sport Black",
+      "aliases": ["sport black"],
+      "pop": 4,
+      "note": "2018"
+    },
+    {
+      "id": "30th-anniversary",
+      "display": "30th Anniversary",
+      "aliases": ["30th anniversary edition"],
+      "pop": 1,
+      "note": "2019"
+    },
+    {
+      "id": "r-sport",
+      "display": "R-Sport",
+      "aliases": [],
+      "pop": 4,
+      "note": "2020"
+    },
+    {
+      "id": "100th-anniversary",
+      "display": "100th Anniversary",
+      "aliases": ["centenary"],
+      "pop": 2,
+      "note": "2020"
+    },
+    {
+      "id": "sport-venture",
+      "display": "Sport Venture",
+      "aliases": [],
+      "pop": 3,
+      "note": "2021"
+    },
+    {
+      "id": "kizuna",
+      "display": "Kizuna",
+      "aliases": [],
+      "pop": 2,
+      "note": "2023"
+    }
+  ]
+}

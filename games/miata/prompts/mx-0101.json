@@ -1,0 +1,110 @@
+{
+  "id": "mx-0101",
+  "text": "Name a part often replaced during an NA or NB Miata timing belt job",
+  "tags": ["maintenance", "timing-belt", "na", "nb"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "timing-belt",
+      "display": "Timing belt",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "tensioner",
+      "display": "Tensioner",
+      "aliases": ["belt tensioner"],
+      "pop": 2
+    },
+    {
+      "id": "idler-pulley",
+      "display": "Idler pulley",
+      "aliases": ["idler"],
+      "pop": 2
+    },
+    {
+      "id": "tensioner-spring",
+      "display": "Tensioner spring",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cam-seals",
+      "display": "Cam seals",
+      "aliases": ["camshaft seals"],
+      "pop": 2
+    },
+    {
+      "id": "front-crank-seal",
+      "display": "Front crank seal",
+      "aliases": ["crank seal", "crankshaft seal", "front main seal"],
+      "pop": 2
+    },
+    {
+      "id": "thermostat",
+      "display": "Thermostat",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "thermostat-gasket",
+      "display": "Thermostat gasket",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze"],
+      "pop": 2
+    },
+    {
+      "id": "radiator-hoses",
+      "display": "Radiator hoses",
+      "aliases": ["coolant hoses"],
+      "pop": 3
+    },
+    {
+      "id": "accessory-belts",
+      "display": "Accessory belts",
+      "aliases": ["drive belts", "alternator belt", "v belts"],
+      "pop": 2
+    },
+    {
+      "id": "valve-cover-gasket",
+      "display": "Valve cover gasket",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "spark-plug-tube-seals",
+      "display": "Spark plug tube seals",
+      "aliases": ["tube seals"],
+      "pop": 3
+    },
+    {
+      "id": "cam-angle-sensor-o-ring",
+      "display": "Cam angle sensor O-ring",
+      "aliases": ["CAS o-ring"],
+      "pop": 4
+    },
+    {
+      "id": "water-pump-gasket",
+      "display": "Water pump gasket",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": [],
+      "pop": 3
+    }
+  ]
+}

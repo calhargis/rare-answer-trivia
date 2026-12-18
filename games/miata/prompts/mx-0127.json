@@ -1,0 +1,307 @@
+{
+  "id": "mx-0127",
+  "text": "Name a tire type or tire term",
+  "tags": ["tires", "maintenance"],
+  "answers": [
+    {
+      "id": "tread",
+      "display": "Tread",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "sidewall",
+      "display": "Sidewall",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "tire-pressure",
+      "display": "Tire pressure",
+      "aliases": ["psi", "air pressure"],
+      "pop": 1
+    },
+    {
+      "id": "summer-tires",
+      "display": "Summer tires",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "all-season-tires",
+      "display": "All-season tires",
+      "aliases": ["all seasons"],
+      "pop": 2
+    },
+    {
+      "id": "winter-tires",
+      "display": "Winter tires",
+      "aliases": ["snow tires"],
+      "pop": 2
+    },
+    {
+      "id": "slicks",
+      "display": "Slicks",
+      "aliases": ["racing slicks"],
+      "pop": 2
+    },
+    {
+      "id": "r-compound",
+      "display": "R-compound",
+      "aliases": ["r comp"],
+      "pop": 3
+    },
+    {
+      "id": "200-treadwear",
+      "display": "200 treadwear",
+      "aliases": ["200TW"],
+      "pop": 3
+    },
+    {
+      "id": "rain-tires",
+      "display": "Rain tires",
+      "aliases": ["wets"],
+      "pop": 3
+    },
+    {
+      "id": "spare-tire",
+      "display": "Spare tire",
+      "aliases": ["donut", "space saver"],
+      "pop": 2
+    },
+    {
+      "id": "run-flat",
+      "display": "Run-flat",
+      "aliases": ["run flats"],
+      "pop": 2
+    },
+    {
+      "id": "drag-radials",
+      "display": "Drag radials",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "studded-tires",
+      "display": "Studded tires",
+      "aliases": ["studs"],
+      "pop": 2
+    },
+    {
+      "id": "radial",
+      "display": "Radial",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "bias-ply",
+      "display": "Bias-ply",
+      "aliases": ["bias"],
+      "pop": 3
+    },
+    {
+      "id": "treadwear-rating",
+      "display": "Treadwear rating",
+      "aliases": ["UTQG"],
+      "pop": 3
+    },
+    {
+      "id": "speed-rating",
+      "display": "Speed rating",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "load-index",
+      "display": "Load index",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dot-date-code",
+      "display": "DOT date code",
+      "aliases": ["date code", "DOT code"],
+      "pop": 3
+    },
+    {
+      "id": "tire-size",
+      "display": "Tire size",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "contact-patch",
+      "display": "Contact patch",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "heat-cycles",
+      "display": "Heat cycles",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cording",
+      "display": "Cording",
+      "aliases": ["corded"],
+      "pop": 3
+    },
+    {
+      "id": "chunking",
+      "display": "Chunking",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tread-depth",
+      "display": "Tread depth",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "valve-stem",
+      "display": "Valve stem",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "tpms",
+      "display": "TPMS",
+      "aliases": ["tire pressure monitoring"],
+      "pop": 2
+    },
+    {
+      "id": "bead",
+      "display": "Bead",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tire-rotation",
+      "display": "Tire rotation",
+      "aliases": ["rotation"],
+      "pop": 2
+    },
+    {
+      "id": "balancing",
+      "display": "Balancing",
+      "aliases": ["balance", "wheel weights"],
+      "pop": 2
+    },
+    {
+      "id": "alignment",
+      "display": "Alignment",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "camber-wear",
+      "display": "Camber wear",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hydroplaning",
+      "display": "Hydroplaning",
+      "aliases": ["aquaplaning"],
+      "pop": 2
+    },
+    {
+      "id": "flat-tire",
+      "display": "Flat tire",
+      "aliases": ["flat", "puncture"],
+      "pop": 1
+    },
+    {
+      "id": "blowout",
+      "display": "Blowout",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "tire-plug",
+      "display": "Tire plug",
+      "aliases": ["plug", "patch"],
+      "pop": 2
+    },
+    {
+      "id": "stretched-tires",
+      "display": "Stretched tires",
+      "aliases": ["stretch"],
+      "pop": 4
+    },
+    {
+      "id": "shaved-tires",
+      "display": "Shaved tires",
+      "aliases": ["shaving"],
+      "pop": 5
+    },
+    {
+      "id": "scrubbing-in",
+      "display": "Scrubbing in",
+      "aliases": ["scuffing"],
+      "pop": 4
+    },
+    {
+      "id": "tire-temps",
+      "display": "Tire temps",
+      "aliases": ["pyrometer"],
+      "pop": 3
+    },
+    {
+      "id": "grip",
+      "display": "Grip",
+      "aliases": ["traction"],
+      "pop": 1
+    },
+    {
+      "id": "bald-tires",
+      "display": "Bald tires",
+      "aliases": ["bald", "worn tires"],
+      "pop": 1
+    },
+    {
+      "id": "whitewall-tires",
+      "display": "Whitewall tires",
+      "aliases": ["whitewalls"],
+      "pop": 2
+    },
+    {
+      "id": "all-terrain-tires",
+      "display": "All-terrain tires",
+      "aliases": ["all terrain"],
+      "pop": 2
+    },
+    {
+      "id": "mud-tires",
+      "display": "Mud tires",
+      "aliases": ["mud terrain"],
+      "pop": 3
+    },
+    {
+      "id": "performance-tires",
+      "display": "Performance tires",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "low-profile-tires",
+      "display": "Low-profile tires",
+      "aliases": ["low profile"],
+      "pop": 2
+    },
+    {
+      "id": "directional-tires",
+      "display": "Directional tires",
+      "aliases": ["directional"],
+      "pop": 3
+    },
+    {
+      "id": "retread",
+      "display": "Retread",
+      "aliases": ["retreads"],
+      "pop": 3
+    }
+  ]
+}

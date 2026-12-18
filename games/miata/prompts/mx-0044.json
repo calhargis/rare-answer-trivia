@@ -1,0 +1,272 @@
+{
+  "id": "mx-0044",
+  "text": "Name a comfort, convenience or tech feature on a Miata",
+  "tags": ["features", "all-gens"],
+  "answers": [
+    {
+      "id": "air-conditioning",
+      "display": "Air conditioning",
+      "aliases": ["ac", "air con"],
+      "pop": 1
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": ["cruise"],
+      "pop": 1
+    },
+    {
+      "id": "power-windows",
+      "display": "Power windows",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "cupholders",
+      "display": "Cupholders",
+      "aliases": ["cup holders", "cupholder"],
+      "pop": 1
+    },
+    {
+      "id": "power-locks",
+      "display": "Power locks",
+      "aliases": ["power door locks"],
+      "pop": 2
+    },
+    {
+      "id": "power-mirrors",
+      "display": "Power mirrors",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "power-steering",
+      "display": "Power steering",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "heated-seats",
+      "display": "Heated seats",
+      "aliases": ["seat heaters"],
+      "pop": 2
+    },
+    {
+      "id": "leather-seats",
+      "display": "Leather seats",
+      "aliases": ["leather"],
+      "pop": 2
+    },
+    {
+      "id": "bluetooth",
+      "display": "Bluetooth",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "apple-carplay",
+      "display": "Apple CarPlay",
+      "aliases": ["carplay"],
+      "pop": 2
+    },
+    {
+      "id": "android-auto",
+      "display": "Android Auto",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "navigation",
+      "display": "Navigation",
+      "aliases": ["nav", "gps", "sat nav"],
+      "pop": 2
+    },
+    {
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["rear camera", "reverse camera", "rearview camera"],
+      "pop": 2
+    },
+    {
+      "id": "keyless-entry",
+      "display": "Keyless entry",
+      "aliases": [
+        "remote keyless entry",
+        "key fob",
+        "smart key",
+        "advanced keyless entry"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "push-button-start",
+      "display": "Push-button start",
+      "aliases": ["push button start", "start button"],
+      "pop": 2
+    },
+    {
+      "id": "bose-sound-system",
+      "display": "Bose sound system",
+      "aliases": ["bose", "bose stereo"],
+      "pop": 2
+    },
+    {
+      "id": "cd-player",
+      "display": "CD player",
+      "aliases": ["cd"],
+      "pop": 2
+    },
+    {
+      "id": "cassette-player",
+      "display": "Cassette player",
+      "aliases": ["cassette", "tape deck"],
+      "pop": 3
+    },
+    {
+      "id": "satellite-radio",
+      "display": "Satellite radio",
+      "aliases": ["siriusxm", "sirius", "xm radio"],
+      "pop": 3
+    },
+    {
+      "id": "usb-ports",
+      "display": "USB ports",
+      "aliases": ["usb"],
+      "pop": 3
+    },
+    {
+      "id": "aux-input",
+      "display": "Aux input",
+      "aliases": ["aux", "aux jack"],
+      "pop": 3
+    },
+    {
+      "id": "headrest-speakers",
+      "display": "Headrest speakers",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mazda-connect",
+      "display": "Mazda Connect",
+      "aliases": ["infotainment"],
+      "pop": 3
+    },
+    {
+      "id": "trip-computer",
+      "display": "Trip computer",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "steering-wheel-audio-controls",
+      "display": "Steering wheel audio controls",
+      "aliases": ["steering wheel controls"],
+      "pop": 3
+    },
+    {
+      "id": "blind-spot-monitoring",
+      "display": "Blind spot monitoring",
+      "aliases": ["blind spot monitor", "bsm"],
+      "pop": 3
+    },
+    {
+      "id": "tire-pressure-monitoring",
+      "display": "Tire pressure monitoring",
+      "aliases": ["tpms"],
+      "pop": 3
+    },
+    {
+      "id": "automatic-climate-control",
+      "display": "Automatic climate control",
+      "aliases": ["climate control", "auto climate"],
+      "pop": 3
+    },
+    {
+      "id": "automatic-headlights",
+      "display": "Automatic headlights",
+      "aliases": ["auto headlights"],
+      "pop": 3
+    },
+    {
+      "id": "rain-sensing-wipers",
+      "display": "Rain-sensing wipers",
+      "aliases": ["auto wipers", "rain sensing wipers"],
+      "pop": 3
+    },
+    {
+      "id": "wind-blocker",
+      "display": "Wind blocker",
+      "aliases": ["wind deflector"],
+      "pop": 3
+    },
+    {
+      "id": "power-retractable-hard-top",
+      "display": "Power Retractable Hard Top",
+      "aliases": ["prht", "retractable hardtop", "power top"],
+      "pop": 3
+    },
+    {
+      "id": "rear-window-defroster",
+      "display": "Rear window defroster",
+      "aliases": ["rear defrost", "defroster"],
+      "pop": 3
+    },
+    {
+      "id": "remote-trunk-release",
+      "display": "Remote trunk release",
+      "aliases": ["trunk release"],
+      "pop": 3
+    },
+    {
+      "id": "rear-cross-traffic-alert",
+      "display": "Rear cross traffic alert",
+      "aliases": ["rcta"],
+      "pop": 4
+    },
+    {
+      "id": "lane-departure-warning",
+      "display": "Lane departure warning",
+      "aliases": ["ldws"],
+      "pop": 4
+    },
+    {
+      "id": "adaptive-headlights",
+      "display": "Adaptive headlights",
+      "aliases": ["adaptive front lighting", "afs"],
+      "pop": 4
+    },
+    {
+      "id": "traffic-sign-recognition",
+      "display": "Traffic sign recognition",
+      "aliases": ["tsr"],
+      "pop": 4
+    },
+    {
+      "id": "smart-city-brake-support",
+      "display": "Smart City Brake Support",
+      "aliases": ["scbs", "automatic emergency braking"],
+      "pop": 4
+    },
+    {
+      "id": "telescoping-steering-wheel",
+      "display": "Telescoping steering wheel",
+      "aliases": ["telescoping wheel", "tilt and telescope"],
+      "pop": 4,
+      "note": "ND from 2019"
+    },
+    {
+      "id": "auto-dimming-mirror",
+      "display": "Auto-dimming mirror",
+      "aliases": ["auto dimming rearview mirror"],
+      "pop": 4
+    },
+    {
+      "id": "power-antenna",
+      "display": "Power antenna",
+      "aliases": [],
+      "pop": 4,
+      "note": "NA"
+    }
+  ]
+}

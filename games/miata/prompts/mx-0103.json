@@ -1,0 +1,110 @@
+{
+  "id": "mx-0103",
+  "text": "Name a part you might replace during a Miata clutch job",
+  "tags": ["maintenance", "clutch", "drivetrain"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "clutch-disc",
+      "display": "Clutch disc",
+      "aliases": ["clutch", "clutch plate", "friction disc"],
+      "pop": 1
+    },
+    {
+      "id": "pressure-plate",
+      "display": "Pressure plate",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "throwout-bearing",
+      "display": "Throwout bearing",
+      "aliases": ["release bearing", "TOB"],
+      "pop": 1
+    },
+    {
+      "id": "pilot-bearing",
+      "display": "Pilot bearing",
+      "aliases": ["pilot bushing"],
+      "pop": 2
+    },
+    {
+      "id": "flywheel",
+      "display": "Flywheel",
+      "aliases": ["lightweight flywheel"],
+      "pop": 1
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": ["RMS"],
+      "pop": 2
+    },
+    {
+      "id": "clutch-fork",
+      "display": "Clutch fork",
+      "aliases": ["release fork"],
+      "pop": 3
+    },
+    {
+      "id": "fork-pivot-ball",
+      "display": "Fork pivot ball",
+      "aliases": ["pivot ball"],
+      "pop": 4
+    },
+    {
+      "id": "fork-boot",
+      "display": "Fork boot",
+      "aliases": ["dust boot"],
+      "pop": 4
+    },
+    {
+      "id": "slave-cylinder",
+      "display": "Slave cylinder",
+      "aliases": ["clutch slave"],
+      "pop": 2
+    },
+    {
+      "id": "master-cylinder",
+      "display": "Master cylinder",
+      "aliases": ["clutch master"],
+      "pop": 2
+    },
+    {
+      "id": "clutch-line",
+      "display": "Clutch line",
+      "aliases": ["clutch hose", "stainless clutch line"],
+      "pop": 4
+    },
+    {
+      "id": "flywheel-bolts",
+      "display": "Flywheel bolts",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pressure-plate-bolts",
+      "display": "Pressure plate bolts",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "clutch-fluid",
+      "display": "Clutch fluid",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shifter-bushings",
+      "display": "Shifter bushings",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "transmission-oil",
+      "display": "Transmission oil",
+      "aliases": ["gear oil"],
+      "pop": 4
+    }
+  ]
+}

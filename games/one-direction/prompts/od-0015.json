@@ -1,0 +1,32 @@
+{
+  "id": "od-0015",
+  "text": "Name a single from One Direction's album Up All Night",
+  "tags": ["singles", "up-all-night"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 1
+    },
+    {
+      "id": "gotta-be-you",
+      "display": "Gotta Be You",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "one-thing",
+      "display": "One Thing",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "more-than-this",
+      "display": "More than This",
+      "aliases": [],
+      "pop": 2
+    }
+  ]
+}

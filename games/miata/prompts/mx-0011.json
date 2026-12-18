@@ -1,0 +1,74 @@
+{
+  "id": "mx-0011",
+  "text": "Name a basic color a Miata came in from the factory",
+  "tags": ["colors", "basic"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "red",
+      "display": "Red",
+      "aliases": [],
+      "pop": 1,
+      "note": "Classic Red, Soul Red and more"
+    },
+    {
+      "id": "white",
+      "display": "White",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "black",
+      "display": "Black",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "blue",
+      "display": "Blue",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "silver",
+      "display": "Silver",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "gray",
+      "display": "Gray",
+      "aliases": ["grey"],
+      "pop": 2,
+      "note": "Machine Gray, Polymetal Gray and more"
+    },
+    {
+      "id": "green",
+      "display": "Green",
+      "aliases": [],
+      "pop": 2,
+      "note": "British Racing Green and more"
+    },
+    {
+      "id": "yellow",
+      "display": "Yellow",
+      "aliases": [],
+      "pop": 2,
+      "note": "Sunburst Yellow and more"
+    },
+    {
+      "id": "orange",
+      "display": "Orange",
+      "aliases": [],
+      "pop": 3,
+      "note": "Evolution Orange, Racing Orange"
+    },
+    {
+      "id": "beige",
+      "display": "Beige",
+      "aliases": ["sand", "tan"],
+      "pop": 4,
+      "note": "Zircon Sand Metallic, ND"
+    }
+  ]
+}

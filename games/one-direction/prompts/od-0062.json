@@ -1,0 +1,332 @@
+{
+  "id": "od-0062",
+  "text": "Name a city on One Direction's On the Road Again Tour (2015)",
+  "tags": ["cities", "on-the-road-again-tour"],
+  "answers": [
+    {
+      "id": "sydney",
+      "display": "Sydney",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "brisbane",
+      "display": "Brisbane",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "melbourne",
+      "display": "Melbourne",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "adelaide",
+      "display": "Adelaide",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "perth",
+      "display": "Perth",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "osaka",
+      "display": "Osaka",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "saitama",
+      "display": "Saitama",
+      "aliases": [],
+      "pop": 3,
+      "note": "Saitama Super Arena, 2015"
+    },
+    {
+      "id": "singapore",
+      "display": "Singapore",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "bangkok",
+      "display": "Bangkok",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hong-kong",
+      "display": "Hong Kong",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "manila",
+      "display": "Manila",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "jakarta",
+      "display": "Jakarta",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "johannesburg",
+      "display": "Johannesburg",
+      "aliases": ["Joburg"],
+      "pop": 2
+    },
+    {
+      "id": "cape-town",
+      "display": "Cape Town",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "dubai",
+      "display": "Dubai",
+      "aliases": [],
+      "pop": 2,
+      "note": "The Sevens Stadium, 2015"
+    },
+    {
+      "id": "cardiff",
+      "display": "Cardiff",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "vienna",
+      "display": "Vienna",
+      "aliases": ["Wien"],
+      "pop": 3
+    },
+    {
+      "id": "brussels",
+      "display": "Brussels",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "horsens",
+      "display": "Horsens",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "oslo",
+      "display": "Oslo",
+      "aliases": [],
+      "pop": 3,
+      "note": "Ullevaal Stadion, 2015"
+    },
+    {
+      "id": "gothenburg",
+      "display": "Gothenburg",
+      "aliases": ["Goteborg"],
+      "pop": 3
+    },
+    {
+      "id": "helsinki",
+      "display": "Helsinki",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "san-diego",
+      "display": "San Diego",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "santa-clara",
+      "display": "Santa Clara",
+      "aliases": ["San Francisco"],
+      "pop": 4,
+      "note": "Levi's Stadium, 2015"
+    },
+    {
+      "id": "seattle",
+      "display": "Seattle",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "vancouver",
+      "display": "Vancouver",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "edmonton",
+      "display": "Edmonton",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "winnipeg",
+      "display": "Winnipeg",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "minneapolis",
+      "display": "Minneapolis",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kansas-city",
+      "display": "Kansas City",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "indianapolis",
+      "display": "Indianapolis",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "pittsburgh",
+      "display": "Pittsburgh",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "east-rutherford",
+      "display": "East Rutherford",
+      "aliases": ["New Jersey", "New York"],
+      "pop": 3,
+      "note": "MetLife Stadium and Izod Center"
+    },
+    {
+      "id": "baltimore",
+      "display": "Baltimore",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "columbus",
+      "display": "Columbus",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "toronto",
+      "display": "Toronto",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "chicago",
+      "display": "Chicago",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "milwaukee",
+      "display": "Milwaukee",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cleveland",
+      "display": "Cleveland",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "detroit",
+      "display": "Detroit",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "philadelphia",
+      "display": "Philadelphia",
+      "aliases": ["Philly"],
+      "pop": 2
+    },
+    {
+      "id": "orchard-park",
+      "display": "Orchard Park",
+      "aliases": ["Buffalo"],
+      "pop": 4,
+      "note": "Ralph Wilson Stadium, 2015"
+    },
+    {
+      "id": "montreal",
+      "display": "Montreal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ottawa",
+      "display": "Ottawa",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "foxborough",
+      "display": "Foxborough",
+      "aliases": ["Foxboro", "Boston"],
+      "pop": 2,
+      "note": "Gillette Stadium"
+    },
+    {
+      "id": "london",
+      "display": "London",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "manchester",
+      "display": "Manchester",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "glasgow",
+      "display": "Glasgow",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "birmingham",
+      "display": "Birmingham",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "dublin",
+      "display": "Dublin",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "belfast",
+      "display": "Belfast",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "newcastle",
+      "display": "Newcastle",
+      "aliases": ["Newcastle upon Tyne"],
+      "pop": 2
+    },
+    {
+      "id": "sheffield",
+      "display": "Sheffield",
+      "aliases": [],
+      "pop": 2
+    }
+  ]
+}

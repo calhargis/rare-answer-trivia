@@ -1,0 +1,120 @@
+{
+  "id": "mx-0009",
+  "text": "Name a green, yellow or orange factory Miata paint color",
+  "tags": ["colors", "green-yellow-orange"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "british-racing-green",
+      "display": "British Racing Green",
+      "aliases": ["brg", "neo green", "racing green"],
+      "pop": 1,
+      "note": "NA 1991 and NB 2001 Special Editions"
+    },
+    {
+      "id": "sunburst-yellow",
+      "display": "Sunburst Yellow",
+      "aliases": ["sunburst"],
+      "pop": 1,
+      "note": "NA 1992"
+    },
+    {
+      "id": "racing-orange",
+      "display": "Racing Orange",
+      "aliases": [],
+      "pop": 2,
+      "note": "ND 30th Anniversary"
+    },
+    {
+      "id": "evolution-orange-mica",
+      "display": "Evolution Orange Mica",
+      "aliases": ["evolution orange", "evo orange"],
+      "pop": 2,
+      "note": "NB, 2000"
+    },
+    {
+      "id": "marina-green-mica",
+      "display": "Marina Green Mica",
+      "aliases": ["marina green"],
+      "pop": 2,
+      "note": "NA 1997 M-Edition"
+    },
+    {
+      "id": "lava-orange-mica",
+      "display": "Lava Orange Mica",
+      "aliases": ["lava orange", "chilli orange"],
+      "pop": 3,
+      "note": "2005 Mazdaspeed MX-5"
+    },
+    {
+      "id": "blazing-yellow-mica",
+      "display": "Blazing Yellow Mica",
+      "aliases": ["blazing yellow", "blaze yellow"],
+      "pop": 3,
+      "note": "NB 2002 Special Edition"
+    },
+    {
+      "id": "emerald-mica",
+      "display": "Emerald Mica",
+      "aliases": ["emerald green", "emerald"],
+      "pop": 3,
+      "note": "NB"
+    },
+    {
+      "id": "spirited-green-metallic",
+      "display": "Spirited Green Metallic",
+      "aliases": ["spirited green"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "zinc-green-metallic",
+      "display": "Zinc Green Metallic",
+      "aliases": ["zinc green"],
+      "pop": 3,
+      "note": "ND, 2027 model year"
+    },
+    {
+      "id": "vivid-yellow",
+      "display": "Vivid Yellow",
+      "aliases": [],
+      "pop": 4,
+      "note": "NB 2002 special order"
+    },
+    {
+      "id": "splash-green-mica",
+      "display": "Splash Green Mica",
+      "aliases": ["splash green"],
+      "pop": 4,
+      "note": "NB 2003"
+    },
+    {
+      "id": "sparkle-green-metallic",
+      "display": "Sparkle Green Metallic",
+      "aliases": ["sparkle green"],
+      "pop": 5,
+      "note": "NA, UK Berkeley edition"
+    },
+    {
+      "id": "grace-green-mica",
+      "display": "Grace Green Mica",
+      "aliases": ["grace green"],
+      "pop": 5,
+      "note": "NB, Japan"
+    },
+    {
+      "id": "nordic-green-mica",
+      "display": "Nordic Green Mica",
+      "aliases": ["nordic green"],
+      "pop": 5,
+      "note": "late NB, mostly Japan"
+    },
+    {
+      "id": "lightning-yellow",
+      "display": "Lightning Yellow",
+      "aliases": [],
+      "pop": 5,
+      "note": "NB, Japan, rare"
+    }
+  ]
+}

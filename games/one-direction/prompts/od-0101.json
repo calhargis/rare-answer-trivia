@@ -1,0 +1,33 @@
+{
+  "id": "od-0101",
+  "text": "Name a One Direction album that hit No. 1 on the UK Albums Chart",
+  "tags": ["charts", "albums", "uk"],
+  "smallSet": true,
+  "rejects": ["Up All Night"],
+  "answers": [
+    {
+      "id": "take-me-home",
+      "display": "Take Me Home",
+      "aliases": ["TMH"],
+      "pop": 1
+    },
+    {
+      "id": "midnight-memories",
+      "display": "Midnight Memories",
+      "aliases": ["MM"],
+      "pop": 1
+    },
+    {
+      "id": "four",
+      "display": "Four",
+      "aliases": ["4"],
+      "pop": 1
+    },
+    {
+      "id": "made-in-the-a-m",
+      "display": "Made in the A.M.",
+      "aliases": ["MITAM"],
+      "pop": 1
+    }
+  ]
+}

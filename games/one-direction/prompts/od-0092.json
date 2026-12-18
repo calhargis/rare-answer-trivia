@@ -1,0 +1,32 @@
+{
+  "id": "od-0092",
+  "text": "Name a One Direction song co-written by members of McFly",
+  "tags": ["credits", "mcfly"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "i-want",
+      "display": "I Want",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "i-would",
+      "display": "I Would",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "irresistible",
+      "display": "Irresistible",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dont-forget-where-you-belong",
+      "display": "Don't Forget Where You Belong",
+      "aliases": ["DFWYB"],
+      "pop": 3
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "mx-0109",
+  "text": "Name something to check when buying a used Miata",
+  "tags": ["ownership", "buying"],
+  "answers": [
+    {
+      "id": "rust",
+      "display": "Rust",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "service-records",
+      "display": "Service records",
+      "aliases": ["maintenance records", "records"],
+      "pop": 1
+    },
+    {
+      "id": "timing-belt-history",
+      "display": "Timing belt history",
+      "aliases": ["timing belt"],
+      "pop": 2
+    },
+    {
+      "id": "soft-top-condition",
+      "display": "Soft top condition",
+      "aliases": ["soft top", "top"],
+      "pop": 1
+    },
+    {
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "oil-leaks",
+      "display": "Oil leaks",
+      "aliases": ["leaks"],
+      "pop": 2
+    },
+    {
+      "id": "clutch-slip",
+      "display": "Clutch slip",
+      "aliases": ["clutch"],
+      "pop": 2
+    },
+    {
+      "id": "mileage",
+      "display": "Mileage",
+      "aliases": ["odometer", "miles"],
+      "pop": 1
+    },
+    {
+      "id": "title",
+      "display": "Title",
+      "aliases": ["clean title"],
+      "pop": 2
+    },
+    {
+      "id": "accident-history",
+      "display": "Accident history",
+      "aliases": ["carfax", "vehicle history report"],
+      "pop": 2
+    },
+    {
+      "id": "test-drive",
+      "display": "Test drive",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": ["tire age"],
+      "pop": 2
+    },
+    {
+      "id": "crank-pulley-wobble",
+      "display": "Crank pulley wobble",
+      "aliases": ["crank pulley"],
+      "pop": 3
+    },
+    {
+      "id": "sills",
+      "display": "Sills",
+      "aliases": ["rockers", "rocker panels"],
+      "pop": 2
+    },
+    {
+      "id": "frame-rails",
+      "display": "Frame rails",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "drain-tubes",
+      "display": "Drain tubes",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "compression-test",
+      "display": "Compression test",
+      "aliases": ["compression"],
+      "pop": 3
+    },
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": ["cel"],
+      "pop": 2
+    },
+    {
+      "id": "exhaust-smoke",
+      "display": "Exhaust smoke",
+      "aliases": ["smoke"],
+      "pop": 2
+    },
+    {
+      "id": "lifter-tick",
+      "display": "Lifter tick",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shifting",
+      "display": "Shifting",
+      "aliases": ["gears grind", "synchros"],
+      "pop": 2
+    },
+    {
+      "id": "pop-up-headlights",
+      "display": "Pop-up headlights",
+      "aliases": ["headlights"],
+      "pop": 2
+    },
+    {
+      "id": "ac",
+      "display": "AC",
+      "aliases": ["air conditioning"],
+      "pop": 3
+    },
+    {
+      "id": "heater",
+      "display": "Heater",
+      "aliases": ["heat"],
+      "pop": 3
+    },
+    {
+      "id": "power-windows",
+      "display": "Power windows",
+      "aliases": ["windows"],
+      "pop": 3
+    },
+    {
+      "id": "suspension-clunks",
+      "display": "Suspension clunks",
+      "aliases": ["clunks"],
+      "pop": 3
+    },
+    {
+      "id": "alignment",
+      "display": "Alignment",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "brakes",
+      "display": "Brakes",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "coolant-condition",
+      "display": "Coolant condition",
+      "aliases": ["coolant"],
+      "pop": 3
+    },
+    {
+      "id": "oil-condition",
+      "display": "Oil condition",
+      "aliases": ["dipstick", "oil cap"],
+      "pop": 3
+    },
+    {
+      "id": "pre-purchase-inspection",
+      "display": "Pre-purchase inspection",
+      "aliases": ["ppi"],
+      "pop": 2
+    },
+    {
+      "id": "modifications",
+      "display": "Modifications",
+      "aliases": ["mods"],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spare-key",
+      "display": "Spare key",
+      "aliases": ["keys"],
+      "pop": 3
+    },
+    {
+      "id": "vin",
+      "display": "VIN",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "flood-damage",
+      "display": "Flood damage",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "paint-condition",
+      "display": "Paint condition",
+      "aliases": ["paint"],
+      "pop": 2
+    },
+    {
+      "id": "interior",
+      "display": "Interior",
+      "aliases": ["seats"],
+      "pop": 2
+    },
+    {
+      "id": "price",
+      "display": "Price",
+      "aliases": ["market value"],
+      "pop": 2
+    }
+  ]
+}

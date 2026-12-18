@@ -1,0 +1,301 @@
+{
+  "id": "mx-0148",
+  "text": "Name a Mazda model other than the MX-5, past or present",
+  "tags": ["mazda", "models"],
+  "rejects": [
+    "MX-5",
+    "Miata",
+    "MX-5 Miata",
+    "Roadster",
+    "Eunos Roadster",
+    "RF"
+  ],
+  "answers": [
+    {
+      "id": "mazda3",
+      "display": "Mazda3",
+      "aliases": ["Mazda 3", "Axela"],
+      "pop": 1
+    },
+    {
+      "id": "mazda6",
+      "display": "Mazda6",
+      "aliases": ["Mazda 6", "Atenza"],
+      "pop": 1
+    },
+    {
+      "id": "cx-5",
+      "display": "CX-5",
+      "aliases": ["Mazda CX-5"],
+      "pop": 1
+    },
+    {
+      "id": "rx-7",
+      "display": "RX-7",
+      "aliases": ["Savanna RX-7", "Mazda RX-7"],
+      "pop": 1
+    },
+    {
+      "id": "rx-8",
+      "display": "RX-8",
+      "aliases": ["Mazda RX-8"],
+      "pop": 1
+    },
+    {
+      "id": "cx-9",
+      "display": "CX-9",
+      "aliases": ["Mazda CX-9"],
+      "pop": 1
+    },
+    {
+      "id": "cx-30",
+      "display": "CX-30",
+      "aliases": ["Mazda CX-30"],
+      "pop": 2
+    },
+    {
+      "id": "cx-50",
+      "display": "CX-50",
+      "aliases": ["Mazda CX-50"],
+      "pop": 2
+    },
+    {
+      "id": "cx-90",
+      "display": "CX-90",
+      "aliases": ["Mazda CX-90"],
+      "pop": 2
+    },
+    {
+      "id": "cx-3",
+      "display": "CX-3",
+      "aliases": ["Mazda CX-3"],
+      "pop": 2
+    },
+    {
+      "id": "cx-7",
+      "display": "CX-7",
+      "aliases": ["Mazda CX-7"],
+      "pop": 2
+    },
+    {
+      "id": "mazda2",
+      "display": "Mazda2",
+      "aliases": ["Mazda 2", "Demio"],
+      "pop": 2
+    },
+    {
+      "id": "mazda5",
+      "display": "Mazda5",
+      "aliases": ["Mazda 5", "Premacy"],
+      "pop": 2
+    },
+    {
+      "id": "protege",
+      "display": "Protegé",
+      "aliases": ["Mazda Protege"],
+      "pop": 2
+    },
+    {
+      "id": "626",
+      "display": "626",
+      "aliases": ["Capella", "Mazda 626"],
+      "pop": 2
+    },
+    {
+      "id": "323",
+      "display": "323",
+      "aliases": ["Familia", "Mazda 323"],
+      "pop": 3
+    },
+    {
+      "id": "tribute",
+      "display": "Tribute",
+      "aliases": ["Mazda Tribute"],
+      "pop": 2
+    },
+    {
+      "id": "mpv",
+      "display": "MPV",
+      "aliases": ["Mazda MPV"],
+      "pop": 2
+    },
+    {
+      "id": "b-series",
+      "display": "B-Series",
+      "aliases": [
+        "B2000",
+        "B2200",
+        "B2300",
+        "B2500",
+        "B3000",
+        "B4000",
+        "Mazda pickup",
+        "Mazda truck",
+        "Mazda B-Series"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "millenia",
+      "display": "Millenia",
+      "aliases": ["Eunos 800", "Xedos 9", "Mazda Millenia"],
+      "pop": 3
+    },
+    {
+      "id": "mx-6",
+      "display": "MX-6",
+      "aliases": ["Mazda MX-6"],
+      "pop": 3
+    },
+    {
+      "id": "mx-3",
+      "display": "MX-3",
+      "aliases": ["Eunos Presso", "Mazda MX-3"],
+      "pop": 3
+    },
+    {
+      "id": "navajo",
+      "display": "Navajo",
+      "aliases": ["Mazda Navajo"],
+      "pop": 4
+    },
+    {
+      "id": "glc",
+      "display": "GLC",
+      "aliases": ["Mazda GLC"],
+      "pop": 3
+    },
+    {
+      "id": "929",
+      "display": "929",
+      "aliases": ["Luce", "Mazda 929"],
+      "pop": 3
+    },
+    {
+      "id": "rx-2",
+      "display": "RX-2",
+      "aliases": ["Mazda RX-2"],
+      "pop": 4
+    },
+    {
+      "id": "rx-3",
+      "display": "RX-3",
+      "aliases": ["Savanna", "Mazda RX-3"],
+      "pop": 3
+    },
+    {
+      "id": "rx-4",
+      "display": "RX-4",
+      "aliases": ["Mazda RX-4"],
+      "pop": 4
+    },
+    {
+      "id": "cosmo",
+      "display": "Cosmo",
+      "aliases": ["Cosmo Sport", "Eunos Cosmo", "Mazda Cosmo"],
+      "pop": 3
+    },
+    {
+      "id": "r100",
+      "display": "R100",
+      "aliases": ["Mazda R100"],
+      "pop": 4
+    },
+    {
+      "id": "rotary-pickup",
+      "display": "Rotary Pickup",
+      "aliases": ["REPU", "Mazda Rotary Pickup"],
+      "pop": 4
+    },
+    {
+      "id": "mx-30",
+      "display": "MX-30",
+      "aliases": ["Mazda MX-30"],
+      "pop": 3
+    },
+    {
+      "id": "cx-70",
+      "display": "CX-70",
+      "aliases": ["Mazda CX-70"],
+      "pop": 3
+    },
+    {
+      "id": "cx-60",
+      "display": "CX-60",
+      "aliases": ["Mazda CX-60"],
+      "pop": 3
+    },
+    {
+      "id": "cx-80",
+      "display": "CX-80",
+      "aliases": ["Mazda CX-80"],
+      "pop": 4
+    },
+    {
+      "id": "cx-8",
+      "display": "CX-8",
+      "aliases": ["Mazda CX-8"],
+      "pop": 4
+    },
+    {
+      "id": "bt-50",
+      "display": "BT-50",
+      "aliases": ["Mazda BT-50"],
+      "pop": 3
+    },
+    {
+      "id": "mazdaspeed3",
+      "display": "Mazdaspeed3",
+      "aliases": ["Mazdaspeed 3", "Mazda3 MPS"],
+      "pop": 2
+    },
+    {
+      "id": "mazdaspeed6",
+      "display": "Mazdaspeed6",
+      "aliases": ["Mazdaspeed 6", "Mazda6 MPS"],
+      "pop": 3
+    },
+    {
+      "id": "mazdaspeed-protege",
+      "display": "Mazdaspeed Protegé",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "az-1",
+      "display": "AZ-1",
+      "aliases": ["Autozam AZ-1", "Mazda AZ-1"],
+      "pop": 4
+    },
+    {
+      "id": "bongo",
+      "display": "Bongo",
+      "aliases": ["Mazda Bongo"],
+      "pop": 4
+    },
+    {
+      "id": "carol",
+      "display": "Carol",
+      "aliases": ["Mazda Carol"],
+      "pop": 5
+    },
+    {
+      "id": "xedos-6",
+      "display": "Xedos 6",
+      "aliases": ["Eunos 500", "Mazda Xedos 6"],
+      "pop": 4
+    },
+    {
+      "id": "121",
+      "display": "121",
+      "aliases": ["Mazda 121"],
+      "pop": 4
+    },
+    {
+      "id": "r360",
+      "display": "R360",
+      "aliases": ["Mazda R360"],
+      "pop": 4
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "mx-0105",
+  "text": "Name a warning sign that your Miata needs a mechanic",
+  "tags": ["problems", "symptoms"],
+  "answers": [
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": ["CEL", "engine light"],
+      "pop": 1
+    },
+    {
+      "id": "strange-noise",
+      "display": "Strange noise",
+      "aliases": ["noise", "weird noise"],
+      "pop": 1
+    },
+    {
+      "id": "smoke",
+      "display": "Smoke",
+      "aliases": ["smoking", "exhaust smoke"],
+      "pop": 1
+    },
+    {
+      "id": "puddle-under-the-car",
+      "display": "Puddle under the car",
+      "aliases": ["leak", "fluid leak", "drip"],
+      "pop": 1
+    },
+    {
+      "id": "overheating",
+      "display": "Overheating",
+      "aliases": ["temperature gauge high"],
+      "pop": 1
+    },
+    {
+      "id": "grinding-brakes",
+      "display": "Grinding brakes",
+      "aliases": ["grinding"],
+      "pop": 1
+    },
+    {
+      "id": "squealing-brakes",
+      "display": "Squealing brakes",
+      "aliases": ["squeaky brakes", "squeal"],
+      "pop": 2
+    },
+    {
+      "id": "vibration",
+      "display": "Vibration",
+      "aliases": ["shaking"],
+      "pop": 2
+    },
+    {
+      "id": "pulling-to-one-side",
+      "display": "Pulling to one side",
+      "aliases": ["pulling"],
+      "pop": 2
+    },
+    {
+      "id": "burning-smell",
+      "display": "Burning smell",
+      "aliases": ["burning oil smell"],
+      "pop": 2
+    },
+    {
+      "id": "sweet-smell",
+      "display": "Sweet smell",
+      "aliases": ["coolant smell", "syrup smell"],
+      "pop": 3
+    },
+    {
+      "id": "rough-idle",
+      "display": "Rough idle",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "stalling",
+      "display": "Stalling",
+      "aliases": ["stalls"],
+      "pop": 2
+    },
+    {
+      "id": "hard-starting",
+      "display": "Hard starting",
+      "aliases": ["won't start", "hard start"],
+      "pop": 2
+    },
+    {
+      "id": "slipping-clutch",
+      "display": "Slipping clutch",
+      "aliases": ["clutch slipping"],
+      "pop": 2
+    },
+    {
+      "id": "spongy-brake-pedal",
+      "display": "Spongy brake pedal",
+      "aliases": ["soft brake pedal", "spongy brakes"],
+      "pop": 2
+    },
+    {
+      "id": "clunk-over-bumps",
+      "display": "Clunk over bumps",
+      "aliases": ["clunking"],
+      "pop": 2
+    },
+    {
+      "id": "oil-pressure-light",
+      "display": "Oil pressure light",
+      "aliases": ["oil light", "low oil pressure"],
+      "pop": 3
+    },
+    {
+      "id": "battery-light",
+      "display": "Battery light",
+      "aliases": ["charging light"],
+      "pop": 2
+    },
+    {
+      "id": "dim-headlights",
+      "display": "Dim headlights",
+      "aliases": ["dim lights"],
+      "pop": 3
+    },
+    {
+      "id": "ticking",
+      "display": "Ticking",
+      "aliases": ["tick", "lifter tick"],
+      "pop": 2
+    },
+    {
+      "id": "knocking",
+      "display": "Knocking",
+      "aliases": ["knock", "engine knock", "pinging"],
+      "pop": 2
+    },
+    {
+      "id": "whining",
+      "display": "Whining",
+      "aliases": ["whine"],
+      "pop": 3
+    },
+    {
+      "id": "hesitation",
+      "display": "Hesitation",
+      "aliases": ["bogging"],
+      "pop": 3
+    },
+    {
+      "id": "bad-fuel-economy",
+      "display": "Bad fuel economy",
+      "aliases": ["poor gas mileage"],
+      "pop": 2
+    },
+    {
+      "id": "misfire",
+      "display": "Misfire",
+      "aliases": ["misfiring", "sputtering"],
+      "pop": 2
+    },
+    {
+      "id": "steering-wheel-shake",
+      "display": "Steering wheel shake",
+      "aliases": ["wobbly steering"],
+      "pop": 3
+    },
+    {
+      "id": "uneven-tire-wear",
+      "display": "Uneven tire wear",
+      "aliases": ["tire wear"],
+      "pop": 3
+    },
+    {
+      "id": "backfiring",
+      "display": "Backfiring",
+      "aliases": ["backfire"],
+      "pop": 3
+    },
+    {
+      "id": "hard-shifting",
+      "display": "Hard shifting",
+      "aliases": ["grinding gears", "crunchy shifts"],
+      "pop": 3
+    },
+    {
+      "id": "rattling",
+      "display": "Rattling",
+      "aliases": ["rattle"],
+      "pop": 2
+    },
+    {
+      "id": "steam-from-the-hood",
+      "display": "Steam from the hood",
+      "aliases": ["steam"],
+      "pop": 2
+    },
+    {
+      "id": "loss-of-power",
+      "display": "Loss of power",
+      "aliases": ["sluggish", "no power"],
+      "pop": 2
+    },
+    {
+      "id": "belt-squeal",
+      "display": "Belt squeal",
+      "aliases": ["squeaky belt"],
+      "pop": 3
+    },
+    {
+      "id": "brake-warning-light",
+      "display": "Brake warning light",
+      "aliases": ["brake light"],
+      "pop": 3
+    },
+    {
+      "id": "abs-light",
+      "display": "ABS light",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wet-carpets",
+      "display": "Wet carpets",
+      "aliases": ["soft top leaking"],
+      "pop": 3
+    }
+  ]
+}

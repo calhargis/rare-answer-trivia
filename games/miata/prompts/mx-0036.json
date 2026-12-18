@@ -1,0 +1,45 @@
+{
+  "id": "mx-0036",
+  "text": "Name the engine size of a factory Miata",
+  "tags": ["engines", "specs"],
+  "answers": [
+    {
+      "id": "1-6-liter",
+      "display": "1.6 liter",
+      "aliases": ["1.6", "1.6l", "1600", "1600cc", "1.6 litre"],
+      "pop": 1,
+      "note": "NA6, some NB outside the US"
+    },
+    {
+      "id": "1-8-liter",
+      "display": "1.8 liter",
+      "aliases": ["1.8", "1.8l", "1800", "1800cc", "1.8 litre"],
+      "pop": 1,
+      "note": "NA8, NB, NC Europe"
+    },
+    {
+      "id": "2-0-liter",
+      "display": "2.0 liter",
+      "aliases": [
+        "2.0",
+        "2.0l",
+        "2 liter",
+        "2l",
+        "2000",
+        "2000cc",
+        "2.0 litre",
+        "2 litre"
+      ],
+      "pop": 1,
+      "note": "NC, ND"
+    },
+    {
+      "id": "1-5-liter",
+      "display": "1.5 liter",
+      "aliases": ["1.5", "1.5l", "1500", "1500cc", "1.5 litre"],
+      "pop": 2,
+      "note": "ND outside the US"
+    }
+  ],
+  "smallSet": true
+}

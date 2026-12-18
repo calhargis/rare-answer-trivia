@@ -1,0 +1,41 @@
+{
+  "id": "mx-0129",
+  "text": "Name a name the Mazda MX-5 has been sold under",
+  "tags": ["markets", "names"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "mx-5",
+      "display": "MX-5",
+      "aliases": ["Mazda MX-5"],
+      "pop": 1
+    },
+    {
+      "id": "miata",
+      "display": "Miata",
+      "aliases": ["Mazda Miata"],
+      "pop": 1
+    },
+    {
+      "id": "mx-5-miata",
+      "display": "MX-5 Miata",
+      "aliases": ["Mazda MX-5 Miata"],
+      "pop": 2,
+      "note": "North American name from the NC onward, used on the NA too"
+    },
+    {
+      "id": "eunos-roadster",
+      "display": "Eunos Roadster",
+      "aliases": ["Eunos"],
+      "pop": 3,
+      "note": "Japan, NA generation"
+    },
+    {
+      "id": "roadster",
+      "display": "Roadster",
+      "aliases": ["Mazda Roadster"],
+      "pop": 3,
+      "note": "Japan, NB onward"
+    }
+  ]
+}

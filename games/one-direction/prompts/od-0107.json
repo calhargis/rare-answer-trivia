@@ -1,0 +1,29 @@
+{
+  "id": "od-0107",
+  "text": "Name a record label that released One Direction's albums",
+  "tags": ["labels"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "syco-music",
+      "display": "Syco Music",
+      "aliases": ["Syco", "Syco Records", "Syco Entertainment"],
+      "pop": 1,
+      "note": "Simon Cowell's label; UK"
+    },
+    {
+      "id": "columbia-records",
+      "display": "Columbia Records",
+      "aliases": ["Columbia"],
+      "pop": 2,
+      "note": "US"
+    },
+    {
+      "id": "sony-music",
+      "display": "Sony Music",
+      "aliases": ["Sony", "Sony Music Entertainment"],
+      "pop": 2,
+      "note": "Parent company of Syco and Columbia"
+    }
+  ]
+}

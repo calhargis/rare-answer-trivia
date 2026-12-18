@@ -1,0 +1,187 @@
+{
+  "id": "mx-0159",
+  "text": "Name a car body style",
+  "tags": ["community", "body-styles"],
+  "answers": [
+    {
+      "id": "convertible",
+      "display": "Convertible",
+      "aliases": ["Cabriolet", "Cabrio", "Drophead"],
+      "pop": 1
+    },
+    {
+      "id": "roadster",
+      "display": "Roadster",
+      "aliases": ["Spider", "Spyder"],
+      "pop": 1
+    },
+    {
+      "id": "coupe",
+      "display": "Coupe",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "sedan",
+      "display": "Sedan",
+      "aliases": ["Saloon"],
+      "pop": 1
+    },
+    {
+      "id": "hatchback",
+      "display": "Hatchback",
+      "aliases": ["Hatch"],
+      "pop": 1
+    },
+    {
+      "id": "station-wagon",
+      "display": "Station wagon",
+      "aliases": ["Wagon", "Estate", "Touring", "Avant"],
+      "pop": 1
+    },
+    {
+      "id": "suv",
+      "display": "SUV",
+      "aliases": ["Sport utility vehicle"],
+      "pop": 1
+    },
+    {
+      "id": "pickup-truck",
+      "display": "Pickup truck",
+      "aliases": ["Pickup", "Truck", "Ute"],
+      "pop": 1
+    },
+    {
+      "id": "minivan",
+      "display": "Minivan",
+      "aliases": ["MPV", "People carrier"],
+      "pop": 1
+    },
+    {
+      "id": "crossover",
+      "display": "Crossover",
+      "aliases": ["CUV"],
+      "pop": 2
+    },
+    {
+      "id": "van",
+      "display": "Van",
+      "aliases": ["Panel van"],
+      "pop": 2
+    },
+    {
+      "id": "targa",
+      "display": "Targa",
+      "aliases": ["Targa top"],
+      "pop": 2
+    },
+    {
+      "id": "fastback",
+      "display": "Fastback",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "shooting-brake",
+      "display": "Shooting brake",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "liftback",
+      "display": "Liftback",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "limousine",
+      "display": "Limousine",
+      "aliases": ["Limo"],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "speedster",
+      "display": "Speedster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "t-top",
+      "display": "T-top",
+      "aliases": ["T-tops", "T-roof"],
+      "pop": 3
+    },
+    {
+      "id": "kammback",
+      "display": "Kammback",
+      "aliases": ["Kamm tail"],
+      "pop": 4
+    },
+    {
+      "id": "notchback",
+      "display": "Notchback",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "barchetta",
+      "display": "Barchetta",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "berlinetta",
+      "display": "Berlinetta",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "landau",
+      "display": "Landau",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "microcar",
+      "display": "Microcar",
+      "aliases": ["Bubble car"],
+      "pop": 4
+    },
+    {
+      "id": "kei-car",
+      "display": "Kei car",
+      "aliases": ["Kei"],
+      "pop": 3
+    },
+    {
+      "id": "retractable-hardtop",
+      "display": "Retractable hardtop",
+      "aliases": ["Coupe-cabriolet", "Folding hardtop", "RHT"],
+      "pop": 3
+    },
+    {
+      "id": "four-door-coupe",
+      "display": "Four-door coupe",
+      "aliases": ["4-door coupe", "Gran Coupe"],
+      "pop": 3
+    },
+    {
+      "id": "sportback",
+      "display": "Sportback",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hot-hatch",
+      "display": "Hot hatch",
+      "aliases": [],
+      "pop": 2
+    }
+  ]
+}

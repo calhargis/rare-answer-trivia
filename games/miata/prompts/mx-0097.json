@@ -1,0 +1,290 @@
+{
+  "id": "mx-0097",
+  "text": "Name a hand tool you'd use to work on a Miata",
+  "tags": ["tools", "garage"],
+  "answers": [
+    {
+      "id": "wrench",
+      "display": "Wrench",
+      "aliases": [
+        "spanner",
+        "combination wrench",
+        "box wrench",
+        "open end wrench"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "socket-set",
+      "display": "Socket set",
+      "aliases": ["socket", "sockets"],
+      "pop": 1
+    },
+    {
+      "id": "ratchet",
+      "display": "Ratchet",
+      "aliases": ["ratchet wrench"],
+      "pop": 1
+    },
+    {
+      "id": "screwdriver",
+      "display": "Screwdriver",
+      "aliases": ["phillips screwdriver", "flathead screwdriver"],
+      "pop": 1
+    },
+    {
+      "id": "pliers",
+      "display": "Pliers",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "hammer",
+      "display": "Hammer",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "torque-wrench",
+      "display": "Torque wrench",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "breaker-bar",
+      "display": "Breaker bar",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "allen-key",
+      "display": "Allen key",
+      "aliases": ["hex key", "allen wrench"],
+      "pop": 2
+    },
+    {
+      "id": "locking-pliers",
+      "display": "Locking pliers",
+      "aliases": ["vise grips", "vice grips"],
+      "pop": 2
+    },
+    {
+      "id": "needle-nose-pliers",
+      "display": "Needle-nose pliers",
+      "aliases": ["needle nose"],
+      "pop": 3
+    },
+    {
+      "id": "wire-cutters",
+      "display": "Wire cutters",
+      "aliases": ["side cutters", "dikes", "diagonal cutters"],
+      "pop": 3
+    },
+    {
+      "id": "wire-strippers",
+      "display": "Wire strippers",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "pry-bar",
+      "display": "Pry bar",
+      "aliases": ["crowbar"],
+      "pop": 3
+    },
+    {
+      "id": "rubber-mallet",
+      "display": "Rubber mallet",
+      "aliases": ["mallet"],
+      "pop": 2
+    },
+    {
+      "id": "dead-blow-hammer",
+      "display": "Dead blow hammer",
+      "aliases": ["dead blow"],
+      "pop": 4
+    },
+    {
+      "id": "socket-extension",
+      "display": "Socket extension",
+      "aliases": ["extension"],
+      "pop": 3
+    },
+    {
+      "id": "swivel-joint",
+      "display": "Swivel joint",
+      "aliases": ["universal joint", "wobble extension"],
+      "pop": 4
+    },
+    {
+      "id": "adjustable-wrench",
+      "display": "Adjustable wrench",
+      "aliases": ["crescent wrench"],
+      "pop": 2
+    },
+    {
+      "id": "flare-nut-wrench",
+      "display": "Flare nut wrench",
+      "aliases": ["line wrench"],
+      "pop": 4
+    },
+    {
+      "id": "ratcheting-wrench",
+      "display": "Ratcheting wrench",
+      "aliases": ["gear wrench"],
+      "pop": 3
+    },
+    {
+      "id": "oil-filter-wrench",
+      "display": "Oil filter wrench",
+      "aliases": ["filter wrench"],
+      "pop": 2
+    },
+    {
+      "id": "spark-plug-socket",
+      "display": "Spark plug socket",
+      "aliases": ["plug socket"],
+      "pop": 3
+    },
+    {
+      "id": "feeler-gauge",
+      "display": "Feeler gauge",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "display": "Tire pressure gauge",
+      "aliases": ["pressure gauge", "tire gauge"],
+      "pop": 2
+    },
+    {
+      "id": "pick-set",
+      "display": "Pick set",
+      "aliases": ["picks", "pick"],
+      "pop": 4
+    },
+    {
+      "id": "punch",
+      "display": "Punch",
+      "aliases": ["pin punch", "center punch"],
+      "pop": 4
+    },
+    {
+      "id": "chisel",
+      "display": "Chisel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "file",
+      "display": "File",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hacksaw",
+      "display": "Hacksaw",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "utility-knife",
+      "display": "Utility knife",
+      "aliases": ["box cutter"],
+      "pop": 3
+    },
+    {
+      "id": "trim-removal-tool",
+      "display": "Trim removal tool",
+      "aliases": ["panel popper", "trim tool"],
+      "pop": 3
+    },
+    {
+      "id": "torx-bit",
+      "display": "Torx bit",
+      "aliases": ["torx"],
+      "pop": 4
+    },
+    {
+      "id": "hand-impact-driver",
+      "display": "Hand impact driver",
+      "aliases": ["manual impact driver"],
+      "pop": 4
+    },
+    {
+      "id": "magnetic-pickup-tool",
+      "display": "Magnetic pickup tool",
+      "aliases": ["magnet pickup", "pickup magnet"],
+      "pop": 3
+    },
+    {
+      "id": "inspection-mirror",
+      "display": "Inspection mirror",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "flashlight",
+      "display": "Flashlight",
+      "aliases": ["torch"],
+      "pop": 2
+    },
+    {
+      "id": "pickle-fork",
+      "display": "Pickle fork",
+      "aliases": ["ball joint separator"],
+      "pop": 4
+    },
+    {
+      "id": "crank-pulley-holder",
+      "display": "Crank pulley holder",
+      "aliases": ["pulley holder", "crank holding tool"],
+      "pop": 5,
+      "note": "Holds the crank while you break the bolt loose on a timing belt job"
+    },
+    {
+      "id": "caliper-piston-tool",
+      "display": "Caliper piston tool",
+      "aliases": ["caliper wind back tool"],
+      "pop": 4,
+      "note": "Rear Miata caliper pistons screw back in"
+    },
+    {
+      "id": "clutch-alignment-tool",
+      "display": "Clutch alignment tool",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tap-and-die-set",
+      "display": "Tap and die set",
+      "aliases": ["tap and die"],
+      "pop": 4
+    },
+    {
+      "id": "nut-driver",
+      "display": "Nut driver",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "gasket-scraper",
+      "display": "Gasket scraper",
+      "aliases": ["scraper"],
+      "pop": 4
+    },
+    {
+      "id": "wire-brush",
+      "display": "Wire brush",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "crowfoot-wrench",
+      "display": "Crowfoot wrench",
+      "aliases": ["crowfoot"],
+      "pop": 5
+    }
+  ]
+}

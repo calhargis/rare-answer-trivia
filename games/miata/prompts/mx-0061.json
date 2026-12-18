@@ -1,0 +1,234 @@
+{
+  "id": "mx-0061",
+  "text": "Name an electrical part in a Miata",
+  "tags": ["electrical", "parts"],
+  "answers": [
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": [],
+      "pop": 1,
+      "note": "In the trunk on NA and NB"
+    },
+    {
+      "id": "alternator",
+      "display": "Alternator",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "starter",
+      "display": "Starter",
+      "aliases": ["starter motor"],
+      "pop": 1
+    },
+    {
+      "id": "ecu",
+      "display": "ECU",
+      "aliases": ["pcm", "ecm", "engine computer", "computer"],
+      "pop": 2
+    },
+    {
+      "id": "fuse-box",
+      "display": "Fuse box",
+      "aliases": ["fuses", "fuse", "fuse panel"],
+      "pop": 1
+    },
+    {
+      "id": "relays",
+      "display": "Relays",
+      "aliases": ["relay"],
+      "pop": 2
+    },
+    {
+      "id": "wiring-harness",
+      "display": "Wiring harness",
+      "aliases": ["wiring", "wires", "harness"],
+      "pop": 2
+    },
+    {
+      "id": "ignition-coils",
+      "display": "Ignition coils",
+      "aliases": ["coil packs", "coils", "coil pack"],
+      "pop": 2
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["plugs"],
+      "pop": 1
+    },
+    {
+      "id": "spark-plug-wires",
+      "display": "Spark plug wires",
+      "aliases": ["plug wires"],
+      "pop": 3
+    },
+    {
+      "id": "headlight-motors",
+      "display": "Headlight motors",
+      "aliases": ["pop-up motors", "headlight motor"],
+      "pop": 2,
+      "note": "NA"
+    },
+    {
+      "id": "window-motors",
+      "display": "Window motors",
+      "aliases": ["window regulator motor"],
+      "pop": 3
+    },
+    {
+      "id": "window-switches",
+      "display": "Window switches",
+      "aliases": ["window switch"],
+      "pop": 3
+    },
+    {
+      "id": "wiper-motor",
+      "display": "Wiper motor",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "horn",
+      "display": "Horn",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["stereo", "head unit"],
+      "pop": 2
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "blower-motor",
+      "display": "Blower motor",
+      "aliases": ["heater fan"],
+      "pop": 3
+    },
+    {
+      "id": "radiator-fan",
+      "display": "Radiator fan",
+      "aliases": ["cooling fan", "electric fan"],
+      "pop": 2
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "main-relay",
+      "display": "Main relay",
+      "aliases": ["efi main relay"],
+      "pop": 4
+    },
+    {
+      "id": "ignition-switch",
+      "display": "Ignition switch",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "immobilizer",
+      "display": "Immobilizer",
+      "aliases": ["anti-theft system"],
+      "pop": 4
+    },
+    {
+      "id": "key-fob",
+      "display": "Key fob",
+      "aliases": ["remote", "smart key"],
+      "pop": 3
+    },
+    {
+      "id": "airbag-module",
+      "display": "Airbag module",
+      "aliases": ["srs module"],
+      "pop": 4
+    },
+    {
+      "id": "abs-module",
+      "display": "ABS module",
+      "aliases": ["abs unit"],
+      "pop": 4
+    },
+    {
+      "id": "instrument-cluster",
+      "display": "Instrument cluster",
+      "aliases": ["gauge cluster", "cluster", "gauges"],
+      "pop": 2
+    },
+    {
+      "id": "obd-ii-port",
+      "display": "OBD-II port",
+      "aliases": ["obd2", "obd port", "diagnostic port", "obd2 port"],
+      "pop": 3
+    },
+    {
+      "id": "oxygen-sensor",
+      "display": "Oxygen sensor",
+      "aliases": ["o2 sensor"],
+      "pop": 3
+    },
+    {
+      "id": "ground-straps",
+      "display": "Ground straps",
+      "aliases": ["grounds", "ground wire"],
+      "pop": 4
+    },
+    {
+      "id": "light-bulbs",
+      "display": "Light bulbs",
+      "aliases": ["bulbs", "headlight bulbs"],
+      "pop": 2
+    },
+    {
+      "id": "power-antenna-motor",
+      "display": "Power antenna motor",
+      "aliases": ["antenna motor", "power antenna"],
+      "pop": 4,
+      "note": "NA"
+    },
+    {
+      "id": "ac-compressor-clutch",
+      "display": "AC compressor clutch",
+      "aliases": ["ac clutch"],
+      "pop": 4
+    },
+    {
+      "id": "cam-angle-sensor",
+      "display": "Cam angle sensor",
+      "aliases": ["cas"],
+      "pop": 4,
+      "note": "NA and NB"
+    },
+    {
+      "id": "crank-position-sensor",
+      "display": "Crank position sensor",
+      "aliases": ["crank sensor", "ckp"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-switch",
+      "display": "Headlight switch",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "diagnostic-box",
+      "display": "Diagnostic box",
+      "aliases": ["diag box", "test connector"],
+      "pop": 4,
+      "note": "NA and NB under-hood connector"
+    }
+  ]
+}

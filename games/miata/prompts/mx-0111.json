@@ -1,0 +1,152 @@
+{
+  "id": "mx-0111",
+  "text": "Name a step to store a Miata for the winter",
+  "tags": ["ownership", "storage"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "car-cover",
+      "display": "Car cover",
+      "aliases": ["cover"],
+      "pop": 1
+    },
+    {
+      "id": "battery-tender",
+      "display": "Battery tender",
+      "aliases": ["trickle charger", "battery maintainer"],
+      "pop": 1
+    },
+    {
+      "id": "fuel-stabilizer",
+      "display": "Fuel stabilizer",
+      "aliases": ["stabil"],
+      "pop": 2
+    },
+    {
+      "id": "fill-the-gas-tank",
+      "display": "Fill the gas tank",
+      "aliases": ["full tank", "fill the tank"],
+      "pop": 2
+    },
+    {
+      "id": "overinflate-the-tires",
+      "display": "Overinflate the tires",
+      "aliases": ["inflate the tires"],
+      "pop": 3
+    },
+    {
+      "id": "put-it-on-jack-stands",
+      "display": "Put it on jack stands",
+      "aliases": ["jack stands"],
+      "pop": 3
+    },
+    {
+      "id": "fresh-oil-change",
+      "display": "Fresh oil change",
+      "aliases": ["oil change", "change the oil"],
+      "pop": 2
+    },
+    {
+      "id": "rodent-deterrent",
+      "display": "Rodent deterrent",
+      "aliases": ["mouse traps", "dryer sheets", "peppermint oil"],
+      "pop": 3
+    },
+    {
+      "id": "plug-the-exhaust",
+      "display": "Plug the exhaust",
+      "aliases": ["steel wool in the exhaust", "exhaust plug"],
+      "pop": 4
+    },
+    {
+      "id": "plug-the-intake",
+      "display": "Plug the intake",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wash-and-wax",
+      "display": "Wash and wax",
+      "aliases": ["wash", "wax"],
+      "pop": 2
+    },
+    {
+      "id": "release-the-parking-brake",
+      "display": "Release the parking brake",
+      "aliases": ["parking brake off"],
+      "pop": 3
+    },
+    {
+      "id": "disconnect-the-battery",
+      "display": "Disconnect the battery",
+      "aliases": ["remove the battery", "pull the battery"],
+      "pop": 2
+    },
+    {
+      "id": "leave-the-top-up",
+      "display": "Leave the top up",
+      "aliases": ["latch the top"],
+      "pop": 3
+    },
+    {
+      "id": "moisture-absorber",
+      "display": "Moisture absorber",
+      "aliases": ["damprid", "desiccant"],
+      "pop": 4
+    },
+    {
+      "id": "clean-the-interior",
+      "display": "Clean the interior",
+      "aliases": ["vacuum"],
+      "pop": 3
+    },
+    {
+      "id": "storage-insurance",
+      "display": "Storage insurance",
+      "aliases": ["reduce insurance"],
+      "pop": 4
+    },
+    {
+      "id": "park-it-in-a-garage",
+      "display": "Park it in a garage",
+      "aliases": ["garage", "indoor storage"],
+      "pop": 1
+    },
+    {
+      "id": "top-off-fluids",
+      "display": "Top off fluids",
+      "aliases": ["fluids"],
+      "pop": 3
+    },
+    {
+      "id": "check-the-antifreeze",
+      "display": "Check the antifreeze",
+      "aliases": ["antifreeze", "coolant"],
+      "pop": 3
+    },
+    {
+      "id": "treat-the-soft-top",
+      "display": "Treat the soft top",
+      "aliases": ["top protectant"],
+      "pop": 4
+    },
+    {
+      "id": "lift-the-wiper-blades",
+      "display": "Lift the wiper blades",
+      "aliases": ["wipers up"],
+      "pop": 4
+    },
+    {
+      "id": "chock-the-wheels",
+      "display": "Chock the wheels",
+      "aliases": ["wheel chocks"],
+      "pop": 4
+    },
+    {
+      "id": "off-road-registration",
+      "display": "Off-road registration",
+      "aliases": ["sorn", "planned non-operation"],
+      "pop": 4
+    }
+  ]
+}

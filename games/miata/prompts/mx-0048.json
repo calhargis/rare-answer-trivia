@@ -1,0 +1,48 @@
+{
+  "id": "mx-0048",
+  "text": "Name a factory Miata body style or roof type",
+  "tags": ["bodies", "all-gens"],
+  "answers": [
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "convertible",
+        "roadster",
+        "ragtop",
+        "rag top",
+        "soft top roadster",
+        "cloth top"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "rf",
+      "display": "RF",
+      "aliases": ["retractable fastback", "targa"],
+      "pop": 1,
+      "note": "ND"
+    },
+    {
+      "id": "power-retractable-hard-top",
+      "display": "Power Retractable Hard Top",
+      "aliases": ["prht", "rht", "retractable hardtop", "retractable hard top"],
+      "pop": 2,
+      "note": "NC"
+    },
+    {
+      "id": "removable-hardtop",
+      "display": "Removable hardtop",
+      "aliases": ["hardtop", "hard top", "detachable hardtop"],
+      "pop": 2
+    },
+    {
+      "id": "coupe",
+      "display": "Coupe",
+      "aliases": ["roadster coupe", "fixed roof coupe", "nb coupe"],
+      "pop": 4,
+      "note": "NB, Japan"
+    }
+  ],
+  "smallSet": true
+}

@@ -1,0 +1,96 @@
+{
+  "id": "mx-0035",
+  "text": "Name an engine code or engine family used in a factory Miata",
+  "tags": ["engines", "codes"],
+  "answers": [
+    {
+      "id": "b6-ze",
+      "display": "B6-ZE",
+      "aliases": ["b6"],
+      "pop": 2,
+      "note": "1.6, NA 1989-1993"
+    },
+    {
+      "id": "bp-ze",
+      "display": "BP-ZE",
+      "aliases": ["bp"],
+      "pop": 2,
+      "note": "1.8, NA 1994-1997"
+    },
+    {
+      "id": "bp-4w",
+      "display": "BP-4W",
+      "aliases": [],
+      "pop": 4,
+      "note": "1.8, NB 1999-2000"
+    },
+    {
+      "id": "bp-z3",
+      "display": "BP-Z3",
+      "aliases": ["bp vvt"],
+      "pop": 4,
+      "note": "1.8 with S-VT, NB 2001-2005"
+    },
+    {
+      "id": "lf-ve",
+      "display": "LF-VE",
+      "aliases": ["lf"],
+      "pop": 4,
+      "note": "2.0, NC"
+    },
+    {
+      "id": "l8-ve",
+      "display": "L8-VE",
+      "aliases": ["l8"],
+      "pop": 5,
+      "note": "1.8, NC outside North America"
+    },
+    {
+      "id": "mzr",
+      "display": "MZR",
+      "aliases": ["mzr 2.0"],
+      "pop": 2,
+      "note": "NC engine family"
+    },
+    {
+      "id": "skyactiv-g-2-0",
+      "display": "SKYACTIV-G 2.0",
+      "aliases": [
+        "skyactiv 2.0",
+        "skyactiv g 2.0",
+        "skyactiv-g 2.0l",
+        "skyactiv 2.0l"
+      ],
+      "pop": 2,
+      "note": "ND 2.0"
+    },
+    {
+      "id": "skyactiv-g-1-5",
+      "display": "SKYACTIV-G 1.5",
+      "aliases": [
+        "skyactiv 1.5",
+        "skyactiv g 1.5",
+        "skyactiv-g 1.5l",
+        "skyactiv 1.5l"
+      ],
+      "pop": 3,
+      "note": "ND 1.5"
+    },
+    {
+      "id": "skyactiv-g",
+      "display": "SKYACTIV-G",
+      "aliases": ["skyactiv"],
+      "pop": 2,
+      "note": "ND engine family"
+    },
+    {
+      "id": "b-series",
+      "display": "B-series",
+      "aliases": ["mazda b engine", "b engine", "b series engine"],
+      "pop": 3,
+      "note": "NA and NB engine family"
+    }
+  ],
+  "smallSet": true,
+  "strictSpelling": true
+}

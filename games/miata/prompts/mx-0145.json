@@ -1,0 +1,264 @@
+{
+  "id": "mx-0145",
+  "text": "Name a famous car from a movie or TV show",
+  "tags": ["media", "screen-cars"],
+  "answers": [
+    {
+      "id": "delorean",
+      "display": "DeLorean",
+      "aliases": [
+        "DeLorean DMC-12",
+        "DMC-12",
+        "Back to the Future DeLorean",
+        "Time machine"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "kitt",
+      "display": "KITT",
+      "aliases": [
+        "Knight Rider",
+        "Knight Industries Two Thousand",
+        "Pontiac Trans Am KITT"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "general-lee",
+      "display": "General Lee",
+      "aliases": ["Dodge Charger General Lee"],
+      "pop": 1
+    },
+    {
+      "id": "batmobile",
+      "display": "Batmobile",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "herbie",
+      "display": "Herbie",
+      "aliases": ["Herbie the Love Bug", "Love Bug"],
+      "pop": 1
+    },
+    {
+      "id": "ecto-1",
+      "display": "Ecto-1",
+      "aliases": ["Ecto 1", "Ghostbusters car", "Ectomobile"],
+      "pop": 1
+    },
+    {
+      "id": "lightning-mcqueen",
+      "display": "Lightning McQueen",
+      "aliases": ["McQueen"],
+      "pop": 1
+    },
+    {
+      "id": "mystery-machine",
+      "display": "Mystery Machine",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "bumblebee",
+      "display": "Bumblebee",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "eleanor",
+      "display": "Eleanor",
+      "aliases": ["Gone in 60 Seconds Mustang"],
+      "pop": 2
+    },
+    {
+      "id": "bullitt-mustang",
+      "display": "Bullitt Mustang",
+      "aliases": ["Bullitt"],
+      "pop": 2
+    },
+    {
+      "id": "aston-martin-db5",
+      "display": "Aston Martin DB5",
+      "aliases": ["DB5", "James Bond DB5", "Bond car"],
+      "pop": 1
+    },
+    {
+      "id": "dom-s-charger",
+      "display": "Dom's Charger",
+      "aliases": ["Dodge Charger R/T", "Toretto's Charger"],
+      "pop": 2
+    },
+    {
+      "id": "brian-s-supra",
+      "display": "Brian's Supra",
+      "aliases": [
+        "Toyota Supra",
+        "Paul Walker's Supra",
+        "Fast and Furious Supra"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "christine",
+      "display": "Christine",
+      "aliases": ["Plymouth Fury"],
+      "pop": 2
+    },
+    {
+      "id": "bandit-trans-am",
+      "display": "Bandit Trans Am",
+      "aliases": ["Smokey and the Bandit Trans Am", "Bandit"],
+      "pop": 2
+    },
+    {
+      "id": "ferris-bueller-s-ferrari",
+      "display": "Ferris Bueller's Ferrari",
+      "aliases": ["Ferrari 250 GT California", "Ferris Bueller Ferrari"],
+      "pop": 2
+    },
+    {
+      "id": "gran-torino",
+      "display": "Gran Torino",
+      "aliases": ["Starsky and Hutch Gran Torino", "Striped Tomato"],
+      "pop": 2
+    },
+    {
+      "id": "pursuit-special",
+      "display": "Pursuit Special",
+      "aliases": [
+        "Mad Max Interceptor",
+        "Interceptor",
+        "V8 Interceptor",
+        "Ford Falcon XB"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "chitty-chitty-bang-bang",
+      "display": "Chitty Chitty Bang Bang",
+      "aliases": ["Chitty"],
+      "pop": 2
+    },
+    {
+      "id": "mini-cooper",
+      "display": "Mini Cooper",
+      "aliases": ["Italian Job Mini", "The Italian Job"],
+      "pop": 2
+    },
+    {
+      "id": "lotus-esprit-submarine",
+      "display": "Lotus Esprit Submarine",
+      "aliases": ["Wet Nellie", "Lotus Esprit S1", "Spy Who Loved Me Lotus"],
+      "pop": 3
+    },
+    {
+      "id": "jurassic-park-ford-explorer",
+      "display": "Jurassic Park Ford Explorer",
+      "aliases": ["Ford Explorer", "Jurassic Park Explorer"],
+      "pop": 3
+    },
+    {
+      "id": "jurassic-park-jeep",
+      "display": "Jurassic Park Jeep",
+      "aliases": ["Jeep Wrangler", "Jurassic Park Wrangler"],
+      "pop": 3
+    },
+    {
+      "id": "wayne-s-world-pacer",
+      "display": "Wayne's World Pacer",
+      "aliases": ["Mirthmobile", "AMC Pacer"],
+      "pop": 3
+    },
+    {
+      "id": "mach-5",
+      "display": "Mach 5",
+      "aliases": ["Speed Racer", "Mach Five"],
+      "pop": 2
+    },
+    {
+      "id": "magnum-s-ferrari",
+      "display": "Magnum's Ferrari",
+      "aliases": ["Ferrari 308 GTS", "Magnum PI Ferrari"],
+      "pop": 3
+    },
+    {
+      "id": "miami-vice-daytona",
+      "display": "Miami Vice Daytona",
+      "aliases": ["Miami Vice Ferrari", "Ferrari Daytona Spyder"],
+      "pop": 3
+    },
+    {
+      "id": "mr-bean-s-mini",
+      "display": "Mr. Bean's Mini",
+      "aliases": ["Mr Bean Mini"],
+      "pop": 2
+    },
+    {
+      "id": "keisuke-s-rx-7",
+      "display": "Keisuke's RX-7",
+      "aliases": ["Yellow FD", "Initial D RX-7", "Keisuke FD"],
+      "pop": 4
+    },
+    {
+      "id": "ae86-trueno",
+      "display": "AE86 Trueno",
+      "aliases": [
+        "Takumi's AE86",
+        "Initial D AE86",
+        "Fujiwara Tofu Shop",
+        "AE86"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "greased-lightning",
+      "display": "Greased Lightning",
+      "aliases": ["Greased Lightnin'"],
+      "pop": 3
+    },
+    {
+      "id": "mutt-cutts-van",
+      "display": "Mutt Cutts Van",
+      "aliases": ["Mutt Cutts", "Dumb and Dumber van"],
+      "pop": 3
+    },
+    {
+      "id": "wagon-queen-family-truckster",
+      "display": "Wagon Queen Family Truckster",
+      "aliases": ["Family Truckster", "Truckster"],
+      "pop": 3
+    },
+    {
+      "id": "bluesmobile",
+      "display": "Bluesmobile",
+      "aliases": ["Blues Brothers Dodge Monaco"],
+      "pop": 3
+    },
+    {
+      "id": "black-beauty",
+      "display": "Black Beauty",
+      "aliases": ["Green Hornet car"],
+      "pop": 3
+    },
+    {
+      "id": "munster-koach",
+      "display": "Munster Koach",
+      "aliases": ["Munsters car"],
+      "pop": 4
+    },
+    {
+      "id": "batmobile-tumbler",
+      "display": "Batmobile Tumbler",
+      "aliases": ["Tumbler"],
+      "pop": 2
+    },
+    {
+      "id": "thunderbird",
+      "display": "Thunderbird",
+      "aliases": ["Thelma and Louise Thunderbird"],
+      "pop": 3
+    }
+  ]
+}

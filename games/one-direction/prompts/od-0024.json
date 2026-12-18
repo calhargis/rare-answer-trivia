@@ -1,0 +1,57 @@
+{
+  "id": "od-0024",
+  "text": "Name a One Direction song with \"Heart\" or \"Love\" in its title (plurals and \"Loved\" count)",
+  "tags": ["song-titles", "heart-love"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "stole-my-heart",
+      "display": "Stole My Heart",
+      "aliases": [],
+      "pop": 3,
+      "note": "Up All Night"
+    },
+    {
+      "id": "heart-attack",
+      "display": "Heart Attack",
+      "aliases": [],
+      "pop": 2,
+      "note": "Take Me Home"
+    },
+    {
+      "id": "summer-love",
+      "display": "Summer Love",
+      "aliases": [],
+      "pop": 3,
+      "note": "Take Me Home"
+    },
+    {
+      "id": "loved-you-first",
+      "display": "Loved You First",
+      "aliases": [],
+      "pop": 4,
+      "note": "Take Me Home, yearbook edition"
+    },
+    {
+      "id": "half-a-heart",
+      "display": "Half a Heart",
+      "aliases": [],
+      "pop": 4,
+      "note": "Midnight Memories, ultimate edition"
+    },
+    {
+      "id": "where-do-broken-hearts-go",
+      "display": "Where Do Broken Hearts Go",
+      "aliases": [],
+      "pop": 2,
+      "note": "Four"
+    },
+    {
+      "id": "love-you-goodbye",
+      "display": "Love You Goodbye",
+      "aliases": [],
+      "pop": 3,
+      "note": "Made in the A.M."
+    }
+  ]
+}

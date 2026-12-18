@@ -1,0 +1,217 @@
+{
+  "id": "mx-0114",
+  "text": "Name a word or term you'd hear at an autocross",
+  "tags": ["autocross", "racing", "terms"],
+  "answers": [
+    {
+      "id": "cone",
+      "display": "Cone",
+      "aliases": ["cones"],
+      "pop": 1
+    },
+    {
+      "id": "slalom",
+      "display": "Slalom",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "run",
+      "display": "Run",
+      "aliases": ["runs"],
+      "pop": 2
+    },
+    {
+      "id": "course-walk",
+      "display": "Course walk",
+      "aliases": ["walk the course", "walkthrough"],
+      "pop": 2
+    },
+    {
+      "id": "raw-time",
+      "display": "Raw time",
+      "aliases": ["raw"],
+      "pop": 3
+    },
+    {
+      "id": "pax",
+      "display": "PAX",
+      "aliases": ["index", "pax index"],
+      "pop": 3
+    },
+    {
+      "id": "dnf",
+      "display": "DNF",
+      "aliases": ["did not finish"],
+      "pop": 2
+    },
+    {
+      "id": "off-course",
+      "display": "Off course",
+      "aliases": ["OC"],
+      "pop": 3
+    },
+    {
+      "id": "penalty",
+      "display": "Penalty",
+      "aliases": ["plus two", "+2"],
+      "pop": 2
+    },
+    {
+      "id": "pointer-cone",
+      "display": "Pointer cone",
+      "aliases": ["pointer", "laydown cone"],
+      "pop": 3
+    },
+    {
+      "id": "chicago-box",
+      "display": "Chicago box",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "offset-slalom",
+      "display": "Offset slalom",
+      "aliases": ["offset"],
+      "pop": 3
+    },
+    {
+      "id": "sweeper",
+      "display": "Sweeper",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "lollipop",
+      "display": "Lollipop",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "kink",
+      "display": "Kink",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "start-line",
+      "display": "Start line",
+      "aliases": ["start"],
+      "pop": 2
+    },
+    {
+      "id": "finish-line",
+      "display": "Finish line",
+      "aliases": ["finish"],
+      "pop": 2
+    },
+    {
+      "id": "timing-lights",
+      "display": "Timing lights",
+      "aliases": ["timing"],
+      "pop": 3
+    },
+    {
+      "id": "run-group",
+      "display": "Run group",
+      "aliases": ["heat"],
+      "pop": 3
+    },
+    {
+      "id": "work-assignment",
+      "display": "Work assignment",
+      "aliases": ["working"],
+      "pop": 3
+    },
+    {
+      "id": "corner-worker",
+      "display": "Corner worker",
+      "aliases": ["course worker"],
+      "pop": 3
+    },
+    {
+      "id": "tech-inspection",
+      "display": "Tech inspection",
+      "aliases": ["tech"],
+      "pop": 2
+    },
+    {
+      "id": "grid",
+      "display": "Grid",
+      "aliases": ["grid area"],
+      "pop": 2
+    },
+    {
+      "id": "fun-runs",
+      "display": "Fun runs",
+      "aliases": ["fun run"],
+      "pop": 3
+    },
+    {
+      "id": "novice",
+      "display": "Novice",
+      "aliases": ["novice class"],
+      "pop": 3
+    },
+    {
+      "id": "class",
+      "display": "Class",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "trophy",
+      "display": "Trophy",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rerun",
+      "display": "Rerun",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "staging",
+      "display": "Staging",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "launch",
+      "display": "Launch",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "gate",
+      "display": "Gate",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spin",
+      "display": "Spin",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "street-tires",
+      "display": "Street tires",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tire-chalk",
+      "display": "Tire chalk",
+      "aliases": ["shoe polish", "chalk"],
+      "pop": 4
+    },
+    {
+      "id": "co-driver",
+      "display": "Co-driver",
+      "aliases": ["second driver"],
+      "pop": 4
+    }
+  ]
+}

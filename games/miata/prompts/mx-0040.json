@@ -1,0 +1,207 @@
+{
+  "id": "mx-0040",
+  "text": "Name a part of a Miata suspension, steering or brakes",
+  "tags": ["chassis", "parts"],
+  "answers": [
+    {
+      "id": "coil-springs",
+      "display": "Coil springs",
+      "aliases": ["springs", "spring"],
+      "pop": 1
+    },
+    {
+      "id": "shocks",
+      "display": "Shocks",
+      "aliases": ["shock absorbers", "dampers", "struts"],
+      "pop": 1
+    },
+    {
+      "id": "sway-bars",
+      "display": "Sway bars",
+      "aliases": ["anti-roll bars", "sway bar", "stabilizer bar"],
+      "pop": 2
+    },
+    {
+      "id": "control-arms",
+      "display": "Control arms",
+      "aliases": ["control arm", "a-arms", "wishbones"],
+      "pop": 2
+    },
+    {
+      "id": "upper-control-arm",
+      "display": "Upper control arm",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lower-control-arm",
+      "display": "Lower control arm",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ball-joints",
+      "display": "Ball joints",
+      "aliases": ["ball joint"],
+      "pop": 3
+    },
+    {
+      "id": "tie-rods",
+      "display": "Tie rods",
+      "aliases": ["tie rod", "tie rod ends"],
+      "pop": 3
+    },
+    {
+      "id": "steering-rack",
+      "display": "Steering rack",
+      "aliases": ["rack and pinion", "rack"],
+      "pop": 2
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "steering-column",
+      "display": "Steering column",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-pump",
+      "display": "Power steering pump",
+      "aliases": [],
+      "pop": 3,
+      "note": "NA, NB, NC"
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["bushing"],
+      "pop": 2
+    },
+    {
+      "id": "end-links",
+      "display": "End links",
+      "aliases": ["sway bar links"],
+      "pop": 3
+    },
+    {
+      "id": "bump-stops",
+      "display": "Bump stops",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "top-mounts",
+      "display": "Top mounts",
+      "aliases": ["shock mounts", "top hats"],
+      "pop": 4
+    },
+    {
+      "id": "subframe",
+      "display": "Subframe",
+      "aliases": ["subframes"],
+      "pop": 3
+    },
+    {
+      "id": "knuckles",
+      "display": "Knuckles",
+      "aliases": ["uprights", "spindles"],
+      "pop": 4
+    },
+    {
+      "id": "strut-tower-brace",
+      "display": "Strut tower brace",
+      "aliases": ["strut bar", "shock tower brace"],
+      "pop": 3
+    },
+    {
+      "id": "brake-pads",
+      "display": "Brake pads",
+      "aliases": ["pads"],
+      "pop": 1
+    },
+    {
+      "id": "brake-rotors",
+      "display": "Brake rotors",
+      "aliases": ["rotors", "discs", "brake discs"],
+      "pop": 1
+    },
+    {
+      "id": "brake-calipers",
+      "display": "Brake calipers",
+      "aliases": ["calipers", "caliper"],
+      "pop": 1
+    },
+    {
+      "id": "brake-master-cylinder",
+      "display": "Brake master cylinder",
+      "aliases": ["master cylinder"],
+      "pop": 2
+    },
+    {
+      "id": "brake-booster",
+      "display": "Brake booster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "brake-lines",
+      "display": "Brake lines",
+      "aliases": ["brake hoses"],
+      "pop": 2
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "abs-module",
+      "display": "ABS module",
+      "aliases": ["abs", "abs pump"],
+      "pop": 3
+    },
+    {
+      "id": "parking-brake",
+      "display": "Parking brake",
+      "aliases": ["handbrake", "e-brake", "emergency brake"],
+      "pop": 2
+    },
+    {
+      "id": "parking-brake-cable",
+      "display": "Parking brake cable",
+      "aliases": ["e-brake cable"],
+      "pop": 4
+    },
+    {
+      "id": "brake-pedal",
+      "display": "Brake pedal",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "wheel-speed-sensors",
+      "display": "Wheel speed sensors",
+      "aliases": ["abs sensors"],
+      "pop": 4
+    },
+    {
+      "id": "toe-links",
+      "display": "Toe links",
+      "aliases": ["toe arms", "toe link"],
+      "pop": 4
+    },
+    {
+      "id": "brembo-brakes",
+      "display": "Brembo brakes",
+      "aliases": ["brembos", "brembo"],
+      "pop": 3,
+      "note": "ND option"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "mx-0049",
+  "text": "Name a part on the outside of a Miata",
+  "tags": ["bodies", "exterior"],
+  "answers": [
+    {
+      "id": "hood",
+      "display": "Hood",
+      "aliases": ["bonnet"],
+      "pop": 1
+    },
+    {
+      "id": "trunk-lid",
+      "display": "Trunk lid",
+      "aliases": ["trunk", "boot lid", "decklid"],
+      "pop": 1
+    },
+    {
+      "id": "doors",
+      "display": "Doors",
+      "aliases": ["door"],
+      "pop": 1
+    },
+    {
+      "id": "fenders",
+      "display": "Fenders",
+      "aliases": ["fender"],
+      "pop": 1
+    },
+    {
+      "id": "front-bumper",
+      "display": "Front bumper",
+      "aliases": ["bumper", "bumpers"],
+      "pop": 1
+    },
+    {
+      "id": "rear-bumper",
+      "display": "Rear bumper",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pop-up-headlights",
+      "display": "Pop-up headlights",
+      "aliases": ["pop ups", "popups", "pop-up lights", "flip-up headlights"],
+      "pop": 1,
+      "note": "NA"
+    },
+    {
+      "id": "headlights",
+      "display": "Headlights",
+      "aliases": ["headlight", "headlamps"],
+      "pop": 1
+    },
+    {
+      "id": "taillights",
+      "display": "Taillights",
+      "aliases": ["tail lights", "taillight"],
+      "pop": 1
+    },
+    {
+      "id": "side-mirrors",
+      "display": "Side mirrors",
+      "aliases": ["mirrors", "wing mirrors"],
+      "pop": 1
+    },
+    {
+      "id": "windshield",
+      "display": "Windshield",
+      "aliases": ["windscreen"],
+      "pop": 1
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": ["convertible top", "top", "roof"],
+      "pop": 1
+    },
+    {
+      "id": "wheels",
+      "display": "Wheels",
+      "aliases": ["rims"],
+      "pop": 1
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": ["tyres"],
+      "pop": 1
+    },
+    {
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "windshield-wipers",
+      "display": "Windshield wipers",
+      "aliases": ["wipers"],
+      "pop": 2
+    },
+    {
+      "id": "door-handles",
+      "display": "Door handles",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "grille",
+      "display": "Grille",
+      "aliases": ["mouth", "grill"],
+      "pop": 2
+    },
+    {
+      "id": "fog-lights",
+      "display": "Fog lights",
+      "aliases": ["fogs"],
+      "pop": 2
+    },
+    {
+      "id": "turn-signals",
+      "display": "Turn signals",
+      "aliases": ["indicators", "blinkers"],
+      "pop": 2
+    },
+    {
+      "id": "side-markers",
+      "display": "Side markers",
+      "aliases": ["side marker lights"],
+      "pop": 3
+    },
+    {
+      "id": "third-brake-light",
+      "display": "Third brake light",
+      "aliases": ["center brake light", "chmsl"],
+      "pop": 3
+    },
+    {
+      "id": "rear-spoiler",
+      "display": "Rear spoiler",
+      "aliases": ["spoiler", "wing"],
+      "pop": 2
+    },
+    {
+      "id": "front-lip",
+      "display": "Front lip",
+      "aliases": ["air dam", "front air dam", "lip"],
+      "pop": 3
+    },
+    {
+      "id": "side-skirts",
+      "display": "Side skirts",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rocker-panels",
+      "display": "Rocker panels",
+      "aliases": ["rockers", "sills"],
+      "pop": 3
+    },
+    {
+      "id": "quarter-panels",
+      "display": "Quarter panels",
+      "aliases": ["rear quarters"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-door",
+      "display": "Fuel door",
+      "aliases": ["gas cap door", "fuel filler door", "gas door"],
+      "pop": 2
+    },
+    {
+      "id": "gas-cap",
+      "display": "Gas cap",
+      "aliases": ["fuel cap"],
+      "pop": 2
+    },
+    {
+      "id": "antenna",
+      "display": "Antenna",
+      "aliases": ["aerial"],
+      "pop": 2
+    },
+    {
+      "id": "license-plate",
+      "display": "License plate",
+      "aliases": ["number plate"],
+      "pop": 2
+    },
+    {
+      "id": "badges",
+      "display": "Badges",
+      "aliases": ["emblems", "badge", "emblem"],
+      "pop": 2
+    },
+    {
+      "id": "exhaust-tips",
+      "display": "Exhaust tips",
+      "aliases": ["tailpipe", "exhaust tip", "exhaust"],
+      "pop": 2
+    },
+    {
+      "id": "roll-hoops",
+      "display": "Roll hoops",
+      "aliases": ["roll bar", "roll bars"],
+      "pop": 4,
+      "note": "NB, NC, ND"
+    },
+    {
+      "id": "windshield-frame",
+      "display": "Windshield frame",
+      "aliases": ["a-pillars", "a pillar"],
+      "pop": 3
+    },
+    {
+      "id": "mud-flaps",
+      "display": "Mud flaps",
+      "aliases": ["mud guards", "splash guards"],
+      "pop": 4
+    },
+    {
+      "id": "weatherstripping",
+      "display": "Weatherstripping",
+      "aliases": ["door seals", "weather stripping"],
+      "pop": 4
+    },
+    {
+      "id": "tow-hook",
+      "display": "Tow hook",
+      "aliases": ["tow hooks"],
+      "pop": 4
+    },
+    {
+      "id": "side-repeaters",
+      "display": "Side repeaters",
+      "aliases": ["fender repeaters"],
+      "pop": 4,
+      "note": "Non-US markets"
+    },
+    {
+      "id": "headlight-covers",
+      "display": "Headlight covers",
+      "aliases": ["headlight doors", "eyelids"],
+      "pop": 4,
+      "note": "NA pop-up lids"
+    }
+  ]
+}

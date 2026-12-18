@@ -1,0 +1,211 @@
+{
+  "id": "mx-0055",
+  "text": "Name a hallmark of Miata design or engineering",
+  "tags": ["specs", "philosophy"],
+  "answers": [
+    {
+      "id": "rear-wheel-drive",
+      "display": "Rear-wheel drive",
+      "aliases": ["rwd", "rear drive", "rear wheel drive"],
+      "pop": 1
+    },
+    {
+      "id": "lightweight",
+      "display": "Lightweight",
+      "aliases": ["light weight", "low weight", "light"],
+      "pop": 1
+    },
+    {
+      "id": "50-50-weight-distribution",
+      "display": "50:50 weight distribution",
+      "aliases": ["50/50", "50 50", "fifty fifty", "weight distribution"],
+      "pop": 1
+    },
+    {
+      "id": "convertible",
+      "display": "Convertible",
+      "aliases": ["open top", "roadster", "drop top"],
+      "pop": 1
+    },
+    {
+      "id": "two-seats",
+      "display": "Two seats",
+      "aliases": ["two seater", "2 seater", "2 seats"],
+      "pop": 1
+    },
+    {
+      "id": "manual-transmission",
+      "display": "Manual transmission",
+      "aliases": ["manual", "stick shift", "stick"],
+      "pop": 1
+    },
+    {
+      "id": "pop-up-headlights",
+      "display": "Pop-up headlights",
+      "aliases": ["pop ups", "popups", "pop-up lights"],
+      "pop": 1
+    },
+    {
+      "id": "affordable",
+      "display": "Affordable",
+      "aliases": ["cheap", "affordable price", "affordability"],
+      "pop": 2
+    },
+    {
+      "id": "reliable",
+      "display": "Reliable",
+      "aliases": ["reliability"],
+      "pop": 1
+    },
+    {
+      "id": "jinba-ittai",
+      "display": "Jinba Ittai",
+      "aliases": ["horse and rider", "rider and horse as one"],
+      "pop": 2
+    },
+    {
+      "id": "double-wishbone-suspension",
+      "display": "Double wishbone suspension",
+      "aliases": ["double wishbones", "double wishbone"],
+      "pop": 2
+    },
+    {
+      "id": "front-midship-engine",
+      "display": "Front-midship engine",
+      "aliases": ["front mid engine", "front midship", "front engine"],
+      "pop": 2
+    },
+    {
+      "id": "four-cylinder-engine",
+      "display": "Four-cylinder engine",
+      "aliases": ["four cylinder", "4 cylinder", "inline 4", "i4"],
+      "pop": 2
+    },
+    {
+      "id": "naturally-aspirated",
+      "display": "Naturally aspirated",
+      "aliases": ["no turbo", "naturally aspirated engine"],
+      "pop": 2
+    },
+    {
+      "id": "short-throw-shifter",
+      "display": "Short-throw shifter",
+      "aliases": ["short throw", "short shifter", "snappy shifter"],
+      "pop": 2
+    },
+    {
+      "id": "low-center-of-gravity",
+      "display": "Low center of gravity",
+      "aliases": ["low cog"],
+      "pop": 2
+    },
+    {
+      "id": "limited-slip-differential",
+      "display": "Limited-slip differential",
+      "aliases": ["lsd", "limited slip"],
+      "pop": 2
+    },
+    {
+      "id": "power-plant-frame",
+      "display": "Power Plant Frame",
+      "aliases": ["ppf"],
+      "pop": 3
+    },
+    {
+      "id": "dohc",
+      "display": "DOHC",
+      "aliases": ["twin cam", "dual overhead cams", "dual overhead cam"],
+      "pop": 3
+    },
+    {
+      "id": "four-wheel-disc-brakes",
+      "display": "Four-wheel disc brakes",
+      "aliases": ["disc brakes", "4 wheel discs"],
+      "pop": 3
+    },
+    {
+      "id": "independent-suspension",
+      "display": "Independent suspension",
+      "aliases": [
+        "four wheel independent suspension",
+        "fully independent suspension"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rack-and-pinion-steering",
+      "display": "Rack-and-pinion steering",
+      "aliases": ["rack and pinion"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-injection",
+      "display": "Fuel injection",
+      "aliases": ["efi"],
+      "pop": 3
+    },
+    {
+      "id": "aluminum-hood",
+      "display": "Aluminum hood",
+      "aliases": ["aluminum panels", "aluminium bonnet"],
+      "pop": 3
+    },
+    {
+      "id": "small-displacement",
+      "display": "Small displacement",
+      "aliases": ["small engine"],
+      "pop": 3
+    },
+    {
+      "id": "high-revving-engine",
+      "display": "High-revving engine",
+      "aliases": ["high revving", "revvy engine", "rev happy"],
+      "pop": 3
+    },
+    {
+      "id": "skyactiv",
+      "display": "SKYACTIV",
+      "aliases": ["skyactiv technology"],
+      "pop": 3
+    },
+    {
+      "id": "lotus-elan-inspiration",
+      "display": "Lotus Elan inspiration",
+      "aliases": ["lotus elan", "elan inspired"],
+      "pop": 4
+    },
+    {
+      "id": "multi-link-rear-suspension",
+      "display": "Multi-link rear suspension",
+      "aliases": ["multi-link", "multilink rear"],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "gram-strategy",
+      "display": "Gram strategy",
+      "aliases": ["gram by gram"],
+      "pop": 4,
+      "note": "ND weight-saving program"
+    },
+    {
+      "id": "kinematic-posture-control",
+      "display": "Kinematic Posture Control",
+      "aliases": ["kpc"],
+      "pop": 4,
+      "note": "ND from 2022"
+    },
+    {
+      "id": "low-polar-moment-of-inertia",
+      "display": "Low polar moment of inertia",
+      "aliases": ["polar moment", "low polar moment"],
+      "pop": 4
+    },
+    {
+      "id": "one-hand-soft-top",
+      "display": "One-hand soft top",
+      "aliases": ["one handed top", "manual soft top", "easy top"],
+      "pop": 3
+    }
+  ]
+}

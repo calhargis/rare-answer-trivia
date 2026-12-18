@@ -1,0 +1,330 @@
+{
+  "id": "mx-0028",
+  "text": "Name a UK special edition MX-5 (any generation)",
+  "tags": ["markets", "editions", "uk"],
+  "rejects": ["Homura", "Exclusive-Line", "Prime-Line"],
+  "answers": [
+    {
+      "id": "le-mans",
+      "display": "Le Mans",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mk1, 1991"
+    },
+    {
+      "id": "bbr-turbo",
+      "display": "BBR Turbo",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mk1, 1991"
+    },
+    {
+      "id": "uk-launch-edition",
+      "display": "UK Launch Edition",
+      "aliases": ["launch edition"],
+      "pop": 4,
+      "note": "Mk1, 1991"
+    },
+    {
+      "id": "california",
+      "display": "California",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mk1 1995 and Mk2 2000"
+    },
+    {
+      "id": "gleneagles",
+      "display": "Gleneagles",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk1, 1995"
+    },
+    {
+      "id": "monaco",
+      "display": "Monaco",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk1, 1996"
+    },
+    {
+      "id": "merlot",
+      "display": "Merlot",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk1, 1996"
+    },
+    {
+      "id": "dakar",
+      "display": "Dakar",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk1, 1997"
+    },
+    {
+      "id": "harvard",
+      "display": "Harvard",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk1, 1997"
+    },
+    {
+      "id": "monza",
+      "display": "Monza",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk1, 1997"
+    },
+    {
+      "id": "classic",
+      "display": "Classic",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk1, 1997"
+    },
+    {
+      "id": "berkeley",
+      "display": "Berkeley",
+      "aliases": ["berkely"],
+      "pop": 5,
+      "note": "Mk1, 1998"
+    },
+    {
+      "id": "se",
+      "display": "SE",
+      "aliases": ["special edition"],
+      "pop": 5,
+      "note": "Mk1 1992 and Mk2 1999"
+    },
+    {
+      "id": "sport",
+      "display": "Sport",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 1998"
+    },
+    {
+      "id": "10th-anniversary",
+      "display": "10th Anniversary",
+      "aliases": ["tenth anniversary"],
+      "pop": 2,
+      "note": "Mk2, 1999"
+    },
+    {
+      "id": "icon",
+      "display": "Icon",
+      "aliases": [],
+      "pop": 2,
+      "note": "Mk2 2000 and 2005, Mk3 2007, Mk4 2016"
+    },
+    {
+      "id": "jasper-conran",
+      "display": "Jasper Conran",
+      "aliases": ["conran"],
+      "pop": 3,
+      "note": "Mk2, 2000"
+    },
+    {
+      "id": "isola",
+      "display": "Isola",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2000"
+    },
+    {
+      "id": "phoenix",
+      "display": "Phoenix",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk2, 2002"
+    },
+    {
+      "id": "arizona",
+      "display": "Arizona",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk2, 2002"
+    },
+    {
+      "id": "trilogy",
+      "display": "Trilogy",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2002"
+    },
+    {
+      "id": "montana",
+      "display": "Montana",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2002"
+    },
+    {
+      "id": "nevada",
+      "display": "Nevada",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2003"
+    },
+    {
+      "id": "indiana",
+      "display": "Indiana",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2003"
+    },
+    {
+      "id": "angels",
+      "display": "Angels",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2003"
+    },
+    {
+      "id": "euphonic",
+      "display": "Euphonic",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk2, 2004"
+    },
+    {
+      "id": "arctic",
+      "display": "Arctic",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mk2 2004, Mk4 2017"
+    },
+    {
+      "id": "3rd-gen-limited-edition",
+      "display": "3rd Gen Limited Edition",
+      "aliases": ["third generation limited", "3rd generation limited"],
+      "pop": 3,
+      "note": "Mk3, 2005"
+    },
+    {
+      "id": "zsport",
+      "display": "ZSport",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mk3 2007, Mk4 2018"
+    },
+    {
+      "id": "niseko",
+      "display": "Niseko",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk3, 2008"
+    },
+    {
+      "id": "20th-anniversary",
+      "display": "20th Anniversary",
+      "aliases": ["twentieth anniversary"],
+      "pop": 2,
+      "note": "Mk3, 2010"
+    },
+    {
+      "id": "miyako",
+      "display": "Miyako",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk3, 2010"
+    },
+    {
+      "id": "kendo",
+      "display": "Kendo",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk3, 2011"
+    },
+    {
+      "id": "sport-black",
+      "display": "Sport Black",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk3, 2011"
+    },
+    {
+      "id": "kuro",
+      "display": "Kuro",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk3, 2012"
+    },
+    {
+      "id": "venture",
+      "display": "Venture",
+      "aliases": ["venture edition"],
+      "pop": 4,
+      "note": "Mk3, 2013"
+    },
+    {
+      "id": "sport-graphite",
+      "display": "Sport Graphite",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk3, 2013"
+    },
+    {
+      "id": "sport-venture",
+      "display": "Sport Venture",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk3 2014, Mk4 2021"
+    },
+    {
+      "id": "25th-anniversary",
+      "display": "25th Anniversary",
+      "aliases": ["25th anniversary edition"],
+      "pop": 2,
+      "note": "Mk3, 2014"
+    },
+    {
+      "id": "sport-recaro",
+      "display": "Sport Recaro",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mk4, 2016"
+    },
+    {
+      "id": "rf-launch-edition",
+      "display": "RF Launch Edition",
+      "aliases": ["rf launch"],
+      "pop": 3,
+      "note": "Mk4, 2017"
+    },
+    {
+      "id": "rf-sport-black",
+      "display": "RF Sport Black",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk4, 2018"
+    },
+    {
+      "id": "30th-anniversary",
+      "display": "30th Anniversary",
+      "aliases": ["30th anniversary edition"],
+      "pop": 1,
+      "note": "Mk4, 2019"
+    },
+    {
+      "id": "r-sport",
+      "display": "R-Sport",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mk4, 2020"
+    },
+    {
+      "id": "100th-anniversary",
+      "display": "100th Anniversary",
+      "aliases": ["centenary"],
+      "pop": 3,
+      "note": "Mk4, 2020"
+    },
+    {
+      "id": "kizuna",
+      "display": "Kizuna",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mk4, 2023"
+    }
+  ]
+}

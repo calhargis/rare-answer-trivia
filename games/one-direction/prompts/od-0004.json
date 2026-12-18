@@ -1,0 +1,121 @@
+{
+  "id": "od-0004",
+  "text": "Name a song from One Direction's album Up All Night (any edition)",
+  "tags": ["album-tracks", "up-all-night"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 1
+    },
+    {
+      "id": "gotta-be-you",
+      "display": "Gotta Be You",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "one-thing",
+      "display": "One Thing",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "more-than-this",
+      "display": "More than This",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "up-all-night",
+      "display": "Up All Night",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "i-wish",
+      "display": "I Wish",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "tell-me-a-lie",
+      "display": "Tell Me a Lie",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "taken",
+      "display": "Taken",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "i-want",
+      "display": "I Want",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "everything-about-you",
+      "display": "Everything About You",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "same-mistakes",
+      "display": "Same Mistakes",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "save-you-tonight",
+      "display": "Save You Tonight",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stole-my-heart",
+      "display": "Stole My Heart",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stand-up",
+      "display": "Stand Up",
+      "aliases": [],
+      "pop": 4,
+      "note": "deluxe and yearbook editions"
+    },
+    {
+      "id": "moments",
+      "display": "Moments",
+      "aliases": [],
+      "pop": 4,
+      "note": "deluxe and yearbook editions"
+    },
+    {
+      "id": "another-world",
+      "display": "Another World",
+      "aliases": [],
+      "pop": 4,
+      "note": "deluxe and some regional editions"
+    },
+    {
+      "id": "na-na-na",
+      "display": "Na Na Na",
+      "aliases": [],
+      "pop": 4,
+      "note": "deluxe and some regional editions"
+    },
+    {
+      "id": "i-should-have-kissed-you",
+      "display": "I Should Have Kissed You",
+      "aliases": [],
+      "pop": 4,
+      "note": "deluxe and German editions"
+    }
+  ]
+}

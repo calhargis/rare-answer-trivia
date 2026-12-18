@@ -1,0 +1,51 @@
+{
+  "slug": "miata",
+  "name": "Pop-Up",
+  "tagline": "Daily Miata trivia. The rarer the answer, the higher you climb.",
+  "disclaimer": "Unofficial fan game. Not affiliated with Mazda.",
+  "launchDate": "2027-01-15",
+  "promptsPerDay": 7,
+  "secondsPerPrompt": 25,
+  "reuseCooldownDays": 21,
+  "tiers": [
+    {
+      "name": "Stock",
+      "points": 10,
+      "maxShare": 1
+    },
+    {
+      "name": "Bolt-on",
+      "points": 30,
+      "maxShare": 0.2
+    },
+    {
+      "name": "Built",
+      "points": 60,
+      "maxShare": 0.08
+    },
+    {
+      "name": "Track rat",
+      "points": 85,
+      "maxShare": 0.025
+    },
+    {
+      "name": "Unicorn",
+      "points": 100,
+      "maxShare": 0.006
+    }
+  ],
+  "progress": {
+    "unit": "ft",
+    "perPoint": 10,
+    "label": "up the mountain pass"
+  },
+  "theme": {
+    "bg": "#0f1a14",
+    "fg": "#f4efe6",
+    "accent": "#e4572e",
+    "accent2": "#f2c14e",
+    "font": "system",
+    "motif": "road"
+  },
+  "domains": []
+}

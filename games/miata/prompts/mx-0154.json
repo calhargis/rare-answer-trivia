@@ -1,0 +1,205 @@
+{
+  "id": "mx-0154",
+  "text": "Name a kind of motorsport or driving event you could take a Miata to",
+  "tags": ["community", "motorsport"],
+  "answers": [
+    {
+      "id": "autocross",
+      "display": "Autocross",
+      "aliases": ["Solo", "Autox"],
+      "pop": 1
+    },
+    {
+      "id": "track-day",
+      "display": "Track day",
+      "aliases": ["HPDE", "Track days", "Lapping day"],
+      "pop": 1
+    },
+    {
+      "id": "drag-racing",
+      "display": "Drag racing",
+      "aliases": ["Drag race", "Drag strip"],
+      "pop": 1
+    },
+    {
+      "id": "drifting",
+      "display": "Drifting",
+      "aliases": ["Drift", "Drift event"],
+      "pop": 1
+    },
+    {
+      "id": "rally",
+      "display": "Rally",
+      "aliases": ["Rallying", "Stage rally"],
+      "pop": 1
+    },
+    {
+      "id": "road-racing",
+      "display": "Road racing",
+      "aliases": ["Circuit racing"],
+      "pop": 2
+    },
+    {
+      "id": "endurance-racing",
+      "display": "Endurance racing",
+      "aliases": ["Endurance race"],
+      "pop": 2
+    },
+    {
+      "id": "hill-climb",
+      "display": "Hill climb",
+      "aliases": ["Hillclimb"],
+      "pop": 2
+    },
+    {
+      "id": "time-attack",
+      "display": "Time attack",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "car-show",
+      "display": "Car show",
+      "aliases": ["Car meet", "Show and shine"],
+      "pop": 1
+    },
+    {
+      "id": "cars-and-coffee",
+      "display": "Cars and Coffee",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "rallycross",
+      "display": "Rallycross",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "gymkhana",
+      "display": "Gymkhana",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "spec-miata",
+      "display": "Spec Miata",
+      "aliases": ["Spec Miata racing"],
+      "pop": 2
+    },
+    {
+      "id": "ice-racing",
+      "display": "Ice racing",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "track-night",
+      "display": "Track night",
+      "aliases": ["Track Night in America"],
+      "pop": 3
+    },
+    {
+      "id": "karting",
+      "display": "Karting",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "concours",
+      "display": "Concours",
+      "aliases": ["Concours d'Elegance"],
+      "pop": 3
+    },
+    {
+      "id": "road-rally",
+      "display": "Road rally",
+      "aliases": ["Time-speed-distance rally", "TSD rally"],
+      "pop": 3
+    },
+    {
+      "id": "car-cruise",
+      "display": "Car cruise",
+      "aliases": ["Cruise", "Cruise-in", "Canyon run", "Group drive"],
+      "pop": 2
+    },
+    {
+      "id": "mountain-drive",
+      "display": "Mountain drive",
+      "aliases": ["Touge"],
+      "pop": 3
+    },
+    {
+      "id": "24-hours-of-lemons",
+      "display": "24 Hours of Lemons",
+      "aliases": ["Lemons"],
+      "pop": 3
+    },
+    {
+      "id": "champcar",
+      "display": "ChampCar",
+      "aliases": ["ChumpCar"],
+      "pop": 4
+    },
+    {
+      "id": "sprint-race",
+      "display": "Sprint race",
+      "aliases": ["Sprint racing"],
+      "pop": 3
+    },
+    {
+      "id": "time-trial",
+      "display": "Time trial",
+      "aliases": ["Time trials"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-to-wheel-racing",
+      "display": "Wheel-to-wheel racing",
+      "aliases": ["Wheel to wheel"],
+      "pop": 3
+    },
+    {
+      "id": "motorkhana",
+      "display": "Motorkhana",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "autotest",
+      "display": "Autotest",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "trackcross",
+      "display": "Trackcross",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sim-racing",
+      "display": "Sim racing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "driving-school",
+      "display": "Driving school",
+      "aliases": ["Performance driving school", "Driver training"],
+      "pop": 3
+    },
+    {
+      "id": "skid-pad",
+      "display": "Skid pad",
+      "aliases": ["Skidpad"],
+      "pop": 4
+    },
+    {
+      "id": "car-club-meet",
+      "display": "Car club meet",
+      "aliases": ["Club meet"],
+      "pop": 2
+    }
+  ]
+}

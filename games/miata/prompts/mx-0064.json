@@ -1,0 +1,78 @@
+{
+  "id": "mx-0064",
+  "text": "Name a brand that supplied parts to a factory Miata",
+  "tags": ["brands", "options"],
+  "answers": [
+    {
+      "id": "bilstein",
+      "display": "Bilstein",
+      "aliases": ["bilsteins"],
+      "pop": 2,
+      "note": "Shocks, NB, NC and ND"
+    },
+    {
+      "id": "bbs",
+      "display": "BBS",
+      "aliases": [],
+      "pop": 2,
+      "note": "Wheels, NA and ND"
+    },
+    {
+      "id": "brembo",
+      "display": "Brembo",
+      "aliases": ["brembos"],
+      "pop": 2,
+      "note": "Front brakes, ND"
+    },
+    {
+      "id": "recaro",
+      "display": "Recaro",
+      "aliases": ["recaros"],
+      "pop": 2,
+      "note": "Seats, ND"
+    },
+    {
+      "id": "bose",
+      "display": "Bose",
+      "aliases": [],
+      "pop": 2,
+      "note": "Audio"
+    },
+    {
+      "id": "torsen",
+      "display": "Torsen",
+      "aliases": [],
+      "pop": 3,
+      "note": "Limited-slip differential"
+    },
+    {
+      "id": "bridgestone",
+      "display": "Bridgestone",
+      "aliases": [],
+      "pop": 3,
+      "note": "Tires, ND"
+    },
+    {
+      "id": "aisin",
+      "display": "Aisin",
+      "aliases": [],
+      "pop": 4,
+      "note": "6-speed manual, NB"
+    },
+    {
+      "id": "nardi",
+      "display": "Nardi",
+      "aliases": [],
+      "pop": 4,
+      "note": "Wood wheel and knob, NA special editions"
+    },
+    {
+      "id": "racing-hart",
+      "display": "Racing Hart",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mazdaspeed MX-5 wheels"
+    }
+  ],
+  "smallSet": true
+}

@@ -1,0 +1,241 @@
+{
+  "id": "mx-0117",
+  "text": "Name a word you'd hear on a race weekend",
+  "tags": ["racing", "race-weekend"],
+  "answers": [
+    {
+      "id": "pole-position",
+      "display": "Pole position",
+      "aliases": ["pole"],
+      "pop": 1
+    },
+    {
+      "id": "grid",
+      "display": "Grid",
+      "aliases": ["starting grid"],
+      "pop": 1
+    },
+    {
+      "id": "pit-stop",
+      "display": "Pit stop",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "lap",
+      "display": "Lap",
+      "aliases": ["laps"],
+      "pop": 1
+    },
+    {
+      "id": "fastest-lap",
+      "display": "Fastest lap",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "podium",
+      "display": "Podium",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "checkered-flag",
+      "display": "Checkered flag",
+      "aliases": ["checkered", "chequered"],
+      "pop": 1
+    },
+    {
+      "id": "dnf",
+      "display": "DNF",
+      "aliases": ["did not finish"],
+      "pop": 2
+    },
+    {
+      "id": "disqualified",
+      "display": "Disqualified",
+      "aliases": ["DQ", "DSQ"],
+      "pop": 3
+    },
+    {
+      "id": "safety-car",
+      "display": "Safety car",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pace-car",
+      "display": "Pace car",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "formation-lap",
+      "display": "Formation lap",
+      "aliases": ["parade lap", "pace lap"],
+      "pop": 3
+    },
+    {
+      "id": "restart",
+      "display": "Restart",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "overtake",
+      "display": "Overtake",
+      "aliases": ["pass", "passing"],
+      "pop": 2
+    },
+    {
+      "id": "backmarker",
+      "display": "Backmarker",
+      "aliases": ["lapped car"],
+      "pop": 3
+    },
+    {
+      "id": "stint",
+      "display": "Stint",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "driver-change",
+      "display": "Driver change",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "qualifying",
+      "display": "Qualifying",
+      "aliases": ["quali"],
+      "pop": 1
+    },
+    {
+      "id": "practice",
+      "display": "Practice",
+      "aliases": ["free practice"],
+      "pop": 2
+    },
+    {
+      "id": "heat-race",
+      "display": "Heat race",
+      "aliases": ["heat"],
+      "pop": 3
+    },
+    {
+      "id": "green-flag",
+      "display": "Green flag",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "yellow-flag",
+      "display": "Yellow flag",
+      "aliases": ["caution"],
+      "pop": 2
+    },
+    {
+      "id": "victory-lane",
+      "display": "Victory lane",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "points",
+      "display": "Points",
+      "aliases": ["championship points"],
+      "pop": 2
+    },
+    {
+      "id": "class-win",
+      "display": "Class win",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "penalty",
+      "display": "Penalty",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "drive-through-penalty",
+      "display": "Drive-through penalty",
+      "aliases": ["drive through"],
+      "pop": 3
+    },
+    {
+      "id": "paddock",
+      "display": "Paddock",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pit-lane",
+      "display": "Pit lane",
+      "aliases": ["pits", "pit road"],
+      "pop": 2
+    },
+    {
+      "id": "pit-crew",
+      "display": "Pit crew",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "rolling-start",
+      "display": "Rolling start",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "standing-start",
+      "display": "Standing start",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cooldown-lap",
+      "display": "Cooldown lap",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "parc-ferme",
+      "display": "Parc fermé",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "refuel",
+      "display": "Refuel",
+      "aliases": ["fuel"],
+      "pop": 2
+    },
+    {
+      "id": "tire-change",
+      "display": "Tire change",
+      "aliases": ["new tires"],
+      "pop": 2
+    },
+    {
+      "id": "scrutineering",
+      "display": "Scrutineering",
+      "aliases": ["tech inspection", "tech"],
+      "pop": 4
+    },
+    {
+      "id": "lights-out",
+      "display": "Lights out",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "red-flag",
+      "display": "Red flag",
+      "aliases": [],
+      "pop": 2
+    }
+  ]
+}

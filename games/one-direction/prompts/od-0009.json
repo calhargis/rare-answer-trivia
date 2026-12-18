@@ -1,0 +1,43 @@
+{
+  "id": "od-0009",
+  "text": "Name a lead single from a One Direction studio album",
+  "tags": ["singles", "lead-singles"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 1,
+      "note": "Up All Night"
+    },
+    {
+      "id": "live-while-we-re-young",
+      "display": "Live While We're Young",
+      "aliases": ["LWWY"],
+      "pop": 2,
+      "note": "Take Me Home"
+    },
+    {
+      "id": "best-song-ever",
+      "display": "Best Song Ever",
+      "aliases": ["BSE"],
+      "pop": 1,
+      "note": "Midnight Memories"
+    },
+    {
+      "id": "steal-my-girl",
+      "display": "Steal My Girl",
+      "aliases": ["SMG"],
+      "pop": 2,
+      "note": "Four"
+    },
+    {
+      "id": "drag-me-down",
+      "display": "Drag Me Down",
+      "aliases": ["DMD"],
+      "pop": 2,
+      "note": "Made in the A.M."
+    }
+  ]
+}

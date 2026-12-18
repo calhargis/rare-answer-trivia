@@ -1,0 +1,289 @@
+{
+  "id": "mx-0098",
+  "text": "Name a piece of garage equipment (not a hand tool) for working on a Miata",
+  "tags": ["tools", "garage"],
+  "answers": [
+    {
+      "id": "floor-jack",
+      "display": "Floor jack",
+      "aliases": ["jack", "trolley jack"],
+      "pop": 1
+    },
+    {
+      "id": "jack-stands",
+      "display": "Jack stands",
+      "aliases": ["axle stands"],
+      "pop": 1
+    },
+    {
+      "id": "car-ramps",
+      "display": "Car ramps",
+      "aliases": ["ramps"],
+      "pop": 2
+    },
+    {
+      "id": "car-lift",
+      "display": "Car lift",
+      "aliases": ["lift", "two post lift"],
+      "pop": 2
+    },
+    {
+      "id": "air-compressor",
+      "display": "Air compressor",
+      "aliases": ["compressor"],
+      "pop": 2
+    },
+    {
+      "id": "impact-wrench",
+      "display": "Impact wrench",
+      "aliases": ["impact gun", "rattle gun", "impact"],
+      "pop": 1
+    },
+    {
+      "id": "drill",
+      "display": "Drill",
+      "aliases": ["power drill", "cordless drill"],
+      "pop": 2
+    },
+    {
+      "id": "angle-grinder",
+      "display": "Angle grinder",
+      "aliases": ["grinder"],
+      "pop": 2
+    },
+    {
+      "id": "bench-grinder",
+      "display": "Bench grinder",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "welder",
+      "display": "Welder",
+      "aliases": ["mig welder", "tig welder"],
+      "pop": 2
+    },
+    {
+      "id": "engine-hoist",
+      "display": "Engine hoist",
+      "aliases": ["cherry picker", "engine crane"],
+      "pop": 2
+    },
+    {
+      "id": "engine-stand",
+      "display": "Engine stand",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "transmission-jack",
+      "display": "Transmission jack",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "creeper",
+      "display": "Creeper",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "shop-vac",
+      "display": "Shop vac",
+      "aliases": ["wet dry vac"],
+      "pop": 3
+    },
+    {
+      "id": "workbench",
+      "display": "Workbench",
+      "aliases": ["bench"],
+      "pop": 2
+    },
+    {
+      "id": "bench-vise",
+      "display": "Bench vise",
+      "aliases": ["vise", "vice"],
+      "pop": 3
+    },
+    {
+      "id": "multimeter",
+      "display": "Multimeter",
+      "aliases": ["voltmeter"],
+      "pop": 2
+    },
+    {
+      "id": "obd-scanner",
+      "display": "OBD scanner",
+      "aliases": ["code reader", "obd2 scanner", "scan tool"],
+      "pop": 2
+    },
+    {
+      "id": "battery-charger",
+      "display": "Battery charger",
+      "aliases": ["trickle charger", "battery tender", "battery maintainer"],
+      "pop": 2
+    },
+    {
+      "id": "jump-starter",
+      "display": "Jump starter",
+      "aliases": ["jump pack"],
+      "pop": 3
+    },
+    {
+      "id": "work-light",
+      "display": "Work light",
+      "aliases": ["shop light", "trouble light"],
+      "pop": 2
+    },
+    {
+      "id": "parts-washer",
+      "display": "Parts washer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pressure-washer",
+      "display": "Pressure washer",
+      "aliases": ["power washer"],
+      "pop": 3
+    },
+    {
+      "id": "air-ratchet",
+      "display": "Air ratchet",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "die-grinder",
+      "display": "Die grinder",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "reciprocating-saw",
+      "display": "Reciprocating saw",
+      "aliases": ["sawzall"],
+      "pop": 4
+    },
+    {
+      "id": "heat-gun",
+      "display": "Heat gun",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "soldering-iron",
+      "display": "Soldering iron",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "propane-torch",
+      "display": "Propane torch",
+      "aliases": ["torch", "mapp torch"],
+      "pop": 3
+    },
+    {
+      "id": "vacuum-brake-bleeder",
+      "display": "Vacuum brake bleeder",
+      "aliases": ["mityvac", "brake bleeder"],
+      "pop": 4
+    },
+    {
+      "id": "spring-compressor",
+      "display": "Spring compressor",
+      "aliases": ["coil spring compressor"],
+      "pop": 3
+    },
+    {
+      "id": "hydraulic-press",
+      "display": "Hydraulic press",
+      "aliases": ["shop press"],
+      "pop": 3
+    },
+    {
+      "id": "tire-changer",
+      "display": "Tire changer",
+      "aliases": ["tire machine"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-balancer",
+      "display": "Wheel balancer",
+      "aliases": ["balancer"],
+      "pop": 4
+    },
+    {
+      "id": "camber-gauge",
+      "display": "Camber gauge",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "toe-plates",
+      "display": "Toe plates",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "corner-scales",
+      "display": "Corner scales",
+      "aliases": ["scales"],
+      "pop": 4
+    },
+    {
+      "id": "fluid-extractor",
+      "display": "Fluid extractor",
+      "aliases": ["oil extractor"],
+      "pop": 4
+    },
+    {
+      "id": "oil-drain-pan",
+      "display": "Oil drain pan",
+      "aliases": ["drain pan"],
+      "pop": 2
+    },
+    {
+      "id": "fire-extinguisher",
+      "display": "Fire extinguisher",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wheel-dollies",
+      "display": "Wheel dollies",
+      "aliases": ["car dollies", "go jacks"],
+      "pop": 4
+    },
+    {
+      "id": "compression-tester",
+      "display": "Compression tester",
+      "aliases": ["compression gauge"],
+      "pop": 3
+    },
+    {
+      "id": "leak-down-tester",
+      "display": "Leak-down tester",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "timing-light",
+      "display": "Timing light",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "blast-cabinet",
+      "display": "Blast cabinet",
+      "aliases": ["sandblaster"],
+      "pop": 4
+    },
+    {
+      "id": "tool-chest",
+      "display": "Tool chest",
+      "aliases": ["toolbox", "rolling tool chest"],
+      "pop": 2
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "mx-0057",
+  "text": "Name a number on a Miata spec sheet, like horsepower",
+  "tags": ["specs", "numbers"],
+  "answers": [
+    {
+      "id": "horsepower",
+      "display": "Horsepower",
+      "aliases": ["hp", "power"],
+      "pop": 1
+    },
+    {
+      "id": "torque",
+      "display": "Torque",
+      "aliases": ["lb-ft"],
+      "pop": 1
+    },
+    {
+      "id": "curb-weight",
+      "display": "Curb weight",
+      "aliases": ["weight"],
+      "pop": 1
+    },
+    {
+      "id": "0-60-time",
+      "display": "0-60 time",
+      "aliases": ["0-60", "0 to 60", "zero to sixty", "0-62"],
+      "pop": 1
+    },
+    {
+      "id": "top-speed",
+      "display": "Top speed",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "engine-displacement",
+      "display": "Engine displacement",
+      "aliases": ["displacement", "engine size"],
+      "pop": 1
+    },
+    {
+      "id": "fuel-economy",
+      "display": "Fuel economy",
+      "aliases": ["mpg", "gas mileage", "miles per gallon"],
+      "pop": 1
+    },
+    {
+      "id": "price",
+      "display": "Price",
+      "aliases": ["msrp", "base price", "sticker price"],
+      "pop": 1
+    },
+    {
+      "id": "weight-distribution",
+      "display": "Weight distribution",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "redline",
+      "display": "Redline",
+      "aliases": ["rpm limit", "rev limit"],
+      "pop": 2
+    },
+    {
+      "id": "wheelbase",
+      "display": "Wheelbase",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "length",
+      "display": "Length",
+      "aliases": ["overall length"],
+      "pop": 2
+    },
+    {
+      "id": "width",
+      "display": "Width",
+      "aliases": ["overall width"],
+      "pop": 2
+    },
+    {
+      "id": "height",
+      "display": "Height",
+      "aliases": ["overall height"],
+      "pop": 2
+    },
+    {
+      "id": "ground-clearance",
+      "display": "Ground clearance",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fuel-tank-capacity",
+      "display": "Fuel tank capacity",
+      "aliases": ["fuel capacity", "tank size", "gas tank size"],
+      "pop": 2
+    },
+    {
+      "id": "tire-size",
+      "display": "Tire size",
+      "aliases": ["tyre size"],
+      "pop": 2
+    },
+    {
+      "id": "trunk-space",
+      "display": "Trunk space",
+      "aliases": ["cargo volume", "trunk volume", "trunk capacity"],
+      "pop": 2
+    },
+    {
+      "id": "power-to-weight-ratio",
+      "display": "Power-to-weight ratio",
+      "aliases": ["power to weight"],
+      "pop": 2
+    },
+    {
+      "id": "quarter-mile-time",
+      "display": "Quarter-mile time",
+      "aliases": ["quarter mile", "1/4 mile"],
+      "pop": 2
+    },
+    {
+      "id": "number-of-cylinders",
+      "display": "Number of cylinders",
+      "aliases": ["cylinders"],
+      "pop": 2
+    },
+    {
+      "id": "seating-capacity",
+      "display": "Seating capacity",
+      "aliases": ["seats"],
+      "pop": 2
+    },
+    {
+      "id": "compression-ratio",
+      "display": "Compression ratio",
+      "aliases": ["compression"],
+      "pop": 3
+    },
+    {
+      "id": "bore",
+      "display": "Bore",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stroke",
+      "display": "Stroke",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "gear-ratios",
+      "display": "Gear ratios",
+      "aliases": ["gearing"],
+      "pop": 3
+    },
+    {
+      "id": "final-drive-ratio",
+      "display": "Final drive ratio",
+      "aliases": ["final drive", "diff ratio", "axle ratio"],
+      "pop": 3
+    },
+    {
+      "id": "track-width",
+      "display": "Track width",
+      "aliases": ["track"],
+      "pop": 3
+    },
+    {
+      "id": "turning-circle",
+      "display": "Turning circle",
+      "aliases": ["turning radius"],
+      "pop": 3
+    },
+    {
+      "id": "drag-coefficient",
+      "display": "Drag coefficient",
+      "aliases": ["cd", "coefficient of drag"],
+      "pop": 3
+    },
+    {
+      "id": "braking-distance",
+      "display": "Braking distance",
+      "aliases": ["60-0", "stopping distance"],
+      "pop": 3
+    },
+    {
+      "id": "skidpad-grip",
+      "display": "Skidpad grip",
+      "aliases": ["lateral g", "skidpad"],
+      "pop": 3
+    },
+    {
+      "id": "valves-per-cylinder",
+      "display": "Valves per cylinder",
+      "aliases": ["valves"],
+      "pop": 3
+    },
+    {
+      "id": "headroom",
+      "display": "Headroom",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "legroom",
+      "display": "Legroom",
+      "aliases": ["leg room"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-size",
+      "display": "Wheel size",
+      "aliases": ["wheel diameter"],
+      "pop": 2
+    }
+  ]
+}

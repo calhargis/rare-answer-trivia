@@ -1,0 +1,64 @@
+{
+  "id": "mx-0015",
+  "text": "Name a US special edition of the NB Miata (1999–2005)",
+  "tags": ["editions", "nb", "us"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "10th-anniversary-edition",
+      "display": "10th Anniversary Edition",
+      "aliases": ["10th anniversary", "10ae", "10am", "tenth anniversary"],
+      "pop": 1,
+      "note": "1999, Sapphire Blue Mica"
+    },
+    {
+      "id": "mazdaspeed-mx-5",
+      "display": "Mazdaspeed MX-5",
+      "aliases": ["mazdaspeed miata", "mazdaspeed", "msm"],
+      "pop": 1,
+      "note": "2004-2005, turbo"
+    },
+    {
+      "id": "shinsen",
+      "display": "Shinsen",
+      "aliases": ["shinsen version", "sv"],
+      "pop": 2,
+      "note": "2003, Titanium Gray"
+    },
+    {
+      "id": "club-sport",
+      "display": "Club Sport",
+      "aliases": ["miata club sport", "mcs"],
+      "pop": 3,
+      "note": "2003, 50 built"
+    },
+    {
+      "id": "2000-special-edition",
+      "display": "2000 Special Edition",
+      "aliases": ["mahogany special edition", "2000 se"],
+      "pop": 3,
+      "note": "Mahogany Mica"
+    },
+    {
+      "id": "2001-special-edition",
+      "display": "2001 Special Edition",
+      "aliases": ["2001 se", "brg special edition 2001"],
+      "pop": 3,
+      "note": "British Racing Green"
+    },
+    {
+      "id": "2002-special-edition",
+      "display": "2002 Special Edition",
+      "aliases": ["2002 se"],
+      "pop": 3,
+      "note": "Titanium Gray or Blazing Yellow"
+    },
+    {
+      "id": "2003-special-edition",
+      "display": "2003 Special Edition",
+      "aliases": ["2003 se", "strato blue special edition"],
+      "pop": 3,
+      "note": "Strato Blue Mica"
+    }
+  ]
+}

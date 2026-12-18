@@ -1,0 +1,50 @@
+{
+  "id": "mx-0024",
+  "text": "Name a factory or dealer turbo Miata special edition",
+  "tags": ["editions", "turbo"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "mazdaspeed-mx-5",
+      "display": "Mazdaspeed MX-5",
+      "aliases": ["mazdaspeed miata", "mazdaspeed", "msm"],
+      "pop": 1,
+      "note": "US, 2004-2005"
+    },
+    {
+      "id": "roadster-turbo",
+      "display": "Roadster Turbo",
+      "aliases": ["mazdaspeed roadster turbo"],
+      "pop": 2,
+      "note": "Japan, 2004"
+    },
+    {
+      "id": "bbr-turbo",
+      "display": "BBR Turbo",
+      "aliases": [],
+      "pop": 2,
+      "note": "UK, 1991, NA"
+    },
+    {
+      "id": "mx-5-sp",
+      "display": "MX-5 SP",
+      "aliases": ["sp"],
+      "pop": 3,
+      "note": "Australia, 2002, 100 built"
+    },
+    {
+      "id": "le-mans",
+      "display": "Le Mans",
+      "aliases": [],
+      "pop": 4,
+      "note": "UK, 1991, BBR turbo, 24 built"
+    },
+    {
+      "id": "mx-5-se",
+      "display": "MX-5 SE",
+      "aliases": [],
+      "pop": 4,
+      "note": "Australia, Mazdaspeed-based"
+    }
+  ]
+}

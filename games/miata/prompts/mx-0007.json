@@ -1,0 +1,141 @@
+{
+  "id": "mx-0007",
+  "text": "Name a blue factory Miata paint color",
+  "tags": ["colors", "blue"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "mariner-blue",
+      "display": "Mariner Blue",
+      "aliases": ["mariner"],
+      "pop": 1,
+      "note": "NA, 1990-1993"
+    },
+    {
+      "id": "montego-blue-mica",
+      "display": "Montego Blue Mica",
+      "aliases": ["montego blue", "montego"],
+      "pop": 2,
+      "note": "NA 1994 M-Edition"
+    },
+    {
+      "id": "laguna-blue-mica",
+      "display": "Laguna Blue Mica",
+      "aliases": ["laguna blue", "laguna"],
+      "pop": 2,
+      "note": "NA, 1994-1995"
+    },
+    {
+      "id": "sapphire-blue-mica",
+      "display": "Sapphire Blue Mica",
+      "aliases": ["sapphire blue", "innocent blue"],
+      "pop": 2,
+      "note": "NB 10th Anniversary"
+    },
+    {
+      "id": "deep-crystal-blue-mica",
+      "display": "Deep Crystal Blue Mica",
+      "aliases": ["deep crystal blue"],
+      "pop": 2,
+      "note": "ND, from 2021"
+    },
+    {
+      "id": "starlight-blue-mica",
+      "display": "Starlight Blue Mica",
+      "aliases": ["starlight blue", "starlight mica"],
+      "pop": 3,
+      "note": "NA 1996 M-Edition"
+    },
+    {
+      "id": "twilight-blue-mica",
+      "display": "Twilight Blue Mica",
+      "aliases": ["twilight blue", "twilight"],
+      "pop": 3,
+      "note": "NA 1997 STO; NB 1999"
+    },
+    {
+      "id": "strato-blue-mica",
+      "display": "Strato Blue Mica",
+      "aliases": ["strato blue"],
+      "pop": 3,
+      "note": "NB 2003 Special Edition"
+    },
+    {
+      "id": "blue-reflex-mica",
+      "display": "Blue Reflex Mica",
+      "aliases": ["blue reflex", "reflex blue"],
+      "pop": 3,
+      "note": "early ND"
+    },
+    {
+      "id": "eternal-blue-mica",
+      "display": "Eternal Blue Mica",
+      "aliases": ["eternal blue"],
+      "pop": 3,
+      "note": "ND, 2018-2020"
+    },
+    {
+      "id": "winning-blue-metallic",
+      "display": "Winning Blue Metallic",
+      "aliases": ["winning blue"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "stormy-blue-mica",
+      "display": "Stormy Blue Mica",
+      "aliases": ["stormy blue"],
+      "pop": 3,
+      "note": "NC"
+    },
+    {
+      "id": "icy-blue-metallic",
+      "display": "Icy Blue Metallic",
+      "aliases": ["icy blue"],
+      "pop": 3,
+      "note": "NC 2008 Special Edition"
+    },
+    {
+      "id": "midnight-blue-mica",
+      "display": "Midnight Blue Mica",
+      "aliases": ["midnight blue"],
+      "pop": 4,
+      "note": "NB, 2001-2003"
+    },
+    {
+      "id": "crystal-blue-metallic",
+      "display": "Crystal Blue Metallic",
+      "aliases": ["crystal blue"],
+      "pop": 4,
+      "note": "NB, 2001-2002"
+    },
+    {
+      "id": "laser-blue-mica",
+      "display": "Laser Blue Mica",
+      "aliases": ["laser blue", "starry blue"],
+      "pop": 4,
+      "note": "NB 2002 special order"
+    },
+    {
+      "id": "aurora-blue-mica",
+      "display": "Aurora Blue Mica",
+      "aliases": ["aurora blue"],
+      "pop": 4,
+      "note": "NC, Europe 20th Anniversary"
+    },
+    {
+      "id": "supreme-blue-mica",
+      "display": "Supreme Blue Mica",
+      "aliases": ["supreme blue"],
+      "pop": 5,
+      "note": "NB, Japan"
+    },
+    {
+      "id": "aquatic-blue-mica",
+      "display": "Aquatic Blue Mica",
+      "aliases": ["aquatic blue"],
+      "pop": 5,
+      "note": "NC, UK Sport Graphite"
+    }
+  ]
+}

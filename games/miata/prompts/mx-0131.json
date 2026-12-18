@@ -1,0 +1,42 @@
+{
+  "id": "mx-0131",
+  "text": "Name one of Mazda's Japanese sales channels (brands) of the early 1990s",
+  "tags": ["markets", "japan", "deep-cut"],
+  "smallSet": true,
+  "answers": [
+    {
+      "id": "mazda",
+      "display": "Mazda",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "eunos",
+      "display": "Eunos",
+      "aliases": [],
+      "pop": 2,
+      "note": "sold the Eunos Roadster"
+    },
+    {
+      "id": "efini",
+      "display": "Efini",
+      "aliases": ["Enfini", "Anfini", "ɛ̃fini"],
+      "pop": 3,
+      "note": "sold the Efini RX-7"
+    },
+    {
+      "id": "autozam",
+      "display": "Autozam",
+      "aliases": [],
+      "pop": 3,
+      "note": "sold the AZ-1"
+    },
+    {
+      "id": "autorama",
+      "display": "Autorama",
+      "aliases": [],
+      "pop": 4,
+      "note": "sold Ford models"
+    }
+  ]
+}
