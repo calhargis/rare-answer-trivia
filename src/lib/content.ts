@@ -27,13 +27,17 @@ export type LoadedGame = {
 
 export type LoadResult = { games: LoadedGame[]; errors: ContentIssue[] };
 
-/** Where games live. Tests and e2e builds point GAMES_DIR at fixtures. */
+/**
+ * Where games live. Tests and e2e builds point GAMES_DIR at fixtures.
+ * The fs calls below carry turbopackIgnore: next.config.ts ships the JSON files
+ * under games/ to the API functions explicitly, so the tracer need not follow them.
+ */
 export function gamesRoot(): string {
-  return resolve(process.env.GAMES_DIR ?? "games");
+  return resolve(/*turbopackIgnore: true*/ process.env.GAMES_DIR ?? "games");
 }
 
 function readJson(path: string): unknown {
-  return JSON.parse(readFileSync(path, "utf8"));
+  return JSON.parse(readFileSync(/*turbopackIgnore: true*/ path, "utf8"));
 }
 
 function issues(game: string, file: string, err: z.ZodError): ContentIssue[] {
@@ -46,8 +50,8 @@ function issues(game: string, file: string, err: z.ZodError): ContentIssue[] {
 
 /** Game folders: every directory in the root not starting with "_" or ".". */
 export function listGameDirs(root = gamesRoot()): string[] {
-  if (!existsSync(root)) return [];
-  return readdirSync(root, { withFileTypes: true })
+  if (!existsSync(/*turbopackIgnore: true*/ root)) return [];
+  return readdirSync(/*turbopackIgnore: true*/ root, { withFileTypes: true })
     .filter(
       (d) =>
         d.isDirectory() && !d.name.startsWith("_") && !d.name.startsWith("."),
@@ -64,7 +68,7 @@ export function loadGame(
   const errors: ContentIssue[] = [];
   const read = <T>(file: string, schema: z.ZodType<T>): T | undefined => {
     const path = join(dir, file);
-    if (!existsSync(path)) {
+    if (!existsSync(/*turbopackIgnore: true*/ path)) {
       errors.push({ game: slug, file, message: "missing" });
       return undefined;
     }
@@ -99,8 +103,8 @@ export function loadGame(
 
   const prompts = new Map<string, Prompt>();
   const promptDir = join(dir, "prompts");
-  if (existsSync(promptDir)) {
-    for (const file of readdirSync(promptDir)
+  if (existsSync(/*turbopackIgnore: true*/ promptDir)) {
+    for (const file of readdirSync(/*turbopackIgnore: true*/ promptDir)
       .filter((f) => f.endsWith(".json"))
       .sort()) {
       const p = read(`prompts/${file}`, promptSchema);
@@ -144,7 +148,7 @@ export function loadSnapshot(
   date: string,
 ): Snapshot | undefined {
   const path = join(game.dir, "snapshots", `${date}.json`);
-  if (!existsSync(path)) return undefined;
+  if (!existsSync(/*turbopackIgnore: true*/ path)) return undefined;
   const parsed = snapshotSchema.safeParse(readJson(path));
   return parsed.success ? parsed.data : undefined;
 }

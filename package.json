@@ -16,9 +16,11 @@
     "test:coverage": "vitest run --coverage",
     "content:validate": "tsx scripts/content-validate.ts",
     "content:schedule": "tsx scripts/content-schedule.ts",
-    "content:runway": "tsx scripts/content-runway.ts"
+    "content:runway": "tsx scripts/content-runway.ts",
+    "e2e:build": "GAMES_DIR=tests/fixtures/games next build"
   },
   "dependencies": {
+    "@upstash/redis": "^1.41.1",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
