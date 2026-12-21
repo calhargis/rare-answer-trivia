@@ -197,3 +197,8 @@ deploys only when it committed something.
   `src/lib/icon.ts` is unchanged.
 - Motion (the reveal "pop", the bobbing car, the blinking last seconds) runs
   only when `prefers-reduced-motion` is not set.
+
+## 2026-12-21 — Launch moved to 2026-12-21 (owner)
+
+So the owner could play right away. Only 2026-12-21 was added to each
+schedule; every later date stayed as it was. Puzzle #1 is 2026-12-21.
