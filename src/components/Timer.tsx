@@ -52,27 +52,28 @@ export function Timer({
   }, [seconds]);
 
   const secs = Math.ceil(left / 1000);
-  const frac = left / (seconds * 1000);
+  const low = secs <= 5;
   return (
     <div
       className="flex items-center gap-3"
       aria-label={`${secs} seconds left`}
     >
+      {/* One block per second; the last five change color. */}
       <div
-        className="h-2 flex-1 overflow-hidden rounded-full bg-[var(--panel)]"
+        className="px-meter flex-1"
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={seconds}
         aria-valuenow={secs}
         aria-label="Time left"
+        data-low={low ? "" : undefined}
       >
-        <div
-          className="h-full rounded-full bg-[var(--accent)] motion-safe:transition-[width] motion-safe:duration-100"
-          style={{ width: `${frac * 100}%` }}
-        />
+        {Array.from({ length: seconds }, (_, n) => (
+          <span key={n} data-on={n < secs ? "" : undefined} />
+        ))}
       </div>
       <span
-        className="w-8 text-right font-mono text-lg tabular-nums"
+        className={`px-title w-10 text-right text-base tabular-nums ${low ? "px-blink text-[var(--accent2)]" : ""}`}
         aria-hidden="true"
       >
         {secs}

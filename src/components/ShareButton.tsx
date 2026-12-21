@@ -18,18 +18,14 @@ export function ShareButton({ text }: { text: string }) {
   };
   return (
     <div className="flex flex-col items-center gap-2">
-      <button
-        type="button"
-        onClick={share}
-        className="rounded-lg bg-[var(--accent)] px-6 py-3 text-lg font-bold text-[var(--on-accent)]"
-      >
+      <button type="button" onClick={share} className="px-btn px-btn-lg">
         Share
       </button>
-      <p role="status" className="min-h-5 text-sm text-[var(--muted)]">
+      <p role="status" className="min-h-6 text-xl text-[var(--muted)]">
         {msg}
       </p>
       {msg.startsWith("Could not") && (
-        <pre className="text-sm whitespace-pre-wrap">{text}</pre>
+        <pre className="px-box text-xl whitespace-pre-wrap">{text}</pre>
       )}
     </div>
   );

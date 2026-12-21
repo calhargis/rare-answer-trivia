@@ -25,12 +25,12 @@ export function HowToPlay({
       ref={ref}
       onClose={onClose}
       aria-labelledby="howto-title"
-      className="m-auto w-[min(32rem,calc(100%-2rem))] rounded-2xl border border-[var(--line)] bg-[var(--bg)] p-6 text-[var(--fg)] backdrop:bg-black/60"
+      className="px-box w-[min(32rem,calc(100%-2rem))] bg-[var(--bg)] p-4 text-[1.375rem] leading-[1.15] text-[var(--fg)] backdrop:bg-black/70"
     >
-      <h2 id="howto-title" className="text-xl font-bold">
+      <h2 id="howto-title" className="px-title text-sm text-[var(--accent2)]">
         How to play
       </h2>
-      <ul className="mt-3 list-disc space-y-2 pl-5">
+      <ul className="px-list mt-3 space-y-1.5">
         <li>
           You get {game.promptsPerDay} prompts a day, {game.secondsPerPrompt}{" "}
           seconds each. Everyone gets the same ones.
@@ -41,24 +41,18 @@ export function HowToPlay({
         </li>
         <li>Leaving the tab pauses the timer, so no searching mid-question.</li>
       </ul>
-      <p className="mt-3 text-sm text-[var(--muted)]">
+      <p className="mt-3 text-xl text-[var(--muted)]">
         Tiers, from common to rare:
       </p>
-      <ol className="mt-1 flex flex-wrap gap-2 text-sm">
+      <ol className="mt-2 flex flex-wrap gap-x-1 gap-y-2">
         {game.tiers.map((t) => (
-          <li
-            key={t.name}
-            className="rounded-full border border-[var(--line)] px-2 py-0.5"
-          >
+          <li key={t.name} className="px-chip px-box-quiet">
             {t.name} · {t.points}
           </li>
         ))}
       </ol>
-      <form method="dialog" className="mt-5 text-right">
-        <button
-          className="rounded-lg bg-[var(--accent)] px-4 py-2 font-semibold text-[var(--on-accent)]"
-          autoFocus
-        >
+      <form method="dialog" className="mt-3 text-right">
+        <button className="px-btn" autoFocus>
           Got it
         </button>
       </form>

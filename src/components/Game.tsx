@@ -111,7 +111,7 @@ export function Game({
       <div className="flex justify-end">
         <button
           type="button"
-          className="text-sm underline underline-offset-4"
+          className="px-btn px-btn-sm px-btn-quiet"
           onClick={() => setHowToAsked(true)}
         >
           How to play
@@ -119,10 +119,7 @@ export function Game({
       </div>
       <HowToPlay game={game} open={howTo} onClose={closeHowTo} />
       {beforeLaunch && (
-        <p
-          className="rounded-xl bg-[var(--panel)] p-4 text-lg"
-          data-testid="before-launch"
-        >
+        <p className="px-box" data-testid="before-launch">
           The first puzzle arrives on{" "}
           <strong>
             {new Date(`${game.launchDate}T12:00:00`).toLocaleDateString(
@@ -141,7 +138,7 @@ export function Game({
         <p aria-live="polite">Loading today’s puzzle…</p>
       )}
       {load.status === "error" && (
-        <p role="alert" className="rounded-xl bg-[var(--panel)] p-4">
+        <p role="alert" className="px-box">
           {load.message}
         </p>
       )}
@@ -288,18 +285,18 @@ function Play({
 
   if (state.phase === "intro") {
     return (
-      <section className="flex flex-col items-center gap-4 py-8 text-center">
-        <p className="text-sm tracking-wide text-[var(--muted)] uppercase">
+      <section className="px-box flex flex-col items-center gap-5 py-8 text-center">
+        <p className="px-title text-sm text-[var(--accent2)]">
           Puzzle #{puzzle.puzzleNumber}
           {archive ? ` · ${puzzle.date}` : ""}
         </p>
-        <p className="text-lg">
+        <p>
           {total} prompts · {game.secondsPerPrompt} seconds each
         </p>
         <button
           type="button"
           onClick={() => dispatch({ type: "START" })}
-          className="rounded-xl bg-[var(--accent)] px-8 py-4 text-xl font-bold text-[var(--on-accent)]"
+          className="px-btn px-btn-lg"
         >
           Start
         </button>
@@ -318,12 +315,12 @@ function Play({
 
   return (
     <section aria-labelledby="prompt-text" className="flex flex-col gap-5">
-      <p className="text-sm text-[var(--muted)]">
+      <p className="px-label text-[var(--muted)]">
         Prompt {i + 1} of {total}
       </p>
       <h2
         id="prompt-text"
-        className="text-2xl leading-tight font-bold sm:text-3xl"
+        className="text-[2rem] leading-none sm:text-[2.5rem]"
         data-testid="prompt-text"
       >
         {prompt.text}
@@ -336,7 +333,7 @@ function Play({
             onExpire={onExpire}
             paused={paused}
           />
-          <form onSubmit={submit} className="flex gap-2">
+          <form onSubmit={submit} className="flex items-start gap-3">
             <label htmlFor="answer" className="sr-only">
               Your answer
             </label>
@@ -352,24 +349,23 @@ function Play({
               spellCheck={false}
               enterKeyHint="go"
               maxLength={80}
-              className="min-w-0 flex-1 rounded-xl border-2 border-[var(--line)] bg-[var(--panel)] px-4 py-3 text-lg text-[var(--fg)] outline-none focus:border-[var(--accent)]"
+              className="px-input min-w-0 flex-1"
             />
-            <button
-              type="submit"
-              className="rounded-xl bg-[var(--accent)] px-5 font-bold text-[var(--on-accent)]"
-            >
+            <button type="submit" className="px-btn self-stretch">
               Go
             </button>
           </form>
         </>
       ) : (
         <div
-          className="flex min-h-24 flex-col items-start gap-2"
+          className="px-pop flex min-h-24 flex-col items-start gap-3"
           data-testid="reveal"
         >
           {lastTier && last?.tierIndex != null ? (
             <>
-              <p className="text-lg font-semibold">{lastAnswer?.display}</p>
+              <p className="text-[2rem] leading-none text-[var(--accent2)]">
+                {lastAnswer?.display}
+              </p>
               <TierBadge
                 name={lastTier.name}
                 points={lastTier.points}
@@ -378,7 +374,7 @@ function Play({
             </>
           ) : (
             <>
-              <p className="text-lg">
+              <p className="text-[1.75rem] leading-none">
                 {last?.timedOut
                   ? "Out of time"
                   : last?.input

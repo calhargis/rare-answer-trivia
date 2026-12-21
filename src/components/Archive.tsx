@@ -33,7 +33,7 @@ export function Archive({
         <button
           type="button"
           onClick={() => setPick(null)}
-          className="self-start text-sm underline underline-offset-4"
+          className="px-btn px-btn-sm px-btn-quiet self-start"
         >
           ← All past puzzles
         </button>
@@ -49,23 +49,27 @@ export function Archive({
 
   return (
     <section className="flex flex-col gap-4">
-      <h1 className="text-2xl font-bold">Past puzzles</h1>
+      <h1 className="px-title text-base text-[var(--accent2)] sm:text-xl">
+        Past puzzles
+      </h1>
       {past.length === 0 ? (
         <p>No past puzzles yet.</p>
       ) : (
-        <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+        <ul className="grid grid-cols-3 gap-x-1 gap-y-2 sm:grid-cols-4">
           {past.map((d) => (
             <li key={d}>
               <button
                 type="button"
                 onClick={() => setPick(d)}
-                className="flex w-full flex-col items-center rounded-xl bg-[var(--panel)] px-2 py-3"
+                className="px-btn px-btn-quiet w-[calc(100%-8px)] flex-col gap-1 px-1 py-3"
               >
-                <span className="font-bold">
+                <span className="text-xs">
                   #{puzzleNumber(game.launchDate, d)}
                 </span>
-                <span className="text-xs text-[var(--muted)]">{d}</span>
-                <span className="text-xs">
+                <span className="font-[family-name:var(--font-body)] text-lg text-[var(--muted)]">
+                  {d}
+                </span>
+                <span className="font-[family-name:var(--font-body)] text-xl">
                   {played[d] !== undefined ? `${played[d]} pts` : "Play"}
                 </span>
               </button>
