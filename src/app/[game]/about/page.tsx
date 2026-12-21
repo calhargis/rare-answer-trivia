@@ -49,10 +49,12 @@ export default async function AboutPage({
   return (
     <GameShell game={game}>
       <article className="flex flex-col gap-4">
-        <h1 className="text-2xl font-bold">About {game.name}</h1>
+        <h1 className="px-title text-base text-[var(--accent2)] sm:text-xl">
+          About {game.name}
+        </h1>
         <p>{game.tagline}</p>
-        <h2 className="text-lg font-semibold">Rules</h2>
-        <ul className="list-disc space-y-1 pl-5">
+        <h2 className="px-title mt-2 text-xs">Rules</h2>
+        <ul className="px-list space-y-2">
           <li>
             Each day everyone gets the same {game.promptsPerDay} prompts, with{" "}
             {game.secondsPerPrompt} seconds for each.
@@ -66,34 +68,31 @@ export default async function AboutPage({
           </li>
           <li>A new puzzle starts at midnight in your time zone.</li>
         </ul>
-        <h2 className="text-lg font-semibold">Tiers</h2>
-        <ul className="flex flex-wrap gap-2">
+        <h2 className="px-title mt-2 text-xs">Tiers</h2>
+        <ul className="flex flex-wrap gap-x-2 gap-y-3">
           {game.tiers.map((t, i) => (
             <li key={t.name}>
               <TierBadge name={t.name} points={t.points} color={colors[i]} />
             </li>
           ))}
         </ul>
-        <p className="text-sm text-[var(--muted)]">
+        <p className="text-xl text-[var(--muted)]">
           Before many people have played, rarity comes from an estimate. As
           plays come in, real answers take over.
         </p>
-        <h2 className="text-lg font-semibold">Missing an answer?</h2>
+        <h2 className="px-title mt-2 text-xs">Missing an answer?</h2>
         <p>
           If a real answer was marked wrong,{" "}
-          <a
-            href={issue.toString()}
-            className="font-semibold underline underline-offset-4"
-          >
+          <a href={issue.toString()} className="px-link text-[var(--accent2)]">
             suggest a missing answer
           </a>{" "}
           on GitHub.
         </p>
-        <h2 className="text-lg font-semibold">Credits</h2>
+        <h2 className="px-title mt-2 text-xs">Credits</h2>
         <p>
           {game.disclaimer} No logos, photos or lyrics are used. The code is
           open source on{" "}
-          <a href={REPO_URL} className="underline underline-offset-4">
+          <a href={REPO_URL} className="px-link">
             GitHub
           </a>
           .

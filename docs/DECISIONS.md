@@ -172,3 +172,28 @@ deploys only when it committed something.
   140 prompts and 4,423 answers, and no longer mostly closed lists.
 - Names stay "Pop-Up" and "Midnight Memories"; local-date day boundary, public
   content and no custom domains stay as they are.
+
+## 2026-12-21 — Pixel-art look (owner asked for it)
+
+- Every page has a retro 8-bit look: square corners, notched 4 px outlines made
+  from hard box shadows, buttons that press down, blocky tier badges and a timer
+  with one block per second. The classes are `px-*` in `src/app/globals.css`.
+  All art is original and drawn in code; there are no image files.
+- Fonts, both from Google Fonts through `next/font/google` (self-hosted at build
+  time, no request to Google from the browser), both SIL Open Font License 1.1:
+  - "Press Start 2P" (CodeMan38): headings, buttons, badges, labels, the score.
+  - "VT323" (Peter Hull): prompts, answers and paragraphs. It was chosen over
+    "Pixelify Sans", whose 5 reads as an S. It has one weight, so emphasis uses
+    size and color, and body text is 24 px because the font is small for its size.
+- Colors still come only from each game's `theme` through the CSS variables of
+  `src/lib/theme.ts`. `theme.font` is now the fallback stack behind the pixel
+  body font. The home page uses the site's own colors from `:root`.
+- Headings, the score and the revealed answer use `accent2` on `bg`, and the
+  focused input ring uses `accent`. Pick theme colors so both contrast with `bg`
+  (at least 3:1); the three current themes do.
+- `ProgressTrack` is drawn from SVG rects on a 96 × 40 grid: `road` is a small
+  car on a stepped mountain road, `stage` is a tour bus between stage stops.
+- `src/app/icon.svg` (the site icon) is a pixel "R". The per-game favicon in
+  `src/lib/icon.ts` is unchanged.
+- Motion (the reveal "pop", the bobbing car, the blinking last seconds) runs
+  only when `prefers-reduced-motion` is not set.

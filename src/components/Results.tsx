@@ -47,20 +47,17 @@ export function Results({
   return (
     <section aria-labelledby="results-title" className="flex flex-col gap-6">
       <div className="text-center">
-        <h2
-          id="results-title"
-          className="text-sm font-semibold tracking-wide text-[var(--muted)] uppercase"
-        >
+        <h2 id="results-title" className="px-label text-[var(--muted)]">
           {game.name} #{puzzle.puzzleNumber}
           {archive ? " · archive" : ""}
         </h2>
         <p
-          className="mt-1 text-5xl font-black tabular-nums"
+          className="px-title mt-3 text-5xl text-[var(--accent2)] [text-shadow:4px_4px_0_var(--panel)]"
           data-testid="total-score"
         >
           {score}
         </p>
-        <p className="text-[var(--muted)]">of {max} points</p>
+        <p className="mt-1 text-[var(--muted)]">of {max} points</p>
       </div>
 
       <ProgressTrack
@@ -71,14 +68,14 @@ export function Results({
       />
 
       {!archive && streak > 0 && (
-        <p className="text-center font-semibold">
+        <p className="px-label text-center text-[var(--accent2)]">
           Streak: {streak} day{streak === 1 ? "" : "s"}
         </p>
       )}
 
       <ShareButton text={text} />
 
-      <ol className="flex flex-col gap-4">
+      <ol className="flex flex-col gap-5">
         {puzzle.prompts.map((p, i) => {
           const o = outcomes[i];
           const given = o?.answerId
@@ -89,13 +86,13 @@ export function Results({
           return (
             <li
               key={p.id}
-              className="rounded-xl bg-[var(--panel)] p-4"
+              className="px-box px-box-quiet"
               data-testid="result-row"
             >
-              <p className="font-semibold">{p.text}</p>
-              <div className="mt-2 flex flex-wrap items-center gap-2">
+              <p className="text-[1.625rem] leading-tight">{p.text}</p>
+              <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
                 <span className="text-[var(--muted)]">You:</span>
-                <span className="font-medium">
+                <span>
                   {given?.display ?? (o?.input ? `“${o.input}”` : "no answer")}
                 </span>
                 {tier && o?.tierIndex != null ? (
@@ -108,13 +105,13 @@ export function Results({
                   <MissBadge label={o?.timedOut ? "Time" : "Miss"} />
                 )}
               </div>
-              <p className="mt-2 text-sm">
+              <p className="mt-3 text-xl">
                 <span className="text-[var(--muted)]">Most common: </span>
                 {topCommon(p, i, puzzle.snapshot)
                   .map((a) => a.display)
                   .join(" · ")}
               </p>
-              <p className="text-sm">
+              <p className="text-xl">
                 <span className="text-[var(--muted)]">Deep cuts: </span>
                 {deepCuts(p, i, puzzle.snapshot, o?.answerId ?? null)
                   .map((a) => a.display)
