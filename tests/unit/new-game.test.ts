@@ -1,4 +1,4 @@
-import { execFileSync } from "node:child_process";
+import { execFile, execFileSync } from "node:child_process";
 import {
   cpSync,
   existsSync,
@@ -9,9 +9,11 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { loadGame } from "@/lib/content";
 import { validateGame } from "@/lib/validate";
+
+vi.setConfig({ testTimeout: 30_000 }); // each case starts several CLI processes
 
 let root: string;
 const run = (...args: string[]) => {
@@ -19,8 +21,8 @@ const run = (...args: string[]) => {
     return {
       code: 0,
       out: execFileSync(
-        "pnpm",
-        ["-s", "exec", "tsx", "scripts/new-game.ts", ...args, "--root", root],
+        "node_modules/.bin/tsx",
+        ["scripts/new-game.ts", ...args, "--root", root],
         { encoding: "utf8" },
       ),
     };
@@ -29,6 +31,15 @@ const run = (...args: string[]) => {
     return { code: err.status, out: err.stdout + err.stderr };
   }
 };
+/** Exit code only; independent cases can run side by side. */
+const runAsync = (args: string[]) =>
+  new Promise<number>((done) =>
+    execFile(
+      "node_modules/.bin/tsx",
+      ["scripts/new-game.ts", ...args, "--root", root],
+      (e) => done(e ? Number(e.code) : 0),
+    ),
+  );
 beforeEach(() => {
   root = mkdtempSync(join(tmpdir(), "rat-new-"));
   cpSync("games/_template", join(root, "_template"), { recursive: true });
@@ -101,23 +112,23 @@ describe("new-game", () => {
     ).toBe('Say "Hi"');
   });
 
-  it("refuses bad, taken or banned slugs and bad options", () => {
-    expect(run("Bad Slug", "--name", "x", "--tagline", "x").code).toBe(2);
-    expect(run("krillion-cars", "--name", "x", "--tagline", "x").code).toBe(2);
-    expect(run("cars", "--name", "Krillion Cars", "--tagline", "x").code).toBe(
-      2,
-    );
-    expect(run("cars", "--tagline", "x").code).toBe(2);
-    expect(run("cars", "--name", "x").code).toBe(2);
-    expect(
-      run("cars", "--name", "x", "--tagline", "x", "--motif", "boat").code,
-    ).toBe(2);
-    expect(
-      run("cars", "--name", "x", "--tagline", "x", "--launch", "soon").code,
-    ).toBe(2);
-    expect(
-      run("cars", "--name", "x", "--tagline", "x", "--accent", "red").code,
-    ).toBe(2);
+  it("refuses bad or banned slugs and bad options, writing nothing", async () => {
+    const ok = ["--name", "x", "--tagline", "x"];
+    const cases = [
+      ["Bad Slug", ...ok],
+      ["krillion-cars", ...ok],
+      ["cars", "--name", "Krillion Cars", "--tagline", "x"],
+      ["cars", "--tagline", "x"],
+      ["cars", "--name", "x"],
+      ["cars", ...ok, "--motif", "boat"],
+      ["cars", ...ok, "--launch", "soon"],
+      ["cars", ...ok, "--accent", "red"],
+    ];
+    expect(await Promise.all(cases.map(runAsync))).toEqual(cases.map(() => 2));
+    expect(readdirSync(root)).toEqual(["_template"]);
+  });
+
+  it("refuses a slug that is taken", () => {
     expect(run("cars", "--name", "x", "--tagline", "x").code).toBe(0);
     expect(run("cars", "--name", "x", "--tagline", "x").code).toBe(2);
     expect(existsSync(join(root, "cars"))).toBe(true);

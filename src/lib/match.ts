@@ -1,4 +1,15 @@
+import { editDistance } from "./match-distance";
 import { digitTokens, normalize } from "./normalize";
+import {
+  compact,
+  contentStems,
+  coreOverlap,
+  digitRuns,
+  stems,
+  words,
+} from "./words";
+
+export { editDistance };
 
 /** The parts of a prompt that matching needs. The client and the server both use this. */
 export type MatchablePrompt = {
@@ -8,6 +19,8 @@ export type MatchablePrompt = {
     aliases?: ReadonlyArray<string>;
   }>;
   strictSpelling?: boolean;
+  /** Things and ideas, not names: also match on core words. */
+  loose?: boolean;
   rejects?: ReadonlyArray<string>;
 };
 
@@ -17,12 +30,21 @@ export type MatchResult =
 
 export type MissReason = "length" | "empty" | "reject" | "no-match" | "tie";
 
-type Entry = { norm: string; digits: string; answerId: string | null }; // null = a reject
+type Entry = {
+  norm: string;
+  digits: string;
+  runs: string;
+  core: string[];
+  answerId: string | null; // null = a reject
+};
 
 export type MatchIndex = {
   entries: Entry[];
   exact: Map<string, string | null>;
+  /** Joined words and plural-free words → answer; undefined when two answers share a form. */
+  forms: Map<string, string | null | undefined>;
   strictSpelling: boolean;
+  loose: boolean;
 };
 
 export const MIN_INPUT = 2;
@@ -40,52 +62,73 @@ export function allowedEdits(length: number): number {
   return 2;
 }
 
+/** Spelling-neutral forms of an input: joined words, and joined singular words. */
+function formsOf(ws: string[], plurals: boolean): string[] {
+  const runs = digitRuns(ws);
+  const out = [`${compact(ws)}|${runs}`];
+  if (plurals) out.push(`${compact(stems(ws))}|${runs}`);
+  return out;
+}
+
 export function buildIndex(prompt: MatchablePrompt): MatchIndex {
   const entries: Entry[] = [];
   const exact = new Map<string, string | null>();
+  const forms = new Map<string, string | null | undefined>();
+  const strictSpelling = prompt.strictSpelling === true;
   const add = (raw: string, answerId: string | null) => {
     const norm = normalize(raw);
     if (!norm) return;
-    entries.push({ norm, digits: digitTokens(norm).join(" "), answerId });
+    const ws = words(raw);
+    entries.push({
+      norm,
+      digits: digitTokens(norm).join(" "),
+      runs: digitRuns(ws),
+      core: contentStems(ws),
+      answerId,
+    });
     // A reject never overrides an answer string (validation forbids the overlap).
     if (!exact.has(norm) || answerId !== null) exact.set(norm, answerId);
+    for (const f of formsOf(ws, !strictSpelling)) {
+      forms.set(
+        f,
+        forms.has(f) && forms.get(f) !== answerId ? undefined : answerId,
+      );
+    }
   };
   for (const a of prompt.answers) {
     add(a.display, a.id);
     for (const alias of a.aliases ?? []) add(alias, a.id);
   }
   for (const r of prompt.rejects ?? []) add(r, null);
-  return { entries, exact, strictSpelling: prompt.strictSpelling === true };
+  return {
+    entries,
+    exact,
+    forms,
+    strictSpelling,
+    loose: prompt.loose === true,
+  };
 }
 
-/**
- * Damerau–Levenshtein distance (optimal string alignment), stopping early
- * once every path is longer than `max`. Returns max + 1 for "too far".
- */
-export function editDistance(a: string, b: string, max = Infinity): number {
-  if (a === b) return 0;
-  if (Math.abs(a.length - b.length) > max) return max + 1;
-  const n = a.length;
-  const m = b.length;
-  let prev2 = new Array<number>(m + 1).fill(0);
-  let prev = Array.from({ length: m + 1 }, (_, j) => j);
-  let cur = new Array<number>(m + 1).fill(0);
-  for (let i = 1; i <= n; i++) {
-    cur[0] = i;
-    let rowMin = cur[0];
-    for (let j = 1; j <= m; j++) {
-      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
-      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
-        v = Math.min(v, prev2[j - 2] + 1);
-      }
-      cur[j] = v;
-      if (v < rowMin) rowMin = v;
-    }
-    if (rowMin > max) return max + 1;
-    [prev2, prev, cur] = [prev, cur, prev2];
+/** The one answer that shares the most core words with the input, if it is alone at the top. */
+function matchCore(
+  index: MatchIndex,
+  input: string,
+): string | "reject" | "tie" | null {
+  const ws = words(input);
+  const core = contentStems(ws);
+  const runs = digitRuns(ws);
+  const best = new Map<string, number>();
+  for (const e of index.entries) {
+    if (e.runs !== runs) continue;
+    const score = coreOverlap(core, e.core);
+    if (!score) continue;
+    const key = e.answerId ?? "reject";
+    if (score > (best.get(key) ?? 0)) best.set(key, score);
   }
-  return Math.min(prev[m], max + 1);
+  const ranked = [...best].sort((a, b) => b[1] - a[1]);
+  if (!ranked.length) return null;
+  if (ranked[1] && ranked[1][1] === ranked[0][1]) return "tie";
+  return ranked[0][0];
 }
 
 /**
@@ -97,6 +140,11 @@ export function editDistance(a: string, b: string, max = Infinity): number {
  *    (0 up to 4 chars, 1 up to 8, else 2). Digit tokens must match exactly.
  *    Exactly one answer may be in range, and it must beat the runner-up
  *    (another answer or a reject) by at least 1 edit; else it is a miss.
+ *
+ * Between 2 and 3, joined words and plurals count as exact ("a pillar" =
+ * "A-pillar", "seat" = "seats"). After 3, a `loose` prompt also matches on core
+ * words when one answer clearly fits best ("pop up headlight cover" →
+ * "Pop-up headlights").
  */
 export function matchAnswer(index: MatchIndex, input: string): MatchResult {
   const trimmed = input.trim();
@@ -111,6 +159,12 @@ export function matchAnswer(index: MatchIndex, input: string): MatchResult {
     return id
       ? { kind: "hit", answerId: id, exact: true }
       : { kind: "miss", reason: "reject", normalized: norm };
+  }
+  for (const f of formsOf(words(trimmed), !index.strictSpelling)) {
+    const id = index.forms.get(f);
+    if (id) return { kind: "hit", answerId: id, exact: true };
+    if (id === null)
+      return { kind: "miss", reason: "reject", normalized: norm };
   }
   if (index.strictSpelling)
     return { kind: "miss", reason: "no-match", normalized: norm };
@@ -146,7 +200,12 @@ export function matchAnswer(index: MatchIndex, input: string): MatchResult {
   }
 
   if (winner === null || !Number.isInteger(winnerDist)) {
-    return { kind: "miss", reason: "no-match", normalized: norm };
+    const core = index.loose ? matchCore(index, trimmed) : null;
+    if (core === null)
+      return { kind: "miss", reason: "no-match", normalized: norm };
+    if (core === "tie" || core === "reject")
+      return { kind: "miss", reason: core, normalized: norm };
+    return { kind: "hit", answerId: core, exact: false };
   }
   if (winner.startsWith("reject:"))
     return { kind: "miss", reason: "reject", normalized: norm };

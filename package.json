@@ -26,7 +26,8 @@
     "ops:tiers": "tsx scripts/ops-tiers.ts",
     "ops:usage": "tsx scripts/ops-usage.ts",
     "ops:report": "tsx scripts/ops-report.ts",
-    "domains:sync": "tsx scripts/domains-sync.ts"
+    "domains:sync": "tsx scripts/domains-sync.ts",
+    "content:rehearse": "tsx scripts/content-rehearse.ts"
   },
   "dependencies": {
     "@upstash/redis": "^1.41.1",

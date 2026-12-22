@@ -5,14 +5,15 @@
  * - Never rewrites a date already in the schedule.
  * - Respects reuseCooldownDays against dates before and after.
  * - No two prompts with the same primary tag (tags[0]) on one day.
- * - At least 2 "easy" prompts (mean pop under 2.5) per day, when the day has 2+ prompts.
+ * - At least 2 "easy" prompts (see isEasy) per day, when the day has 2+ prompts.
+ * - Skips prompts that break the game's openPrompts rule (closed or thin lists).
  * - Prefers prompts used least recently, so the pool cycles evenly; fills slots past
  *   the easy quota with harder prompts first.
  */
 import type { LoadedGame } from "./content";
 import { addDays, daysBetween } from "./dates";
 import type { Prompt, Schedule } from "./schema";
-import { EASY_MEAN_POP, meanPop } from "./validate";
+import { isEasy, openPromptProblem } from "./validate";
 
 export const MIN_EASY_PER_DAY = 2;
 
@@ -70,7 +71,9 @@ export function extendSchedule(
       continue;
     }
     const ordered = pool
-      .filter((p) => fits(p.id, date))
+      .filter(
+        (p) => fits(p.id, date) && !openPromptProblem(game.config, p, date),
+      )
       .sort(
         (a, b) =>
           lastUseBefore(a.id, date).localeCompare(lastUseBefore(b.id, date)) ||
@@ -85,12 +88,10 @@ export function extendSchedule(
     };
     const needEasy = promptsPerDay >= MIN_EASY_PER_DAY ? MIN_EASY_PER_DAY : 0;
     for (const p of ordered) {
-      if (picked.filter((x) => meanPop(x) < EASY_MEAN_POP).length >= needEasy)
-        break;
-      if (meanPop(p) < EASY_MEAN_POP && !tags.has(p.tags[0])) take(p);
+      if (picked.filter((x) => isEasy(x)).length >= needEasy) break;
+      if (isEasy(p) && !tags.has(p.tags[0])) take(p);
     }
     // Fill the rest with harder prompts first, so easy ones stay free for later days.
-    const isEasy = (p: Prompt) => meanPop(p) < EASY_MEAN_POP;
     for (const p of [
       ...ordered.filter((x) => !isEasy(x)),
       ...ordered.filter(isEasy),
@@ -99,7 +100,7 @@ export function extendSchedule(
       if (!picked.includes(p) && !tags.has(p.tags[0])) take(p);
     }
 
-    const easy = picked.filter((x) => meanPop(x) < EASY_MEAN_POP).length;
+    const easy = picked.filter((x) => isEasy(x)).length;
     if (picked.length < promptsPerDay || easy < needEasy) {
       throw new ScheduleError(
         `${slug}: cannot fill ${date} (found ${picked.length}/${promptsPerDay} prompts, ${easy}/${needEasy} easy). ` +

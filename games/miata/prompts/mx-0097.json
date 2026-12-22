@@ -1,71 +1,118 @@
 {
   "id": "mx-0097",
-  "text": "Name a hand tool you'd use to work on a Miata",
+  "text": "Name a tool you'd use to work on a Miata",
   "tags": ["tools", "garage"],
+  "loose": true,
   "answers": [
     {
       "id": "wrench",
       "display": "Wrench",
       "aliases": [
         "spanner",
-        "combination wrench",
         "box wrench",
-        "open end wrench"
+        "open end wrench",
+        "open-ended wrench",
+        "10mm wrench",
+        "12mm wrench",
+        "14mm wrench",
+        "metric wrench",
+        "wrench set",
+        "combination wrench",
+        "spanners",
+        "ring spanner",
+        "combo wrench",
+        "8mm wrench",
+        "13mm wrench",
+        "17mm wrench",
+        "19mm wrench"
       ],
       "pop": 1
     },
     {
       "id": "socket-set",
       "display": "Socket set",
-      "aliases": ["socket", "sockets"],
+      "aliases": [
+        "socket",
+        "sockets",
+        "socket wrench",
+        "deep socket",
+        "metric sockets",
+        "12mm socket",
+        "14mm socket",
+        "17mm socket",
+        "6 point socket",
+        "8mm socket",
+        "13mm socket",
+        "16mm socket",
+        "19mm socket",
+        "1/2 inch socket",
+        "3/8 socket"
+      ],
       "pop": 1
     },
     {
       "id": "ratchet",
       "display": "Ratchet",
-      "aliases": ["ratchet wrench"],
+      "aliases": [
+        "ratchet wrench",
+        "3/8 ratchet",
+        "1/2 ratchet",
+        "ratchet set",
+        "flex head ratchet",
+        "ratchet handle"
+      ],
       "pop": 1
     },
     {
       "id": "screwdriver",
       "display": "Screwdriver",
-      "aliases": ["phillips screwdriver", "flathead screwdriver"],
+      "aliases": ["screwdriver set"],
       "pop": 1
     },
     {
       "id": "pliers",
       "display": "Pliers",
-      "aliases": [],
+      "aliases": ["plyers", "plier set", "pliers set"],
       "pop": 1
     },
     {
       "id": "hammer",
       "display": "Hammer",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["ball peen hammer", "sledgehammer", "big hammer"],
+      "pop": 2
     },
     {
       "id": "torque-wrench",
       "display": "Torque wrench",
-      "aliases": [],
+      "aliases": ["clicker torque wrench", "digital torque wrench"],
       "pop": 2
     },
     {
       "id": "breaker-bar",
       "display": "Breaker bar",
-      "aliases": [],
+      "aliases": ["cheater bar", "cheater pipe", "johnson bar"],
       "pop": 2
     },
     {
       "id": "allen-key",
       "display": "Allen key",
-      "aliases": ["hex key", "allen wrench"],
+      "aliases": [
+        "hex key",
+        "allen wrench",
+        "hex",
+        "allen keys",
+        "allen",
+        "hex wrench",
+        "hex bit",
+        "hex socket",
+        "allen socket"
+      ],
       "pop": 2
     },
     {
       "id": "locking-pliers",
       "display": "Locking pliers",
-      "aliases": ["vise grips", "vice grips"],
+      "aliases": ["vise grips", "vice grips", "mole grips"],
       "pop": 2
     },
     {
@@ -77,7 +124,14 @@
     {
       "id": "wire-cutters",
       "display": "Wire cutters",
-      "aliases": ["side cutters", "dikes", "diagonal cutters"],
+      "aliases": [
+        "side cutters",
+        "dikes",
+        "diagonal cutters",
+        "snips",
+        "cutters",
+        "cable cutter"
+      ],
       "pop": 3
     },
     {
@@ -89,14 +143,14 @@
     {
       "id": "pry-bar",
       "display": "Pry bar",
-      "aliases": ["crowbar"],
+      "aliases": ["pry tool"],
       "pop": 3
     },
     {
       "id": "rubber-mallet",
       "display": "Rubber mallet",
       "aliases": ["mallet"],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "dead-blow-hammer",
@@ -113,32 +167,38 @@
     {
       "id": "swivel-joint",
       "display": "Swivel joint",
-      "aliases": ["universal joint", "wobble extension"],
+      "aliases": [
+        "universal joint",
+        "wobble extension",
+        "u-joint socket",
+        "swivel socket",
+        "wobble socket"
+      ],
       "pop": 4
     },
     {
       "id": "adjustable-wrench",
       "display": "Adjustable wrench",
-      "aliases": ["crescent wrench"],
+      "aliases": ["crescent wrench", "adjustable spanner", "monkey wrench"],
       "pop": 2
     },
     {
       "id": "flare-nut-wrench",
       "display": "Flare nut wrench",
-      "aliases": ["line wrench"],
+      "aliases": ["line wrench", "brake line wrench", "tube nut wrench"],
       "pop": 4
     },
     {
       "id": "ratcheting-wrench",
       "display": "Ratcheting wrench",
-      "aliases": ["gear wrench"],
+      "aliases": ["gear wrench", "ratcheting spanner"],
       "pop": 3
     },
     {
       "id": "oil-filter-wrench",
       "display": "Oil filter wrench",
-      "aliases": ["filter wrench"],
-      "pop": 2
+      "aliases": [],
+      "pop": 3
     },
     {
       "id": "spark-plug-socket",
@@ -156,7 +216,7 @@
       "id": "tire-pressure-gauge",
       "display": "Tire pressure gauge",
       "aliases": ["pressure gauge", "tire gauge"],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "pick-set",
@@ -167,7 +227,14 @@
     {
       "id": "punch",
       "display": "Punch",
-      "aliases": ["pin punch", "center punch"],
+      "aliases": [
+        "pin punch",
+        "center punch",
+        "punch set",
+        "drift punch",
+        "drift",
+        "roll pin punch"
+      ],
       "pop": 4
     },
     {
@@ -179,7 +246,7 @@
     {
       "id": "file",
       "display": "File",
-      "aliases": [],
+      "aliases": ["metal file"],
       "pop": 4
     },
     {
@@ -191,19 +258,39 @@
     {
       "id": "utility-knife",
       "display": "Utility knife",
-      "aliases": ["box cutter"],
+      "aliases": [
+        "box cutter",
+        "razor knife",
+        "stanley knife",
+        "knife",
+        "exacto knife"
+      ],
       "pop": 3
     },
     {
       "id": "trim-removal-tool",
       "display": "Trim removal tool",
-      "aliases": ["panel popper", "trim tool"],
+      "aliases": [
+        "panel popper",
+        "trim tool",
+        "plastic pry tool",
+        "clip remover",
+        "trim clip tool",
+        "trim pry tool"
+      ],
       "pop": 3
     },
     {
       "id": "torx-bit",
       "display": "Torx bit",
-      "aliases": ["torx"],
+      "aliases": [
+        "torx",
+        "star bit",
+        "torx driver",
+        "torx socket",
+        "e-torx",
+        "T30"
+      ],
       "pop": 4
     },
     {
@@ -215,25 +302,37 @@
     {
       "id": "magnetic-pickup-tool",
       "display": "Magnetic pickup tool",
-      "aliases": ["magnet pickup", "pickup magnet"],
+      "aliases": [
+        "magnet pickup",
+        "pickup magnet",
+        "magnet",
+        "magnetic tool",
+        "magnetic wand",
+        "telescoping magnet"
+      ],
       "pop": 3
     },
     {
       "id": "inspection-mirror",
       "display": "Inspection mirror",
-      "aliases": [],
+      "aliases": ["mirror", "telescoping mirror"],
       "pop": 4
     },
     {
       "id": "flashlight",
       "display": "Flashlight",
-      "aliases": ["torch"],
+      "aliases": ["torch", "penlight", "light"],
       "pop": 2
     },
     {
       "id": "pickle-fork",
       "display": "Pickle fork",
-      "aliases": ["ball joint separator"],
+      "aliases": [
+        "ball joint separator",
+        "tie rod separator",
+        "tie rod puller",
+        "ball joint tool"
+      ],
       "pop": 4
     },
     {
@@ -246,14 +345,19 @@
     {
       "id": "caliper-piston-tool",
       "display": "Caliper piston tool",
-      "aliases": ["caliper wind back tool"],
+      "aliases": [
+        "caliper wind back tool",
+        "brake caliper tool",
+        "piston tool",
+        "brake piston tool"
+      ],
       "pop": 4,
       "note": "Rear Miata caliper pistons screw back in"
     },
     {
       "id": "clutch-alignment-tool",
       "display": "Clutch alignment tool",
-      "aliases": [],
+      "aliases": ["clutch tool"],
       "pop": 4
     },
     {
@@ -271,13 +375,13 @@
     {
       "id": "gasket-scraper",
       "display": "Gasket scraper",
-      "aliases": ["scraper"],
+      "aliases": ["scraper", "razor scraper"],
       "pop": 4
     },
     {
       "id": "wire-brush",
       "display": "Wire brush",
-      "aliases": [],
+      "aliases": ["brush", "steel brush"],
       "pop": 3
     },
     {
@@ -285,6 +389,962 @@
       "display": "Crowfoot wrench",
       "aliases": ["crowfoot"],
       "pop": 5
+    },
+    {
+      "id": "jack",
+      "display": "Jack",
+      "aliases": [
+        "floor jack",
+        "car jack",
+        "trolley jack",
+        "hydraulic jack",
+        "scissor jack"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "jack-stands",
+      "display": "Jack stands",
+      "aliases": ["axle stands", "jackstand"],
+      "pop": 2
+    },
+    {
+      "id": "impact-wrench",
+      "display": "Impact wrench",
+      "aliases": [
+        "impact",
+        "impact gun",
+        "air gun",
+        "rattle gun",
+        "impact driver",
+        "ugga dugga",
+        "cordless impact",
+        "electric impact",
+        "air impact"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "phillips-screwdriver",
+      "display": "Phillips screwdriver",
+      "aliases": [
+        "phillips head screwdriver",
+        "phillips",
+        "cross head screwdriver",
+        "plus screwdriver"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "flathead-screwdriver",
+      "display": "Flathead screwdriver",
+      "aliases": [
+        "flathead",
+        "slotted screwdriver",
+        "flat blade screwdriver",
+        "minus screwdriver"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "10mm-socket",
+      "display": "10mm socket",
+      "aliases": ["10mm", "ten millimeter"],
+      "pop": 2
+    },
+    {
+      "id": "drill",
+      "display": "Drill",
+      "aliases": [
+        "power drill",
+        "cordless drill",
+        "electric drill",
+        "drill press"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lug-wrench",
+      "display": "Lug wrench",
+      "aliases": [
+        "tire iron",
+        "lug nut wrench",
+        "tyre iron",
+        "wheel brace",
+        "four way wrench",
+        "cross wrench"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "multimeter",
+      "display": "Multimeter",
+      "aliases": ["voltmeter", "digital multimeter", "DMM", "ohmmeter"],
+      "pop": 2
+    },
+    {
+      "id": "obd2-scanner",
+      "display": "OBD2 scanner",
+      "aliases": [
+        "code reader",
+        "scan tool",
+        "obd scanner",
+        "OBD",
+        "OBDII",
+        "diagnostic tool",
+        "scanner",
+        "obd reader",
+        "OBD2",
+        "OBD 2 reader",
+        "OBD1 reader"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "oil-drain-pan",
+      "display": "Oil drain pan",
+      "aliases": [
+        "drain pan",
+        "oil pan",
+        "catch pan",
+        "oil catch pan",
+        "drip pan",
+        "bucket"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "funnel",
+      "display": "Funnel",
+      "aliases": ["no-spill funnel", "oil funnel", "spill free funnel"],
+      "pop": 2
+    },
+    {
+      "id": "drill-bits",
+      "display": "Drill bits",
+      "aliases": ["drill bit", "bit set", "bits", "step bit"],
+      "pop": 3
+    },
+    {
+      "id": "angle-grinder",
+      "display": "Angle grinder",
+      "aliases": ["grinder", "cutoff wheel", "cutoff tool", "die grinder"],
+      "pop": 3
+    },
+    {
+      "id": "creeper",
+      "display": "Creeper",
+      "aliases": ["mechanics creeper", "crawler"],
+      "pop": 3
+    },
+    {
+      "id": "car-ramps",
+      "display": "Car ramps",
+      "aliases": ["ramps", "drive-on ramps", "rhino ramps"],
+      "pop": 3
+    },
+    {
+      "id": "lift",
+      "display": "Lift",
+      "aliases": [
+        "car lift",
+        "two post lift",
+        "hoist",
+        "2 post lift",
+        "quickjack"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tool-box",
+      "display": "Tool box",
+      "aliases": ["tool chest", "tool cart"],
+      "pop": 3
+    },
+    {
+      "id": "gloves",
+      "display": "Gloves",
+      "aliases": ["mechanic gloves", "nitrile gloves", "latex gloves"],
+      "pop": 3
+    },
+    {
+      "id": "crowbar",
+      "display": "Crowbar",
+      "aliases": ["wrecking bar"],
+      "pop": 3
+    },
+    {
+      "id": "channel-locks",
+      "display": "Channel locks",
+      "aliases": [
+        "tongue and groove pliers",
+        "slip joint pliers",
+        "water pump pliers",
+        "knipex",
+        "cobra pliers",
+        "plier wrench"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "snap-ring-pliers",
+      "display": "Snap ring pliers",
+      "aliases": ["circlip pliers", "c-clip pliers"],
+      "pop": 3
+    },
+    {
+      "id": "hose-clamp-pliers",
+      "display": "Hose clamp pliers",
+      "aliases": ["hose pliers", "hose clamp tool", "spring clamp pliers"],
+      "pop": 4
+    },
+    {
+      "id": "hose-pick",
+      "display": "Hose pick",
+      "aliases": ["hose removal tool", "hose puller", "hook pick"],
+      "pop": 4
+    },
+    {
+      "id": "spark-plug-gap-tool",
+      "display": "Spark plug gap tool",
+      "aliases": ["gap tool", "plug gap gauge", "gap gauge", "gapper"],
+      "pop": 4
+    },
+    {
+      "id": "timing-light",
+      "display": "Timing light",
+      "aliases": ["timing gun", "strobe light"],
+      "pop": 3
+    },
+    {
+      "id": "compression-tester",
+      "display": "Compression tester",
+      "aliases": ["compression gauge", "compression test gauge"],
+      "pop": 4
+    },
+    {
+      "id": "leak-down-tester",
+      "display": "Leak-down tester",
+      "aliases": ["leak down gauge"],
+      "pop": 4
+    },
+    {
+      "id": "vacuum-gauge",
+      "display": "Vacuum gauge",
+      "aliases": ["manifold gauge", "vacuum tester"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pressure-gauge",
+      "display": "Fuel pressure gauge",
+      "aliases": ["fuel pressure tester"],
+      "pop": 4
+    },
+    {
+      "id": "test-light",
+      "display": "Test light",
+      "aliases": ["circuit tester", "12v tester", "power probe"],
+      "pop": 4
+    },
+    {
+      "id": "battery-charger",
+      "display": "Battery charger",
+      "aliases": ["trickle charger", "battery tender", "battery maintainer"],
+      "pop": 3
+    },
+    {
+      "id": "jumper-cables",
+      "display": "Jumper cables",
+      "aliases": ["jump leads", "jump starter", "jump pack"],
+      "pop": 3
+    },
+    {
+      "id": "battery-terminal-cleaner",
+      "display": "Battery terminal cleaner",
+      "aliases": ["battery brush", "terminal brush", "battery post cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "soldering-iron",
+      "display": "Soldering iron",
+      "aliases": ["solder gun", "solder"],
+      "pop": 3
+    },
+    {
+      "id": "crimpers",
+      "display": "Crimpers",
+      "aliases": ["crimping tool", "wire crimper", "crimping pliers"],
+      "pop": 3
+    },
+    {
+      "id": "heat-gun",
+      "display": "Heat gun",
+      "aliases": ["hair dryer"],
+      "pop": 3
+    },
+    {
+      "id": "blow-torch",
+      "display": "Blow torch",
+      "aliases": [
+        "propane torch",
+        "butane torch",
+        "map gas torch",
+        "heat torch",
+        "acetylene torch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "welder",
+      "display": "Welder",
+      "aliases": ["MIG welder", "TIG welder", "welding machine"],
+      "pop": 4
+    },
+    {
+      "id": "air-compressor",
+      "display": "Air compressor",
+      "aliases": ["compressor", "tire inflator", "air pump"],
+      "pop": 4
+    },
+    {
+      "id": "air-ratchet",
+      "display": "Air ratchet",
+      "aliases": [
+        "pneumatic ratchet",
+        "cordless ratchet",
+        "electric ratchet",
+        "power ratchet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "air-hammer",
+      "display": "Air hammer",
+      "aliases": ["air chisel", "pneumatic hammer"],
+      "pop": 4
+    },
+    {
+      "id": "blow-gun",
+      "display": "Blow gun",
+      "aliases": ["air blower", "air nozzle", "compressed air"],
+      "pop": 4
+    },
+    {
+      "id": "bench-vise",
+      "display": "Bench vise",
+      "aliases": ["vise", "vice"],
+      "pop": 4
+    },
+    {
+      "id": "c-clamp",
+      "display": "C-clamp",
+      "aliases": ["clamp", "g-clamp", "clamps"],
+      "pop": 3
+    },
+    {
+      "id": "hydraulic-press",
+      "display": "Hydraulic press",
+      "aliases": ["shop press", "press", "bearing press"],
+      "pop": 4
+    },
+    {
+      "id": "ball-joint-press",
+      "display": "Ball joint press",
+      "aliases": ["ball joint press kit", "c-clamp press"],
+      "pop": 4
+    },
+    {
+      "id": "spring-compressor",
+      "display": "Spring compressor",
+      "aliases": ["coil spring compressor", "spring clamp"],
+      "pop": 3
+    },
+    {
+      "id": "bearing-puller",
+      "display": "Bearing puller",
+      "aliases": [
+        "gear puller",
+        "puller",
+        "pulley puller",
+        "two jaw puller",
+        "hub puller"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "slide-hammer",
+      "display": "Slide hammer",
+      "aliases": ["slide puller"],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel-puller",
+      "display": "Steering wheel puller",
+      "aliases": ["wheel puller"],
+      "pop": 4
+    },
+    {
+      "id": "harmonic-balancer-puller",
+      "display": "Harmonic balancer puller",
+      "aliases": ["crank pulley puller"],
+      "pop": 4
+    },
+    {
+      "id": "seal-puller",
+      "display": "Seal puller",
+      "aliases": ["oil seal puller", "seal remover"],
+      "pop": 4
+    },
+    {
+      "id": "seal-driver",
+      "display": "Seal driver",
+      "aliases": ["seal installer", "bearing driver", "bearing race driver"],
+      "pop": 4
+    },
+    {
+      "id": "pilot-bearing-puller",
+      "display": "Pilot bearing puller",
+      "aliases": ["pilot bearing tool", "blind hole puller"],
+      "pop": 4
+    },
+    {
+      "id": "brake-bleeder",
+      "display": "Brake bleeder",
+      "aliases": [
+        "brake bleeder kit",
+        "one-man bleeder",
+        "vacuum bleeder",
+        "power bleeder",
+        "motive bleeder",
+        "bleeder bottle",
+        "speed bleeder"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-line-flaring-tool",
+      "display": "Brake line flaring tool",
+      "aliases": ["flaring tool", "flare tool", "double flare tool"],
+      "pop": 4
+    },
+    {
+      "id": "tubing-bender",
+      "display": "Tubing bender",
+      "aliases": ["pipe bender", "brake line bender"],
+      "pop": 4
+    },
+    {
+      "id": "tubing-cutter",
+      "display": "Tubing cutter",
+      "aliases": ["pipe cutter", "tube cutter"],
+      "pop": 4
+    },
+    {
+      "id": "brake-spring-pliers",
+      "display": "Brake spring pliers",
+      "aliases": ["spring pliers", "spring tool", "spring hook"],
+      "pop": 4
+    },
+    {
+      "id": "vacuum-pump",
+      "display": "Vacuum pump",
+      "aliases": ["mityvac", "hand vacuum pump", "vacuum bleeder pump"],
+      "pop": 3
+    },
+    {
+      "id": "fluid-pump",
+      "display": "Fluid pump",
+      "aliases": [
+        "transfer pump",
+        "gear oil pump",
+        "fluid transfer pump",
+        "siphon pump",
+        "hand pump"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "syringe",
+      "display": "Syringe",
+      "aliases": ["turkey baster", "fluid syringe"],
+      "pop": 3
+    },
+    {
+      "id": "grease-gun",
+      "display": "Grease gun",
+      "aliases": ["grease fitting gun"],
+      "pop": 4
+    },
+    {
+      "id": "caliper-hanger",
+      "display": "Caliper hanger",
+      "aliases": ["caliper hook", "bungee hook"],
+      "pop": 4
+    },
+    {
+      "id": "strap-wrench",
+      "display": "Strap wrench",
+      "aliases": ["strap filter wrench", "belt wrench"],
+      "pop": 4
+    },
+    {
+      "id": "chain-wrench",
+      "display": "Chain wrench",
+      "aliases": ["chain whip"],
+      "pop": 4
+    },
+    {
+      "id": "pipe-wrench",
+      "display": "Pipe wrench",
+      "aliases": ["stillson wrench"],
+      "pop": 4
+    },
+    {
+      "id": "offset-wrench",
+      "display": "Offset wrench",
+      "aliases": ["offset box wrench", "deep offset wrench", "s wrench"],
+      "pop": 4
+    },
+    {
+      "id": "stubby-wrench",
+      "display": "Stubby wrench",
+      "aliases": ["stubby ratchet"],
+      "pop": 4
+    },
+    {
+      "id": "impact-socket",
+      "display": "Impact socket",
+      "aliases": [
+        "impact sockets",
+        "thin wall socket",
+        "lug nut socket",
+        "21mm socket",
+        "impact socket set"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "o2-sensor-socket",
+      "display": "O2 sensor socket",
+      "aliases": ["oxygen sensor socket", "oxygen sensor wrench", "o2 socket"],
+      "pop": 4
+    },
+    {
+      "id": "socket-adapter",
+      "display": "Socket adapter",
+      "aliases": ["ratchet adapter", "adapter", "1/2 to 3/8 adapter"],
+      "pop": 4
+    },
+    {
+      "id": "bolt-extractor",
+      "display": "Bolt extractor",
+      "aliases": [
+        "screw extractor",
+        "easy out",
+        "stud extractor",
+        "extractor",
+        "bolt remover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stud-remover",
+      "display": "Stud remover",
+      "aliases": ["stud puller"],
+      "pop": 4
+    },
+    {
+      "id": "nut-splitter",
+      "display": "Nut splitter",
+      "aliases": ["nut cracker"],
+      "pop": 4
+    },
+    {
+      "id": "dremel",
+      "display": "Dremel",
+      "aliases": ["rotary tool"],
+      "pop": 3
+    },
+    {
+      "id": "reciprocating-saw",
+      "display": "Reciprocating saw",
+      "aliases": ["sawzall", "saw"],
+      "pop": 4
+    },
+    {
+      "id": "tin-snips",
+      "display": "Tin snips",
+      "aliases": ["aviation snips", "metal shears"],
+      "pop": 3
+    },
+    {
+      "id": "scissors",
+      "display": "Scissors",
+      "aliases": ["shears"],
+      "pop": 3
+    },
+    {
+      "id": "sandpaper",
+      "display": "Sandpaper",
+      "aliases": ["sander", "emery cloth", "orbital sander", "sanding block"],
+      "pop": 4
+    },
+    {
+      "id": "polisher",
+      "display": "Polisher",
+      "aliases": ["buffer", "DA polisher", "orbital polisher"],
+      "pop": 4
+    },
+    {
+      "id": "rivet-gun",
+      "display": "Rivet gun",
+      "aliases": ["pop rivet gun", "riveter"],
+      "pop": 4
+    },
+    {
+      "id": "staple-gun",
+      "display": "Staple gun",
+      "aliases": ["stapler"],
+      "pop": 4
+    },
+    {
+      "id": "fender-roller",
+      "display": "Fender roller",
+      "aliases": ["fender rolling tool"],
+      "pop": 4
+    },
+    {
+      "id": "pressure-washer",
+      "display": "Pressure washer",
+      "aliases": ["power washer"],
+      "pop": 4
+    },
+    {
+      "id": "tape-measure",
+      "display": "Tape measure",
+      "aliases": ["measuring tape", "ruler"],
+      "pop": 3
+    },
+    {
+      "id": "calipers",
+      "display": "Calipers",
+      "aliases": ["vernier calipers", "digital calipers", "caliper"],
+      "pop": 4
+    },
+    {
+      "id": "micrometer",
+      "display": "Micrometer",
+      "aliases": ["mic"],
+      "pop": 4
+    },
+    {
+      "id": "dial-indicator",
+      "display": "Dial indicator",
+      "aliases": ["dial gauge", "runout gauge"],
+      "pop": 4
+    },
+    {
+      "id": "thread-pitch-gauge",
+      "display": "Thread pitch gauge",
+      "aliases": ["thread gauge"],
+      "pop": 4
+    },
+    {
+      "id": "thread-chaser",
+      "display": "Thread chaser",
+      "aliases": ["rethreading tool", "thread restorer", "thread file"],
+      "pop": 4
+    },
+    {
+      "id": "tap",
+      "display": "Tap",
+      "aliases": ["thread tap", "m6 tap"],
+      "pop": 4
+    },
+    {
+      "id": "helicoil-kit",
+      "display": "Helicoil kit",
+      "aliases": ["helicoil", "thread repair kit"],
+      "pop": 4
+    },
+    {
+      "id": "spline-socket",
+      "display": "Spline socket",
+      "aliases": ["triple square", "xzn bit"],
+      "pop": 4
+    },
+    {
+      "id": "digital-angle-gauge",
+      "display": "Digital angle gauge",
+      "aliases": ["angle gauge", "torque angle gauge", "camber gauge"],
+      "pop": 4
+    },
+    {
+      "id": "toe-plates",
+      "display": "Toe plates",
+      "aliases": [
+        "alignment tool",
+        "alignment gauge",
+        "alignment strings",
+        "string"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "infrared-thermometer",
+      "display": "Infrared thermometer",
+      "aliases": ["thermometer", "temp gun", "laser thermometer"],
+      "pop": 4
+    },
+    {
+      "id": "borescope",
+      "display": "Borescope",
+      "aliases": ["endoscope", "inspection camera"],
+      "pop": 4
+    },
+    {
+      "id": "stethoscope",
+      "display": "Stethoscope",
+      "aliases": ["mechanic's stethoscope"],
+      "pop": 4
+    },
+    {
+      "id": "headlamp",
+      "display": "Headlamp",
+      "aliases": ["head torch", "head light lamp"],
+      "pop": 4
+    },
+    {
+      "id": "work-light",
+      "display": "Work light",
+      "aliases": ["shop light", "trouble light", "drop light"],
+      "pop": 3
+    },
+    {
+      "id": "magnetic-parts-tray",
+      "display": "Magnetic parts tray",
+      "aliases": ["magnetic tray", "parts tray", "magnetic bowl", "parts bin"],
+      "pop": 4
+    },
+    {
+      "id": "socket-organizer",
+      "display": "Socket organizer",
+      "aliases": ["socket rail", "socket tray"],
+      "pop": 4
+    },
+    {
+      "id": "engine-hoist",
+      "display": "Engine hoist",
+      "aliases": ["cherry picker", "engine crane"],
+      "pop": 4
+    },
+    {
+      "id": "engine-stand",
+      "display": "Engine stand",
+      "aliases": ["motor stand"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-jack",
+      "display": "Transmission jack",
+      "aliases": ["trans jack", "gearbox jack"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-chocks",
+      "display": "Wheel chocks",
+      "aliases": ["chocks", "wheel chock"],
+      "pop": 4
+    },
+    {
+      "id": "jack-pad",
+      "display": "Jack pad",
+      "aliases": ["pinch weld adapter", "jack puck", "hockey puck"],
+      "pop": 4
+    },
+    {
+      "id": "block-of-wood",
+      "display": "Block of wood",
+      "aliases": ["wood block", "wood", "2x4", "piece of wood"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-pressure-tester",
+      "display": "Coolant pressure tester",
+      "aliases": ["radiator pressure tester", "cooling system tester"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-vacuum-filler",
+      "display": "Coolant vacuum filler",
+      "aliases": ["airlift", "vacuum fill tool"],
+      "pop": 4
+    },
+    {
+      "id": "refractometer",
+      "display": "Refractometer",
+      "aliases": ["coolant tester", "hydrometer", "antifreeze tester"],
+      "pop": 4
+    },
+    {
+      "id": "battery-tester",
+      "display": "Battery tester",
+      "aliases": ["load tester", "battery load tester"],
+      "pop": 4
+    },
+    {
+      "id": "tire-plug-kit",
+      "display": "Tire plug kit",
+      "aliases": ["plug kit", "tire repair kit"],
+      "pop": 3
+    },
+    {
+      "id": "tire-lever",
+      "display": "Tire lever",
+      "aliases": ["tire spoon"],
+      "pop": 4
+    },
+    {
+      "id": "cam-locking-tool",
+      "display": "Cam locking tool",
+      "aliases": [
+        "cam gear holder",
+        "camshaft holding tool",
+        "cam lock tool",
+        "timing belt tool"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "valve-spring-compressor",
+      "display": "Valve spring compressor",
+      "aliases": ["valve spring tool", "valve tool"],
+      "pop": 4
+    },
+    {
+      "id": "piston-ring-compressor",
+      "display": "Piston ring compressor",
+      "aliases": ["ring compressor"],
+      "pop": 4
+    },
+    {
+      "id": "flywheel-lock",
+      "display": "Flywheel lock",
+      "aliases": ["flywheel holder", "flywheel locking tool"],
+      "pop": 5
+    },
+    {
+      "id": "terminal-removal-tool",
+      "display": "Terminal removal tool",
+      "aliases": ["pin removal tool", "depinning tool"],
+      "pop": 4
+    },
+    {
+      "id": "fuse-puller",
+      "display": "Fuse puller",
+      "aliases": ["fuse tester"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-line-disconnect-tool",
+      "display": "Fuel line disconnect tool",
+      "aliases": ["quick disconnect tool", "disconnect tool"],
+      "pop": 4
+    },
+    {
+      "id": "tweezers",
+      "display": "Tweezers",
+      "aliases": ["tweezer set"],
+      "pop": 4
+    },
+    {
+      "id": "hemostats",
+      "display": "Hemostats",
+      "aliases": ["forceps", "hose pinch pliers", "hose clamps pinch"],
+      "pop": 4
+    },
+    {
+      "id": "bungee-cord",
+      "display": "Bungee cord",
+      "aliases": ["bungee", "ratchet strap", "tie down"],
+      "pop": 4
+    },
+    {
+      "id": "zip-ties",
+      "display": "Zip ties",
+      "aliases": ["cable ties"],
+      "pop": 4
+    },
+    {
+      "id": "wd-40",
+      "display": "WD-40",
+      "aliases": ["penetrating oil", "PB Blaster", "liquid wrench"],
+      "pop": 4
+    },
+    {
+      "id": "duct-tape",
+      "display": "Duct tape",
+      "aliases": ["electrical tape", "tape"],
+      "pop": 4
+    },
+    {
+      "id": "shop-rags",
+      "display": "Shop rags",
+      "aliases": ["rags", "rag", "towel", "paper towels"],
+      "pop": 4
+    },
+    {
+      "id": "safety-glasses",
+      "display": "Safety glasses",
+      "aliases": ["goggles", "eye protection", "safety goggles"],
+      "pop": 4
+    },
+    {
+      "id": "repair-manual",
+      "display": "Repair manual",
+      "aliases": [
+        "shop manual",
+        "workshop manual",
+        "haynes manual",
+        "service manual"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shop-vac",
+      "display": "Shop vac",
+      "aliases": ["vacuum", "shop vacuum"],
+      "pop": 4
+    },
+    {
+      "id": "kneeling-pad",
+      "display": "Kneeling pad",
+      "aliases": ["knee pad", "kneepads", "cardboard"],
+      "pop": 4
+    },
+    {
+      "id": "grabber-tool",
+      "display": "Grabber tool",
+      "aliases": ["claw tool", "flexible grabber", "pickup claw"],
+      "pop": 4
+    },
+    {
+      "id": "mechanic-tool-set",
+      "display": "Mechanic tool set",
+      "aliases": ["tool set", "tool kit", "tools", "mechanics tool set"],
+      "pop": 3
+    },
+    {
+      "id": "bolt-cutters",
+      "display": "Bolt cutters",
+      "aliases": ["bolt cutter"],
+      "pop": 4
+    },
+    {
+      "id": "level",
+      "display": "Level",
+      "aliases": ["spirit level"],
+      "pop": 4
     }
   ]
 }

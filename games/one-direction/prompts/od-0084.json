@@ -6,20 +6,28 @@
     {
       "id": "london",
       "display": "London",
-      "aliases": [],
+      "aliases": [
+        "Wembley",
+        "North Greenwich",
+        "Greenwich",
+        "Hammersmith",
+        "O2",
+        "London UK",
+        "London England"
+      ],
       "pop": 1
     },
     {
       "id": "manchester",
       "display": "Manchester",
-      "aliases": [],
+      "aliases": ["Manchester England", "Manchester UK"],
       "pop": 1
     },
     {
       "id": "dublin",
       "display": "Dublin",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["Croke Park", "Dublin Ireland"],
+      "pop": 2
     },
     {
       "id": "glasgow",
@@ -31,7 +39,7 @@
       "id": "edinburgh",
       "display": "Edinburgh",
       "aliases": [],
-      "pop": 2,
+      "pop": 3,
       "note": "Murrayfield, 2014"
     },
     {
@@ -44,12 +52,12 @@
       "id": "belfast",
       "display": "Belfast",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "birmingham",
       "display": "Birmingham",
-      "aliases": [],
+      "aliases": ["Solihull", "Brum"],
       "pop": 2
     },
     {
@@ -62,32 +70,32 @@
       "id": "sheffield",
       "display": "Sheffield",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "newcastle",
       "display": "Newcastle",
-      "aliases": ["Newcastle upon Tyne"],
-      "pop": 2
+      "aliases": ["Newcastle upon Tyne", "Tyneside"],
+      "pop": 3
     },
     {
       "id": "nottingham",
       "display": "Nottingham",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "sunderland",
       "display": "Sunderland",
       "aliases": [],
-      "pop": 3,
+      "pop": 4,
       "note": "Stadium of Light, 2014"
     },
     {
       "id": "brighton",
       "display": "Brighton",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "bournemouth",
@@ -99,37 +107,37 @@
       "id": "plymouth",
       "display": "Plymouth",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "blackpool",
       "display": "Blackpool",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "watford",
       "display": "Watford",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "wolverhampton",
       "display": "Wolverhampton",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "westcliff-on-sea",
       "display": "Westcliff-on-Sea",
-      "aliases": ["Southend", "Southend-on-Sea", "Westcliff"],
+      "aliases": ["Southend", "Southend-on-Sea", "Westcliff", "Westcliffe"],
       "pop": 5,
       "note": "Cliffs Pavilion, 2011"
     },
     {
       "id": "paris",
       "display": "Paris",
-      "aliases": ["Saint-Denis"],
+      "aliases": ["Saint-Denis", "Bercy", "Paris France", "St Denis"],
       "pop": 1
     },
     {
@@ -141,7 +149,7 @@
     {
       "id": "milan",
       "display": "Milan",
-      "aliases": ["Milano"],
+      "aliases": ["Milano", "San Siro", "Assago"],
       "pop": 2
     },
     {
@@ -153,33 +161,33 @@
     {
       "id": "barcelona",
       "display": "Barcelona",
-      "aliases": [],
-      "pop": 2,
+      "aliases": ["Barca", "Montjuic"],
+      "pop": 3,
       "note": "Estadi Olimpic, 2014"
     },
     {
       "id": "berlin",
       "display": "Berlin",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "stockholm",
       "display": "Stockholm",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Solna"],
+      "pop": 3
     },
     {
       "id": "copenhagen",
       "display": "Copenhagen",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Kobenhavn"],
+      "pop": 3
     },
     {
       "id": "lisbon",
       "display": "Lisbon",
       "aliases": ["Lisboa"],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "oslo",
@@ -192,37 +200,37 @@
       "id": "gothenburg",
       "display": "Gothenburg",
       "aliases": ["Goteborg"],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "helsinki",
       "display": "Helsinki",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "vienna",
       "display": "Vienna",
-      "aliases": ["Wien"],
-      "pop": 3
+      "aliases": ["Wien", "Vienna Austria"],
+      "pop": 4
     },
     {
       "id": "brussels",
       "display": "Brussels",
-      "aliases": [],
+      "aliases": ["Bruxelles", "Brussel"],
       "pop": 3
     },
     {
       "id": "antwerp",
       "display": "Antwerp",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "zurich",
       "display": "Zurich",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Zuerich"],
+      "pop": 4
     },
     {
       "id": "bern",
@@ -233,56 +241,56 @@
     {
       "id": "munich",
       "display": "Munich",
-      "aliases": ["Munchen"],
-      "pop": 3
+      "aliases": ["Munchen", "Muenchen"],
+      "pop": 4
     },
     {
       "id": "hamburg",
       "display": "Hamburg",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "dusseldorf",
       "display": "Dusseldorf",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Duesseldorf"],
+      "pop": 4
     },
     {
       "id": "oberhausen",
       "display": "Oberhausen",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "turin",
       "display": "Turin",
       "aliases": ["Torino"],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "verona",
       "display": "Verona",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "porto",
       "display": "Porto",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Oporto"],
+      "pop": 4
     },
     {
       "id": "horsens",
       "display": "Horsens",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "herning",
       "display": "Herning",
       "aliases": [],
-      "pop": 4
+      "pop": 5
     },
     {
       "id": "metz",
@@ -294,7 +302,7 @@
     {
       "id": "baerum",
       "display": "Baerum",
-      "aliases": ["Fornebu"],
+      "aliases": ["Fornebu", "Telenor Arena"],
       "pop": 5,
       "note": "Telenor Arena, 2013"
     },
@@ -308,32 +316,32 @@
     {
       "id": "toronto",
       "display": "Toronto",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["Toronto Canada"],
+      "pop": 2
     },
     {
       "id": "montreal",
       "display": "Montreal",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "vancouver",
       "display": "Vancouver",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "ottawa",
       "display": "Ottawa",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "edmonton",
       "display": "Edmonton",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "winnipeg",
@@ -344,68 +352,68 @@
     {
       "id": "mexico-city",
       "display": "Mexico City",
-      "aliases": ["Ciudad de Mexico", "CDMX"],
-      "pop": 1
+      "aliases": ["Ciudad de Mexico", "CDMX", "Mexico DF", "DF"],
+      "pop": 2
     },
     {
       "id": "bogota",
       "display": "Bogota",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Bogota Colombia"],
+      "pop": 3
     },
     {
       "id": "lima",
       "display": "Lima",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Lima Peru"],
+      "pop": 3
     },
     {
       "id": "santiago",
       "display": "Santiago",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Santiago Chile"],
+      "pop": 3
     },
     {
       "id": "buenos-aires",
       "display": "Buenos Aires",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Liniers", "BA"],
+      "pop": 3
     },
     {
       "id": "montevideo",
       "display": "Montevideo",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "rio-de-janeiro",
       "display": "Rio de Janeiro",
-      "aliases": ["Rio"],
-      "pop": 2
+      "aliases": ["Rio", "Rio Brazil"],
+      "pop": 3
     },
     {
       "id": "sao-paulo",
       "display": "Sao Paulo",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["San Paulo", "Sampa"],
+      "pop": 3
     },
     {
       "id": "osaka",
       "display": "Osaka",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "saitama",
       "display": "Saitama",
-      "aliases": [],
+      "aliases": ["Tokyo", "Saitama City", "Greater Tokyo"],
       "pop": 3,
       "note": "Saitama Super Arena, 2015"
     },
     {
       "id": "chiba",
       "display": "Chiba",
-      "aliases": ["Makuhari"],
+      "aliases": ["Makuhari", "Makuhari Messe"],
       "pop": 4,
       "note": "Makuhari Messe, 2013"
     },
@@ -413,118 +421,145 @@
       "id": "singapore",
       "display": "Singapore",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "bangkok",
       "display": "Bangkok",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "hong-kong",
       "display": "Hong Kong",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["HK"],
+      "pop": 3
     },
     {
       "id": "manila",
       "display": "Manila",
-      "aliases": [],
-      "pop": 2
+      "aliases": [
+        "Pasay",
+        "Metro Manila",
+        "Mall of Asia",
+        "Philippines Manila"
+      ],
+      "pop": 3
     },
     {
       "id": "jakarta",
       "display": "Jakarta",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "johannesburg",
       "display": "Johannesburg",
-      "aliases": ["Joburg"],
-      "pop": 2
+      "aliases": ["Joburg", "Soweto", "Jburg", "Jozi"],
+      "pop": 3
     },
     {
       "id": "cape-town",
       "display": "Cape Town",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "dubai",
       "display": "Dubai",
       "aliases": [],
-      "pop": 2,
+      "pop": 3,
       "note": "The Sevens Stadium, 2015"
     },
     {
       "id": "sydney",
       "display": "Sydney",
-      "aliases": [],
-      "pop": 1
+      "aliases": [
+        "Sydney Olympic Park",
+        "Homebush",
+        "Moore Park",
+        "Sydney Australia"
+      ],
+      "pop": 2
     },
     {
       "id": "melbourne",
       "display": "Melbourne",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["Docklands", "Melbourne Australia"],
+      "pop": 2
     },
     {
       "id": "brisbane",
       "display": "Brisbane",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Boondall"],
+      "pop": 3
     },
     {
       "id": "perth",
       "display": "Perth",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "adelaide",
       "display": "Adelaide",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "auckland",
       "display": "Auckland",
-      "aliases": ["Henderson"],
-      "pop": 1,
+      "aliases": ["Henderson", "West Auckland"],
+      "pop": 3,
       "note": "Trusts Arena (Henderson) 2012; Vector Arena 2013"
     },
     {
       "id": "wellington",
       "display": "Wellington",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "christchurch",
       "display": "Christchurch",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Chch"],
+      "pop": 4
     },
     {
       "id": "new-york-city",
       "display": "New York City",
-      "aliases": ["New York", "NYC", "Manhattan"],
+      "aliases": [
+        "New York",
+        "NYC",
+        "Manhattan",
+        "NY",
+        "Madison Square Garden",
+        "MSG",
+        "Big Apple",
+        "New York New York"
+      ],
       "pop": 1,
       "note": "Beacon Theatre 2012; Madison Square Garden 2012"
     },
     {
       "id": "los-angeles",
       "display": "Los Angeles",
-      "aliases": ["LA"],
+      "aliases": [
+        "LA",
+        "Universal City",
+        "Hollywood",
+        "LA California",
+        "Los Angeles California",
+        "Staples Center",
+        "City of Angels"
+      ],
       "pop": 1
     },
     {
       "id": "chicago",
       "display": "Chicago",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["Chi Town", "Soldier Field", "Chicago Illinois"],
+      "pop": 2
     },
     {
       "id": "miami",
@@ -535,20 +570,20 @@
     {
       "id": "philadelphia",
       "display": "Philadelphia",
-      "aliases": ["Philly"],
-      "pop": 2
+      "aliases": ["Philly", "Phila"],
+      "pop": 3
     },
     {
       "id": "detroit",
       "display": "Detroit",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "atlanta",
       "display": "Atlanta",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["ATL"],
+      "pop": 3
     },
     {
       "id": "dallas",
@@ -566,31 +601,31 @@
       "id": "nashville",
       "display": "Nashville",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "seattle",
       "display": "Seattle",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "san-diego",
       "display": "San Diego",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "las-vegas",
       "display": "Las Vegas",
-      "aliases": ["Vegas"],
+      "aliases": ["Vegas", "Paradise Nevada", "Sin City"],
       "pop": 2
     },
     {
       "id": "phoenix",
       "display": "Phoenix",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "denver",
@@ -601,74 +636,74 @@
     {
       "id": "minneapolis",
       "display": "Minneapolis",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Twin Cities"],
+      "pop": 4
     },
     {
       "id": "kansas-city",
       "display": "Kansas City",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["KC"],
+      "pop": 4
     },
     {
       "id": "pittsburgh",
       "display": "Pittsburgh",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Pitt"],
+      "pop": 4
     },
     {
       "id": "washington-d-c",
       "display": "Washington, D.C.",
-      "aliases": ["DC"],
-      "pop": 2
+      "aliases": ["DC", "Washington"],
+      "pop": 3
     },
     {
       "id": "baltimore",
       "display": "Baltimore",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "indianapolis",
       "display": "Indianapolis",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Indy"],
+      "pop": 4
     },
     {
       "id": "columbus",
       "display": "Columbus",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "cleveland",
       "display": "Cleveland",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "milwaukee",
       "display": "Milwaukee",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "tampa",
       "display": "Tampa",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "orlando",
       "display": "Orlando",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "charlotte",
       "display": "Charlotte",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "raleigh",
@@ -685,19 +720,19 @@
     {
       "id": "st-louis",
       "display": "St. Louis",
-      "aliases": ["Saint Louis"],
-      "pop": 3
+      "aliases": ["Saint Louis", "STL"],
+      "pop": 4
     },
     {
       "id": "new-orleans",
       "display": "New Orleans",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["NOLA"],
+      "pop": 4
     },
     {
       "id": "san-antonio",
       "display": "San Antonio",
-      "aliases": [],
+      "aliases": ["San Antonio Texas"],
       "pop": 3
     },
     {
@@ -716,7 +751,7 @@
       "id": "san-jose",
       "display": "San Jose",
       "aliases": [],
-      "pop": 3
+      "pop": 4
     },
     {
       "id": "oakland",
@@ -727,14 +762,20 @@
     {
       "id": "santa-clara",
       "display": "Santa Clara",
-      "aliases": [],
-      "pop": 4,
+      "aliases": [
+        "San Francisco",
+        "San Fran",
+        "SF",
+        "Bay Area",
+        "Levi's Stadium"
+      ],
+      "pop": 3,
       "note": "Levi's Stadium, 2015"
     },
     {
       "id": "pasadena",
       "display": "Pasadena",
-      "aliases": [],
+      "aliases": ["Rose Bowl"],
       "pop": 3,
       "note": "Rose Bowl, 2014"
     },
@@ -753,75 +794,89 @@
     {
       "id": "glendale",
       "display": "Glendale",
-      "aliases": [],
+      "aliases": ["Glendale Arizona"],
       "pop": 4,
       "note": "University of Phoenix Stadium, 2014"
     },
     {
       "id": "arlington",
       "display": "Arlington",
-      "aliases": [],
-      "pop": 4,
+      "aliases": ["Fort Worth", "DFW", "Arlington Texas"],
+      "pop": 3,
       "note": "AT&T Stadium, 2014"
     },
     {
       "id": "the-woodlands",
       "display": "The Woodlands",
-      "aliases": [],
+      "aliases": ["Woodlands Texas"],
       "pop": 5
     },
     {
       "id": "duluth",
       "display": "Duluth",
-      "aliases": [],
+      "aliases": ["Gwinnett"],
       "pop": 5,
       "note": "Arena at Gwinnett Center, 2012"
     },
     {
       "id": "sunrise",
       "display": "Sunrise",
-      "aliases": [],
-      "pop": 4
+      "aliases": ["Fort Lauderdale", "Ft Lauderdale"],
+      "pop": 3
     },
     {
       "id": "miami-gardens",
       "display": "Miami Gardens",
-      "aliases": [],
+      "aliases": ["Hard Rock Stadium", "Sun Life Stadium"],
       "pop": 4,
       "note": "Sun Life Stadium, 2014"
     },
     {
       "id": "foxborough",
       "display": "Foxborough",
-      "aliases": ["Foxboro", "Boston"],
+      "aliases": [
+        "Foxboro",
+        "Boston",
+        "Boston Massachusetts",
+        "Gillette Stadium",
+        "Gillette"
+      ],
       "pop": 2,
       "note": "Gillette Stadium"
     },
     {
       "id": "mansfield",
       "display": "Mansfield",
-      "aliases": [],
+      "aliases": ["Great Woods"],
       "pop": 5,
       "note": "Comcast Center, 2013"
     },
     {
       "id": "east-rutherford",
       "display": "East Rutherford",
-      "aliases": ["New Jersey"],
+      "aliases": [
+        "New Jersey",
+        "MetLife",
+        "MetLife Stadium",
+        "Meadowlands",
+        "NJ",
+        "Jersey",
+        "Rutherford"
+      ],
       "pop": 3,
       "note": "MetLife Stadium and Izod Center"
     },
     {
       "id": "wantagh",
       "display": "Wantagh",
-      "aliases": ["Jones Beach"],
+      "aliases": ["Jones Beach", "Long Island"],
       "pop": 5,
       "note": "Jones Beach Theater, 2013"
     },
     {
       "id": "hershey",
       "display": "Hershey",
-      "aliases": ["Hersheypark"],
+      "aliases": ["Hersheypark", "Hershey Pennsylvania"],
       "pop": 4
     },
     {
@@ -845,14 +900,20 @@
     {
       "id": "west-valley-city",
       "display": "West Valley City",
-      "aliases": ["Salt Lake City"],
-      "pop": 5,
+      "aliases": [
+        "Salt Lake City",
+        "Salt Lake",
+        "SLC",
+        "West Valley",
+        "Salt Lake City Utah"
+      ],
+      "pop": 3,
       "note": "Maverik Center, 2013"
     },
     {
       "id": "uncasville",
       "display": "Uncasville",
-      "aliases": [],
+      "aliases": ["Mohegan Sun"],
       "pop": 5,
       "note": "Mohegan Sun Arena, 2012"
     },
@@ -871,7 +932,7 @@
     {
       "id": "orchard-park",
       "display": "Orchard Park",
-      "aliases": ["Buffalo"],
+      "aliases": ["Buffalo", "Buffalo New York", "Buffalo NY"],
       "pop": 4,
       "note": "Ralph Wilson Stadium, 2015"
     }

@@ -294,6 +294,7 @@ function ensureGithubSecrets(p: Project) {
 const LABELS: [string, string, string][] = [
   ["weekly-report", "1d76db", "Weekly ops report"],
   ["runway", "d93f0b", "A game has under 14 days scheduled"],
+  ["daily-misses", "5319e7", "Rejected answers to triage"],
   ["missing-answer", "fbca04", "A player suggested a missing answer"],
 ];
 

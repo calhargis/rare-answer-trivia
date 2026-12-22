@@ -2,95 +2,203 @@
   "id": "mx-0065",
   "text": "Name a popular Miata modification",
   "tags": ["aftermarket", "mods"],
+  "loose": true,
   "answers": [
     {
       "id": "coilovers",
       "display": "Coilovers",
-      "aliases": ["coilover", "coils"],
+      "aliases": [
+        "coilover",
+        "coils",
+        "suspension",
+        "suspension upgrade",
+        "new suspension",
+        "adjustable suspension"
+      ],
       "pop": 1
     },
     {
       "id": "wheels",
       "display": "Wheels",
-      "aliases": ["aftermarket wheels", "new wheels", "rims"],
+      "aliases": [
+        "aftermarket wheels",
+        "new wheels",
+        "rims",
+        "lightweight wheels",
+        "alloy wheels",
+        "wheel swap",
+        "bigger wheels",
+        "tires and wheels",
+        "15x8 wheels",
+        "6UL wheels",
+        "949 Racing wheels"
+      ],
       "pop": 1
     },
     {
       "id": "exhaust",
       "display": "Exhaust",
-      "aliases": ["cat-back exhaust", "catback", "cat back"],
+      "aliases": [
+        "cat-back exhaust",
+        "catback",
+        "muffler",
+        "new exhaust",
+        "loud exhaust",
+        "axle-back exhaust",
+        "muffler delete",
+        "straight pipe",
+        "Roadster Sport exhaust"
+      ],
       "pop": 1
     },
     {
       "id": "turbo",
       "display": "Turbo",
-      "aliases": ["turbo kit", "turbocharger", "turbocharged"],
+      "aliases": [
+        "turbo kit",
+        "turbocharger",
+        "turbocharged",
+        "boost",
+        "forced induction",
+        "turbo swap",
+        "Flyin' Miata turbo kit",
+        "big turbo"
+      ],
       "pop": 1
     },
     {
       "id": "intake",
       "display": "Intake",
-      "aliases": ["cold air intake", "air intake", "CAI"],
+      "aliases": [
+        "cold air intake",
+        "air intake",
+        "CAI",
+        "air filter",
+        "pod filter",
+        "cone filter",
+        "K&N filter",
+        "Randall intake",
+        "snorkel intake"
+      ],
       "pop": 2
     },
     {
       "id": "supercharger",
       "display": "Supercharger",
-      "aliases": ["supercharger kit", "supercharged"],
+      "aliases": [
+        "supercharger kit",
+        "supercharged",
+        "blower",
+        "Jackson Racing supercharger",
+        "Kraftwerks supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "roll-bar",
       "display": "Roll bar",
-      "aliases": ["roll hoop", "rollbar"],
+      "aliases": [
+        "roll hoop",
+        "Hard Dog roll bar",
+        "style bar",
+        "rollover bar",
+        "Blackbird Fabworx roll bar"
+      ],
       "pop": 2
     },
     {
       "id": "hardtop",
       "display": "Hardtop",
-      "aliases": ["hard top"],
+      "aliases": [
+        "removable hardtop",
+        "factory hardtop",
+        "detachable hard top"
+      ],
       "pop": 2
     },
     {
       "id": "lowering-springs",
       "display": "Lowering springs",
-      "aliases": ["lowering", "lowered", "springs", "drop springs"],
+      "aliases": [
+        "springs",
+        "drop springs",
+        "Eibach springs",
+        "stiffer springs"
+      ],
       "pop": 2
     },
     {
       "id": "sway-bars",
       "display": "Sway bars",
-      "aliases": ["sway bar", "anti-roll bar", "swaybar", "anti-roll bars"],
+      "aliases": [
+        "sway bar",
+        "anti-roll bar",
+        "anti-roll bars",
+        "front sway bar",
+        "stabilizer bar"
+      ],
       "pop": 2
     },
     {
       "id": "steering-wheel",
       "display": "Steering wheel",
-      "aliases": ["aftermarket steering wheel", "new steering wheel"],
+      "aliases": [
+        "aftermarket steering wheel",
+        "new steering wheel",
+        "Nardi wheel",
+        "Momo steering wheel",
+        "smaller steering wheel"
+      ],
       "pop": 2
     },
     {
       "id": "short-shifter",
       "display": "Short shifter",
-      "aliases": ["short throw shifter", "shifter"],
+      "aliases": [
+        "short throw shifter",
+        "shifter",
+        "short throw",
+        "short shift kit"
+      ],
       "pop": 2
     },
     {
       "id": "engine-swap",
       "display": "Engine swap",
-      "aliases": ["swap", "motor swap"],
+      "aliases": ["swap", "motor swap", "bigger engine", "new engine"],
       "pop": 2
     },
     {
       "id": "tires",
       "display": "Tires",
-      "aliases": ["sticky tires", "new tires", "performance tires"],
+      "aliases": [
+        "sticky tires",
+        "new tires",
+        "performance tires",
+        "summer tires",
+        "wider tires",
+        "semi slicks",
+        "bigger tires",
+        "bigger wheels and tires",
+        "better tires",
+        "200tw tires"
+      ],
       "pop": 2
     },
     {
       "id": "seats",
       "display": "Seats",
-      "aliases": ["racing seats", "bucket seats", "race seat"],
+      "aliases": [
+        "racing seats",
+        "bucket seats",
+        "race seat",
+        "race seats",
+        "bucket seat",
+        "Recaro seats",
+        "Bride seats",
+        "Sparco seats",
+        "new seats"
+      ],
       "pop": 2
     },
     {
@@ -99,38 +207,76 @@
       "aliases": [
         "limited slip differential",
         "limited-slip diff",
-        "limited slip"
+        "limited slip",
+        "diff",
+        "differential",
+        "Torsen diff",
+        "Torsen"
       ],
       "pop": 3
     },
     {
       "id": "headers",
       "display": "Headers",
-      "aliases": ["header", "exhaust manifold"],
+      "aliases": [
+        "header",
+        "exhaust manifold",
+        "racing beat header",
+        "4-1 header",
+        "manifold"
+      ],
       "pop": 3
     },
     {
       "id": "ecu-tune",
       "display": "ECU tune",
-      "aliases": ["tune", "tuning", "ecu", "reflash"],
+      "aliases": [
+        "tune",
+        "tuning",
+        "ecu",
+        "reflash",
+        "remap",
+        "dyno tune",
+        "chip",
+        "flash tune"
+      ],
       "pop": 3
     },
     {
       "id": "brake-pads",
       "display": "Brake pads",
-      "aliases": ["brakes", "brake upgrade", "performance brake pads"],
+      "aliases": ["performance brake pads", "Hawk pads", "EBC pads"],
       "pop": 3
     },
     {
       "id": "shift-knob",
       "display": "Shift knob",
-      "aliases": ["shifter knob", "weighted shift knob"],
+      "aliases": [
+        "shifter knob",
+        "weighted shift knob",
+        "gear knob",
+        "gear shift knob",
+        "new shift knob"
+      ],
       "pop": 3
     },
     {
       "id": "ls-swap",
       "display": "LS swap",
-      "aliases": ["V8 swap", "LS"],
+      "aliases": [
+        "V8 swap",
+        "LS",
+        "LS1 swap",
+        "LS3 swap",
+        "LSX",
+        "5.0 swap",
+        "Ford V8 swap",
+        "LS engine",
+        "V8",
+        "V8 engine",
+        "Chevy V8",
+        "302 swap"
+      ],
       "pop": 3
     },
     {
@@ -142,37 +288,37 @@
     {
       "id": "wing",
       "display": "Wing",
-      "aliases": ["rear wing", "spoiler"],
-      "pop": 3
+      "aliases": ["rear wing", "GT wing", "big wing", "9 Lives Racing wing"],
+      "pop": 2
     },
     {
       "id": "front-lip",
       "display": "Front lip",
-      "aliases": ["lip", "front splitter", "splitter", "air dam"],
+      "aliases": ["lip"],
       "pop": 3
     },
     {
       "id": "body-kit",
       "display": "Body kit",
-      "aliases": ["aero kit"],
+      "aliases": ["aero kit", "aero", "Pandem kit"],
       "pop": 3
     },
     {
       "id": "widebody",
       "display": "Widebody",
-      "aliases": ["wide body", "widebody kit", "wide body kit"],
+      "aliases": ["widebody kit", "Rocket Bunny"],
       "pop": 3
     },
     {
       "id": "wind-blocker",
       "display": "Wind blocker",
-      "aliases": ["wind deflector", "windblocker", "wind screen"],
+      "aliases": ["wind deflector", "wind screen"],
       "pop": 3
     },
     {
       "id": "led-headlights",
       "display": "LED headlights",
-      "aliases": ["headlights", "led lights", "headlight upgrade"],
+      "aliases": ["LED headlight conversion", "headlight bulbs", "led lights"],
       "pop": 3
     },
     {
@@ -190,7 +336,13 @@
     {
       "id": "clutch",
       "display": "Clutch",
-      "aliases": ["clutch upgrade", "performance clutch"],
+      "aliases": [
+        "clutch upgrade",
+        "performance clutch",
+        "stage 1 clutch",
+        "stage 2 clutch",
+        "clutch kit"
+      ],
       "pop": 3
     },
     {
@@ -214,13 +366,18 @@
     {
       "id": "harness",
       "display": "Harness",
-      "aliases": ["harnesses", "racing harness", "4-point harness"],
+      "aliases": [
+        "harnesses",
+        "racing harness",
+        "4-point harness",
+        "seat belt harness"
+      ],
       "pop": 4
     },
     {
       "id": "polyurethane-bushings",
       "display": "Polyurethane bushings",
-      "aliases": ["bushings", "poly bushings"],
+      "aliases": ["bushings", "poly bushings", "delrin bushings"],
       "pop": 4
     },
     {
@@ -232,20 +389,41 @@
     {
       "id": "aluminum-radiator",
       "display": "Aluminum radiator",
-      "aliases": ["radiator"],
+      "aliases": [
+        "radiator",
+        "bigger radiator",
+        "Koyo radiator",
+        "Mishimoto radiator"
+      ],
       "pop": 4
     },
     {
       "id": "gauges",
       "display": "Gauges",
-      "aliases": ["gauge pod", "boost gauge", "aftermarket gauges"],
+      "aliases": [
+        "gauge pod",
+        "boost gauge",
+        "aftermarket gauges",
+        "oil pressure gauge",
+        "gauge cluster faces",
+        "wideband gauge"
+      ],
       "pop": 4
     },
     {
       "id": "stereo",
       "display": "Stereo",
-      "aliases": ["head unit", "radio", "aftermarket stereo"],
-      "pop": 4
+      "aliases": [
+        "head unit",
+        "aftermarket stereo",
+        "new radio",
+        "touchscreen",
+        "double din",
+        "cd player",
+        "sound system",
+        "bose stereo"
+      ],
+      "pop": 3
     },
     {
       "id": "fender-flares",
@@ -282,6 +460,1004 @@
       "id": "battery-relocation",
       "display": "Battery relocation",
       "aliases": ["relocated battery"],
+      "pop": 5
+    },
+    {
+      "id": "lowering",
+      "display": "Lowering",
+      "aliases": [
+        "lowered",
+        "lower it",
+        "slammed",
+        "lowering it",
+        "lowering kit",
+        "drop",
+        "stance"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "spoiler",
+      "display": "Spoiler",
+      "aliases": [
+        "lip spoiler",
+        "ducktail spoiler",
+        "trunk spoiler",
+        "duckbill",
+        "ducktail",
+        "R package spoiler"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "headlights",
+      "display": "Headlights",
+      "aliases": [
+        "headlight upgrade",
+        "new headlights",
+        "projector headlights",
+        "HID headlights",
+        "halo headlights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "paint-job",
+      "display": "Paint job",
+      "aliases": ["paint", "respray", "custom paint", "repaint"],
+      "pop": 2
+    },
+    {
+      "id": "vinyl-wrap",
+      "display": "Vinyl wrap",
+      "aliases": ["wrap", "car wrap", "color change wrap"],
+      "pop": 3
+    },
+    {
+      "id": "brakes",
+      "display": "Brakes",
+      "aliases": ["brake upgrade", "better brakes", "upgraded brakes"],
+      "pop": 2
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "new soft top",
+        "new top",
+        "convertible top",
+        "glass window top",
+        "robbins top",
+        "rag top",
+        "roof",
+        "convertible roof",
+        "new roof",
+        "top"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "window-tint",
+      "display": "Window tint",
+      "aliases": ["tint", "tinted windows"],
+      "pop": 2
+    },
+    {
+      "id": "splitter",
+      "display": "Splitter",
+      "aliases": ["front splitter", "chin splitter"],
+      "pop": 3
+    },
+    {
+      "id": "air-dam",
+      "display": "Air dam",
+      "aliases": ["front air dam"],
+      "pop": 4
+    },
+    {
+      "id": "shocks",
+      "display": "Shocks",
+      "aliases": [
+        "Bilstein shocks",
+        "Koni shocks",
+        "shock absorbers",
+        "dampers",
+        "struts",
+        "FM shocks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "air-suspension",
+      "display": "Air suspension",
+      "aliases": ["air ride", "bags", "bagged", "airbags suspension"],
+      "pop": 4
+    },
+    {
+      "id": "extended-top-hats",
+      "display": "Extended top hats",
+      "aliases": ["top hats", "top mounts", "shock mounts", "NB top hats"],
+      "pop": 4
+    },
+    {
+      "id": "alignment",
+      "display": "Alignment",
+      "aliases": [
+        "performance alignment",
+        "camber",
+        "negative camber",
+        "track alignment"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "extended-lower-ball-joints",
+      "display": "Extended lower ball joints",
+      "aliases": ["ball joints", "roll center correction"],
+      "pop": 4
+    },
+    {
+      "id": "offset-bushings",
+      "display": "Offset bushings",
+      "aliases": ["camber bushings"],
+      "pop": 4
+    },
+    {
+      "id": "control-arms",
+      "display": "Control arms",
+      "aliases": ["tubular control arms", "upper control arms"],
+      "pop": 4
+    },
+    {
+      "id": "end-links",
+      "display": "End links",
+      "aliases": ["adjustable end links", "sway bar end links"],
+      "pop": 4
+    },
+    {
+      "id": "butterfly-brace",
+      "display": "Butterfly brace",
+      "aliases": ["under brace", "underbody brace", "chassis brace"],
+      "pop": 4
+    },
+    {
+      "id": "door-bars",
+      "display": "Door bars",
+      "aliases": ["door brace", "side impact bars"],
+      "pop": 4
+    },
+    {
+      "id": "roll-cage",
+      "display": "Roll cage",
+      "aliases": ["cage", "full cage"],
+      "pop": 3
+    },
+    {
+      "id": "subframe-brace",
+      "display": "Subframe brace",
+      "aliases": ["subframe connectors"],
+      "pop": 4
+    },
+    {
+      "id": "fender-brace",
+      "display": "Fender brace",
+      "aliases": ["GV fender braces", "cowl brace"],
+      "pop": 4
+    },
+    {
+      "id": "stainless-steel-brake-lines",
+      "display": "Stainless steel brake lines",
+      "aliases": ["braided brake lines", "brake lines", "steel braided lines"],
+      "pop": 3
+    },
+    {
+      "id": "slotted-rotors",
+      "display": "Slotted rotors",
+      "aliases": ["rotors", "drilled rotors", "brake rotors", "brake discs"],
+      "pop": 4
+    },
+    {
+      "id": "brake-proportioning-valve",
+      "display": "Brake proportioning valve",
+      "aliases": ["prop valve", "brake bias valve", "bias valve"],
+      "pop": 5
+    },
+    {
+      "id": "brake-ducts",
+      "display": "Brake ducts",
+      "aliases": ["brake cooling ducts", "brake cooling"],
+      "pop": 5
+    },
+    {
+      "id": "big-brake-master-cylinder",
+      "display": "Big brake master cylinder",
+      "aliases": ["brake master cylinder", "master cylinder"],
+      "pop": 5
+    },
+    {
+      "id": "wheel-spacers",
+      "display": "Wheel spacers",
+      "aliases": ["spacers"],
+      "pop": 4
+    },
+    {
+      "id": "lug-nuts",
+      "display": "Lug nuts",
+      "aliases": [
+        "lightweight lug nuts",
+        "extended lug nuts",
+        "spline drive lugs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "extended-wheel-studs",
+      "display": "Extended wheel studs",
+      "aliases": ["wheel studs", "ARP studs", "longer studs"],
+      "pop": 5
+    },
+    {
+      "id": "aluminum-hood",
+      "display": "Aluminum hood",
+      "aliases": ["lightweight hood", "new hood"],
+      "pop": 3
+    },
+    {
+      "id": "carbon-fiber-hood",
+      "display": "Carbon fiber hood",
+      "aliases": ["carbon hood", "fiberglass hood"],
+      "pop": 4
+    },
+    {
+      "id": "carbon-fiber-trunk",
+      "display": "Carbon fiber trunk",
+      "aliases": ["carbon trunk", "trunk lid"],
+      "pop": 4
+    },
+    {
+      "id": "rear-diffuser",
+      "display": "Rear diffuser",
+      "aliases": ["diffuser"],
+      "pop": 4
+    },
+    {
+      "id": "side-skirts",
+      "display": "Side skirts",
+      "aliases": ["skirts"],
+      "pop": 4
+    },
+    {
+      "id": "canards",
+      "display": "Canards",
+      "aliases": ["dive planes"],
+      "pop": 4
+    },
+    {
+      "id": "fastback-top",
+      "display": "Fastback top",
+      "aliases": ["fastback", "fastback hardtop"],
+      "pop": 4
+    },
+    {
+      "id": "coupe-conversion",
+      "display": "Coupe conversion",
+      "aliases": ["DHT hardtop", "chop top"],
+      "pop": 4
+    },
+    {
+      "id": "mudflaps",
+      "display": "Mudflaps",
+      "aliases": ["splash guards"],
+      "pop": 4
+    },
+    {
+      "id": "bikini-top",
+      "display": "Bikini top",
+      "aliases": ["shade top", "bimini top", "sun shade top"],
+      "pop": 4
+    },
+    {
+      "id": "lift-kit",
+      "display": "Lift kit",
+      "aliases": [
+        "lifted Miata",
+        "lifted",
+        "off-road lift",
+        "offroad build",
+        "off-road tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rally-lights",
+      "display": "Rally lights",
+      "aliases": ["light bar", "light pod", "fog lights", "rally light pod"],
+      "pop": 5
+    },
+    {
+      "id": "tail-lights",
+      "display": "Tail lights",
+      "aliases": ["LED tail lights", "tail light swap"],
+      "pop": 3
+    },
+    {
+      "id": "side-markers",
+      "display": "Side markers",
+      "aliases": ["clear side markers", "smoked side markers"],
+      "pop": 4
+    },
+    {
+      "id": "turn-signals",
+      "display": "Turn signals",
+      "aliases": [
+        "clear turn signals",
+        "LED turn signals",
+        "front turn signals",
+        "intake turn signals",
+        "turn signal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "third-brake-light",
+      "display": "Third brake light",
+      "aliases": ["third brake light cover", "LED third brake light"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-delete",
+      "display": "Headlight delete",
+      "aliases": [
+        "fixed headlights",
+        "pop-up delete",
+        "moon eyes",
+        "headlight covers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "headlight-eyelids",
+      "display": "Headlight eyelids",
+      "aliases": ["eyelids", "eyebrows"],
+      "pop": 4
+    },
+    {
+      "id": "antenna-delete",
+      "display": "Antenna delete",
+      "aliases": ["short antenna", "stubby antenna", "antenna"],
+      "pop": 4
+    },
+    {
+      "id": "decals",
+      "display": "Decals",
+      "aliases": ["stickers", "stripes", "racing stripes", "livery", "sticker"],
+      "pop": 4
+    },
+    {
+      "id": "custom-badges",
+      "display": "Custom badges",
+      "aliases": [
+        "badges",
+        "Eunos badge",
+        "roadster badge",
+        "debadge",
+        "badge delete",
+        "badging"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "grille",
+      "display": "Grille",
+      "aliases": ["mesh grille", "front grille", "grill"],
+      "pop": 4
+    },
+    {
+      "id": "mirrors",
+      "display": "Mirrors",
+      "aliases": [
+        "racing mirrors",
+        "side mirrors",
+        "vintage mirrors",
+        "Spa mirrors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rearview-mirror",
+      "display": "Rearview mirror",
+      "aliases": ["panoramic mirror", "wink mirror"],
+      "pop": 4
+    },
+    {
+      "id": "license-plate-relocation",
+      "display": "License plate relocation",
+      "aliases": [
+        "plate relocation",
+        "side mount license plate",
+        "front plate delete",
+        "license plate tuck"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bumper-delete",
+      "display": "Bumper delete",
+      "aliases": ["bumper tuck", "cut bumper", "tube bumper"],
+      "pop": 4
+    },
+    {
+      "id": "front-bumper",
+      "display": "Front bumper",
+      "aliases": ["new bumper", "bumper", "NB2 bumper", "rear bumper"],
+      "pop": 4
+    },
+    {
+      "id": "fender-roll",
+      "display": "Fender roll",
+      "aliases": ["rolled fenders", "fender rolling", "rolling the fenders"],
+      "pop": 4
+    },
+    {
+      "id": "luggage-rack",
+      "display": "Luggage rack",
+      "aliases": ["trunk rack", "boot rack"],
+      "pop": 4
+    },
+    {
+      "id": "trailer-hitch",
+      "display": "Trailer hitch",
+      "aliases": ["tow hitch", "hitch"],
+      "pop": 4
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": [
+        "speaker upgrade",
+        "subwoofer",
+        "headrest speakers",
+        "door speakers",
+        "amp"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "apple-carplay",
+      "display": "Apple CarPlay",
+      "aliases": ["CarPlay", "Android Auto"],
+      "pop": 4
+    },
+    {
+      "id": "bluetooth-adapter",
+      "display": "Bluetooth adapter",
+      "aliases": ["bluetooth", "aux input", "aux"],
+      "pop": 4
+    },
+    {
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["reverse camera"],
+      "pop": 4
+    },
+    {
+      "id": "seat-covers",
+      "display": "Seat covers",
+      "aliases": ["leather seats", "seat upholstery", "reupholstered seats"],
+      "pop": 3
+    },
+    {
+      "id": "foamectomy",
+      "display": "Foamectomy",
+      "aliases": ["seat foam removal", "seat foam", "foam removal"],
+      "pop": 4
+    },
+    {
+      "id": "seat-rails",
+      "display": "Seat rails",
+      "aliases": ["seat lowering rails", "seat brackets", "seat mounts"],
+      "pop": 4
+    },
+    {
+      "id": "quick-release-hub",
+      "display": "Quick release hub",
+      "aliases": [
+        "quick release",
+        "steering wheel hub",
+        "quick release steering wheel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["mats", "new floor mats"],
+      "pop": 3
+    },
+    {
+      "id": "door-sills",
+      "display": "Door sills",
+      "aliases": ["door sill plates", "sill plates"],
+      "pop": 4
+    },
+    {
+      "id": "door-panels",
+      "display": "Door panels",
+      "aliases": ["door cards", "custom door cards"],
+      "pop": 4
+    },
+    {
+      "id": "door-pulls",
+      "display": "Door pulls",
+      "aliases": ["door straps", "door handles"],
+      "pop": 4
+    },
+    {
+      "id": "a-pillar-gauge-pod",
+      "display": "A-pillar gauge pod",
+      "aliases": ["a pillar", "a pillar trim", "pillar pod"],
+      "pop": 4
+    },
+    {
+      "id": "gauge-rings",
+      "display": "Gauge rings",
+      "aliases": ["chrome gauge rings", "gauge bezels"],
+      "pop": 4
+    },
+    {
+      "id": "vent-rings",
+      "display": "Vent rings",
+      "aliases": ["air vent rings", "eyeball vents", "AC vent rings"],
+      "pop": 4
+    },
+    {
+      "id": "shift-boot",
+      "display": "Shift boot",
+      "aliases": ["leather shift boot", "shifter boot", "gaiter"],
+      "pop": 4
+    },
+    {
+      "id": "e-brake-handle",
+      "display": "E-brake handle",
+      "aliases": [
+        "handbrake handle",
+        "handbrake",
+        "drift button",
+        "hydro handbrake",
+        "hydraulic handbrake",
+        "e brake",
+        "emergency brake",
+        "parking brake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pedal-covers",
+      "display": "Pedal covers",
+      "aliases": ["pedals", "metal pedals", "aluminum pedals", "dead pedal"],
+      "pop": 4
+    },
+    {
+      "id": "center-console",
+      "display": "Center console",
+      "aliases": ["armrest", "center armrest", "tombstone"],
+      "pop": 4
+    },
+    {
+      "id": "cup-holder",
+      "display": "Cup holder",
+      "aliases": ["cup holders"],
+      "pop": 4
+    },
+    {
+      "id": "interior-leds",
+      "display": "Interior LEDs",
+      "aliases": [
+        "interior lights",
+        "ambient lighting",
+        "led interior lights",
+        "underglow",
+        "neon lights",
+        "neons"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roll-bar-padding",
+      "display": "Roll bar padding",
+      "aliases": ["bar padding"],
+      "pop": 4
+    },
+    {
+      "id": "frogskin-interior-trim",
+      "display": "Frogskin interior trim",
+      "aliases": [
+        "wood trim",
+        "carbon fiber trim",
+        "interior trim",
+        "dash trim"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ac-delete",
+      "display": "AC delete",
+      "aliases": ["air conditioning delete", "remove AC"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-delete",
+      "display": "Power steering delete",
+      "aliases": [
+        "depower steering",
+        "depowered steering rack",
+        "manual steering rack",
+        "manual steering",
+        "ps delete",
+        "steering rack"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sound-deadening",
+      "display": "Sound deadening",
+      "aliases": ["dynamat", "sound proofing"],
+      "pop": 4
+    },
+    {
+      "id": "standalone-ecu",
+      "display": "Standalone ECU",
+      "aliases": [
+        "Megasquirt",
+        "MS3",
+        "Haltech",
+        "aftermarket ecu",
+        "Speeduino"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "camshafts",
+      "display": "Camshafts",
+      "aliases": ["cams", "performance cams", "cam", "camshaft"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-cam-swap",
+      "display": "Exhaust cam swap",
+      "aliases": ["exhaust intake cam", "exhintake cam", "exhintake"],
+      "pop": 5
+    },
+    {
+      "id": "forged-internals",
+      "display": "Forged internals",
+      "aliases": [
+        "built motor",
+        "forged pistons",
+        "forged rods",
+        "built engine",
+        "engine build",
+        "pistons",
+        "connecting rods"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "1-8-swap",
+      "display": "1.8 swap",
+      "aliases": [
+        "1.8 engine swap",
+        "BP swap",
+        "VVT swap",
+        "1.8L swap",
+        "2.5 swap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rotary-swap",
+      "display": "Rotary swap",
+      "aliases": ["13B swap", "rotary engine"],
+      "pop": 4
+    },
+    {
+      "id": "electric-swap",
+      "display": "Electric swap",
+      "aliases": ["EV swap", "EV conversion"],
+      "pop": 5
+    },
+    {
+      "id": "v6-swap",
+      "display": "V6 swap",
+      "aliases": ["J swap", "Ecotec swap", "J35 swap"],
+      "pop": 4
+    },
+    {
+      "id": "squaretop-intake-manifold",
+      "display": "Squaretop intake manifold",
+      "aliases": [
+        "squaretop",
+        "intake manifold",
+        "square top manifold",
+        "flat top manifold"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "throttle-body",
+      "display": "Throttle body",
+      "aliases": ["bigger throttle body", "skunk2 throttle body"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-injectors",
+      "display": "Fuel injectors",
+      "aliases": ["injectors", "bigger injectors", "fuel pump", "walbro pump"],
+      "pop": 4
+    },
+    {
+      "id": "nitrous",
+      "display": "Nitrous",
+      "aliases": ["NOS", "nitrous oxide"],
+      "pop": 4
+    },
+    {
+      "id": "intercooler",
+      "display": "Intercooler",
+      "aliases": ["front mount intercooler", "FMIC"],
+      "pop": 4
+    },
+    {
+      "id": "blow-off-valve",
+      "display": "Blow-off valve",
+      "aliases": ["bov"],
+      "pop": 4
+    },
+    {
+      "id": "oil-catch-can",
+      "display": "Oil catch can",
+      "aliases": ["catch can"],
+      "pop": 5
+    },
+    {
+      "id": "oil-pan-baffle",
+      "display": "Oil pan baffle",
+      "aliases": ["baffled oil pan", "oil pan"],
+      "pop": 5
+    },
+    {
+      "id": "coolant-reroute",
+      "display": "Coolant reroute",
+      "aliases": ["reroute"],
+      "pop": 4
+    },
+    {
+      "id": "electric-fans",
+      "display": "Electric fans",
+      "aliases": ["radiator fan", "cooling fans", "fan shroud"],
+      "pop": 4
+    },
+    {
+      "id": "silicone-hoses",
+      "display": "Silicone hoses",
+      "aliases": ["radiator hoses", "coolant hoses", "silicone radiator hoses"],
+      "pop": 4
+    },
+    {
+      "id": "valve-cover",
+      "display": "Valve cover",
+      "aliases": [
+        "painted valve cover",
+        "polished valve cover",
+        "custom valve cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "engine-bay-dress-up",
+      "display": "Engine bay dress up",
+      "aliases": [
+        "engine bay",
+        "engine dress up bolts",
+        "wire tuck",
+        "clean engine bay"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-cap",
+      "display": "Oil cap",
+      "aliases": ["custom oil cap", "radiator cap", "gas cap"],
+      "pop": 4
+    },
+    {
+      "id": "spark-plug-wires",
+      "display": "Spark plug wires",
+      "aliases": [
+        "ignition wires",
+        "spark plugs",
+        "coil packs",
+        "coil on plug",
+        "ignition coils",
+        "COPs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "high-flow-cat",
+      "display": "High-flow cat",
+      "aliases": [
+        "high flow catalytic converter",
+        "test pipe",
+        "cat delete",
+        "midpipe",
+        "downpipe",
+        "resonator"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lightweight-pulley",
+      "display": "Lightweight pulley",
+      "aliases": ["underdrive pulley", "crank pulley", "light pulley"],
+      "pop": 4
+    },
+    {
+      "id": "motor-mounts",
+      "display": "Motor mounts",
+      "aliases": ["engine mounts", "stiffer motor mounts", "race mounts"],
+      "pop": 4
+    },
+    {
+      "id": "differential-brace",
+      "display": "Differential brace",
+      "aliases": ["diff bushings", "diff mounts", "diff mount"],
+      "pop": 5
+    },
+    {
+      "id": "final-drive-swap",
+      "display": "Final drive swap",
+      "aliases": [
+        "4.3 gears",
+        "4.10 gears",
+        "shorter gears",
+        "gear ratio",
+        "rear end gears",
+        "ring and pinion"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "6-speed-swap",
+      "display": "6-speed swap",
+      "aliases": [
+        "transmission swap",
+        "six speed swap",
+        "5-speed swap",
+        "6 speed transmission",
+        "sequential transmission",
+        "sequential gearbox"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lightweight-battery",
+      "display": "Lightweight battery",
+      "aliases": ["lithium battery", "small battery"],
+      "pop": 4
+    },
+    {
+      "id": "kill-switch",
+      "display": "Kill switch",
+      "aliases": ["battery cutoff", "battery disconnect"],
+      "pop": 4
+    },
+    {
+      "id": "fire-extinguisher-mount",
+      "display": "Fire extinguisher mount",
+      "aliases": ["fire extinguisher"],
+      "pop": 4
+    },
+    {
+      "id": "alarm",
+      "display": "Alarm",
+      "aliases": ["car alarm", "keyless entry", "remote start", "remote locks"],
+      "pop": 4
+    },
+    {
+      "id": "louder-horn",
+      "display": "Louder horn",
+      "aliases": ["horn", "horns", "air horn", "train horn"],
+      "pop": 4
+    },
+    {
+      "id": "trunk-brace",
+      "display": "Trunk brace",
+      "aliases": ["rear strut brace", "rear deck brace"],
+      "pop": 4
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": ["aftermarket cruise control"],
+      "pop": 5
+    },
+    {
+      "id": "dash-cam",
+      "display": "Dash cam",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "phone-mount",
+      "display": "Phone mount",
+      "aliases": ["phone holder"],
+      "pop": 4
+    },
+    {
+      "id": "tonneau-cover",
+      "display": "Tonneau cover",
+      "aliases": ["tonneau", "boot cover"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-fitment",
+      "display": "Wheel fitment",
+      "aliases": ["flush wheels", "stretched tires"],
+      "pop": 4
+    },
+    {
+      "id": "rust-repair",
+      "display": "Rust repair",
+      "aliases": ["rust proofing", "undercoating"],
+      "pop": 4
+    },
+    {
+      "id": "clear-corner-lenses",
+      "display": "Clear corner lenses",
+      "aliases": ["smoked lenses", "corner lights"],
+      "pop": 4
+    },
+    {
+      "id": "hood-scoop",
+      "display": "Hood scoop",
+      "aliases": ["scoop", "hood scoops"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-motors",
+      "display": "Headlight motors",
+      "aliases": [
+        "pop-up headlight motors",
+        "popup headlight motor",
+        "wink mod",
+        "winking headlights",
+        "headlight wink"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hood-pins",
+      "display": "Hood pins",
+      "aliases": ["hood latches", "bonnet pins"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-tip",
+      "display": "Exhaust tip",
+      "aliases": ["exhaust tips", "fart can", "bigger exhaust tip"],
+      "pop": 4
+    },
+    {
+      "id": "heated-seats",
+      "display": "Heated seats",
+      "aliases": ["seat heaters", "heater"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-cell",
+      "display": "Fuel cell",
+      "aliases": ["gas tank", "racing fuel cell"],
       "pop": 5
     }
   ]
