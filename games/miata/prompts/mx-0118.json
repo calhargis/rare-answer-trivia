@@ -10,116 +10,169 @@
         "WeatherTech Raceway Laguna Seca",
         "Mazda Raceway Laguna Seca",
         "Mazda Raceway",
-        "Laguna"
+        "Laguna",
+        "Mazda Laguna Seca"
       ],
       "pop": 1
     },
     {
       "id": "road-america",
       "display": "Road America",
-      "aliases": [],
+      "aliases": ["Elkhart Lake"],
       "pop": 2
     },
     {
       "id": "road-atlanta",
       "display": "Road Atlanta",
-      "aliases": ["Michelin Raceway Road Atlanta"],
-      "pop": 2
+      "aliases": ["Michelin Raceway Road Atlanta", "Atlanta", "Road ATL"],
+      "pop": 1
     },
     {
       "id": "watkins-glen",
       "display": "Watkins Glen",
-      "aliases": ["the glen"],
+      "aliases": ["the glen", "Watkins Glen International", "WGI", "Watkins"],
       "pop": 2
     },
     {
       "id": "sebring",
       "display": "Sebring",
-      "aliases": ["Sebring International Raceway"],
+      "aliases": ["Sebring International Raceway", "Sebring Raceway"],
       "pop": 2
     },
     {
       "id": "vir",
       "display": "VIR",
-      "aliases": ["Virginia International Raceway"],
+      "aliases": [
+        "Virginia International Raceway",
+        "Virginia International",
+        "VIRginia",
+        "VIR Raceway"
+      ],
       "pop": 2
     },
     {
       "id": "lime-rock-park",
       "display": "Lime Rock Park",
       "aliases": ["Lime Rock"],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "mid-ohio",
       "display": "Mid-Ohio",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Mid Ohio Sports Car Course"],
+      "pop": 2
     },
     {
       "id": "sonoma-raceway",
       "display": "Sonoma Raceway",
-      "aliases": ["Sears Point", "Sonoma"],
+      "aliases": [
+        "Sears Point",
+        "Sonoma",
+        "Infineon Raceway",
+        "Infineon",
+        "Sears Point Raceway"
+      ],
       "pop": 2
     },
     {
       "id": "willow-springs",
       "display": "Willow Springs",
-      "aliases": ["Big Willow"],
-      "pop": 3
+      "aliases": [
+        "Big Willow",
+        "Willow Springs International Raceway",
+        "Willow"
+      ],
+      "pop": 2
     },
     {
       "id": "thunderhill",
       "display": "Thunderhill",
-      "aliases": ["Thunderhill Raceway Park"],
-      "pop": 3
+      "aliases": [
+        "Thunderhill Raceway Park",
+        "Thunderhill East",
+        "Thunder Hill",
+        "Thunderhill Raceway"
+      ],
+      "pop": 2
     },
     {
       "id": "buttonwillow",
       "display": "Buttonwillow",
-      "aliases": ["Buttonwillow Raceway Park"],
-      "pop": 3
+      "aliases": ["Buttonwillow Raceway Park", "Buttonwillow Raceway"],
+      "pop": 2
     },
     {
       "id": "circuit-of-the-americas",
       "display": "Circuit of the Americas",
-      "aliases": ["COTA"],
-      "pop": 2
+      "aliases": [
+        "COTA",
+        "Austin",
+        "Circuit of the Americas Austin",
+        "COTA Austin",
+        "circuit of americas"
+      ],
+      "pop": 1
     },
     {
       "id": "barber-motorsports-park",
       "display": "Barber Motorsports Park",
-      "aliases": ["Barber"],
+      "aliases": ["Barber", "Barber Motorsports", "Alabama"],
       "pop": 3
     },
     {
       "id": "daytona-international-speedway",
       "display": "Daytona International Speedway",
-      "aliases": ["Daytona"],
+      "aliases": [
+        "Daytona",
+        "Daytona Speedway",
+        "Daytona road course",
+        "Daytona Beach",
+        "Florida"
+      ],
       "pop": 2
     },
     {
       "id": "indianapolis-motor-speedway",
       "display": "Indianapolis Motor Speedway",
-      "aliases": ["Indy", "IMS"],
-      "pop": 3
+      "aliases": [
+        "Indy",
+        "IMS",
+        "Indianapolis",
+        "Indy Motor Speedway",
+        "Indianapolis road course",
+        "Indy road course",
+        "The Brickyard"
+      ],
+      "pop": 2
     },
     {
       "id": "summit-point",
       "display": "Summit Point",
-      "aliases": [],
+      "aliases": ["Summit Point Motorsports Park", "Summit Point Main"],
       "pop": 3
     },
     {
       "id": "new-jersey-motorsports-park",
       "display": "New Jersey Motorsports Park",
-      "aliases": ["NJMP"],
+      "aliases": [
+        "NJMP",
+        "NJ Motorsports Park",
+        "New Jersey",
+        "Thunderbolt",
+        "NJMP Thunderbolt"
+      ],
       "pop": 3
     },
     {
       "id": "pittsburgh-international-race-complex",
       "display": "Pittsburgh International Race Complex",
-      "aliases": ["PittRace"],
+      "aliases": [
+        "PittRace",
+        "Pitt Race",
+        "BeaveRun",
+        "Pittsburgh",
+        "Pittsburgh International"
+      ],
       "pop": 4
     },
     {
@@ -137,19 +190,24 @@
     {
       "id": "blackhawk-farms",
       "display": "Blackhawk Farms",
-      "aliases": [],
+      "aliases": ["Blackhawk", "Blackhawk Farms Raceway"],
       "pop": 4
     },
     {
       "id": "autobahn-country-club",
       "display": "Autobahn Country Club",
-      "aliases": ["Autobahn"],
+      "aliases": ["Autobahn", "Autobahn CC"],
       "pop": 4
     },
     {
       "id": "heartland-motorsports-park",
       "display": "Heartland Motorsports Park",
-      "aliases": ["Heartland Park Topeka"],
+      "aliases": [
+        "Heartland Park Topeka",
+        "Heartland Park",
+        "Topeka",
+        "Heartland"
+      ],
       "pop": 4
     },
     {
@@ -161,43 +219,49 @@
     {
       "id": "msr-houston",
       "display": "MSR Houston",
-      "aliases": [],
+      "aliases": ["Motorsport Ranch Houston", "MSRH", "Houston"],
       "pop": 4
     },
     {
       "id": "motorsport-ranch-cresson",
       "display": "Motorsport Ranch Cresson",
-      "aliases": ["MSR Cresson"],
+      "aliases": [
+        "MSR Cresson",
+        "Cresson",
+        "MSRC",
+        "MotorSport Ranch",
+        "MotorSport Ranch Texas"
+      ],
       "pop": 4
     },
     {
       "id": "harris-hill-raceway",
       "display": "Harris Hill Raceway",
-      "aliases": ["Harris Hill"],
+      "aliases": ["Harris Hill", "H2R", "Harris Hill Road"],
       "pop": 4
     },
     {
       "id": "eagles-canyon-raceway",
       "display": "Eagles Canyon Raceway",
-      "aliases": ["Eagles Canyon"],
+      "aliases": ["Eagles Canyon", "ECR"],
       "pop": 5
     },
     {
       "id": "nola-motorsports-park",
       "display": "NOLA Motorsports Park",
-      "aliases": ["NOLA"],
+      "aliases": ["NOLA", "New Orleans"],
       "pop": 4
     },
     {
       "id": "carolina-motorsports-park",
       "display": "Carolina Motorsports Park",
-      "aliases": ["CMP"],
+      "aliases": ["CMP", "Kershaw"],
       "pop": 4
     },
     {
       "id": "roebling-road",
       "display": "Roebling Road",
-      "aliases": [],
+      "aliases": ["Roebling", "Roebling Road Raceway", "Savannah"],
       "pop": 4
     },
     {
@@ -209,145 +273,462 @@
     {
       "id": "charlotte-motor-speedway",
       "display": "Charlotte Motor Speedway",
-      "aliases": ["Charlotte roval"],
+      "aliases": ["Charlotte roval", "Charlotte", "The Roval"],
       "pop": 4
     },
     {
       "id": "homestead-miami-speedway",
       "display": "Homestead-Miami Speedway",
-      "aliases": ["Homestead"],
+      "aliases": ["Homestead", "Homestead-Miami", "Miami"],
       "pop": 4
     },
     {
       "id": "palm-beach-international-raceway",
       "display": "Palm Beach International Raceway",
-      "aliases": ["PBIR"],
+      "aliases": ["PBIR", "Moroso", "Palm Beach", "Moroso Motorsports Park"],
       "pop": 4
     },
     {
       "id": "portland-international-raceway",
       "display": "Portland International Raceway",
-      "aliases": ["PIR", "Portland"],
+      "aliases": [
+        "PIR",
+        "Portland",
+        "Portland Raceway",
+        "portland international"
+      ],
       "pop": 3
     },
     {
       "id": "the-ridge-motorsports-park",
       "display": "The Ridge Motorsports Park",
-      "aliases": ["The Ridge"],
+      "aliases": ["The Ridge", "Ridge Motorsports"],
       "pop": 4
     },
     {
       "id": "pacific-raceways",
       "display": "Pacific Raceways",
-      "aliases": [],
+      "aliases": ["Seattle International Raceway", "SIR", "Seattle"],
       "pop": 4
     },
     {
       "id": "oregon-raceway-park",
       "display": "Oregon Raceway Park",
-      "aliases": [],
+      "aliases": ["ORP", "Grass Valley", "Oregon Raceway", "Oregon"],
       "pop": 4
     },
     {
       "id": "utah-motorsports-campus",
       "display": "Utah Motorsports Campus",
-      "aliases": ["Miller Motorsports Park"],
+      "aliases": [
+        "Miller Motorsports Park",
+        "Miller",
+        "UMC",
+        "Utah",
+        "Tooele",
+        "miller motorsports"
+      ],
       "pop": 4
     },
     {
       "id": "high-plains-raceway",
       "display": "High Plains Raceway",
-      "aliases": [],
+      "aliases": ["HPR", "High Plains"],
       "pop": 4
     },
     {
       "id": "pueblo-motorsports-park",
       "display": "Pueblo Motorsports Park",
-      "aliases": [],
+      "aliases": ["Pueblo"],
       "pop": 5
     },
     {
       "id": "inde-motorsports-ranch",
       "display": "Inde Motorsports Ranch",
-      "aliases": [],
+      "aliases": ["Inde"],
       "pop": 5
     },
     {
       "id": "chuckwalla-valley-raceway",
       "display": "Chuckwalla Valley Raceway",
-      "aliases": ["Chuckwalla"],
+      "aliases": ["Chuckwalla", "CVR"],
       "pop": 4
     },
     {
       "id": "streets-of-willow",
       "display": "Streets of Willow",
-      "aliases": [],
+      "aliases": ["Streets", "Streets of Willow Springs"],
       "pop": 4
     },
     {
       "id": "ncm-motorsports-park",
       "display": "NCM Motorsports Park",
-      "aliases": ["NCM"],
+      "aliases": [
+        "NCM",
+        "National Corvette Museum",
+        "Corvette Museum track",
+        "Bowling Green"
+      ],
       "pop": 4
     },
     {
       "id": "brainerd-international-raceway",
       "display": "Brainerd International Raceway",
-      "aliases": ["Brainerd"],
+      "aliases": ["Brainerd", "BIR"],
       "pop": 4
     },
     {
       "id": "thompson-speedway",
       "display": "Thompson Speedway",
-      "aliases": [],
+      "aliases": [
+        "Thompson",
+        "Thompson Motorsports Park",
+        "Thompson Speedway Motorsports Park"
+      ],
       "pop": 4
     },
     {
       "id": "palmer-motorsports-park",
       "display": "Palmer Motorsports Park",
-      "aliases": [],
+      "aliases": ["Palmer", "Whiskey Hill"],
       "pop": 4
     },
     {
       "id": "new-hampshire-motor-speedway",
       "display": "New Hampshire Motor Speedway",
-      "aliases": ["NHMS", "Loudon"],
+      "aliases": ["NHMS", "Loudon", "New Hampshire"],
       "pop": 4
     },
     {
       "id": "club-motorsports",
       "display": "Club Motorsports",
-      "aliases": [],
+      "aliases": ["Tamworth"],
       "pop": 5
     },
     {
       "id": "monticello-motor-club",
       "display": "Monticello Motor Club",
-      "aliases": [],
+      "aliases": ["Monticello", "MMC"],
       "pop": 4
     },
     {
       "id": "nelson-ledges",
       "display": "Nelson Ledges",
-      "aliases": [],
+      "aliases": ["Nelson Ledges Road Course"],
       "pop": 4
     },
     {
       "id": "putnam-park",
       "display": "Putnam Park",
-      "aliases": [],
+      "aliases": ["Putnam", "Putnam Park Road Course"],
       "pop": 4
     },
     {
       "id": "thermal-club",
       "display": "Thermal Club",
-      "aliases": [],
+      "aliases": ["Thermal"],
       "pop": 4
     },
     {
       "id": "dominion-raceway",
       "display": "Dominion Raceway",
+      "aliases": ["Dominion"],
+      "pop": 5
+    },
+    {
+      "id": "las-vegas-motor-speedway",
+      "display": "Las Vegas Motor Speedway",
+      "aliases": ["Las Vegas", "LVMS", "Vegas"],
+      "pop": 2
+    },
+    {
+      "id": "auto-club-speedway",
+      "display": "Auto Club Speedway",
+      "aliases": ["Fontana", "California Speedway"],
+      "pop": 3,
+      "note": "Closed in 2023"
+    },
+    {
+      "id": "pocono-raceway",
+      "display": "Pocono Raceway",
+      "aliases": ["Pocono"],
+      "pop": 3
+    },
+    {
+      "id": "texas-motor-speedway",
+      "display": "Texas Motor Speedway",
+      "aliases": ["TMS"],
+      "pop": 3
+    },
+    {
+      "id": "talladega-gran-prix-raceway",
+      "display": "Talladega Gran Prix Raceway",
+      "aliases": ["TGPR", "Talladega Grand Prix", "Talladega"],
+      "pop": 3
+    },
+    {
+      "id": "phoenix-raceway",
+      "display": "Phoenix Raceway",
+      "aliases": ["Phoenix International Raceway", "Phoenix"],
+      "pop": 3
+    },
+    {
+      "id": "spring-mountain",
+      "display": "Spring Mountain",
+      "aliases": [
+        "Spring Mountain Motor Resort",
+        "Spring Mountain Motorsports Ranch",
+        "Pahrump"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "thunderhill-west",
+      "display": "Thunderhill West",
+      "aliases": ["Thunderhill West course"],
+      "pop": 4
+    },
+    {
+      "id": "horse-thief-mile",
+      "display": "Horse Thief Mile",
+      "aliases": ["Horsethief Mile"],
+      "pop": 4,
+      "note": "Willow Springs"
+    },
+    {
+      "id": "shenandoah-circuit",
+      "display": "Shenandoah Circuit",
+      "aliases": ["Shenandoah", "Summit Point Shenandoah"],
+      "pop": 4,
+      "note": "Summit Point"
+    },
+    {
+      "id": "jefferson-circuit",
+      "display": "Jefferson Circuit",
+      "aliases": ["Summit Point Jefferson", "Jefferson"],
+      "pop": 4,
+      "note": "Summit Point"
+    },
+    {
+      "id": "njmp-lightning",
+      "display": "NJMP Lightning",
+      "aliases": ["Lightning", "Lightning Raceway"],
+      "pop": 4
+    },
+    {
+      "id": "vir-patriot-course",
+      "display": "VIR Patriot Course",
+      "aliases": ["VIR South", "Patriot Course", "VIR North"],
+      "pop": 4
+    },
+    {
+      "id": "waterford-hills",
+      "display": "Waterford Hills",
+      "aliases": ["Waterford", "Waterford Hills Raceway"],
+      "pop": 4
+    },
+    {
+      "id": "gateway-motorsports-park",
+      "display": "Gateway Motorsports Park",
+      "aliases": [
+        "Gateway",
+        "World Wide Technology Raceway",
+        "WWT Raceway",
+        "St Louis"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "raceway-park-of-the-midlands",
+      "display": "Raceway Park of the Midlands",
+      "aliases": ["RPM", "Mid-America Motorplex", "MAM"],
+      "pop": 4
+    },
+    {
+      "id": "motorsport-park-hastings",
+      "display": "Motorsport Park Hastings",
+      "aliases": ["MPH", "Hastings"],
+      "pop": 4
+    },
+    {
+      "id": "nashville-superspeedway",
+      "display": "Nashville Superspeedway",
+      "aliases": ["Nashville"],
+      "pop": 4
+    },
+    {
+      "id": "kansas-speedway",
+      "display": "Kansas Speedway",
+      "aliases": ["Kansas"],
+      "pop": 4
+    },
+    {
+      "id": "atlanta-motor-speedway",
+      "display": "Atlanta Motor Speedway",
+      "aliases": ["AMS"],
+      "pop": 4
+    },
+    {
+      "id": "m1-concourse",
+      "display": "M1 Concourse",
+      "aliases": ["Champion Motor Speedway", "Pontiac"],
+      "pop": 4
+    },
+    {
+      "id": "milwaukee-mile",
+      "display": "Milwaukee Mile",
+      "aliases": ["Milwaukee"],
+      "pop": 4
+    },
+    {
+      "id": "the-firm",
+      "display": "The FIRM",
+      "aliases": ["Florida International Rally and Motorsport Park"],
+      "pop": 4
+    },
+    {
+      "id": "ozarks-international-raceway",
+      "display": "Ozarks International Raceway",
+      "aliases": ["Ozarks", "OIR"],
+      "pop": 4
+    },
+    {
+      "id": "hedge-hollow-raceway",
+      "display": "Hedge Hollow Raceway",
+      "aliases": ["Hedge Hollow"],
+      "pop": 4
+    },
+    {
+      "id": "musselman-honda-circuit",
+      "display": "Musselman Honda Circuit",
+      "aliases": ["Musselman", "Tucson"],
+      "pop": 4
+    },
+    {
+      "id": "podium-club",
+      "display": "Podium Club",
+      "aliases": ["Podium Club at Attesa", "Attesa"],
+      "pop": 4
+    },
+    {
+      "id": "apex-motor-club",
+      "display": "Apex Motor Club",
       "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wild-horse-pass",
+      "display": "Wild Horse Pass",
+      "aliases": [
+        "Wild Horse Pass Motorsports Park",
+        "Firebird Raceway",
+        "Firebird",
+        "Firebird International Raceway",
+        "Bondurant",
+        "Radford Racing School"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "arizona-motorsports-park",
+      "display": "Arizona Motorsports Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "reno-fernley-raceway",
+      "display": "Reno-Fernley Raceway",
+      "aliases": ["Reno Fernley", "Reno"],
+      "pop": 5
+    },
+    {
+      "id": "qlispe-raceway-park",
+      "display": "Qlispé Raceway Park",
+      "aliases": ["Spokane County Raceway", "Spokane Raceway", "Spokane"],
+      "pop": 5
+    },
+    {
+      "id": "la-junta-raceway",
+      "display": "La Junta Raceway",
+      "aliases": ["La Junta"],
+      "pop": 5
+    },
+    {
+      "id": "pikes-peak-international-raceway",
+      "display": "Pikes Peak International Raceway",
+      "aliases": ["PPIR", "Pikes Peak"],
+      "pop": 4
+    },
+    {
+      "id": "aspen-motorsports-park",
+      "display": "Aspen Motorsports Park",
+      "aliases": ["Woody Creek", "Aspen"],
+      "pop": 5
+    },
+    {
+      "id": "sandia-speedway",
+      "display": "Sandia Speedway",
+      "aliases": ["Sandia", "Sandia Motorsports Park", "Albuquerque"],
+      "pop": 5
+    },
+    {
+      "id": "arroyo-seco-raceway",
+      "display": "Arroyo Seco Raceway",
+      "aliases": ["Arroyo Seco", "Arroyo Seco Motorplex"],
+      "pop": 5
+    },
+    {
+      "id": "no-problem-raceway-park",
+      "display": "No Problem Raceway Park",
+      "aliases": ["No Problem", "Circuit Grand Bayou", "Grand Bayou"],
+      "pop": 5
+    },
+    {
+      "id": "grandsport-speedway",
+      "display": "GrandSport Speedway",
+      "aliases": ["GSS", "G2 Motorsports Park"],
+      "pop": 5
+    },
+    {
+      "id": "jennings-gp",
+      "display": "Jennings GP",
+      "aliases": ["Jennings"],
+      "pop": 5
+    },
+    {
+      "id": "flatrock-motorsports-park",
+      "display": "Flatrock Motorsports Park",
+      "aliases": ["Flatrock"],
+      "pop": 5
+    },
+    {
+      "id": "concours-club",
+      "display": "Concours Club",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dakota-county-technical-college",
+      "display": "Dakota County Technical College",
+      "aliases": ["DCTC"],
+      "pop": 5
+    },
+    {
+      "id": "canaan-motor-club",
+      "display": "Canaan Motor Club",
+      "aliases": ["Canaan"],
+      "pop": 5
+    },
+    {
+      "id": "new-york-safety-track",
+      "display": "New York Safety Track",
+      "aliases": ["NYST"],
+      "pop": 5
+    },
+    {
+      "id": "pineview-run",
+      "display": "Pineview Run",
+      "aliases": ["Pineview"],
       "pop": 5
     }
   ]

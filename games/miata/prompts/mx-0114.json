@@ -2,83 +2,147 @@
   "id": "mx-0114",
   "text": "Name a word or term you'd hear at an autocross",
   "tags": ["autocross", "racing", "terms"],
+  "loose": true,
   "answers": [
     {
       "id": "cone",
       "display": "Cone",
-      "aliases": ["cones"],
+      "aliases": [
+        "cones",
+        "traffic cone",
+        "orange cone",
+        "orange cones",
+        "pylon",
+        "pylons",
+        "hit a cone",
+        "cone down",
+        "hit the cone",
+        "hitting cones",
+        "hitting a cone"
+      ],
       "pop": 1
     },
     {
       "id": "slalom",
       "display": "Slalom",
-      "aliases": [],
+      "aliases": ["slaloming", "weave"],
       "pop": 1
     },
     {
       "id": "run",
       "display": "Run",
-      "aliases": ["runs"],
+      "aliases": [
+        "runs",
+        "first run",
+        "last run",
+        "next run",
+        "final run",
+        "runs left",
+        "number of runs"
+      ],
       "pop": 2
     },
     {
       "id": "course-walk",
       "display": "Course walk",
-      "aliases": ["walk the course", "walkthrough"],
+      "aliases": [
+        "walk the course",
+        "walkthrough",
+        "walking the course",
+        "walk through",
+        "course walk through",
+        "track walk"
+      ],
       "pop": 2
     },
     {
       "id": "raw-time",
       "display": "Raw time",
-      "aliases": ["raw"],
+      "aliases": ["raw", "raw times", "unadjusted time"],
       "pop": 3
     },
     {
       "id": "pax",
       "display": "PAX",
-      "aliases": ["index", "pax index"],
+      "aliases": [
+        "index",
+        "pax index",
+        "PAX time",
+        "PAX factor",
+        "RTP",
+        "indexed time"
+      ],
       "pop": 3
     },
     {
       "id": "dnf",
       "display": "DNF",
-      "aliases": ["did not finish"],
+      "aliases": ["did not finish", "didn't finish", "DQ", "disqualified"],
       "pop": 2
     },
     {
       "id": "off-course",
       "display": "Off course",
-      "aliases": ["OC"],
+      "aliases": [
+        "OC",
+        "off track",
+        "went off",
+        "wrong way",
+        "off-course penalty",
+        "missed gate",
+        "missed a gate",
+        "lost on course"
+      ],
       "pop": 3
     },
     {
       "id": "penalty",
       "display": "Penalty",
-      "aliases": ["plus two", "+2"],
+      "aliases": [
+        "plus two",
+        "+2",
+        "two seconds",
+        "2 seconds",
+        "two second penalty",
+        "cone penalty",
+        "time penalty",
+        "penalties",
+        "cone count",
+        "plus one",
+        "plus 1",
+        "plus four"
+      ],
       "pop": 2
     },
     {
       "id": "pointer-cone",
       "display": "Pointer cone",
-      "aliases": ["pointer", "laydown cone"],
+      "aliases": [
+        "pointer",
+        "laydown cone",
+        "pointers",
+        "pointer cones",
+        "laid down cone",
+        "directional cone"
+      ],
       "pop": 3
     },
     {
       "id": "chicago-box",
       "display": "Chicago box",
-      "aliases": [],
+      "aliases": ["box"],
       "pop": 4
     },
     {
       "id": "offset-slalom",
       "display": "Offset slalom",
-      "aliases": ["offset"],
+      "aliases": ["offset", "offset gate", "offsets"],
       "pop": 3
     },
     {
       "id": "sweeper",
       "display": "Sweeper",
-      "aliases": [],
+      "aliases": ["sweeping turn", "long turn", "sweepers"],
       "pop": 2
     },
     {
@@ -96,49 +160,104 @@
     {
       "id": "start-line",
       "display": "Start line",
-      "aliases": ["start"],
+      "aliases": [
+        "start",
+        "starting line",
+        "start box",
+        "start gate",
+        "start lights"
+      ],
       "pop": 2
     },
     {
       "id": "finish-line",
       "display": "Finish line",
-      "aliases": ["finish"],
+      "aliases": [
+        "finish",
+        "finish box",
+        "finish gate",
+        "finish lights",
+        "crossing the finish",
+        "checkered flag",
+        "checkered"
+      ],
       "pop": 2
     },
     {
       "id": "timing-lights",
       "display": "Timing lights",
-      "aliases": ["timing"],
+      "aliases": [
+        "timing",
+        "timer",
+        "timing equipment",
+        "timing system",
+        "light beam",
+        "timing beam",
+        "timing gear"
+      ],
       "pop": 3
     },
     {
       "id": "run-group",
       "display": "Run group",
-      "aliases": ["heat"],
+      "aliases": [
+        "heat",
+        "heats",
+        "first heat",
+        "second heat",
+        "group",
+        "morning heat"
+      ],
       "pop": 3
     },
     {
       "id": "work-assignment",
       "display": "Work assignment",
-      "aliases": ["working"],
+      "aliases": [
+        "working",
+        "work",
+        "worker",
+        "work heat",
+        "work duty",
+        "assignment",
+        "working the course"
+      ],
       "pop": 3
     },
     {
       "id": "corner-worker",
       "display": "Corner worker",
-      "aliases": ["course worker"],
+      "aliases": [
+        "course worker",
+        "course workers",
+        "corner workers",
+        "cone chaser",
+        "cone shagger",
+        "corner marshal",
+        "marshal",
+        "flagger",
+        "volunteer"
+      ],
       "pop": 3
     },
     {
       "id": "tech-inspection",
       "display": "Tech inspection",
-      "aliases": ["tech"],
+      "aliases": [
+        "tech",
+        "tech line",
+        "safety inspection",
+        "inspection",
+        "safety tech",
+        "teched",
+        "passed tech"
+      ],
       "pop": 2
     },
     {
       "id": "grid",
       "display": "Grid",
-      "aliases": ["grid area"],
+      "aliases": ["grid area", "gridded", "grid spot", "grid up"],
       "pop": 2
     },
     {
@@ -150,67 +269,1464 @@
     {
       "id": "novice",
       "display": "Novice",
-      "aliases": ["novice class"],
-      "pop": 3
+      "aliases": [
+        "novice class",
+        "beginner",
+        "rookie",
+        "newbie",
+        "first timer",
+        "noob",
+        "new driver"
+      ],
+      "pop": 2
     },
     {
       "id": "class",
       "display": "Class",
-      "aliases": [],
+      "aliases": [
+        "classes",
+        "car class",
+        "what class are you in",
+        "classing",
+        "classification"
+      ],
       "pop": 2
     },
     {
       "id": "trophy",
       "display": "Trophy",
-      "aliases": [],
+      "aliases": [
+        "trophies",
+        "trophied",
+        "in the trophies",
+        "award",
+        "medal",
+        "jacket"
+      ],
       "pop": 3
     },
     {
       "id": "rerun",
       "display": "Rerun",
-      "aliases": [],
+      "aliases": ["redo", "rerun flag"],
       "pop": 3
     },
     {
       "id": "staging",
       "display": "Staging",
-      "aliases": [],
+      "aliases": [
+        "stage",
+        "staged",
+        "staging lane",
+        "staging area",
+        "pre-grid"
+      ],
       "pop": 3
     },
     {
       "id": "launch",
       "display": "Launch",
-      "aliases": [],
+      "aliases": ["launch control", "take off", "burnout launch"],
       "pop": 2
     },
     {
       "id": "gate",
       "display": "Gate",
-      "aliases": [],
+      "aliases": ["gates", "gate cone"],
       "pop": 3
     },
     {
       "id": "spin",
       "display": "Spin",
-      "aliases": [],
+      "aliases": ["spin out", "spun", "spun out", "spinning"],
       "pop": 2
     },
     {
       "id": "street-tires",
       "display": "Street tires",
-      "aliases": [],
+      "aliases": [
+        "street class",
+        "200 treadwear",
+        "200tw tires",
+        "200TW",
+        "200 treadwear tires",
+        "treadwear"
+      ],
       "pop": 3
     },
     {
       "id": "tire-chalk",
       "display": "Tire chalk",
-      "aliases": ["shoe polish", "chalk"],
+      "aliases": [
+        "shoe polish",
+        "chalk",
+        "chalking tires",
+        "chalk the tires",
+        "chalk line"
+      ],
       "pop": 4
     },
     {
       "id": "co-driver",
       "display": "Co-driver",
-      "aliases": ["second driver"],
+      "aliases": [
+        "second driver",
+        "co-drive",
+        "sharing a car",
+        "dual driver",
+        "two driver car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "time",
+      "display": "Time",
+      "aliases": [
+        "lap time",
+        "fast time",
+        "times",
+        "best time",
+        "your time",
+        "what was your time"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "fast",
+      "display": "Fast",
+      "aliases": [
+        "fastest",
+        "quick",
+        "faster",
+        "speed",
+        "quickest",
+        "how fast",
+        "speedy"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "go",
+      "display": "Go",
+      "aliases": [
+        "go go go",
+        "green light",
+        "green",
+        "you're clear to go",
+        "launch when ready"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "helmet",
+      "display": "Helmet",
+      "aliases": [
+        "loaner helmet",
+        "Snell helmet",
+        "Snell",
+        "Snell rated",
+        "lid",
+        "helmet sticker"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "turn",
+      "display": "Turn",
+      "aliases": ["corner", "turns", "corners", "turn in", "curve"],
+      "pop": 1
+    },
+    {
+      "id": "oversteer",
+      "display": "Oversteer",
+      "aliases": [
+        "loose",
+        "tail happy",
+        "too loose",
+        "tail out",
+        "oversteering"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "understeer",
+      "display": "Understeer",
+      "aliases": [
+        "push",
+        "pushing",
+        "plowing",
+        "tight",
+        "too much push",
+        "understeering"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drift",
+      "display": "Drift",
+      "aliases": ["drifting", "sliding", "slide", "sideways", "slid"],
+      "pop": 2
+    },
+    {
+      "id": "apex",
+      "display": "Apex",
+      "aliases": [
+        "late apex",
+        "apexes",
+        "hit the apex",
+        "clip the apex",
+        "early apex"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hairpin",
+      "display": "Hairpin",
+      "aliases": ["hairpin turn", "U-turn", "turnaround", "tight turn"],
+      "pop": 3
+    },
+    {
+      "id": "tire-pressure",
+      "display": "Tire pressure",
+      "aliases": [
+        "tyre pressure",
+        "pressures",
+        "tire pressures",
+        "air down",
+        "PSI",
+        "air up",
+        "tire gauge"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": [
+        "sticky tires",
+        "tire",
+        "tyres",
+        "grippy tires",
+        "soft tires",
+        "tyre"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "grip",
+      "display": "Grip",
+      "aliases": ["traction", "no grip", "sticky", "more grip"],
+      "pop": 2
+    },
+    {
+      "id": "braking",
+      "display": "Braking",
+      "aliases": [
+        "brake",
+        "brakes",
+        "brake later",
+        "brake zone",
+        "hard on the brakes",
+        "brake late",
+        "braking zone"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "parking-lot",
+      "display": "Parking lot",
+      "aliases": [
+        "lot",
+        "airfield",
+        "airport",
+        "asphalt",
+        "pavement",
+        "tarmac",
+        "concrete",
+        "stadium parking lot"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "course",
+      "display": "Course",
+      "aliases": [
+        "track",
+        "course map",
+        "course layout",
+        "map",
+        "layout",
+        "circuit"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "line",
+      "display": "Line",
+      "aliases": ["racing line", "driving line", "fast line", "right line"],
+      "pop": 2
+    },
+    {
+      "id": "stop",
+      "display": "Stop",
+      "aliases": ["stop box", "stop sign", "red light", "stopping"],
+      "pop": 2
+    },
+    {
+      "id": "ride-along",
+      "display": "Ride-along",
+      "aliases": [
+        "ride along",
+        "passenger",
+        "riding along",
+        "can I ride with you",
+        "rider",
+        "passenger ride"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ftd",
+      "display": "FTD",
+      "aliases": [
+        "fastest time of day",
+        "fast time of the day",
+        "top time of day",
+        "top time"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "miata",
+      "display": "Miata",
+      "aliases": [
+        "another Miata",
+        "so many Miatas",
+        "Miatas",
+        "MX-5",
+        "Miata is always the answer",
+        "car",
+        "cars",
+        "sports car"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "scca",
+      "display": "SCCA",
+      "aliases": [
+        "Sports Car Club of America",
+        "Solo",
+        "SCCA Solo",
+        "solo 2",
+        "Solo II"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drivers-meeting",
+      "display": "Drivers' meeting",
+      "aliases": ["driver meeting", "safety briefing", "briefing"],
+      "pop": 3
+    },
+    {
+      "id": "waiver",
+      "display": "Waiver",
+      "aliases": ["sign the waiver", "waivers", "wristband", "release form"],
+      "pop": 3
+    },
+    {
+      "id": "clean-run",
+      "display": "Clean run",
+      "aliases": ["clean", "clean lap", "no cones", "scratch run"],
+      "pop": 3
+    },
+    {
+      "id": "dirty-run",
+      "display": "Dirty run",
+      "aliases": ["dirty", "coned", "coned away", "coned it", "cones hit"],
+      "pop": 3
+    },
+    {
+      "id": "look-ahead",
+      "display": "Look ahead",
+      "aliases": [
+        "eyes up",
+        "looking ahead",
+        "look where you want to go",
+        "vision",
+        "look farther ahead",
+        "look up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "first-gear",
+      "display": "First gear",
+      "aliases": [
+        "1st gear",
+        "second gear",
+        "2nd gear",
+        "shift",
+        "shifting",
+        "gear",
+        "stay in second"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": [
+        "clutch dump",
+        "dump the clutch",
+        "burnt clutch",
+        "clutch drop"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slow-in-fast-out",
+      "display": "Slow in, fast out",
+      "aliases": ["slow down", "go slow to go fast", "slow is fast"],
+      "pop": 3
+    },
+    {
+      "id": "instructor",
+      "display": "Instructor",
+      "aliases": [
+        "coach",
+        "instruction",
+        "coaching",
+        "driving instructor",
+        "mentor",
+        "teacher"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "registration",
+      "display": "Registration",
+      "aliases": [
+        "register",
+        "sign in",
+        "sign up",
+        "check in",
+        "MotorsportReg",
+        "registration table",
+        "entry fee"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "numbers",
+      "display": "Numbers",
+      "aliases": [
+        "car number",
+        "magnetic numbers",
+        "number",
+        "painter's tape",
+        "blue tape",
+        "magnet numbers",
+        "door numbers",
+        "class letters"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "heat-cycle",
+      "display": "Heat cycle",
+      "aliases": [
+        "heat cycles",
+        "cold tires",
+        "warm tires",
+        "tire warm up",
+        "tire temps",
+        "heat in the tires",
+        "tire temperature",
+        "warm up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "r-comps",
+      "display": "R-comps",
+      "aliases": [
+        "R compound",
+        "race tires",
+        "slicks",
+        "race rubber",
+        "Hoosiers",
+        "Hoosier",
+        "A7",
+        "r compound tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "street-touring",
+      "display": "Street Touring",
+      "aliases": [
+        "STR",
+        "STS",
+        "ES",
+        "CS",
+        "stock class",
+        "E Street",
+        "C Street",
+        "street prepared",
+        "street modified",
+        "CSP",
+        "SSM",
+        "street class car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cam-class",
+      "display": "CAM class",
+      "aliases": ["CAM", "classic american muscle", "CAM-C", "CAM-S", "CAM-T"],
+      "pop": 3
+    },
+    {
+      "id": "tire-spray",
+      "display": "Tire spray",
+      "aliases": [
+        "water sprayer",
+        "sprayer",
+        "spraying tires",
+        "tire sprayer",
+        "spray bottle",
+        "cooling the tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trail-braking",
+      "display": "Trail braking",
+      "aliases": ["trail brake", "trail braking into the turn"],
+      "pop": 3
+    },
+    {
+      "id": "left-foot-braking",
+      "display": "Left-foot braking",
+      "aliases": ["left foot brake"],
+      "pop": 3
+    },
+    {
+      "id": "weight-transfer",
+      "display": "Weight transfer",
+      "aliases": [
+        "weight shift",
+        "transfer",
+        "load the tires",
+        "body roll",
+        "balance"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "countersteer",
+      "display": "Countersteer",
+      "aliases": [
+        "opposite lock",
+        "catch it",
+        "save",
+        "nice save",
+        "great save"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "late",
+      "display": "Late",
+      "aliases": [
+        "too late",
+        "early",
+        "late turn in",
+        "you're late",
+        "turn in early",
+        "false start"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smooth",
+      "display": "Smooth",
+      "aliases": [
+        "be smooth",
+        "smooth inputs",
+        "smoother",
+        "smooth is fast",
+        "handling",
+        "handles well",
+        "handles great"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "back-siding-the-cones",
+      "display": "Back-siding the cones",
+      "aliases": [
+        "backside the cones",
+        "backside",
+        "backside a cone",
+        "back side",
+        "back side the cone",
+        "backsiding",
+        "back siding"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wall-of-cones",
+      "display": "Wall of cones",
+      "aliases": ["cone wall", "cone box", "box of cones"],
+      "pop": 3
+    },
+    {
+      "id": "sea-of-cones",
+      "display": "Sea of cones",
+      "aliases": [
+        "lost in the cones",
+        "cone sea",
+        "cone maze",
+        "sea of orange"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "transition",
+      "display": "Transition",
+      "aliases": ["transitions", "transition quickly", "left right transition"],
+      "pop": 3
+    },
+    {
+      "id": "chicane",
+      "display": "Chicane",
+      "aliases": ["esses", "S turn", "s curve", "switchback", "zigzag"],
+      "pop": 3
+    },
+    {
+      "id": "straight",
+      "display": "Straight",
+      "aliases": ["straightaway", "back straight", "long straight"],
+      "pop": 3
+    },
+    {
+      "id": "decreasing-radius-turn",
+      "display": "Decreasing radius turn",
+      "aliases": [
+        "decreasing radius",
+        "decreasing radius corner",
+        "tightening turn"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "increasing-radius-turn",
+      "display": "Increasing radius turn",
+      "aliases": ["increasing radius", "opening turn"],
+      "pop": 3
+    },
+    {
+      "id": "element",
+      "display": "Element",
+      "aliases": ["elements", "feature", "course feature"],
+      "pop": 3
+    },
+    {
+      "id": "showcase-turn",
+      "display": "Showcase turn",
+      "aliases": ["showcase", "crowd turn"],
+      "pop": 3
+    },
+    {
+      "id": "loop",
+      "display": "Loop",
+      "aliases": [
+        "skidpad",
+        "circle",
+        "figure eight",
+        "donut",
+        "donuts",
+        "figure 8",
+        "skid pad"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pivot-cone",
+      "display": "Pivot cone",
+      "aliases": ["pivot", "pivot turn", "key cone", "apex cone"],
+      "pop": 3
+    },
+    {
+      "id": "entry-cone",
+      "display": "Entry cone",
+      "aliases": [
+        "entry",
+        "exit cone",
+        "exit",
+        "entry speed",
+        "exit speed",
+        "corner exit"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "standing-cone",
+      "display": "Standing cone",
+      "aliases": [
+        "up and in",
+        "up but out",
+        "cone standing",
+        "in the box",
+        "out of the box",
+        "is it down"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "timing-trailer",
+      "display": "Timing trailer",
+      "aliases": [
+        "timing and scoring",
+        "trailer",
+        "timing booth",
+        "tower",
+        "announcer",
+        "timing slip",
+        "scoring",
+        "PA"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "live-timing",
+      "display": "Live timing",
+      "aliases": [
+        "results",
+        "live results",
+        "results online",
+        "final results",
+        "leaderboard",
+        "standings",
+        "axware"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["cone on course", "walkie talkie", "walkie", "radio check"],
+      "pop": 3
+    },
+    {
+      "id": "red-flag",
+      "display": "Red flag",
+      "aliases": ["corner flag", "flag", "flags", "throw the red"],
+      "pop": 3
+    },
+    {
+      "id": "sway-bar",
+      "display": "Sway bar",
+      "aliases": [
+        "sway bars",
+        "coilovers",
+        "suspension",
+        "front sway bar",
+        "alignment",
+        "shocks",
+        "big front bar"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "camber",
+      "display": "Camber",
+      "aliases": [
+        "negative camber",
+        "more camber",
+        "front camber",
+        "toe",
+        "toe out"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "horsepower",
+      "display": "Horsepower",
+      "aliases": [
+        "power",
+        "torque",
+        "horsepower car",
+        "momentum car",
+        "momentum",
+        "wheelspin",
+        "spinning tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "abs",
+      "display": "ABS",
+      "aliases": [
+        "ice mode",
+        "ABS kicked in",
+        "lock up",
+        "locked up",
+        "lockup",
+        "flat spot",
+        "flat spotted"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "traction-control",
+      "display": "Traction control",
+      "aliases": [
+        "stability control",
+        "traction off",
+        "traction control off",
+        "turn off traction control",
+        "nannies"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "throttle",
+      "display": "Throttle",
+      "aliases": [
+        "gas",
+        "full throttle",
+        "on the gas",
+        "more gas",
+        "floor it",
+        "send it",
+        "full send",
+        "foot down",
+        "pedal to the metal",
+        "gas gas gas"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lunch",
+      "display": "Lunch",
+      "aliases": [
+        "lunch break",
+        "food",
+        "food truck",
+        "hot dogs",
+        "burgers",
+        "pizza",
+        "water",
+        "cooler"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": [
+        "sunburn",
+        "hat",
+        "sun",
+        "hot",
+        "heat stroke",
+        "shade",
+        "canopy",
+        "tent"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": [
+        "wet",
+        "wet course",
+        "rain run",
+        "standing water",
+        "rain tires",
+        "wet lines"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "adrenaline",
+      "display": "Adrenaline",
+      "aliases": [
+        "nervous",
+        "excited",
+        "adrenaline rush",
+        "fun",
+        "that was fun",
+        "having fun"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "personal-best",
+      "display": "Personal best",
+      "aliases": [
+        "PB",
+        "improvement",
+        "faster than last run",
+        "best run",
+        "dropped a second",
+        "dropped time",
+        "improve"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tenth-of-a-second",
+      "display": "Tenth of a second",
+      "aliases": [
+        "tenth",
+        "tenths",
+        "hundredth",
+        "thousandth",
+        "milliseconds",
+        "half a second",
+        "seconds",
+        "second",
+        "thousandths"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "points",
+      "display": "Points",
+      "aliases": [
+        "championship",
+        "points championship",
+        "year end points",
+        "season championship",
+        "class win",
+        "winner",
+        "first place",
+        "win",
+        "season points"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nationals",
+      "display": "Nationals",
+      "aliases": [
+        "Solo Nationals",
+        "Lincoln",
+        "Lincoln Nebraska",
+        "national tour",
+        "champ tour",
+        "national champion"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "prosolo",
+      "display": "ProSolo",
+      "aliases": ["pro solo", "Christmas tree", "drag start", "reaction time"],
+      "pop": 3
+    },
+    {
+      "id": "test-and-tune",
+      "display": "Test and tune",
+      "aliases": [
+        "practice",
+        "practice day",
+        "practice event",
+        "evo school",
+        "autocross school",
+        "Evolution Performance Driving School",
+        "school",
+        "test n tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "autocross",
+      "display": "Autocross",
+      "aliases": ["autoX", "auto cross", "autocrosser", "autox addict"],
+      "pop": 3
+    },
+    {
+      "id": "event",
+      "display": "Event",
+      "aliases": [
+        "meet",
+        "club",
+        "region",
+        "chapter",
+        "local region",
+        "car club"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gopro",
+      "display": "GoPro",
+      "aliases": [
+        "camera",
+        "dash cam",
+        "in-car video",
+        "video",
+        "footage",
+        "watch my video"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "data-logger",
+      "display": "Data logger",
+      "aliases": [
+        "data",
+        "AiM Solo",
+        "SoloStorm",
+        "lap timer",
+        "Harry's lap timer",
+        "telemetry"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "course-designer",
+      "display": "Course designer",
+      "aliases": [
+        "course design",
+        "course map designer",
+        "who designed this course",
+        "course setup",
+        "set up",
+        "setup",
+        "tear down",
+        "cleanup"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "safety-steward",
+      "display": "Safety steward",
+      "aliases": [
+        "SSS",
+        "solo safety steward",
+        "steward",
+        "event chair",
+        "event master",
+        "chairman"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "starter",
+      "display": "Starter",
+      "aliases": [
+        "starter person",
+        "wait for the starter",
+        "ready",
+        "are you ready",
+        "wait"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "loose-lug-nuts",
+      "display": "Loose lug nuts",
+      "aliases": [
+        "lug nuts",
+        "torque your lugs",
+        "torque wrench",
+        "lugs",
+        "lug nut",
+        "torque the wheels",
+        "loose items",
+        "loose stuff"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "empty-the-car",
+      "display": "Empty the car",
+      "aliases": [
+        "take everything out of the car",
+        "clean out your car",
+        "remove floor mats",
+        "floor mats",
+        "loose objects"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-noise",
+      "display": "Exhaust noise",
+      "aliases": [
+        "sound limit",
+        "noise limit",
+        "loud exhaust",
+        "decibel",
+        "dB meter",
+        "too loud"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pro-class",
+      "display": "Pro class",
+      "aliases": [
+        "pro",
+        "open class",
+        "X class",
+        "ladies class",
+        "ladies",
+        "L class"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "street-mod",
+      "display": "Street mod",
+      "aliases": [
+        "modified",
+        "prepared",
+        "XP",
+        "D mod",
+        "A mod",
+        "F mod",
+        "formula car",
+        "kart",
+        "go kart",
+        "FSAE",
+        "shifter kart"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chasing-cones",
+      "display": "Chasing cones",
+      "aliases": [
+        "shag cones",
+        "shagging cones",
+        "reset the cone",
+        "pick up cones",
+        "cone reset"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chalk-box",
+      "display": "Chalk box",
+      "aliases": ["cone outline", "mark the cones"],
+      "pop": 4
+    },
+    {
+      "id": "cone-stuck-under-the-car",
+      "display": "Cone stuck under the car",
+      "aliases": [
+        "dragging a cone",
+        "cone under the car",
+        "cone stuck",
+        "cone rash",
+        "cone marks",
+        "cone scuffs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mulligan",
+      "display": "Mulligan",
+      "aliases": ["do over", "second chance", "another chance"],
+      "pop": 4
+    },
+    {
+      "id": "sandbagging",
+      "display": "Sandbagging",
+      "aliases": ["sandbagger", "sandbag"],
+      "pop": 4
+    },
+    {
+      "id": "overdriving",
+      "display": "Overdriving",
+      "aliases": ["overdrive", "overcooked it", "over driving", "overcook"],
+      "pop": 4
+    },
+    {
+      "id": "wide-line",
+      "display": "Wide line",
+      "aliases": [
+        "wide",
+        "too wide",
+        "pinched",
+        "tight line",
+        "tight to the cone",
+        "closer to the cones"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "yaw",
+      "display": "Yaw",
+      "aliases": ["rotation", "rotate", "rotate the car", "rotates"],
+      "pop": 4
+    },
+    {
+      "id": "threshold-braking",
+      "display": "Threshold braking",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bogging-down",
+      "display": "Bogging down",
+      "aliases": ["bogged", "bog", "stalled", "stall", "bog down"],
+      "pop": 4
+    },
+    {
+      "id": "fishtail",
+      "display": "Fishtail",
+      "aliases": ["fishtailing", "tank slapper", "snap oversteer"],
+      "pop": 4
+    },
+    {
+      "id": "power-slide",
+      "display": "Power slide",
+      "aliases": ["powerslide"],
+      "pop": 4
+    },
+    {
+      "id": "handbrake-turn",
+      "display": "Handbrake turn",
+      "aliases": ["e-brake", "handbrake", "hand brake", "e brake turn"],
+      "pop": 4
+    },
+    {
+      "id": "heel-toe",
+      "display": "Heel-toe",
+      "aliases": ["heel and toe", "rev match"],
+      "pop": 4
+    },
+    {
+      "id": "course-is-hot",
+      "display": "Course is hot",
+      "aliases": [
+        "course hot",
+        "track is hot",
+        "course is cold",
+        "cold course",
+        "hot course"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spectator-area",
+      "display": "Spectator area",
+      "aliases": ["spectator", "spectators", "spectating", "crowd"],
+      "pop": 4
+    },
+    {
+      "id": "optional-slalom",
+      "display": "Optional slalom",
+      "aliases": ["optional", "driver's choice", "either side"],
+      "pop": 4
+    },
+    {
+      "id": "run-order",
+      "display": "Run order",
+      "aliases": ["run sheet", "class list", "order", "next in line"],
+      "pop": 4
+    },
+    {
+      "id": "changing-tires",
+      "display": "Changing tires",
+      "aliases": [
+        "wagon",
+        "jack",
+        "tire trailer",
+        "wheel swap",
+        "wheels",
+        "tire change"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trailer-queen",
+      "display": "Trailer queen",
+      "aliases": ["trailered", "tow rig", "tow"],
+      "pop": 4
+    },
+    {
+      "id": "rulebook",
+      "display": "Rulebook",
+      "aliases": [
+        "rules",
+        "solo rules",
+        "protest",
+        "legal",
+        "rule book",
+        "illegal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bump-class",
+      "display": "Bump class",
+      "aliases": [
+        "reclassed",
+        "moved classes",
+        "bump",
+        "car weight",
+        "ballast"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "street-survival",
+      "display": "Street survival",
+      "aliases": ["teen driving school", "tire rack street survival"],
+      "pop": 4
+    },
+    {
+      "id": "seat-time",
+      "display": "Seat time",
+      "aliases": [
+        "more seat time",
+        "practice makes perfect",
+        "need more seat time"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tie-down-your-seat-belt",
+      "display": "Tie down your seat belt",
+      "aliases": [
+        "seatbelt",
+        "seat belt",
+        "harness",
+        "CG lock",
+        "buckle up",
+        "seat belt lock"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "arrive-and-drive",
+      "display": "Arrive and drive",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "two-driver-line",
+      "display": "Two-driver line",
+      "aliases": ["two driver line", "two drivers"],
+      "pop": 4
+    },
+    {
+      "id": "neutral-throttle",
+      "display": "Neutral throttle",
+      "aliases": [
+        "maintenance throttle",
+        "throttle control",
+        "lift",
+        "lifting",
+        "lift off"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nice-run",
+      "display": "Nice run",
+      "aliases": [
+        "good run",
+        "great run",
+        "good job",
+        "nice driving",
+        "well done"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "one-more-run",
+      "display": "One more run",
+      "aliases": ["one more", "just one more", "last chance"],
+      "pop": 4
+    },
+    {
+      "id": "hot-lap",
+      "display": "Hot lap",
+      "aliases": ["hot laps", "laps", "lap"],
+      "pop": 4
+    },
+    {
+      "id": "hand-position",
+      "display": "Hand position",
+      "aliases": [
+        "shuffle steering",
+        "shuffle steer",
+        "steering",
+        "steering input",
+        "hands"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fast-hands",
+      "display": "Fast hands",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "greedy",
+      "display": "Greedy",
+      "aliases": ["got greedy", "overambitious"],
+      "pop": 5
+    },
+    {
+      "id": "crossover-gate",
+      "display": "Crossover gate",
+      "aliases": ["crossover", "cross over", "crossbox"],
+      "pop": 5
+    },
+    {
+      "id": "wallom",
+      "display": "Wallom",
+      "aliases": ["wallom slalom", "walloms"],
+      "pop": 5
+    },
+    {
+      "id": "dirty-surface",
+      "display": "Dirty surface",
+      "aliases": [
+        "sealer",
+        "bumpy",
+        "gravel",
+        "marbles",
+        "dust",
+        "dusty",
+        "tar strips",
+        "course conditions",
+        "sand",
+        "slippery"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rollout",
+      "display": "Rollout",
+      "aliases": ["creep", "inching up", "roll out"],
+      "pop": 5
+    },
+    {
+      "id": "loud",
+      "display": "Loud",
+      "aliases": ["noisy", "vroom", "loud car", "revving", "rev", "redline"],
+      "pop": 3
+    },
+    {
+      "id": "cone-killer",
+      "display": "Cone killer",
+      "aliases": ["conekiller", "cone magnet", "cone crusher"],
       "pop": 4
     }
   ]

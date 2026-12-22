@@ -2,47 +2,121 @@
   "id": "mx-0145",
   "text": "Name something a Miata owner dreads on the road or in a parking lot",
   "tags": ["hazards", "ownership"],
+  "loose": true,
   "answers": [
     {
       "id": "potholes",
       "display": "Potholes",
-      "aliases": ["pothole"],
+      "aliases": ["pothole", "holes in the road", "hitting a pothole"],
       "pop": 1
     },
     {
       "id": "speed-bumps",
       "display": "Speed bumps",
-      "aliases": ["speed bump", "speed humps"],
+      "aliases": [
+        "speed bump",
+        "speed humps",
+        "bumps",
+        "speed table",
+        "low clearance",
+        "bottoming out",
+        "bottom out",
+        "scraping the bottom",
+        "ground clearance"
+      ],
       "pop": 1
     },
     {
       "id": "suvs",
       "display": "SUVs",
-      "aliases": ["big SUVs", "SUV"],
+      "aliases": [
+        "big SUVs",
+        "SUV",
+        "large SUVs",
+        "parked next to an SUV",
+        "Escalade",
+        "Suburban",
+        "4x4s",
+        "crossover",
+        "crossovers",
+        "big cars",
+        "large vehicles",
+        "big vehicles",
+        "large cars",
+        "tall SUV",
+        "tall SUVs",
+        "tall vehicles"
+      ],
       "pop": 1
     },
     {
       "id": "semi-trucks",
       "display": "Semi trucks",
-      "aliases": ["18-wheelers", "semis", "big trucks", "trucks", "semi"],
+      "aliases": [
+        "18-wheelers",
+        "semis",
+        "big trucks",
+        "trucks",
+        "semi",
+        "18 wheeler",
+        "big rig",
+        "lorries",
+        "lorry",
+        "HGV",
+        "tractor trailer",
+        "big truck",
+        "large trucks",
+        "stuck behind a truck",
+        "getting stuck behind a truck",
+        "being next to a truck",
+        "driving next to a semi",
+        "truck tires",
+        "semi truck tires"
+      ],
       "pop": 1
     },
     {
       "id": "rain",
       "display": "Rain",
-      "aliases": ["rainstorm", "getting rained on"],
+      "aliases": [
+        "rainstorm",
+        "getting rained on",
+        "caught in the rain",
+        "storm",
+        "sudden rain",
+        "thunderstorm",
+        "downpour",
+        "bad weather"
+      ],
       "pop": 1
     },
     {
       "id": "steep-driveways",
       "display": "Steep driveways",
-      "aliases": ["driveways", "steep driveway"],
+      "aliases": [
+        "driveways",
+        "steep driveway",
+        "driveway",
+        "scraping",
+        "scraping the front lip",
+        "steep ramps",
+        "steep hill driveway"
+      ],
       "pop": 2
     },
     {
       "id": "curbs",
       "display": "Curbs",
-      "aliases": ["curb", "curb rash"],
+      "aliases": [
+        "curb",
+        "curb rash",
+        "kerb",
+        "kerbs",
+        "curbing a wheel",
+        "high curbs",
+        "scratched wheels",
+        "scratched rims"
+      ],
       "pop": 2
     },
     {
@@ -52,32 +126,55 @@
         "wheel stops",
         "parking stops",
         "concrete stops",
-        "parking curbs"
+        "parking curbs",
+        "parking bumper",
+        "concrete parking block",
+        "parking block",
+        "bumper stops",
+        "bollards"
       ],
       "pop": 2
     },
     {
       "id": "snow",
       "display": "Snow",
-      "aliases": [],
+      "aliases": ["snow storm", "blizzard", "snowy roads", "winter"],
       "pop": 2
     },
     {
       "id": "door-dings",
       "display": "Door dings",
-      "aliases": ["dings", "door ding"],
+      "aliases": [
+        "dings",
+        "door ding",
+        "dents",
+        "dent",
+        "door dents",
+        "car doors",
+        "other people's doors",
+        "people opening doors",
+        "scratches",
+        "dinged doors"
+      ],
       "pop": 2
     },
     {
       "id": "bird-droppings",
       "display": "Bird droppings",
-      "aliases": ["bird poop", "birds"],
+      "aliases": ["bird poop", "birds", "bird", "seagulls", "pigeons", "poop"],
       "pop": 2
     },
     {
       "id": "road-debris",
       "display": "Road debris",
-      "aliases": ["debris"],
+      "aliases": [
+        "debris",
+        "trash on the road",
+        "junk in the road",
+        "stuff on the road",
+        "glass on the road",
+        "broken glass"
+      ],
       "pop": 2
     },
     {
@@ -86,14 +183,40 @@
       "aliases": [
         "people not seeing you",
         "not being seen",
-        "invisible to other drivers"
+        "invisible to other drivers",
+        "blind spots",
+        "blind spot",
+        "not seen",
+        "not being noticed",
+        "people merging into you",
+        "getting merged into",
+        "being invisible",
+        "cars changing lanes into you",
+        "people not seeing me",
+        "people not seeing them",
+        "can't be seen",
+        "not being visible",
+        "truck not seeing you",
+        "people who don't see you",
+        "cars not seeing you",
+        "semis not seeing you",
+        "trucks not seeing you",
+        "not seen by trucks"
       ],
       "pop": 2
     },
     {
       "id": "shopping-carts",
       "display": "Shopping carts",
-      "aliases": ["carts", "shopping cart"],
+      "aliases": [
+        "carts",
+        "shopping cart",
+        "trolley",
+        "shopping trolley",
+        "runaway shopping cart",
+        "grocery carts",
+        "cart"
+      ],
       "pop": 2
     },
     {
@@ -105,13 +228,13 @@
     {
       "id": "road-salt",
       "display": "Road salt",
-      "aliases": ["salt"],
+      "aliases": ["salt", "salted roads", "salty roads", "brine"],
       "pop": 3
     },
     {
       "id": "hail",
       "display": "Hail",
-      "aliases": [],
+      "aliases": ["hailstorm", "hail damage"],
       "pop": 3
     },
     {
@@ -123,91 +246,1186 @@
     {
       "id": "gravel",
       "display": "Gravel",
-      "aliases": ["gravel roads"],
+      "aliases": [
+        "gravel roads",
+        "gravel driveway",
+        "dirt road",
+        "dirt roads",
+        "unpaved roads",
+        "loose gravel"
+      ],
       "pop": 3
     },
     {
       "id": "flying-rocks",
       "display": "Flying rocks",
-      "aliases": ["rock chips", "stone chips", "rocks"],
+      "aliases": [
+        "rock chips",
+        "stone chips",
+        "rocks",
+        "stones",
+        "rock chip",
+        "kicked up rocks",
+        "chipped windshield",
+        "windshield chip",
+        "cracked windshield"
+      ],
       "pop": 3
     },
     {
       "id": "deer",
       "display": "Deer",
-      "aliases": [],
+      "aliases": ["animals", "animal", "moose", "elk"],
       "pop": 3
     },
     {
       "id": "distracted-drivers",
       "display": "Distracted drivers",
-      "aliases": ["texting drivers", "people on their phones"],
+      "aliases": [
+        "texting drivers",
+        "people on their phones",
+        "texting",
+        "texting and driving",
+        "phone users",
+        "people texting",
+        "drivers not paying attention",
+        "people not paying attention",
+        "not paying attention",
+        "inattentive drivers"
+      ],
       "pop": 3
     },
     {
       "id": "tailgaters",
       "display": "Tailgaters",
-      "aliases": ["tailgating"],
+      "aliases": [
+        "tailgating",
+        "tailgater",
+        "people riding your bumper",
+        "being tailgated"
+      ],
       "pop": 3
     },
     {
       "id": "railroad-crossings",
       "display": "Railroad crossings",
-      "aliases": ["train tracks", "railroad tracks"],
+      "aliases": [
+        "train tracks",
+        "railroad tracks",
+        "train crossing",
+        "level crossing",
+        "tracks"
+      ],
       "pop": 3
     },
     {
       "id": "road-construction",
       "display": "Road construction",
-      "aliases": ["construction"],
+      "aliases": [
+        "construction",
+        "road works",
+        "roadworks",
+        "construction zone",
+        "uneven pavement",
+        "steel plates"
+      ],
       "pop": 3
     },
     {
       "id": "automatic-car-washes",
       "display": "Automatic car washes",
-      "aliases": ["car wash", "car washes"],
+      "aliases": [
+        "car wash",
+        "car washes",
+        "carwash",
+        "drive through car wash"
+      ],
       "pop": 3
     },
     {
       "id": "thieves-cutting-the-top",
       "display": "Thieves cutting the top",
-      "aliases": ["top slashing", "slashed top", "break-ins", "top cutting"],
+      "aliases": [
+        "top slashing",
+        "slashed top",
+        "break-ins",
+        "top cutting",
+        "cut top",
+        "slashed soft top",
+        "someone cutting the top",
+        "knife",
+        "knives",
+        "break in",
+        "slashed roof",
+        "someone cutting the roof",
+        "roof being cut",
+        "getting the roof cut",
+        "soft top being slashed"
+      ],
       "pop": 3
     },
     {
       "id": "deep-puddles",
       "display": "Deep puddles",
-      "aliases": ["puddles", "flooded roads"],
+      "aliases": [
+        "puddles",
+        "flooded roads",
+        "puddle",
+        "flood",
+        "flooding",
+        "standing water",
+        "floods"
+      ],
       "pop": 3
     },
     {
       "id": "sunburn",
       "display": "Sunburn",
-      "aliases": [],
+      "aliases": ["burnt", "sun burn"],
       "pop": 3
     },
     {
       "id": "parking-garage-ramps",
       "display": "Parking garage ramps",
-      "aliases": ["ramps", "parking garages"],
+      "aliases": [
+        "ramps",
+        "parking garages",
+        "parking garage",
+        "ramp",
+        "multi-storey car park"
+      ],
       "pop": 3
     },
     {
       "id": "bugs",
       "display": "Bugs",
-      "aliases": ["bees", "bugs in your face"],
+      "aliases": [
+        "bees",
+        "bugs in your face",
+        "insects",
+        "bee",
+        "wasps",
+        "flies",
+        "mosquitoes",
+        "bug in the face"
+      ],
       "pop": 3
     },
     {
       "id": "cats-on-the-soft-top",
       "display": "Cats on the soft top",
-      "aliases": ["cat claws", "cats"],
+      "aliases": ["cat claws", "cats", "cat", "cat on the roof"],
       "pop": 4
     },
     {
       "id": "pine-needles",
       "display": "Pine needles",
-      "aliases": ["leaves in the drain tubes"],
+      "aliases": [
+        "leaves in the drain tubes",
+        "leaves",
+        "falling leaves",
+        "leaf"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lifted-trucks",
+      "display": "Lifted trucks",
+      "aliases": [
+        "lifted truck",
+        "pickup trucks",
+        "pickup truck",
+        "pickups",
+        "Ford F-150",
+        "bro trucks",
+        "monster trucks",
+        "f150",
+        "f250",
+        "ram truck",
+        "pickup driver"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bright-headlights",
+      "display": "Bright headlights",
+      "aliases": [
+        "high beams",
+        "LED headlights",
+        "headlights in your eyes",
+        "headlights",
+        "blinded by headlights",
+        "blinding lights",
+        "being blinded",
+        "bright lights",
+        "lights in your eyes",
+        "bright LED lights",
+        "truck headlights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "traffic",
+      "display": "Traffic",
+      "aliases": [
+        "traffic jam",
+        "stop and go traffic",
+        "rush hour",
+        "traffic jams",
+        "gridlock",
+        "congestion"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "theft",
+      "display": "Theft",
+      "aliases": [
+        "thieves",
+        "car thieves",
+        "getting stolen",
+        "being stolen",
+        "stolen car",
+        "thief",
+        "theft of the car"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "vandalism",
+      "display": "Vandalism",
+      "aliases": [
+        "keyed",
+        "getting keyed",
+        "vandals",
+        "key scratches",
+        "keying"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tight-parking-spots",
+      "display": "Tight parking spots",
+      "aliases": [
+        "small parking space",
+        "tight parking",
+        "tight spaces",
+        "narrow parking spot",
+        "cars parked too close",
+        "people parking too close",
+        "bad parkers",
+        "bad parking"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "being-hit",
+      "display": "Being hit",
+      "aliases": [
+        "car crash",
+        "accident",
+        "crash",
+        "getting hit",
+        "wreck",
+        "collision",
+        "crashing",
+        "getting rear ended",
+        "rear ended",
+        "fender bender"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "breaking-down",
+      "display": "Breaking down",
+      "aliases": [
+        "breakdown",
+        "broken down",
+        "stalling",
+        "engine failure",
+        "won't start"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bad-drivers",
+      "display": "Bad drivers",
+      "aliases": [
+        "idiots",
+        "idiot drivers",
+        "other drivers",
+        "crazy drivers",
+        "other people",
+        "people"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "flat-tire",
+      "display": "Flat tire",
+      "aliases": [
+        "puncture",
+        "flat tyre",
+        "blowout",
+        "tire blowout",
+        "no spare tire",
+        "flat"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "police",
+      "display": "Police",
+      "aliases": [
+        "cops",
+        "speeding ticket",
+        "speed trap",
+        "ticket",
+        "cop",
+        "getting pulled over",
+        "speed cameras",
+        "speed camera"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rust",
+      "display": "Rust",
+      "aliases": ["rusty roads", "corrosion"],
+      "pop": 2
+    },
+    {
+      "id": "nails-and-screws",
+      "display": "Nails and screws",
+      "aliases": ["nail", "screw", "nails", "screws", "nail in tire"],
+      "pop": 3
+    },
+    {
+      "id": "overheating",
+      "display": "Overheating",
+      "aliases": ["overheat", "engine overheating"],
+      "pop": 3
+    },
+    {
+      "id": "people-backing-into-you",
+      "display": "People backing into you",
+      "aliases": [
+        "backing up cars",
+        "reversing cars",
+        "someone backing into you",
+        "backed into",
+        "people reversing",
+        "backing out",
+        "backing out between SUVs",
+        "giant suv backing up",
+        "suv backing up",
+        "truck backing up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "heat",
+      "display": "Heat",
+      "aliases": [
+        "hot weather",
+        "hot day",
+        "burning sun",
+        "summer heat",
+        "hot seats",
+        "hot leather seats",
+        "sun"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cold",
+      "display": "Cold",
+      "aliases": ["freezing", "cold weather", "freezing cold"],
+      "pop": 3
+    },
+    {
+      "id": "wind",
+      "display": "Wind",
+      "aliases": [
+        "crosswinds",
+        "strong winds",
+        "high winds",
+        "crosswind",
+        "gusts",
+        "windy bridges"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "leaks",
+      "display": "Leaks",
+      "aliases": [
+        "leak",
+        "leaky top",
+        "wet seats",
+        "water leaking in",
+        "wet interior",
+        "leaking roof"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "motorcycles",
+      "display": "Motorcycles",
+      "aliases": ["motorcycle", "bikers", "bikes"],
+      "pop": 3
+    },
+    {
+      "id": "cyclists",
+      "display": "Cyclists",
+      "aliases": ["cyclist", "bicycles", "bicycle", "bike riders"],
+      "pop": 3
+    },
+    {
+      "id": "pedestrians",
+      "display": "Pedestrians",
+      "aliases": ["pedestrian", "jaywalkers", "people walking"],
+      "pop": 3
+    },
+    {
+      "id": "kids-touching-the-car",
+      "display": "Kids touching the car",
+      "aliases": [
+        "kids",
+        "children",
+        "people touching the car",
+        "people sitting on the car",
+        "people leaning on the car",
+        "strangers touching it",
+        "random people touching it",
+        "people touching my car",
+        "people touching it",
+        "people leaning on it",
+        "people sitting on it"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "street-racers",
+      "display": "Street racers",
+      "aliases": [
+        "Mustangs",
+        "Mustang drivers",
+        "people wanting to race",
+        "people trying to race you",
+        "street racing",
+        "boy racers",
+        "Honda Civics"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slow-drivers",
+      "display": "Slow drivers",
+      "aliases": [
+        "slow cars",
+        "slow traffic",
+        "sunday drivers",
+        "stuck behind a slow car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "buses",
+      "display": "Buses",
+      "aliases": ["bus", "school bus", "coach", "school buses"],
+      "pop": 3
+    },
+    {
+      "id": "rvs",
+      "display": "RVs",
+      "aliases": [
+        "RV",
+        "motorhome",
+        "campers",
+        "camper van",
+        "caravan",
+        "motorhomes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dump-trucks",
+      "display": "Dump trucks",
+      "aliases": [
+        "gravel truck",
+        "uncovered loads",
+        "truck dropping rocks",
+        "dump truck"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "valet-parking",
+      "display": "Valet parking",
+      "aliases": ["valet", "valets", "valet drivers"],
+      "pop": 3
+    },
+    {
+      "id": "hydroplaning",
+      "display": "Hydroplaning",
+      "aliases": [
+        "aquaplaning",
+        "wet roads",
+        "slippery roads",
+        "slippery road",
+        "sliding"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "losing-grip",
+      "display": "Losing grip",
+      "aliases": [
+        "spinning out",
+        "spin out",
+        "oversteer",
+        "snap oversteer",
+        "skidding",
+        "fishtailing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "speeders",
+      "display": "Speeders",
+      "aliases": ["fast drivers", "speeding cars", "reckless drivers"],
+      "pop": 3
+    },
+    {
+      "id": "road-rage",
+      "display": "Road rage",
+      "aliases": ["angry drivers", "aggressive drivers"],
+      "pop": 3
+    },
+    {
+      "id": "drunk-drivers",
+      "display": "Drunk drivers",
+      "aliases": ["drunk driver", "drink drivers"],
+      "pop": 3
+    },
+    {
+      "id": "towing",
+      "display": "Towing",
+      "aliases": [
+        "tow truck",
+        "getting towed",
+        "being towed",
+        "tow trucks",
+        "flatbed"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "highways",
+      "display": "Highways",
+      "aliases": [
+        "highway",
+        "freeway",
+        "freeways",
+        "interstate",
+        "motorway",
+        "merging",
+        "highway merging",
+        "on ramp",
+        "highway driving"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rough-roads",
+      "display": "Rough roads",
+      "aliases": [
+        "bad roads",
+        "rough road",
+        "bumpy roads",
+        "uneven road",
+        "cracks",
+        "bumpy road",
+        "broken pavement"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dips-in-the-road",
+      "display": "Dips in the road",
+      "aliases": ["dips", "dip", "drainage dip", "swales", "gutters"],
+      "pop": 3
+    },
+    {
+      "id": "manhole-covers",
+      "display": "Manhole covers",
+      "aliases": ["manhole", "manholes", "drain covers"],
+      "pop": 3
+    },
+    {
+      "id": "fallen-trees",
+      "display": "Fallen trees",
+      "aliases": [
+        "tree branches",
+        "branches",
+        "falling branches",
+        "tree",
+        "trees",
+        "fallen branch",
+        "acorns"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dust",
+      "display": "Dust",
+      "aliases": ["dirt", "dust storm", "sandstorm", "sand", "pollen"],
+      "pop": 3
+    },
+    {
+      "id": "mud",
+      "display": "Mud",
+      "aliases": ["muddy roads", "muddy road"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-fumes",
+      "display": "Exhaust fumes",
+      "aliases": [
+        "diesel fumes",
+        "fumes",
+        "smoke",
+        "truck exhaust",
+        "rolling coal",
+        "diesel smoke"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "skunks",
+      "display": "Skunks",
+      "aliases": ["skunk", "bad smells", "smells"],
+      "pop": 4
+    },
+    {
+      "id": "roadkill",
+      "display": "Roadkill",
+      "aliases": ["dead animals", "raccoon", "armadillo", "possum"],
+      "pop": 4
+    },
+    {
+      "id": "squirrels",
+      "display": "Squirrels",
+      "aliases": [
+        "squirrel",
+        "mice",
+        "rats",
+        "mouse",
+        "rodents",
+        "rodents chewing wires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dogs",
+      "display": "Dogs",
+      "aliases": ["dog", "dog scratches"],
+      "pop": 4
+    },
+    {
+      "id": "spiders",
+      "display": "Spiders",
+      "aliases": ["spider"],
+      "pop": 4
+    },
+    {
+      "id": "cows",
+      "display": "Cows",
+      "aliases": ["cattle", "livestock", "sheep"],
+      "pop": 4
+    },
+    {
+      "id": "truck-tires-at-eye-level",
+      "display": "Truck tires at eye level",
+      "aliases": ["truck wheels", "big wheels", "wheel height"],
+      "pop": 4
+    },
+    {
+      "id": "splashing",
+      "display": "Splashing",
+      "aliases": [
+        "getting splashed",
+        "splash",
+        "truck spray",
+        "splashed by trucks",
+        "road spray",
+        "spray"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fresh-paint",
+      "display": "Fresh paint",
+      "aliases": ["road paint", "wet paint", "line painting", "paint"],
+      "pop": 4
+    },
+    {
+      "id": "fresh-tar",
+      "display": "Fresh tar",
+      "aliases": ["tar", "chip seal", "fresh asphalt", "new asphalt"],
+      "pop": 4
+    },
+    {
+      "id": "oil-slicks",
+      "display": "Oil slicks",
+      "aliases": [
+        "oil on the road",
+        "oil spill",
+        "oil",
+        "oil patch",
+        "diesel spill"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cigarette-butts",
+      "display": "Cigarette butts",
+      "aliases": ["cigarettes", "cigarette", "smokers", "ash"],
+      "pop": 4
+    },
+    {
+      "id": "litter-thrown-in",
+      "display": "Litter thrown in",
+      "aliases": [
+        "people throwing things",
+        "trash",
+        "litter",
+        "trash in the car",
+        "garbage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parking-gates",
+      "display": "Parking gates",
+      "aliases": [
+        "parking barrier",
+        "ticket machine",
+        "parking arm",
+        "gate arm",
+        "toll booth",
+        "reaching for the ticket"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drive-throughs",
+      "display": "Drive-throughs",
+      "aliases": [
+        "drive thru",
+        "drive through",
+        "high drive-thru windows",
+        "drive thru window"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "low-sun",
+      "display": "Low sun",
+      "aliases": ["sun glare", "glare", "sun in your eyes"],
+      "pop": 4
+    },
+    {
+      "id": "fog",
+      "display": "Fog",
+      "aliases": ["foggy roads", "mist", "poor visibility"],
+      "pop": 4
+    },
+    {
+      "id": "tornadoes",
+      "display": "Tornadoes",
+      "aliases": ["tornado", "hurricane", "hurricanes"],
+      "pop": 4
+    },
+    {
+      "id": "lightning",
+      "display": "Lightning",
+      "aliases": ["thunder", "lightning strike"],
+      "pop": 4
+    },
+    {
+      "id": "tire-tread-chunks",
+      "display": "Tire tread chunks",
+      "aliases": [
+        "blown truck tires",
+        "retread",
+        "tire carcass",
+        "gator",
+        "road gators",
+        "tread"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ladders",
+      "display": "Ladders",
+      "aliases": [
+        "ladder",
+        "mattress",
+        "falling cargo",
+        "falling objects",
+        "couch on the highway",
+        "unsecured loads"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spike-strips",
+      "display": "Spike strips",
+      "aliases": ["tire spikes", "one way spikes", "parking lot spikes"],
+      "pop": 4
+    },
+    {
+      "id": "cattle-grids",
+      "display": "Cattle grids",
+      "aliases": ["cattle guard", "cattle grid", "cattle guards"],
+      "pop": 4
+    },
+    {
+      "id": "drawbridge-joints",
+      "display": "Drawbridge joints",
+      "aliases": [
+        "expansion joints",
+        "bridge joints",
+        "metal grate bridge",
+        "bridge"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "potential-buyers",
+      "display": "Potential buyers",
+      "aliases": [
+        "people asking to buy it",
+        "notes on the windshield",
+        "want to sell it",
+        "people asking if it is for sale"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "unwanted-comments",
+      "display": "Unwanted comments",
+      "aliases": [
+        "jokes",
+        "being laughed at",
+        "people making fun",
+        "insults",
+        "being made fun of",
+        "hair dresser jokes",
+        "hairdresser jokes",
+        "bad jokes",
+        "comments",
+        "teasing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tall-people-staring-down",
+      "display": "Tall people staring down",
+      "aliases": [
+        "people looking in",
+        "staring",
+        "people looking down at you",
+        "people staring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tall-passengers",
+      "display": "Tall passengers",
+      "aliases": ["passengers", "tall people", "tall friends"],
+      "pop": 4
+    },
+    {
+      "id": "forgetting-the-top-down",
+      "display": "Forgetting the top down",
+      "aliases": [
+        "top down in the rain",
+        "leaving the top down",
+        "left the top down"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stuck-soft-top",
+      "display": "Stuck soft top",
+      "aliases": [
+        "top won't close",
+        "roof stuck",
+        "torn top",
+        "ripped top",
+        "torn soft top"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dead-battery",
+      "display": "Dead battery",
+      "aliases": ["battery", "battery dying", "flat battery"],
+      "pop": 4
+    },
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": ["engine light", "warning light", "CEL"],
+      "pop": 4
+    },
+    {
+      "id": "running-out-of-gas",
+      "display": "Running out of gas",
+      "aliases": [
+        "no gas",
+        "empty tank",
+        "gas prices",
+        "out of gas",
+        "high gas prices"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hills",
+      "display": "Hills",
+      "aliases": [
+        "steep hills",
+        "steep hill",
+        "hill start",
+        "hill starts",
+        "stopping on a hill"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roundabouts",
+      "display": "Roundabouts",
+      "aliases": [
+        "roundabout",
+        "intersections",
+        "intersection",
+        "four way stop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "red-light-runners",
+      "display": "Red light runners",
+      "aliases": [
+        "red lights",
+        "running red lights",
+        "people running stop signs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tunnels",
+      "display": "Tunnels",
+      "aliases": ["tunnel"],
+      "pop": 4
+    },
+    {
+      "id": "side-impact",
+      "display": "Side impact",
+      "aliases": ["t-bone", "getting t-boned", "side collision"],
+      "pop": 4
+    },
+    {
+      "id": "rollover",
+      "display": "Rollover",
+      "aliases": ["rolling over", "flipping", "roll over", "flipping over"],
+      "pop": 4
+    },
+    {
+      "id": "being-run-over",
+      "display": "Being run over",
+      "aliases": [
+        "getting run over",
+        "crushed",
+        "getting crushed",
+        "squished",
+        "being crushed",
+        "run over by a truck"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "getting-out-in-tight-spaces",
+      "display": "Getting out in tight spaces",
+      "aliases": [
+        "getting out",
+        "can't open the door",
+        "getting out of the car",
+        "climbing out"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "losing-it-in-the-lot",
+      "display": "Losing it in the lot",
+      "aliases": [
+        "can't find the car",
+        "losing the car",
+        "hidden between SUVs",
+        "people thinking the spot is empty",
+        "looks like an empty spot",
+        "hidden behind an SUV"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trailers",
+      "display": "Trailers",
+      "aliases": [
+        "trailer",
+        "trailer hitch",
+        "tow hitches",
+        "trailer hitches",
+        "tow hitch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "teslas",
+      "display": "Teslas",
+      "aliases": [
+        "Tesla",
+        "Cybertruck",
+        "silent electric cars",
+        "self driving cars"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "minivans",
+      "display": "Minivans",
+      "aliases": ["minivan", "soccer moms", "vans", "van"],
+      "pop": 4
+    },
+    {
+      "id": "new-drivers",
+      "display": "New drivers",
+      "aliases": [
+        "teen drivers",
+        "student drivers",
+        "learner drivers",
+        "teenagers",
+        "old drivers",
+        "elderly drivers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parking-meters",
+      "display": "Parking meters",
+      "aliases": ["parking tickets", "parking ticket", "meter"],
+      "pop": 4
+    },
+    {
+      "id": "sprinklers",
+      "display": "Sprinklers",
+      "aliases": ["sprinkler", "lawn sprinklers"],
+      "pop": 4
+    },
+    {
+      "id": "snow-plows",
+      "display": "Snow plows",
+      "aliases": ["snowplow", "snow plow", "snow banks", "slush", "snowbank"],
+      "pop": 4
+    },
+    {
+      "id": "paint-chips",
+      "display": "Paint chips",
+      "aliases": [
+        "stone chip",
+        "paint damage",
+        "paint scratches",
+        "front bumper damage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "broken-pop-up-headlight",
+      "display": "Broken pop-up headlight",
+      "aliases": [
+        "headlight stuck",
+        "one headlight up",
+        "headlight not working"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parallel-parking",
+      "display": "Parallel parking",
+      "aliases": ["street parking", "parallel parkers"],
+      "pop": 4
+    },
+    {
+      "id": "stairs-and-ledges",
+      "display": "Stairs and ledges",
+      "aliases": ["ledge", "drop offs", "ditch", "ditches", "cliffs"],
+      "pop": 4
+    },
+    {
+      "id": "coyotes",
+      "display": "Coyotes",
+      "aliases": ["bears", "bear", "wild animals", "turkeys", "geese"],
+      "pop": 5
+    },
+    {
+      "id": "golf-balls",
+      "display": "Golf balls",
+      "aliases": ["golf ball", "baseball", "baseballs", "foul balls"],
+      "pop": 5
+    },
+    {
+      "id": "leaf-blowers",
+      "display": "Leaf blowers",
+      "aliases": ["lawn mowers", "landscapers", "grass clippings"],
+      "pop": 5
+    },
+    {
+      "id": "water-balloons",
+      "display": "Water balloons",
+      "aliases": ["thrown drinks", "eggs", "egging"],
+      "pop": 5
+    },
+    {
+      "id": "brake-dust",
+      "display": "Brake dust",
+      "aliases": ["dirty wheels"],
+      "pop": 4
+    },
+    {
+      "id": "lost-lug-nut",
+      "display": "Lost lug nut",
+      "aliases": [
+        "loose lug nut",
+        "losing a wheel",
+        "loose wheel",
+        "missing lug nut"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tar-snakes",
+      "display": "Tar snakes",
+      "aliases": ["crack sealant", "slippery tar"],
+      "pop": 5
+    },
+    {
+      "id": "getting-cut-off",
+      "display": "Getting cut off",
+      "aliases": ["being cut off", "cut off", "people cutting you off"],
       "pop": 4
     }
   ]

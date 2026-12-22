@@ -1,12 +1,17 @@
 {
   "id": "od-0056",
-  "text": "Name a song where a One Direction member teams up with another artist (duet, feature or collab)",
+  "text": "Name a song a One Direction member has done with another artist, on a record or on stage",
   "tags": ["solo-collabs", "songs"],
   "answers": [
     {
       "id": "strip-that-down",
       "display": "Strip That Down",
-      "aliases": [],
+      "aliases": [
+        "Strip That Down Quavo",
+        "strip that",
+        "liam and quavo",
+        "quavo song"
+      ],
       "pop": 1,
       "note": "Liam with Quavo"
     },
@@ -20,7 +25,15 @@
     {
       "id": "for-you",
       "display": "For You",
-      "aliases": ["For You (Fifty Shades Freed)"],
+      "aliases": [
+        "For You (Fifty Shades Freed)",
+        "For You Rita Ora",
+        "50 shades song",
+        "fifty shades song",
+        "liam and rita ora",
+        "for you liam",
+        "rita ora song"
+      ],
       "pop": 2,
       "note": "Liam with Rita Ora"
     },
@@ -76,14 +89,14 @@
     {
       "id": "just-hold-on",
       "display": "Just Hold On",
-      "aliases": [],
+      "aliases": ["Just Hold On Steve Aoki", "louis and steve aoki"],
       "pop": 2,
       "note": "Louis with Steve Aoki"
     },
     {
       "id": "back-to-you",
       "display": "Back to You",
-      "aliases": [],
+      "aliases": ["Back to You Bebe Rexha", "louis and bebe rexha"],
       "pop": 1,
       "note": "Louis with Bebe Rexha and Digital Farm Animals"
     },
@@ -97,15 +110,15 @@
     {
       "id": "our-song",
       "display": "Our Song",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Our Song Anne-Marie", "niall and anne marie"],
+      "pop": 2,
       "note": "Niall with Anne-Marie"
     },
     {
       "id": "you-could-start-a-cult",
       "display": "You Could Start a Cult",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Start a Cult"],
+      "pop": 2,
       "note": "Niall with Lizzy McAlpine"
     },
     {
@@ -119,7 +132,7 @@
       "id": "drive-safe",
       "display": "Drive Safe",
       "aliases": [],
-      "pop": 4,
+      "pop": 3,
       "note": "Niall with Myles Smith"
     },
     {
@@ -133,7 +146,7 @@
       "id": "what-a-time",
       "display": "What a Time",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Julia Michaels featuring Niall"
     },
     {
@@ -153,7 +166,16 @@
     {
       "id": "i-dont-wanna-live-forever",
       "display": "I Don't Wanna Live Forever",
-      "aliases": ["IDWLF"],
+      "aliases": [
+        "IDWLF",
+        "I Don't Wanna Live Forever Taylor Swift",
+        "the zayn and taylor swift one",
+        "zayn and taylor swift",
+        "the taylor swift one",
+        "zayn and taylor",
+        "fifty shades darker song",
+        "i don't want to live forever"
+      ],
       "pop": 1,
       "note": "Zayn with Taylor Swift"
     },
@@ -167,28 +189,35 @@
     {
       "id": "dusk-till-dawn",
       "display": "Dusk Till Dawn",
-      "aliases": ["Dusk til Dawn"],
+      "aliases": [
+        "Dusk til Dawn",
+        "Dusk Till Dawn Sia",
+        "zayn sia song",
+        "zayn and sia",
+        "the sia one",
+        "the one with sia"
+      ],
       "pop": 1,
       "note": "Zayn with Sia"
     },
     {
       "id": "too-much",
       "display": "Too Much",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Too Much Timbaland"],
+      "pop": 4,
       "note": "Zayn with Timbaland"
     },
     {
       "id": "no-candle-no-light",
       "display": "No Candle No Light",
-      "aliases": [],
+      "aliases": ["no candle", "no light"],
       "pop": 3,
       "note": "Zayn with Nicki Minaj"
     },
     {
       "id": "trampoline",
       "display": "Trampoline",
-      "aliases": [],
+      "aliases": ["trampoline remix", "trampoline shaed"],
       "pop": 4,
       "note": "Shaed and Zayn"
     },
@@ -272,8 +301,8 @@
     {
       "id": "a-whole-new-world",
       "display": "A Whole New World",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Whole New World Aladdin", "Aladdin", "Un Mundo Ideal"],
+      "pop": 2,
       "note": "Zayn with Zhavia Ward"
     },
     {
@@ -289,6 +318,188 @@
       "aliases": [],
       "pop": 5,
       "note": "Zayn featuring Devlin"
+    },
+    {
+      "id": "pillowtalk",
+      "display": "Pillowtalk",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "little-things",
+      "display": "Little Things",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "this-town",
+      "display": "This Town",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "youre-still-the-one",
+      "display": "You're Still the One",
+      "aliases": ["still the one", "still the one shania", "harry and shania"],
+      "pop": 2
+    },
+    {
+      "id": "man-i-feel-like-a-woman",
+      "display": "Man! I Feel Like a Woman!",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-chain",
+      "display": "The Chain",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "landslide",
+      "display": "Landslide",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 3
+    },
+    {
+      "id": "shes-the-one",
+      "display": "She's the One",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "heroes",
+      "display": "Heroes",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "do-they-know-its-christmas",
+      "display": "Do They Know It's Christmas?",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "everywhere",
+      "display": "Everywhere",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lego-house",
+      "display": "Lego House",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "treat-you-better",
+      "display": "Treat You Better",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "old-tricks",
+      "display": "Old Tricks",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bridge-over-troubled-water",
+      "display": "Bridge over Troubled Water",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stop-draggin-my-heart-around",
+      "display": "Stop Draggin' My Heart Around",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "leather-and-lace",
+      "display": "Leather and Lace",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "juice",
+      "display": "Juice",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "i-will-survive",
+      "display": "I Will Survive",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-horses",
+      "display": "The Horses",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "outnumbered",
+      "display": "Outnumbered",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lover",
+      "display": "Lover",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "big-jet-plane",
+      "display": "Big Jet Plane",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "she-makes-me-wanna",
+      "display": "She Makes Me Wanna",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wishing-on-a-star",
+      "display": "Wishing on a Star",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "god-only-knows",
+      "display": "God Only Knows",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "where-do-broken-hearts-go",
+      "display": "Where Do Broken Hearts Go",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cant-take-my-eyes-off-you",
+      "display": "Can't Take My Eyes Off You",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "slow-hands",
+      "display": "Slow Hands",
+      "aliases": ["slow hands taylor swift"],
+      "pop": 2,
+      "note": "Niall live with Taylor Swift, Thomas Rhett and Sombr"
     }
-  ]
+  ],
+  "retired": true
 }

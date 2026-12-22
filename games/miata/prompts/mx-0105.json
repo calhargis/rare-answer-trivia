@@ -6,211 +6,466 @@
     {
       "id": "check-engine-light",
       "display": "Check engine light",
-      "aliases": ["CEL", "engine light"],
+      "aliases": [
+        "CEL",
+        "engine light",
+        "engine warning light",
+        "check engine",
+        "engine light on",
+        "warning light",
+        "dash light",
+        "dashboard lights"
+      ],
       "pop": 1
     },
     {
       "id": "strange-noise",
       "display": "Strange noise",
-      "aliases": ["noise", "weird noise"],
+      "aliases": [
+        "noise",
+        "weird noise",
+        "loud noise",
+        "bad noise",
+        "funny noise",
+        "new noise",
+        "weird sound",
+        "sounds bad"
+      ],
       "pop": 1
     },
     {
       "id": "smoke",
       "display": "Smoke",
-      "aliases": ["smoking", "exhaust smoke"],
+      "aliases": [
+        "smoking",
+        "exhaust smoke",
+        "smoke from exhaust",
+        "smoke from the engine",
+        "smoke from the hood"
+      ],
       "pop": 1
     },
     {
       "id": "puddle-under-the-car",
       "display": "Puddle under the car",
-      "aliases": ["leak", "fluid leak", "drip"],
+      "aliases": [
+        "leak",
+        "fluid leak",
+        "drip",
+        "puddle",
+        "leaking",
+        "dripping",
+        "spots on the driveway",
+        "fluid on the ground",
+        "leaking fluid"
+      ],
       "pop": 1
     },
     {
       "id": "overheating",
       "display": "Overheating",
-      "aliases": ["temperature gauge high"],
+      "aliases": [
+        "temperature gauge high",
+        "hot engine",
+        "running hot",
+        "temp gauge high",
+        "overheats",
+        "hot",
+        "engine too hot",
+        "high temp"
+      ],
       "pop": 1
     },
     {
       "id": "grinding-brakes",
       "display": "Grinding brakes",
-      "aliases": ["grinding"],
+      "aliases": ["grinding", "grinding noise", "brakes grinding"],
       "pop": 1
     },
     {
       "id": "squealing-brakes",
       "display": "Squealing brakes",
-      "aliases": ["squeaky brakes", "squeal"],
+      "aliases": [
+        "squeaky brakes",
+        "squeal",
+        "squeaking",
+        "squeak",
+        "squealing",
+        "brake noise",
+        "screeching",
+        "screeching brakes",
+        "squeaking brakes"
+      ],
       "pop": 2
     },
     {
       "id": "vibration",
       "display": "Vibration",
-      "aliases": ["shaking"],
+      "aliases": [
+        "shaking",
+        "shakes",
+        "shudder",
+        "shuddering",
+        "car shakes",
+        "vibrates",
+        "vibrating",
+        "vibration at highway speed",
+        "highway vibration",
+        "shakes on the highway"
+      ],
       "pop": 2
     },
     {
       "id": "pulling-to-one-side",
       "display": "Pulling to one side",
-      "aliases": ["pulling"],
+      "aliases": [
+        "pulling",
+        "pulls left",
+        "pulls right",
+        "drifting to one side",
+        "car pulls",
+        "bad alignment",
+        "veering",
+        "pulls to one side",
+        "pulls to the side"
+      ],
       "pop": 2
     },
     {
       "id": "burning-smell",
       "display": "Burning smell",
-      "aliases": ["burning oil smell"],
+      "aliases": [
+        "burning oil smell",
+        "smells",
+        "bad smell",
+        "weird smell",
+        "smells like burning",
+        "burnt smell",
+        "funny smell"
+      ],
       "pop": 2
     },
     {
       "id": "sweet-smell",
       "display": "Sweet smell",
-      "aliases": ["coolant smell", "syrup smell"],
+      "aliases": [
+        "coolant smell",
+        "syrup smell",
+        "smells like coolant",
+        "smells sweet",
+        "maple syrup smell"
+      ],
       "pop": 3
     },
     {
       "id": "rough-idle",
       "display": "Rough idle",
-      "aliases": [],
+      "aliases": [
+        "bad idle",
+        "idles rough",
+        "idle",
+        "surging idle",
+        "idle hunting",
+        "low idle",
+        "idle surge"
+      ],
       "pop": 2
     },
     {
       "id": "stalling",
       "display": "Stalling",
-      "aliases": ["stalls"],
+      "aliases": [
+        "stalls",
+        "dies",
+        "cuts out",
+        "engine dies",
+        "car dies",
+        "shuts off",
+        "stalled",
+        "engine stalling"
+      ],
       "pop": 2
     },
     {
       "id": "hard-starting",
       "display": "Hard starting",
-      "aliases": ["won't start", "hard start"],
+      "aliases": [
+        "won't start",
+        "hard start",
+        "no start",
+        "long crank",
+        "wont turn on",
+        "car wont start",
+        "slow start",
+        "slow to start",
+        "doesnt start",
+        "not starting"
+      ],
       "pop": 2
     },
     {
       "id": "slipping-clutch",
       "display": "Slipping clutch",
-      "aliases": ["clutch slipping"],
+      "aliases": [
+        "clutch slipping",
+        "clutch slip",
+        "burnt clutch",
+        "clutch smell",
+        "bad clutch"
+      ],
       "pop": 2
     },
     {
       "id": "spongy-brake-pedal",
       "display": "Spongy brake pedal",
-      "aliases": ["soft brake pedal", "spongy brakes"],
+      "aliases": [
+        "soft brake pedal",
+        "spongy brakes",
+        "soft brakes",
+        "mushy brakes",
+        "brake pedal goes to the floor",
+        "soft pedal",
+        "brake pedal to the floor",
+        "squishy brakes",
+        "bad brakes"
+      ],
       "pop": 2
     },
     {
       "id": "clunk-over-bumps",
       "display": "Clunk over bumps",
-      "aliases": ["clunking"],
+      "aliases": [
+        "clunking",
+        "clunk",
+        "banging",
+        "popping",
+        "creaking",
+        "clunky suspension",
+        "thump"
+      ],
       "pop": 2
     },
     {
       "id": "oil-pressure-light",
       "display": "Oil pressure light",
-      "aliases": ["oil light", "low oil pressure"],
+      "aliases": [
+        "oil light",
+        "low oil pressure",
+        "low oil",
+        "low oil light",
+        "no oil pressure",
+        "oil pressure",
+        "oil pressure drop"
+      ],
       "pop": 3
     },
     {
       "id": "battery-light",
       "display": "Battery light",
-      "aliases": ["charging light"],
+      "aliases": [
+        "charging light",
+        "alternator light",
+        "battery warning light"
+      ],
       "pop": 2
     },
     {
       "id": "dim-headlights",
       "display": "Dim headlights",
-      "aliases": ["dim lights"],
+      "aliases": [
+        "dim lights",
+        "flickering lights",
+        "flickering headlights",
+        "lights dim"
+      ],
       "pop": 3
     },
     {
       "id": "ticking",
       "display": "Ticking",
-      "aliases": ["tick", "lifter tick"],
+      "aliases": [
+        "tick",
+        "lifter tick",
+        "clicking",
+        "clicking noise",
+        "click",
+        "HLA tick",
+        "lifters ticking",
+        "tapping"
+      ],
       "pop": 2
     },
     {
       "id": "knocking",
       "display": "Knocking",
-      "aliases": ["knock", "engine knock", "pinging"],
+      "aliases": [
+        "knock",
+        "engine knock",
+        "pinging",
+        "rod knock",
+        "detonation",
+        "ping",
+        "banging engine"
+      ],
       "pop": 2
     },
     {
       "id": "whining",
       "display": "Whining",
-      "aliases": ["whine"],
+      "aliases": [
+        "whine",
+        "whirring",
+        "humming",
+        "howling",
+        "droning",
+        "hum",
+        "power steering whine"
+      ],
       "pop": 3
     },
     {
       "id": "hesitation",
       "display": "Hesitation",
-      "aliases": ["bogging"],
+      "aliases": [
+        "bogging",
+        "jerking",
+        "bucking",
+        "jerks",
+        "lurching",
+        "hesitates",
+        "stumble",
+        "stuttering"
+      ],
       "pop": 3
     },
     {
       "id": "bad-fuel-economy",
       "display": "Bad fuel economy",
-      "aliases": ["poor gas mileage"],
+      "aliases": [
+        "poor gas mileage",
+        "bad gas mileage",
+        "bad mpg",
+        "low mpg",
+        "burning gas",
+        "uses too much gas",
+        "poor mpg",
+        "bad mileage"
+      ],
       "pop": 2
     },
     {
       "id": "misfire",
       "display": "Misfire",
-      "aliases": ["misfiring", "sputtering"],
+      "aliases": [
+        "misfiring",
+        "sputtering",
+        "running rough",
+        "runs rough",
+        "sputter",
+        "cylinder misfire",
+        "engine misfire",
+        "rough running",
+        "running on 3 cylinders"
+      ],
       "pop": 2
     },
     {
       "id": "steering-wheel-shake",
       "display": "Steering wheel shake",
-      "aliases": ["wobbly steering"],
+      "aliases": [
+        "wobbly steering",
+        "wobble",
+        "wobbling",
+        "shaky steering wheel",
+        "shimmy",
+        "wobbly wheel",
+        "steering wobble"
+      ],
       "pop": 3
     },
     {
       "id": "uneven-tire-wear",
       "display": "Uneven tire wear",
-      "aliases": ["tire wear"],
+      "aliases": ["tire wear", "bald tires", "worn tires"],
       "pop": 3
     },
     {
       "id": "backfiring",
       "display": "Backfiring",
-      "aliases": ["backfire"],
+      "aliases": ["backfire", "exhaust popping", "pops and bangs"],
       "pop": 3
     },
     {
       "id": "hard-shifting",
       "display": "Hard shifting",
-      "aliases": ["grinding gears", "crunchy shifts"],
+      "aliases": [
+        "grinding gears",
+        "crunchy shifts",
+        "cant shift",
+        "wont go into gear",
+        "hard to shift",
+        "gear grind",
+        "stuck in gear",
+        "grinds into gear",
+        "notchy shifter",
+        "second gear crunch",
+        "stiff shifter",
+        "2nd gear grind",
+        "second gear grind",
+        "crunchy gears"
+      ],
       "pop": 3
     },
     {
       "id": "rattling",
       "display": "Rattling",
-      "aliases": ["rattle"],
+      "aliases": [
+        "rattle",
+        "rattling noise",
+        "exhaust rattle",
+        "heat shield rattle"
+      ],
       "pop": 2
     },
     {
       "id": "steam-from-the-hood",
       "display": "Steam from the hood",
-      "aliases": ["steam"],
+      "aliases": ["steam", "steam from hood", "steaming", "steam from engine"],
       "pop": 2
     },
     {
       "id": "loss-of-power",
       "display": "Loss of power",
-      "aliases": ["sluggish", "no power"],
+      "aliases": [
+        "sluggish",
+        "no power",
+        "slow",
+        "slow acceleration",
+        "low power",
+        "weak acceleration",
+        "no acceleration",
+        "losing power",
+        "wont accelerate",
+        "less power"
+      ],
       "pop": 2
     },
     {
       "id": "belt-squeal",
       "display": "Belt squeal",
-      "aliases": ["squeaky belt"],
+      "aliases": [
+        "squeaky belt",
+        "squealing belt",
+        "belt squeak",
+        "belt noise",
+        "slipping belt"
+      ],
       "pop": 3
     },
     {
       "id": "brake-warning-light",
       "display": "Brake warning light",
-      "aliases": ["brake light"],
+      "aliases": ["brake light", "brake light on", "parking brake light"],
       "pop": 3
     },
     {
@@ -222,8 +477,912 @@
     {
       "id": "wet-carpets",
       "display": "Wet carpets",
-      "aliases": ["soft top leaking"],
+      "aliases": [
+        "soft top leaking",
+        "wet floor",
+        "water inside",
+        "water in the trunk",
+        "wet interior",
+        "wet seats",
+        "leaking roof",
+        "roof leaks",
+        "leaky roof",
+        "top leaks"
+      ],
       "pop": 3
+    },
+    {
+      "id": "oil-leak",
+      "display": "Oil leak",
+      "aliases": [
+        "leaking oil",
+        "oil spots",
+        "oil puddle",
+        "oil stain",
+        "oil on the driveway",
+        "oil drip"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coolant-leak",
+      "display": "Coolant leak",
+      "aliases": [
+        "leaking coolant",
+        "coolant puddle",
+        "green puddle",
+        "losing coolant",
+        "low coolant",
+        "disappearing coolant"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "white-smoke",
+      "display": "White smoke",
+      "aliases": ["white exhaust smoke"],
+      "pop": 2
+    },
+    {
+      "id": "blue-smoke",
+      "display": "Blue smoke",
+      "aliases": ["blue exhaust smoke"],
+      "pop": 2
+    },
+    {
+      "id": "black-smoke",
+      "display": "Black smoke",
+      "aliases": ["black exhaust smoke"],
+      "pop": 2
+    },
+    {
+      "id": "gas-smell",
+      "display": "Gas smell",
+      "aliases": [
+        "smells like gas",
+        "fuel smell",
+        "smell of gas",
+        "gas leak",
+        "petrol smell",
+        "gasoline smell",
+        "smells like fuel"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "dead-battery",
+      "display": "Dead battery",
+      "aliases": [
+        "battery dies",
+        "battery drain",
+        "battery dead",
+        "battery keeps dying",
+        "weak battery"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "it-wont-move",
+      "display": "It won't move",
+      "aliases": [
+        "wont go",
+        "doesnt move",
+        "wont drive",
+        "doesnt run",
+        "broken down",
+        "breaks down",
+        "stopped running"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hissing",
+      "display": "Hissing",
+      "aliases": ["hiss", "hissing noise", "vacuum leak"],
+      "pop": 3
+    },
+    {
+      "id": "stuck-pop-up-headlight",
+      "display": "Stuck pop-up headlight",
+      "aliases": [
+        "popup headlight stuck",
+        "one headlight up",
+        "lazy headlight",
+        "winking headlight",
+        "headlight wont go up",
+        "headlight stuck",
+        "one eye open",
+        "headlight motor",
+        "headlights dont work",
+        "pop ups dont work",
+        "pop ups stuck"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hard-steering",
+      "display": "Hard steering",
+      "aliases": [
+        "stiff steering",
+        "heavy steering",
+        "steering stiff",
+        "hard to turn",
+        "no power steering",
+        "hard to steer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "loose-steering",
+      "display": "Loose steering",
+      "aliases": [
+        "steering play",
+        "sloppy steering",
+        "bad steering",
+        "wandering",
+        "play in the steering wheel",
+        "steering problems"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "milky-oil",
+      "display": "Milky oil",
+      "aliases": [
+        "milkshake oil",
+        "oil in coolant",
+        "coolant in oil",
+        "chocolate milk oil",
+        "milky dipstick",
+        "mixed fluids"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "burning-oil",
+      "display": "Burning oil",
+      "aliases": [
+        "oil consumption",
+        "using oil",
+        "oil burning",
+        "losing oil",
+        "eats oil",
+        "uses oil"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "flashing-check-engine-light",
+      "display": "Flashing check engine light",
+      "aliases": [
+        "flashing light",
+        "blinking check engine light",
+        "blinking light",
+        "flashing cel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "brakes-dont-work",
+      "display": "Brakes don't work",
+      "aliases": [
+        "no brakes",
+        "brake failure",
+        "brakes failed",
+        "wont stop",
+        "long stopping distance",
+        "cant stop",
+        "slow to stop"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "loud-exhaust",
+      "display": "Loud exhaust",
+      "aliases": [
+        "exhaust leak",
+        "loud",
+        "exhaust noise",
+        "hole in exhaust",
+        "louder than usual",
+        "louder exhaust"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "high-idle",
+      "display": "High idle",
+      "aliases": [
+        "idles high",
+        "high revs",
+        "revving by itself",
+        "racing engine",
+        "high rpm"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slow-cranking",
+      "display": "Slow cranking",
+      "aliases": [
+        "engine cranks slow",
+        "cranks but wont start",
+        "slow crank",
+        "weak crank"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "click-when-starting",
+      "display": "Click when starting",
+      "aliases": [
+        "one click",
+        "clicking starter",
+        "starter click",
+        "starter grinding",
+        "bad starter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ac-not-cold",
+      "display": "AC not cold",
+      "aliases": [
+        "no ac",
+        "ac doesnt work",
+        "ac broken",
+        "warm ac",
+        "ac blows hot",
+        "ac not working"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "no-heat",
+      "display": "No heat",
+      "aliases": [
+        "heater doesnt work",
+        "heat not working",
+        "cold heater",
+        "no heater"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "flat-tire",
+      "display": "Flat tire",
+      "aliases": [
+        "low tire pressure",
+        "tire pressure light",
+        "tpms light",
+        "low tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sagging-suspension",
+      "display": "Sagging suspension",
+      "aliases": [
+        "sitting low",
+        "uneven ride height",
+        "sagging",
+        "one side low",
+        "leaning",
+        "saggy springs",
+        "broken spring"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bouncy-ride",
+      "display": "Bouncy ride",
+      "aliases": [
+        "bouncing",
+        "blown shocks",
+        "bouncy",
+        "bad shocks",
+        "rough ride",
+        "bounces",
+        "leaking shocks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearing-noise",
+      "display": "Wheel bearing noise",
+      "aliases": [
+        "bad wheel bearing",
+        "wheel bearing hum",
+        "growling",
+        "roaring noise",
+        "wheel noise",
+        "growl"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rust",
+      "display": "Rust",
+      "aliases": [
+        "rust holes",
+        "rusty rocker panels",
+        "rusty frame",
+        "rusted frame rails",
+        "rusty",
+        "rust bubbles"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "popping-out-of-gear",
+      "display": "Popping out of gear",
+      "aliases": ["jumps out of gear", "pops out of gear", "falls out of gear"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-pedal-on-the-floor",
+      "display": "Clutch pedal on the floor",
+      "aliases": [
+        "clutch pedal sticks",
+        "clutch pedal stuck",
+        "no clutch",
+        "soft clutch pedal",
+        "clutch pedal goes to floor",
+        "clutch failure",
+        "spongy clutch",
+        "clutch wont engage"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clutch-chatter",
+      "display": "Clutch chatter",
+      "aliases": ["clutch judder", "clutch shudder", "clutch noise"],
+      "pop": 4
+    },
+    {
+      "id": "brake-pulsation",
+      "display": "Brake pulsation",
+      "aliases": [
+        "pulsing brakes",
+        "warped rotors",
+        "brake pedal pulsing",
+        "pulsating brakes",
+        "shaking when braking",
+        "brake shake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-drag",
+      "display": "Brake drag",
+      "aliases": [
+        "dragging brakes",
+        "stuck caliper",
+        "seized caliper",
+        "sticking brakes",
+        "hot wheels",
+        "hot brakes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parking-brake-wont-hold",
+      "display": "Parking brake won't hold",
+      "aliases": [
+        "handbrake doesnt work",
+        "parking brake fails",
+        "weak handbrake",
+        "e brake doesnt work"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "low-brake-fluid",
+      "display": "Low brake fluid",
+      "aliases": [
+        "brake fluid leak",
+        "leaking brake fluid",
+        "brake fluid light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dirty-oil",
+      "display": "Dirty oil",
+      "aliases": [
+        "black oil",
+        "sludge",
+        "oil sludge",
+        "metal in the oil",
+        "glitter in the oil",
+        "metal shavings"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "overdue-oil-change",
+      "display": "Overdue oil change",
+      "aliases": [
+        "oil change light",
+        "maintenance light",
+        "oil change due",
+        "high mileage",
+        "needs service",
+        "service light",
+        "mileage"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "airbag-light",
+      "display": "Airbag light",
+      "aliases": ["srs light", "airbag warning"],
+      "pop": 3
+    },
+    {
+      "id": "traction-control-light",
+      "display": "Traction control light",
+      "aliases": ["tcs light", "dsc light"],
+      "pop": 4
+    },
+    {
+      "id": "temperature-warning-light",
+      "display": "Temperature warning light",
+      "aliases": ["temp light", "coolant light", "temp warning light"],
+      "pop": 4
+    },
+    {
+      "id": "dead-gauges",
+      "display": "Dead gauges",
+      "aliases": [
+        "speedometer not working",
+        "broken speedometer",
+        "gauges not working",
+        "gauge doesnt work",
+        "tach not working",
+        "bouncing tachometer",
+        "temp gauge broken"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "electrical-problems",
+      "display": "Electrical problems",
+      "aliases": [
+        "electrical issues",
+        "electrical gremlins",
+        "wiring problems",
+        "blown fuse",
+        "fuses keep blowing",
+        "electrical",
+        "radio doesnt work"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "burnt-wire-smell",
+      "display": "Burnt wire smell",
+      "aliases": [
+        "electrical smell",
+        "electrical burning smell",
+        "plastic burning smell",
+        "burning plastic",
+        "burning rubber",
+        "burning rubber smell"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rotten-egg-smell",
+      "display": "Rotten egg smell",
+      "aliases": [
+        "sulfur smell",
+        "rotten eggs",
+        "bad catalytic converter",
+        "clogged cat"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-fumes-in-the-cabin",
+      "display": "Exhaust fumes in the cabin",
+      "aliases": [
+        "exhaust smell",
+        "fumes",
+        "smells like exhaust",
+        "exhaust fumes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "musty-smell",
+      "display": "Musty smell",
+      "aliases": ["mildew smell", "mold", "moldy smell", "mold smell"],
+      "pop": 4
+    },
+    {
+      "id": "soft-top-wont-close",
+      "display": "Soft top won't close",
+      "aliases": [
+        "roof stuck",
+        "top wont close",
+        "top wont go up",
+        "roof wont close",
+        "broken top",
+        "torn top",
+        "ripped top"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "windows-wont-roll-up",
+      "display": "Windows won't roll up",
+      "aliases": [
+        "window stuck",
+        "slow windows",
+        "window wont go up",
+        "broken window",
+        "windows dont work",
+        "slow power windows",
+        "windows",
+        "window wont roll down"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "door-wont-open",
+      "display": "Door won't open",
+      "aliases": [
+        "door stuck",
+        "door wont close",
+        "broken door handle",
+        "locks dont work"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "horn-doesnt-work",
+      "display": "Horn doesn't work",
+      "aliases": ["horn stuck", "broken horn", "no horn"],
+      "pop": 4
+    },
+    {
+      "id": "wipers-dont-work",
+      "display": "Wipers don't work",
+      "aliases": ["broken wipers", "wipers", "windshield wipers dont work"],
+      "pop": 4
+    },
+    {
+      "id": "turn-signals-blink-fast",
+      "display": "Turn signals blink fast",
+      "aliases": [
+        "fast blinker",
+        "hyperflash",
+        "blinkers dont work",
+        "turn signal broken",
+        "bulb out",
+        "tail light out"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "failed-emissions-test",
+      "display": "Failed emissions test",
+      "aliases": [
+        "failed inspection",
+        "fails smog",
+        "failed smog",
+        "failed emissions",
+        "failed mot",
+        "bad compression"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "code-reader-shows-a-code",
+      "display": "Code reader shows a code",
+      "aliases": [
+        "trouble code",
+        "error code",
+        "obd code",
+        "engine code",
+        "codes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "limp-mode",
+      "display": "Limp mode",
+      "aliases": ["limp home mode"],
+      "pop": 5
+    },
+    {
+      "id": "bogging-under-load",
+      "display": "Bogging under load",
+      "aliases": [
+        "bogs",
+        "bogs down",
+        "wont rev",
+        "rev limit",
+        "wont rev past",
+        "flat spot"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutch-wont-disengage",
+      "display": "Clutch won't disengage",
+      "aliases": ["dragging clutch", "clutch drag", "clutch wont release"],
+      "pop": 4
+    },
+    {
+      "id": "diff-whine",
+      "display": "Diff whine",
+      "aliases": [
+        "differential noise",
+        "rear end noise",
+        "diff noise",
+        "differential whine",
+        "noisy differential"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "driveshaft-clunk",
+      "display": "Driveshaft clunk",
+      "aliases": [
+        "drivetrain slop",
+        "clunk when shifting",
+        "clunk into gear",
+        "driveline clunk"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "timing-belt-due",
+      "display": "Timing belt due",
+      "aliases": [
+        "timing belt noise",
+        "old timing belt",
+        "timing chain rattle",
+        "broken timing belt",
+        "snapped belt",
+        "broken belt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bulging-tire",
+      "display": "Bulging tire",
+      "aliases": [
+        "cracked tires",
+        "tire bubble",
+        "sidewall bubble",
+        "old tires",
+        "dry rot"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parts-falling-off",
+      "display": "Parts falling off",
+      "aliases": [
+        "something fell off",
+        "parts fall off",
+        "falling apart",
+        "dragging parts",
+        "dragging exhaust",
+        "bumper falling off"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fire",
+      "display": "Fire",
+      "aliases": ["flames", "on fire", "car on fire", "engine fire"],
+      "pop": 4
+    },
+    {
+      "id": "crash-damage",
+      "display": "Crash damage",
+      "aliases": [
+        "accident",
+        "wreck",
+        "dent",
+        "bent frame",
+        "crash",
+        "bent wheel",
+        "curbed wheel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bubbling-coolant",
+      "display": "Bubbling coolant",
+      "aliases": [
+        "coolant bubbles",
+        "bubbles in radiator",
+        "blown head gasket",
+        "head gasket",
+        "boiling coolant",
+        "gurgling",
+        "gurgling dash"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "swollen-radiator-hose",
+      "display": "Swollen radiator hose",
+      "aliases": [
+        "brown radiator",
+        "browning radiator",
+        "cracked radiator",
+        "green radiator",
+        "cracked hose",
+        "collapsed hose"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "squeaky-clutch-pedal",
+      "display": "Squeaky clutch pedal",
+      "aliases": ["squeaky pedal", "squeaking clutch", "squeaking pedal"],
+      "pop": 4
+    },
+    {
+      "id": "chirping",
+      "display": "Chirping",
+      "aliases": [
+        "chirp",
+        "throwout bearing noise",
+        "release bearing noise",
+        "bearing noise"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dieseling",
+      "display": "Dieseling",
+      "aliases": ["run on", "runs after shutoff", "engine keeps running"],
+      "pop": 5
+    },
+    {
+      "id": "gut-feeling",
+      "display": "Gut feeling",
+      "aliases": [
+        "feels wrong",
+        "feels off",
+        "feels different",
+        "drives weird",
+        "doesnt feel right",
+        "feels funny"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "key-wont-turn",
+      "display": "Key won't turn",
+      "aliases": ["ignition stuck", "key stuck", "ignition switch"],
+      "pop": 4
+    },
+    {
+      "id": "sticky-throttle",
+      "display": "Sticky throttle",
+      "aliases": [
+        "stuck throttle",
+        "throttle sticks",
+        "sticky gas pedal",
+        "stuck gas pedal"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tire-rubbing",
+      "display": "Tire rubbing",
+      "aliases": [
+        "rubbing",
+        "scraping",
+        "wheel rub",
+        "rubbing noise",
+        "scraping noise"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "loose-exhaust",
+      "display": "Loose exhaust",
+      "aliases": [
+        "hanging exhaust",
+        "exhaust falling off",
+        "exhaust hanging low"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "whistling",
+      "display": "Whistling",
+      "aliases": ["whistle", "wind noise", "whistling noise"],
+      "pop": 4
+    },
+    {
+      "id": "leaking-power-steering-fluid",
+      "display": "Leaking power steering fluid",
+      "aliases": ["power steering leak", "low power steering fluid"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-slipping",
+      "display": "Transmission slipping",
+      "aliases": [
+        "slipping transmission",
+        "slipping gears",
+        "slips",
+        "gear slip",
+        "slipping",
+        "bad transmission"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel-off-center",
+      "display": "Steering wheel off center",
+      "aliases": [
+        "crooked steering wheel",
+        "steering wheel crooked",
+        "bent steering wheel",
+        "off center wheel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "crank-wobble",
+      "display": "Crank wobble",
+      "aliases": [
+        "crank pulley wobble",
+        "short nose crank",
+        "wobbling pulley",
+        "crankshaft wobble"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "blown-engine",
+      "display": "Blown engine",
+      "aliases": [
+        "engine failure",
+        "seized engine",
+        "explosion",
+        "blown motor",
+        "thrown rod",
+        "engine blew up",
+        "hole in the block"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "loose-wheel",
+      "display": "Loose wheel",
+      "aliases": [
+        "wheel fell off",
+        "missing lug nuts",
+        "wheel falling off",
+        "loose lug nuts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stiff-clutch-pedal",
+      "display": "Stiff clutch pedal",
+      "aliases": ["stiff clutch", "heavy clutch", "hard clutch"],
+      "pop": 4
+    },
+    {
+      "id": "it-just-died",
+      "display": "It just died",
+      "aliases": ["dead", "died", "it died", "dies while driving"],
+      "pop": 4
     }
-  ]
+  ],
+  "loose": true
 }

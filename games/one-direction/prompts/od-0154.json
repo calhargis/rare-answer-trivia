@@ -1,0 +1,1505 @@
+{
+  "id": "od-0154",
+  "text": "Name something you'd find backstage at a concert",
+  "tags": ["concert", "backstage", "tour-life"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "band",
+      "display": "Band",
+      "aliases": [
+        "band members",
+        "performers",
+        "singers",
+        "singer",
+        "artist",
+        "one direction",
+        "the boys",
+        "the talent",
+        "artists",
+        "headliner",
+        "the main act",
+        "backing singers",
+        "backup singers"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "security",
+      "display": "Security",
+      "aliases": [
+        "bouncer",
+        "bodyguard",
+        "bodyguards",
+        "security guards",
+        "security guard",
+        "guards"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "food",
+      "display": "Food",
+      "aliases": [
+        "catering",
+        "snacks",
+        "buffet",
+        "snack table",
+        "food table",
+        "craft services",
+        "catering table",
+        "free food",
+        "sushi",
+        "veggie platter",
+        "veggie tray",
+        "vegetables",
+        "salad",
+        "snack trays",
+        "chicken"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "dressing-room",
+      "display": "Dressing room",
+      "aliases": [
+        "dressing rooms",
+        "changing room",
+        "changing rooms",
+        "green room",
+        "trailer"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "costumes",
+      "display": "Costumes",
+      "aliases": [
+        "clothes",
+        "outfits",
+        "costume",
+        "wardrobe",
+        "clothing rack",
+        "stage clothes",
+        "outfit",
+        "clothes rail",
+        "costume rack",
+        "bras",
+        "underwear",
+        "socks",
+        "dresses"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": [
+        "water bottles",
+        "bottled water",
+        "bottles of water",
+        "water bottle"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "makeup",
+      "display": "Makeup",
+      "aliases": [
+        "make up",
+        "makeup kit",
+        "make up table",
+        "makeup table",
+        "foundation"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "makeup-artist",
+      "display": "Makeup artist",
+      "aliases": ["make up artist", "makeup artists", "mua"],
+      "pop": 2
+    },
+    {
+      "id": "mirrors",
+      "display": "Mirrors",
+      "aliases": [
+        "mirror",
+        "light up mirror",
+        "vanity",
+        "vanity mirror",
+        "mirror with lights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "microphones",
+      "display": "Microphones",
+      "aliases": ["mic", "microphone", "mics"],
+      "pop": 2
+    },
+    {
+      "id": "guitars",
+      "display": "Guitars",
+      "aliases": ["guitar", "bass guitar", "spare guitars"],
+      "pop": 2
+    },
+    {
+      "id": "instruments",
+      "display": "Instruments",
+      "aliases": ["musical instruments", "instrument"],
+      "pop": 2
+    },
+    {
+      "id": "crew",
+      "display": "Crew",
+      "aliases": [
+        "roadies",
+        "stage crew",
+        "staff",
+        "roadie",
+        "stagehands",
+        "crew members",
+        "techs",
+        "workers",
+        "stage hand",
+        "backstage crew",
+        "people running around"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fans",
+      "display": "Fans",
+      "aliases": [
+        "lucky fans",
+        "vip fans",
+        "fan",
+        "meet and greet fans",
+        "groupies",
+        "fangirls",
+        "screaming fans",
+        "crazy fans",
+        "crying fans"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "passes",
+      "display": "Passes",
+      "aliases": [
+        "backstage pass",
+        "backstage passes",
+        "vip pass",
+        "lanyard",
+        "lanyards",
+        "laminate",
+        "vip lanyard",
+        "access all areas pass",
+        "security passes",
+        "security pass"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drinks",
+      "display": "Drinks",
+      "aliases": [
+        "drink",
+        "soft drinks",
+        "coke",
+        "soda",
+        "fizzy drinks",
+        "juice",
+        "cola",
+        "pepsi",
+        "lemonade",
+        "hydration"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "alcohol",
+      "display": "Alcohol",
+      "aliases": [
+        "beer",
+        "champagne",
+        "wine",
+        "booze",
+        "vodka",
+        "whiskey",
+        "tequila",
+        "bar"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "couch",
+      "display": "Couch",
+      "aliases": ["sofa", "couches", "settee", "chairs", "chair", "seats"],
+      "pop": 2
+    },
+    {
+      "id": "manager",
+      "display": "Manager",
+      "aliases": ["band manager", "tour manager", "managers", "management"],
+      "pop": 2
+    },
+    {
+      "id": "cables",
+      "display": "Cables",
+      "aliases": [
+        "wires",
+        "cable",
+        "wire",
+        "cords",
+        "leads",
+        "extension cords",
+        "extension lead",
+        "wires everywhere"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": [
+        "speaker",
+        "amps",
+        "amp",
+        "amplifier",
+        "amplifiers",
+        "sound equipment",
+        "sound system",
+        "monitors",
+        "audio equipment"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lights",
+      "display": "Lights",
+      "aliases": [
+        "lighting",
+        "lighting equipment",
+        "spotlight",
+        "stage lights",
+        "spotlights",
+        "lightbulbs",
+        "bright lights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "props",
+      "display": "Props",
+      "aliases": ["prop", "stage props"],
+      "pop": 2
+    },
+    {
+      "id": "hair-stylist",
+      "display": "Hair stylist",
+      "aliases": [
+        "hairdresser",
+        "hair and makeup",
+        "hairstylist",
+        "stylist",
+        "stylists",
+        "barber"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drums",
+      "display": "Drums",
+      "aliases": ["drum kit", "drum set", "drumsticks"],
+      "pop": 3
+    },
+    {
+      "id": "flight-cases",
+      "display": "Flight cases",
+      "aliases": [
+        "cases",
+        "road cases",
+        "equipment cases",
+        "boxes",
+        "crates",
+        "trunks",
+        "equipment",
+        "gear",
+        "flight case",
+        "instrument cases",
+        "black boxes",
+        "black cases",
+        "big black boxes",
+        "boxes on wheels",
+        "boxes with wheels",
+        "big boxes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dancers",
+      "display": "Dancers",
+      "aliases": [
+        "backup dancers",
+        "dancer",
+        "backing dancers",
+        "back up dancers",
+        "dancers stretching",
+        "stretching"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "towels",
+      "display": "Towels",
+      "aliases": ["towel", "sweat towels", "towls", "towles"],
+      "pop": 3
+    },
+    {
+      "id": "flowers",
+      "display": "Flowers",
+      "aliases": ["bouquets", "flower", "roses", "bouquet"],
+      "pop": 3
+    },
+    {
+      "id": "setlist",
+      "display": "Setlist",
+      "aliases": ["set list", "setlists", "song list"],
+      "pop": 3
+    },
+    {
+      "id": "musicians",
+      "display": "Musicians",
+      "aliases": [
+        "backing band",
+        "drummer",
+        "guitarist",
+        "bassist",
+        "keyboard player",
+        "live band"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "opening-act",
+      "display": "Opening act",
+      "aliases": [
+        "support act",
+        "opener",
+        "support band",
+        "opening acts",
+        "5 seconds of summer",
+        "5sos",
+        "opening band",
+        "opening singer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tv",
+      "display": "TV",
+      "aliases": [
+        "monitor",
+        "television",
+        "screens",
+        "tv screen",
+        "screen",
+        "video monitor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "phone",
+      "display": "Phone",
+      "aliases": [
+        "phones",
+        "mobile phone",
+        "chargers",
+        "phone charger",
+        "charger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "walkie-talkies",
+      "display": "Walkie talkies",
+      "aliases": [
+        "walkie talkie",
+        "radios",
+        "headsets",
+        "radio",
+        "headset",
+        "two way radio",
+        "comms"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sound-engineer",
+      "display": "Sound engineer",
+      "aliases": [
+        "sound guy",
+        "sound technician",
+        "sound crew",
+        "sound desk",
+        "technicians",
+        "sound tech",
+        "soundboard",
+        "mixing desk"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "curtains",
+      "display": "Curtains",
+      "aliases": [
+        "curtain",
+        "drapes",
+        "black curtain",
+        "backdrop",
+        "blackout curtains"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nerves",
+      "display": "Nerves",
+      "aliases": [
+        "excitement",
+        "nervousness",
+        "stage fright",
+        "anxiety",
+        "chaos",
+        "adrenaline",
+        "stress",
+        "nervous singer",
+        "nervous performers",
+        "butterflies",
+        "nervous band",
+        "shouting",
+        "noise",
+        "yelling",
+        "loud noise"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "family",
+      "display": "Family",
+      "aliases": [
+        "family members",
+        "parents",
+        "mums",
+        "girlfriend",
+        "girlfriends",
+        "friends",
+        "wives",
+        "moms",
+        "mum",
+        "kids"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "celebrities",
+      "display": "Celebrities",
+      "aliases": [
+        "celebrity",
+        "famous people",
+        "celebs",
+        "famous friends",
+        "vips",
+        "vip guests"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "photographer",
+      "display": "Photographer",
+      "aliases": [
+        "photographers",
+        "cameras",
+        "camera",
+        "cameraman",
+        "camera crew",
+        "film crew",
+        "videographer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "press",
+      "display": "Press",
+      "aliases": [
+        "journalists",
+        "reporters",
+        "interviewers",
+        "media",
+        "journalist",
+        "interviewer",
+        "interview"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "toilets",
+      "display": "Toilets",
+      "aliases": [
+        "bathroom",
+        "toilet",
+        "restroom",
+        "bathrooms",
+        "portaloo",
+        "loo"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "merch",
+      "display": "Merch",
+      "aliases": ["merchandise", "t shirts", "boxes of merch", "band merch"],
+      "pop": 3
+    },
+    {
+      "id": "stage-manager",
+      "display": "Stage manager",
+      "aliases": ["production manager", "stage director", "show caller"],
+      "pop": 3
+    },
+    {
+      "id": "tour-bus",
+      "display": "Tour bus",
+      "aliases": [
+        "bus",
+        "tour buses",
+        "trucks",
+        "truck",
+        "van",
+        "lorries",
+        "cars"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fruit",
+      "display": "Fruit",
+      "aliases": [
+        "fruit bowl",
+        "fruit platter",
+        "bananas",
+        "grapes",
+        "fruit tray"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hair-products",
+      "display": "Hair products",
+      "aliases": [
+        "hairspray",
+        "hair spray",
+        "hair dryer",
+        "hairdryer",
+        "hair gel",
+        "curling iron",
+        "straighteners",
+        "hairbrush",
+        "brush",
+        "comb",
+        "hair curler",
+        "hair curlers",
+        "curlers",
+        "hair straightener"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "shoes",
+      "display": "Shoes",
+      "aliases": ["boots", "trainers", "sneakers", "heels", "high heels"],
+      "pop": 3
+    },
+    {
+      "id": "in-ear-monitors",
+      "display": "In-ear monitors",
+      "aliases": [
+        "in ears",
+        "earpieces",
+        "ear pieces",
+        "earpiece",
+        "in ear monitor",
+        "ear monitors"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pizza",
+      "display": "Pizza",
+      "aliases": [
+        "pizza boxes",
+        "takeaway",
+        "fast food",
+        "burgers",
+        "takeout",
+        "sandwiches",
+        "sandwich"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "door",
+      "display": "Door",
+      "aliases": [
+        "stage door",
+        "doors",
+        "fire exit",
+        "exit sign",
+        "exits",
+        "door with a star",
+        "emergency exit",
+        "emergency exits"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stairs",
+      "display": "Stairs",
+      "aliases": ["steps", "ramp", "stairs to the stage", "ladder", "ladders"],
+      "pop": 3
+    },
+    {
+      "id": "tea",
+      "display": "Tea",
+      "aliases": [
+        "coffee",
+        "honey tea",
+        "tea and honey",
+        "throat tea",
+        "honey",
+        "coffee machine",
+        "kettle",
+        "coffee maker"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hallways",
+      "display": "Hallways",
+      "aliases": [
+        "corridor",
+        "hallway",
+        "corridors",
+        "tunnel",
+        "tunnels",
+        "long corridors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "signs",
+      "display": "Signs",
+      "aliases": [
+        "sign",
+        "door signs",
+        "name signs",
+        "arrows",
+        "dressing room sign",
+        "room signs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gifts",
+      "display": "Gifts",
+      "aliases": [
+        "presents",
+        "fan gifts",
+        "gift basket",
+        "gift baskets",
+        "teddy bears",
+        "gift bags"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "posters",
+      "display": "Posters",
+      "aliases": [
+        "poster",
+        "pictures",
+        "photos",
+        "tour posters",
+        "tour poster",
+        "autographs",
+        "signed photos",
+        "concert poster",
+        "concert posters",
+        "band posters"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "schedule",
+      "display": "Schedule",
+      "aliases": [
+        "call sheet",
+        "running order",
+        "day sheet",
+        "timetable",
+        "show schedule",
+        "itinerary",
+        "clipboard"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["countdown clock", "timer", "clocks", "stopwatch"],
+      "pop": 4
+    },
+    {
+      "id": "gaffer-tape",
+      "display": "Gaffer tape",
+      "aliases": ["duct tape", "tape", "gaff tape", "floor tape", "glow tape"],
+      "pop": 4
+    },
+    {
+      "id": "fridge",
+      "display": "Fridge",
+      "aliases": ["mini fridge", "cooler", "ice", "ice bucket", "cool box"],
+      "pop": 4
+    },
+    {
+      "id": "candles",
+      "display": "Candles",
+      "aliases": [
+        "incense",
+        "scented candles",
+        "candle",
+        "lamps",
+        "lamp",
+        "mood lighting"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First aid kit",
+      "aliases": [
+        "medic",
+        "medics",
+        "paramedics",
+        "first aid",
+        "doctor",
+        "plasters",
+        "ice packs",
+        "medical team",
+        "nurse"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oxygen-tank",
+      "display": "Oxygen tank",
+      "aliases": ["oxygen", "oxygen mask"],
+      "pop": 4
+    },
+    {
+      "id": "throat-spray",
+      "display": "Throat spray",
+      "aliases": [
+        "cough drops",
+        "lozenges",
+        "throat lozenges",
+        "strepsils",
+        "vocalzone",
+        "inhaler",
+        "throat sweets"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vocal-coach",
+      "display": "Vocal coach",
+      "aliases": [
+        "vocal warm up",
+        "warm ups",
+        "vocal warm ups",
+        "singing coach",
+        "singing",
+        "warm up",
+        "warming up",
+        "singers practicing",
+        "singing practice",
+        "practising",
+        "rehearsing",
+        "rehearsal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "massage-table",
+      "display": "Massage table",
+      "aliases": [
+        "massage therapist",
+        "physio",
+        "massage",
+        "masseuse",
+        "physiotherapist"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sewing-kit",
+      "display": "Sewing kit",
+      "aliases": [
+        "safety pins",
+        "needle and thread",
+        "seamstress",
+        "sewing machine",
+        "costume repair"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "steamer",
+      "display": "Steamer",
+      "aliases": ["iron", "ironing board", "clothes steamer"],
+      "pop": 4
+    },
+    {
+      "id": "hangers",
+      "display": "Hangers",
+      "aliases": ["clothes hangers", "hanger"],
+      "pop": 4
+    },
+    {
+      "id": "trash",
+      "display": "Trash",
+      "aliases": [
+        "trash cans",
+        "bin",
+        "rubbish",
+        "bins",
+        "empty bottles",
+        "garbage",
+        "mess"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pyrotechnics",
+      "display": "Pyrotechnics",
+      "aliases": [
+        "fireworks",
+        "pyro",
+        "confetti",
+        "confetti cannon",
+        "confetti cannons",
+        "flames",
+        "flamethrowers",
+        "smoke machine",
+        "fog machine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "generators",
+      "display": "Generators",
+      "aliases": [
+        "power supply",
+        "generator",
+        "electrical equipment",
+        "power box",
+        "fuse box",
+        "electrics",
+        "plugs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "computers",
+      "display": "Computers",
+      "aliases": ["laptop", "laptops", "computer", "control panel"],
+      "pop": 4
+    },
+    {
+      "id": "toolbox",
+      "display": "Toolbox",
+      "aliases": ["tools", "toolkit", "hammer", "screwdriver", "screws"],
+      "pop": 4
+    },
+    {
+      "id": "forklift",
+      "display": "Forklift",
+      "aliases": [
+        "trolley",
+        "trolleys",
+        "carts",
+        "cart",
+        "golf cart",
+        "golf buggy",
+        "dolly"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "batteries",
+      "display": "Batteries",
+      "aliases": ["battery", "battery packs", "mic packs", "mic pack"],
+      "pop": 4
+    },
+    {
+      "id": "fire-extinguisher",
+      "display": "Fire extinguisher",
+      "aliases": ["fire extinguishers", "fire alarm"],
+      "pop": 4
+    },
+    {
+      "id": "hoist",
+      "display": "Hoist",
+      "aliases": [
+        "stage lift",
+        "lift",
+        "elevator",
+        "lifts",
+        "trapdoor",
+        "trap door",
+        "harness",
+        "hydraulic lift",
+        "wires for flying"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "scaffolding",
+      "display": "Scaffolding",
+      "aliases": [
+        "rigging",
+        "ropes",
+        "rope",
+        "metal poles",
+        "pulleys",
+        "trusses"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "piano",
+      "display": "Piano",
+      "aliases": ["keyboard", "keyboards", "grand piano"],
+      "pop": 4
+    },
+    {
+      "id": "guitar-picks",
+      "display": "Guitar picks",
+      "aliases": [
+        "plectrums",
+        "guitar strings",
+        "pick",
+        "plectrum",
+        "strings",
+        "guitar tuner",
+        "tuner",
+        "picks",
+        "spare strings",
+        "spare guitar strings"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "guitar-tech",
+      "display": "Guitar tech",
+      "aliases": ["instrument tech", "guitar technician"],
+      "pop": 4
+    },
+    {
+      "id": "lighting-technician",
+      "display": "Lighting technician",
+      "aliases": [
+        "lighting crew",
+        "lighting engineer",
+        "light technician",
+        "electrician",
+        "lighting tech",
+        "lighting guy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "promoter",
+      "display": "Promoter",
+      "aliases": [
+        "record label people",
+        "label executives",
+        "agent",
+        "publicist",
+        "agents",
+        "concert promoter",
+        "record label",
+        "producer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "runner",
+      "display": "Runner",
+      "aliases": [
+        "assistant",
+        "personal assistant",
+        "assistants",
+        "interns",
+        "intern",
+        "runners",
+        "pa"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chef",
+      "display": "Chef",
+      "aliases": ["caterers", "caterer", "cook"],
+      "pop": 4
+    },
+    {
+      "id": "driver",
+      "display": "Driver",
+      "aliases": ["bus driver", "truck driver", "drivers"],
+      "pop": 4
+    },
+    {
+      "id": "video-games",
+      "display": "Video games",
+      "aliases": [
+        "games",
+        "xbox",
+        "ping pong table",
+        "ping pong",
+        "table tennis",
+        "playstation",
+        "pool table",
+        "football",
+        "games console"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "meet-and-greet",
+      "display": "Meet and greet",
+      "aliases": [
+        "meet and greet area",
+        "meet and greet room",
+        "photo backdrop",
+        "fan photos",
+        "step and repeat",
+        "photo wall"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sharpies",
+      "display": "Sharpies",
+      "aliases": ["marker pen", "pens", "sharpie", "marker", "pen"],
+      "pop": 4
+    },
+    {
+      "id": "sweets",
+      "display": "Sweets",
+      "aliases": [
+        "candy",
+        "m&ms",
+        "bowl of m and ms",
+        "haribo",
+        "crisps",
+        "chips"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "table",
+      "display": "Table",
+      "aliases": ["tables", "folding tables", "desk", "folding chairs"],
+      "pop": 4
+    },
+    {
+      "id": "barriers",
+      "display": "Barriers",
+      "aliases": [
+        "barricades",
+        "barrier",
+        "fences",
+        "ropes and barriers",
+        "gates"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "perfume",
+      "display": "Perfume",
+      "aliases": ["deodorant", "cologne", "aftershave", "body spray"],
+      "pop": 4
+    },
+    {
+      "id": "glitter",
+      "display": "Glitter",
+      "aliases": [
+        "sequins",
+        "fake tan",
+        "eyeshadow",
+        "lipstick",
+        "powder",
+        "eyeliner",
+        "hair glitter",
+        "concealer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wigs",
+      "display": "Wigs",
+      "aliases": ["wig", "hats", "hat", "hair extensions"],
+      "pop": 4
+    },
+    {
+      "id": "quick-change-area",
+      "display": "Quick change area",
+      "aliases": [
+        "quick change booth",
+        "quick change room",
+        "quick change tent"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tissues",
+      "display": "Tissues",
+      "aliases": [
+        "baby wipes",
+        "makeup wipes",
+        "wipes",
+        "hand sanitiser",
+        "hand sanitizer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shower",
+      "display": "Shower",
+      "aliases": ["showers", "sink"],
+      "pop": 4
+    },
+    {
+      "id": "cigarettes",
+      "display": "Cigarettes",
+      "aliases": ["smoke", "smokers", "ashtray", "smoking area"],
+      "pop": 4
+    },
+    {
+      "id": "bags",
+      "display": "Bags",
+      "aliases": [
+        "suitcases",
+        "luggage",
+        "bag",
+        "suitcase",
+        "holdall",
+        "handbag"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lockers",
+      "display": "Lockers",
+      "aliases": [
+        "locker",
+        "storage",
+        "shelves",
+        "store room",
+        "storage room",
+        "cupboard"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fans-letters",
+      "display": "Fans' letters",
+      "aliases": ["letters", "cards", "fan mail", "good luck cards", "notes"],
+      "pop": 4
+    },
+    {
+      "id": "paparazzi",
+      "display": "Paparazzi",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dj",
+      "display": "DJ",
+      "aliases": ["dj decks", "dj booth", "dj equipment"],
+      "pop": 4
+    },
+    {
+      "id": "plants",
+      "display": "Plants",
+      "aliases": ["plant", "pot plants", "fake plants"],
+      "pop": 4
+    },
+    {
+      "id": "mic-stand",
+      "display": "Mic stand",
+      "aliases": [
+        "microphone stand",
+        "mic stands",
+        "microphone stands",
+        "guitar stands",
+        "guitar stand"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "popcorn",
+      "display": "Popcorn",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "costume-designer",
+      "display": "Costume designer",
+      "aliases": [
+        "wardrobe team",
+        "wardrobe manager",
+        "wardrobe assistant",
+        "tailor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "choreographer",
+      "display": "Choreographer",
+      "aliases": ["dance captain"],
+      "pop": 4
+    },
+    {
+      "id": "drum-tech",
+      "display": "Drum tech",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "coat-rack",
+      "display": "Coat rack",
+      "aliases": ["coats", "jackets", "hat rack"],
+      "pop": 4
+    },
+    {
+      "id": "chocolate",
+      "display": "Chocolate",
+      "aliases": ["chocolates", "chocolate bars"],
+      "pop": 4
+    },
+    {
+      "id": "cake",
+      "display": "Cake",
+      "aliases": ["cupcakes", "birthday cake", "donuts", "doughnuts"],
+      "pop": 4
+    },
+    {
+      "id": "stool",
+      "display": "Stool",
+      "aliases": ["stools", "bench", "benches"],
+      "pop": 4
+    },
+    {
+      "id": "air-freshener",
+      "display": "Air freshener",
+      "aliases": ["scent diffuser"],
+      "pop": 4
+    },
+    {
+      "id": "dressing-gown",
+      "display": "Dressing gown",
+      "aliases": ["robe", "dressing gowns", "robes"],
+      "pop": 4
+    },
+    {
+      "id": "guitar-pedals",
+      "display": "Guitar pedals",
+      "aliases": ["tuning pedals", "effects pedals", "pedals"],
+      "pop": 4
+    },
+    {
+      "id": "production-office",
+      "display": "Production office",
+      "aliases": ["office", "tour office"],
+      "pop": 4
+    },
+    {
+      "id": "blankets",
+      "display": "Blankets",
+      "aliases": ["blanket", "pillows", "cushions", "pillow"],
+      "pop": 4
+    },
+    {
+      "id": "side-of-the-stage",
+      "display": "Side of the stage",
+      "aliases": ["stage", "side stage", "wings", "back of the stage"],
+      "pop": 4
+    },
+    {
+      "id": "scripts",
+      "display": "Scripts",
+      "aliases": ["script", "cue cards"],
+      "pop": 4
+    },
+    {
+      "id": "rugs",
+      "display": "Rugs",
+      "aliases": [
+        "carpet",
+        "rug",
+        "mats",
+        "yoga mat",
+        "gym equipment",
+        "weights"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "energy-drinks",
+      "display": "Energy drinks",
+      "aliases": [
+        "gatorade",
+        "hydration drinks",
+        "red bull",
+        "electrolytes",
+        "energy drink",
+        "protein shake",
+        "lucozade",
+        "powerade",
+        "protein bars",
+        "coconut water"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "dogs",
+      "display": "Dogs",
+      "aliases": ["dog", "sniffer dog", "pet", "tour dog", "cat"],
+      "pop": 5
+    },
+    {
+      "id": "group-huddle",
+      "display": "Group huddle",
+      "aliases": [
+        "huddle",
+        "group hug",
+        "prayer circle",
+        "pre show ritual",
+        "prayer",
+        "high fives"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "teleprompter",
+      "display": "Teleprompter",
+      "aliases": ["autocue", "prompter"],
+      "pop": 5
+    },
+    {
+      "id": "washing-machine",
+      "display": "Washing machine",
+      "aliases": ["laundry", "dirty laundry", "tumble dryer"],
+      "pop": 5
+    },
+    {
+      "id": "cleaners",
+      "display": "Cleaners",
+      "aliases": ["janitor", "mop", "cleaner", "broom", "mop and bucket"],
+      "pop": 5
+    },
+    {
+      "id": "heaters",
+      "display": "Heaters",
+      "aliases": ["fans blowing", "air conditioning", "heater", "electric fan"],
+      "pop": 5
+    },
+    {
+      "id": "whiteboard",
+      "display": "Whiteboard",
+      "aliases": [
+        "noticeboard",
+        "notice board",
+        "seating plan",
+        "venue map",
+        "map",
+        "stage plan"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "ear-plugs",
+      "display": "Ear plugs",
+      "aliases": ["earplugs", "ear defenders"],
+      "pop": 5
+    },
+    {
+      "id": "wristbands",
+      "display": "Wristbands",
+      "aliases": ["wristband", "guest list", "tickets", "ticket"],
+      "pop": 5
+    },
+    {
+      "id": "high-vis-vests",
+      "display": "High vis vests",
+      "aliases": [
+        "hi vis",
+        "high vis",
+        "hard hat",
+        "hi vis jacket",
+        "hard hats",
+        "black t shirts"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "loading-bay",
+      "display": "Loading bay",
+      "aliases": ["loading dock", "roller door"],
+      "pop": 5
+    },
+    {
+      "id": "balloons",
+      "display": "Balloons",
+      "aliases": ["balloon"],
+      "pop": 5
+    },
+    {
+      "id": "humidifier",
+      "display": "Humidifier",
+      "aliases": ["steamer for voice", "vocal steamer"],
+      "pop": 5
+    },
+    {
+      "id": "vitamins",
+      "display": "Vitamins",
+      "aliases": ["medicine"],
+      "pop": 5
+    },
+    {
+      "id": "ice-bath",
+      "display": "Ice bath",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "scooter",
+      "display": "Scooter",
+      "aliases": ["bicycle", "bike", "skateboard"],
+      "pop": 5
+    }
+  ]
+}

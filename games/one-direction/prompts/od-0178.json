@@ -1,0 +1,1587 @@
+{
+  "id": "od-0178",
+  "text": "Name a feeling you get when a One Direction song comes on",
+  "tags": ["song-feelings", "fandom"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "happy",
+      "display": "Happy",
+      "aliases": [
+        "happiness",
+        "happier",
+        "feel happy",
+        "so happy",
+        "glad",
+        "cheerful",
+        "cheery"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "nostalgic",
+      "display": "Nostalgic",
+      "aliases": [
+        "nostalgia",
+        "nostalgia for 2012",
+        "throwback",
+        "memories",
+        "old memories",
+        "remembering",
+        "reminiscent",
+        "reminiscing"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "excited",
+      "display": "Excited",
+      "aliases": ["stoked", "excitement", "exciting", "so excited"],
+      "pop": 1
+    },
+    {
+      "id": "joy",
+      "display": "Joy",
+      "aliases": ["full of joy", "joyful", "joyous", "pure joy", "jolly"],
+      "pop": 1
+    },
+    {
+      "id": "like-dancing",
+      "display": "Like dancing",
+      "aliases": [
+        "wanting to dance",
+        "dancing",
+        "dance",
+        "want to dance",
+        "wanna dance",
+        "dancey",
+        "dancy",
+        "urge to dance",
+        "need to dance",
+        "groovy",
+        "like I want to dance",
+        "makes me want to dance",
+        "I want to dance"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "like-singing",
+      "display": "Like singing",
+      "aliases": [
+        "wanting to sing",
+        "like wanting to sing",
+        "like belting it out",
+        "singing",
+        "sing",
+        "want to sing",
+        "wanna sing",
+        "need to sing",
+        "sing along",
+        "urge to sing",
+        "like screaming the lyrics",
+        "singing along",
+        "like I want to sing",
+        "makes me want to sing",
+        "I want to sing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "love",
+      "display": "Love",
+      "aliases": [
+        "loved",
+        "loving",
+        "lovestruck",
+        "lovey dovey",
+        "lovely",
+        "loving it"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "young",
+      "display": "Young",
+      "aliases": [
+        "like a teen",
+        "teen",
+        "youthful",
+        "youth",
+        "like a kid again",
+        "like a kid",
+        "like a child",
+        "childish",
+        "young again",
+        "childlike",
+        "teenage",
+        "like a teenager",
+        "teenager",
+        "like I'm 13",
+        "childhood"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "sad",
+      "display": "Sad",
+      "aliases": [
+        "sad because they broke up",
+        "sad they broke up",
+        "sad that they split",
+        "grief",
+        "mourning",
+        "grieving",
+        "sadness",
+        "upset",
+        "a bit sad",
+        "down",
+        "unhappy",
+        "sorrow"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "energetic",
+      "display": "Energetic",
+      "aliases": [
+        "energy",
+        "energised",
+        "energized",
+        "full of energy",
+        "peppy",
+        "lively",
+        "hyper",
+        "bouncy"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "butterflies",
+      "display": "Butterflies",
+      "aliases": [
+        "butterflies in my stomach",
+        "giddy",
+        "giddiness",
+        "fluttery",
+        "tingly",
+        "tingles"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "emotional",
+      "display": "Emotional",
+      "aliases": [
+        "emotions",
+        "in my feelings",
+        "feels",
+        "all the feels",
+        "emo",
+        "overwhelmed with emotion"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "like-crying",
+      "display": "Like crying",
+      "aliases": [
+        "crying",
+        "cry",
+        "tearful",
+        "tears",
+        "teary",
+        "weepy",
+        "want to cry",
+        "happy tears",
+        "wanna cry",
+        "wanting to cry",
+        "like I want to cry",
+        "makes me want to cry",
+        "I want to cry",
+        "urge to cry"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fun",
+      "display": "Fun",
+      "aliases": ["playful", "having fun", "funny", "fun loving"],
+      "pop": 2
+    },
+    {
+      "id": "good",
+      "display": "Good",
+      "aliases": [
+        "feeling good",
+        "feels good",
+        "happy vibes",
+        "good vibes",
+        "good mood",
+        "nice"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "free",
+      "display": "Free",
+      "aliases": [
+        "freedom",
+        "carefree",
+        "liberated",
+        "freeing",
+        "wild and free"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "alive",
+      "display": "Alive",
+      "aliases": ["full of life", "living", "live"],
+      "pop": 2
+    },
+    {
+      "id": "warm",
+      "display": "Warm",
+      "aliases": [
+        "warmth",
+        "warm and fuzzy",
+        "fuzzy",
+        "warm fuzzies",
+        "cosy",
+        "cozy",
+        "warm inside"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "calm",
+      "display": "Calm",
+      "aliases": ["at ease", "content", "contentment"],
+      "pop": 2
+    },
+    {
+      "id": "confident",
+      "display": "Confident",
+      "aliases": ["confidence"],
+      "pop": 2
+    },
+    {
+      "id": "euphoric",
+      "display": "Euphoric",
+      "aliases": ["euphoria"],
+      "pop": 2
+    },
+    {
+      "id": "comfort",
+      "display": "Comfort",
+      "aliases": [
+        "like I'm at a sleepover",
+        "heart warming",
+        "heart warmed",
+        "comforted",
+        "comforting",
+        "comfortable",
+        "like a hug",
+        "homesick"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "beautiful",
+      "display": "Beautiful",
+      "aliases": [
+        "pretty",
+        "gorgeous",
+        "attractive",
+        "special",
+        "feel beautiful"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "longing",
+      "display": "Longing",
+      "aliases": [
+        "wistful",
+        "wistfulness",
+        "missing the old days",
+        "wish I could go back"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bittersweet",
+      "display": "Bittersweet",
+      "aliases": [
+        "happy and sad",
+        "happy sad",
+        "mixed emotions",
+        "mixed feelings",
+        "sweet and sad"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "obsessed",
+      "display": "Obsessed",
+      "aliases": ["obsession", "crazed", "fanatic"],
+      "pop": 3
+    },
+    {
+      "id": "romantic",
+      "display": "Romantic",
+      "aliases": ["romance"],
+      "pop": 3
+    },
+    {
+      "id": "crazy",
+      "display": "Crazy",
+      "aliases": [
+        "wild",
+        "mad",
+        "insane",
+        "unhinged",
+        "feral",
+        "going crazy",
+        "craziness"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "like-screaming",
+      "display": "Like screaming",
+      "aliases": [
+        "screaming",
+        "scream",
+        "want to scream",
+        "screamy",
+        "shouting",
+        "wanting to scream",
+        "wanna scream",
+        "like I want to scream",
+        "makes me want to scream",
+        "I want to scream",
+        "urge to scream"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "grateful",
+      "display": "Grateful",
+      "aliases": ["thankful", "gratitude", "appreciative", "appreciation"],
+      "pop": 3
+    },
+    {
+      "id": "hopeful",
+      "display": "Hopeful",
+      "aliases": ["hope"],
+      "pop": 3
+    },
+    {
+      "id": "proud",
+      "display": "Proud",
+      "aliases": ["pride", "proud of them"],
+      "pop": 3
+    },
+    {
+      "id": "upbeat",
+      "display": "Upbeat",
+      "aliases": [
+        "up",
+        "upbeat mood",
+        "perky",
+        "chipper",
+        "bubbly",
+        "bright",
+        "sunny",
+        "sunshine",
+        "lighthearted",
+        "light",
+        "sparkly"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "goosebumps",
+      "display": "Goosebumps",
+      "aliases": ["shivers", "tingling", "hairs stand up"],
+      "pop": 3
+    },
+    {
+      "id": "like-jumping",
+      "display": "Like jumping",
+      "aliases": [
+        "want to jump",
+        "jumping",
+        "jump",
+        "want to jump around",
+        "jumpy",
+        "like bouncing",
+        "jump around",
+        "wanting to jump",
+        "wanna jump",
+        "like I want to jump",
+        "makes me want to jump",
+        "I want to jump",
+        "urge to jump",
+        "wanting to jump around",
+        "wanna jump around",
+        "like I want to jump around",
+        "makes me want to jump around",
+        "I want to jump around",
+        "urge to jump around"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "like-partying",
+      "display": "Like partying",
+      "aliases": [
+        "party",
+        "party mood",
+        "partying",
+        "ready to party",
+        "festive",
+        "celebratory",
+        "like a party",
+        "celebrating"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smiley",
+      "display": "Smiley",
+      "aliases": [
+        "smiling",
+        "smile",
+        "like smiling",
+        "makes me smile",
+        "grinning",
+        "want to smile",
+        "wanting to smile",
+        "wanna smile",
+        "like I want to smile",
+        "makes me want to smile",
+        "I want to smile",
+        "urge to smile"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "delighted",
+      "display": "Delighted",
+      "aliases": ["delight", "pleased", "pleasure", "tickled", "tickled pink"],
+      "pop": 3
+    },
+    {
+      "id": "heartbroken",
+      "display": "Heartbroken",
+      "aliases": [
+        "heartbreak",
+        "heartache",
+        "broken",
+        "broken hearted",
+        "devastated",
+        "crushed",
+        "gutted"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "like-im-at-a-concert",
+      "display": "Like I'm at a concert",
+      "aliases": [
+        "concert feeling",
+        "at a concert",
+        "like a concert",
+        "being at a concert",
+        "front row"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "like-its-summer",
+      "display": "Like it's summer",
+      "aliases": [
+        "summer",
+        "summery",
+        "summer vibes",
+        "summertime",
+        "like the beach",
+        "summer feeling"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "like-its-2012-again",
+      "display": "Like it's 2012 again",
+      "aliases": [
+        "feeling 15 again",
+        "like I'm 15 again",
+        "like I'm 12 again",
+        "like I'm 14 again",
+        "like I'm in 2013",
+        "like i'm in high school again",
+        "memories of high school",
+        "back in high school",
+        "like it's 2012",
+        "2012",
+        "back in 2012",
+        "transported back",
+        "back in time",
+        "like I'm back in school",
+        "time travel",
+        "like it's 2013",
+        "back in middle school",
+        "taken back"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wonder",
+      "display": "Wonder",
+      "aliases": ["wonderment", "amazed by them", "marvel"],
+      "pop": 4
+    },
+    {
+      "id": "like-i-should-turn-it-off",
+      "display": "Like I should turn it off",
+      "aliases": [
+        "turn it off",
+        "like changing the station",
+        "skip it",
+        "want to change it",
+        "want to turn it off",
+        "wanting to change it",
+        "wanna change it",
+        "like I want to change it",
+        "makes me want to change it",
+        "I want to change it",
+        "urge to change it",
+        "wanting to turn it off",
+        "wanna turn it off",
+        "like I want to turn it off",
+        "makes me want to turn it off",
+        "I want to turn it off",
+        "urge to turn it off"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "like-hugging-someone",
+      "display": "Like hugging someone",
+      "aliases": [
+        "want to hug someone",
+        "like hugging",
+        "wanting to hug someone",
+        "wanna hug someone",
+        "like I want to hug someone",
+        "makes me want to hug someone",
+        "I want to hug someone",
+        "urge to hug someone"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "like-im-in-love-with-harry",
+      "display": "Like I'm in love with Harry",
+      "aliases": [
+        "love for Harry",
+        "loving Harry",
+        "missing Harry",
+        "love for the boys"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "like-i-know-every-word",
+      "display": "Like I know every word",
+      "aliases": [
+        "knowing every word",
+        "knowing all the words",
+        "I know all the words",
+        "word perfect"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "secretly-happy",
+      "display": "Secretly happy",
+      "aliases": [
+        "quietly happy",
+        "secretly pleased",
+        "ironic",
+        "ironically happy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tense",
+      "display": "Tense",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "enjoyment",
+      "display": "Enjoyment",
+      "aliases": ["enjoying", "I enjoy it", "enjoyable"],
+      "pop": 4
+    },
+    {
+      "id": "soothed",
+      "display": "Soothed",
+      "aliases": ["soothingly calm", "soothing"],
+      "pop": 4
+    },
+    {
+      "id": "chaotic",
+      "display": "Chaotic",
+      "aliases": ["chaos", "manic", "frantic", "frenzy", "frenzied"],
+      "pop": 4
+    },
+    {
+      "id": "girly",
+      "display": "Girly",
+      "aliases": [
+        "feminine",
+        "girlish",
+        "like a girl",
+        "girlhood",
+        "girl power",
+        "like a teenage girl",
+        "like a little girl"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "familiar",
+      "display": "Familiar",
+      "aliases": ["familiarity", "recognition"],
+      "pop": 4
+    },
+    {
+      "id": "confused",
+      "display": "Confused",
+      "aliases": ["confusion", "weird", "strange", "odd"],
+      "pop": 4
+    },
+    {
+      "id": "appreciated",
+      "display": "Appreciated",
+      "aliases": ["admired", "worthy", "noticed"],
+      "pop": 4
+    },
+    {
+      "id": "focused",
+      "display": "Focused",
+      "aliases": [
+        "motivated to work out",
+        "like working out",
+        "ready to work out",
+        "like running"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "superior",
+      "display": "Superior",
+      "aliases": ["smug", "vindicated", "right all along"],
+      "pop": 4
+    },
+    {
+      "id": "moved",
+      "display": "Moved",
+      "aliases": ["choked up", "touched", "lump in my throat"],
+      "pop": 4
+    },
+    {
+      "id": "homey",
+      "display": "Homey",
+      "aliases": ["sleepovers with friends"],
+      "pop": 4
+    },
+    {
+      "id": "clappy",
+      "display": "Clappy",
+      "aliases": ["clapping", "like clapping", "clap"],
+      "pop": 4
+    },
+    {
+      "id": "like-putting-it-on-repeat",
+      "display": "Like putting it on repeat",
+      "aliases": [
+        "play it again",
+        "want to replay it",
+        "like listening again",
+        "replay it",
+        "turn it up",
+        "turning it up",
+        "turn up the volume",
+        "like turning up the volume",
+        "wanting to replay it",
+        "wanna replay it",
+        "like I want to replay it",
+        "makes me want to replay it",
+        "I want to replay it",
+        "urge to replay it"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "embarrassed",
+      "display": "Embarrassed",
+      "aliases": ["embarrassment"],
+      "pop": 4
+    },
+    {
+      "id": "annoyed",
+      "display": "Annoyed",
+      "aliases": ["annoyance", "frustrated", "bothered"],
+      "pop": 4
+    },
+    {
+      "id": "bored",
+      "display": "Bored",
+      "aliases": ["boredom", "boring"],
+      "pop": 4
+    },
+    {
+      "id": "surprised",
+      "display": "Surprised",
+      "aliases": ["surprise"],
+      "pop": 4
+    },
+    {
+      "id": "friendly",
+      "display": "Friendly",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "understood",
+      "display": "Understood",
+      "aliases": ["seen", "heard", "validated", "accepted", "valued"],
+      "pop": 4
+    },
+    {
+      "id": "soft",
+      "display": "Soft",
+      "aliases": [
+        "gooey",
+        "mushy",
+        "melty",
+        "melting",
+        "like melting",
+        "tender",
+        "gentle",
+        "softness"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sentimental",
+      "display": "Sentimental",
+      "aliases": ["sentiment", "soppy", "sappy", "sentimentality"],
+      "pop": 4
+    },
+    {
+      "id": "passionate",
+      "display": "Passionate",
+      "aliases": ["passion", "intense", "intensity", "fired up", "fiery"],
+      "pop": 4
+    },
+    {
+      "id": "eager",
+      "display": "Eager",
+      "aliases": [
+        "anticipation",
+        "keen",
+        "enthusiastic",
+        "enthusiasm",
+        "can't wait",
+        "looking forward"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "satisfied",
+      "display": "Satisfied",
+      "aliases": [
+        "satisfaction",
+        "fulfilled",
+        "satisfying",
+        "complete",
+        "whole"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "relief",
+      "display": "Relief",
+      "aliases": [
+        "relieved",
+        "stress free",
+        "less stressed",
+        "destressed",
+        "stress relief",
+        "unburdened"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "restless",
+      "display": "Restless",
+      "aliases": [
+        "fidgety",
+        "can't sit still",
+        "antsy",
+        "toe tapping",
+        "foot tapping",
+        "like moving",
+        "moving"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dreamy",
+      "display": "Dreamy",
+      "aliases": ["daydreamy", "dreaming", "dreamlike", "daydreaming"],
+      "pop": 4
+    },
+    {
+      "id": "homesick-for-the-tour",
+      "display": "Homesick for the tour",
+      "aliases": [
+        "wanting to see them live",
+        "wish they'd tour",
+        "want to see them live",
+        "wanting a concert",
+        "like going to a concert",
+        "wanna see them live",
+        "like I want to see them live",
+        "makes me want to see them live",
+        "I want to see them live",
+        "urge to see them live"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "invincible",
+      "display": "Invincible",
+      "aliases": [
+        "unstoppable",
+        "untouchable",
+        "fearless",
+        "brave",
+        "courageous",
+        "courage",
+        "infinite",
+        "limitless"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "adrenaline",
+      "display": "Adrenaline",
+      "aliases": ["adrenaline rush", "high"],
+      "pop": 4
+    },
+    {
+      "id": "heart-racing",
+      "display": "Heart racing",
+      "aliases": [
+        "racing heart",
+        "heart pounding",
+        "heart skips a beat",
+        "heart beating fast",
+        "heart eyes",
+        "heart flutters"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "loyal",
+      "display": "Loyal",
+      "aliases": [
+        "loyalty",
+        "devoted",
+        "devotion",
+        "dedicated",
+        "faithful",
+        "supportive"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "entertained",
+      "display": "Entertained",
+      "aliases": [
+        "amused",
+        "entertaining",
+        "amusement",
+        "engaged",
+        "interested"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "admiration",
+      "display": "Admiration",
+      "aliases": [
+        "admiring",
+        "adoration",
+        "adoring",
+        "affection",
+        "affectionate",
+        "fond",
+        "fondness"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "reflective",
+      "display": "Reflective",
+      "aliases": [
+        "thoughtful",
+        "pensive",
+        "contemplative",
+        "thinking",
+        "reflection"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "overwhelmed",
+      "display": "Overwhelmed",
+      "aliases": ["overwhelming", "a lot", "overcome"],
+      "pop": 4
+    },
+    {
+      "id": "desperate",
+      "display": "Desperate",
+      "aliases": ["needy", "desperation"],
+      "pop": 4
+    },
+    {
+      "id": "melancholy",
+      "display": "Melancholy",
+      "aliases": [
+        "melancholic",
+        "blue",
+        "gloomy",
+        "moody",
+        "down in the dumps",
+        "melancholia"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lonely",
+      "display": "Lonely",
+      "aliases": ["loneliness", "alone"],
+      "pop": 4
+    },
+    {
+      "id": "pining-for-the-past",
+      "display": "Pining for the past",
+      "aliases": ["the good old days", "past", "simpler times"],
+      "pop": 4
+    },
+    {
+      "id": "rebellious",
+      "display": "Rebellious",
+      "aliases": [
+        "naughty",
+        "cheeky",
+        "mischievous",
+        "rebellion",
+        "cheekiness"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "like-rolling-my-eyes",
+      "display": "Like rolling my eyes",
+      "aliases": ["eye roll", "unimpressed"],
+      "pop": 5
+    },
+    {
+      "id": "like-cleaning",
+      "display": "Like cleaning",
+      "aliases": [
+        "like getting ready",
+        "like doing my hair",
+        "like cleaning my room"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "regret",
+      "display": "Regret",
+      "aliases": [
+        "regretful",
+        "remorse",
+        "I never saw them live",
+        "wish I saw them live"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "sweaty",
+      "display": "Sweaty",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ready-for-a-road-trip",
+      "display": "Ready for a road trip",
+      "aliases": ["road trip"],
+      "pop": 5
+    },
+    {
+      "id": "weightless",
+      "display": "Weightless",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "refreshed",
+      "display": "Refreshed",
+      "aliases": ["rejuvenated", "refreshing"],
+      "pop": 5
+    },
+    {
+      "id": "silly",
+      "display": "Silly",
+      "aliases": ["goofy", "daft", "silliness"],
+      "pop": 5
+    },
+    {
+      "id": "cool",
+      "display": "Cool",
+      "aliases": ["trendy", "cool again", "stylish"],
+      "pop": 5
+    },
+    {
+      "id": "old",
+      "display": "Old",
+      "aliases": ["ancient", "aged", "getting old", "I'm old"],
+      "pop": 5
+    },
+    {
+      "id": "flirty",
+      "display": "Flirty",
+      "aliases": ["flirtatious", "sexy"],
+      "pop": 5
+    },
+    {
+      "id": "flustered",
+      "display": "Flustered",
+      "aliases": ["blushing", "blush", "hot and bothered"],
+      "pop": 5
+    },
+    {
+      "id": "hungry",
+      "display": "Hungry",
+      "aliases": ["hunger"],
+      "pop": 5
+    },
+    {
+      "id": "tired",
+      "display": "Tired",
+      "aliases": ["sleepy", "exhausted", "sleepiness"],
+      "pop": 5
+    },
+    {
+      "id": "nervous",
+      "display": "Nervous",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "healing",
+      "display": "Healing",
+      "aliases": [
+        "healed",
+        "healing my inner child",
+        "inner child",
+        "therapeutic",
+        "cathartic",
+        "catharsis"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "pain",
+      "display": "Pain",
+      "aliases": ["hurt", "aching", "ache", "in pain"],
+      "pop": 5
+    },
+    {
+      "id": "guilty-pleasure",
+      "display": "Guilty pleasure",
+      "aliases": ["guilty", "guilt"],
+      "pop": 5
+    },
+    {
+      "id": "zen",
+      "display": "Zen",
+      "aliases": ["mindful", "present", "in the moment", "in the zone"],
+      "pop": 5
+    },
+    {
+      "id": "sweet",
+      "display": "Sweet",
+      "aliases": ["sweetness", "sweet feeling"],
+      "pop": 5
+    },
+    {
+      "id": "triumphant",
+      "display": "Triumphant",
+      "aliases": [
+        "victorious",
+        "winning",
+        "victory",
+        "like a winner",
+        "accomplished"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "jealous",
+      "display": "Jealous",
+      "aliases": ["jealousy", "envy", "envious"],
+      "pop": 5
+    },
+    {
+      "id": "curious",
+      "display": "Curious",
+      "aliases": ["intrigued", "curiosity"],
+      "pop": 5
+    },
+    {
+      "id": "distracted",
+      "display": "Distracted",
+      "aliases": ["distraction"],
+      "pop": 5
+    },
+    {
+      "id": "radiant",
+      "display": "Radiant",
+      "aliases": ["shiny"],
+      "pop": 5
+    },
+    {
+      "id": "like-a-popstar",
+      "display": "Like a popstar",
+      "aliases": [
+        "like a star",
+        "like I'm in a boy band",
+        "like a rockstar",
+        "like I'm in a music video",
+        "famous"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "harmonious",
+      "display": "Harmonious",
+      "aliases": ["in harmony", "in tune", "in sync", "harmony"],
+      "pop": 5
+    },
+    {
+      "id": "feverish",
+      "display": "Feverish",
+      "aliases": ["tingling with excitement", "fever"],
+      "pop": 5
+    },
+    {
+      "id": "vibing",
+      "display": "Vibing",
+      "aliases": ["vibey", "vibes", "in the vibe", "in the groove"],
+      "pop": 5
+    },
+    {
+      "id": "like-calling-my-best-friend",
+      "display": "Like calling my best friend",
+      "aliases": [
+        "wanting my best friend",
+        "call my friends",
+        "missing my friends",
+        "miss my friends"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "kindness",
+      "display": "Kindness",
+      "aliases": ["kind", "caring", "compassion", "care"],
+      "pop": 5
+    },
+    {
+      "id": "trust",
+      "display": "Trust",
+      "aliases": ["trusting", "faith", "reassured", "reassurance"],
+      "pop": 5
+    },
+    {
+      "id": "stuck-in-my-head",
+      "display": "Stuck in my head",
+      "aliases": ["catchy", "earworm"],
+      "pop": 5
+    },
+    {
+      "id": "safe",
+      "display": "Safe",
+      "aliases": ["safety", "secure"],
+      "pop": 3
+    },
+    {
+      "id": "at-home",
+      "display": "At home",
+      "aliases": ["like home", "home", "homely"],
+      "pop": 3
+    },
+    {
+      "id": "inspired",
+      "display": "Inspired",
+      "aliases": ["inspiration", "uplifted", "uplifting", "encouraged"],
+      "pop": 4
+    },
+    {
+      "id": "motivated",
+      "display": "Motivated",
+      "aliases": ["motivation", "productive"],
+      "pop": 4
+    },
+    {
+      "id": "optimistic",
+      "display": "Optimistic",
+      "aliases": ["optimism", "positive", "positivity"],
+      "pop": 4
+    },
+    {
+      "id": "pumped-up",
+      "display": "Pumped up",
+      "aliases": ["hyped", "hype", "pumped", "lit"],
+      "pop": 2
+    },
+    {
+      "id": "lucky",
+      "display": "Lucky",
+      "aliases": ["fortunate", "blessed"],
+      "pop": 4
+    },
+    {
+      "id": "amazing",
+      "display": "Amazing",
+      "aliases": [
+        "awesome",
+        "fantastic",
+        "wonderful",
+        "feeling great",
+        "great"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sassy",
+      "display": "Sassy",
+      "aliases": ["fierce", "main character", "main character energy", "bold"],
+      "pop": 4
+    },
+    {
+      "id": "powerful",
+      "display": "Powerful",
+      "aliases": ["strong", "empowered"],
+      "pop": 4
+    },
+    {
+      "id": "blissful",
+      "display": "Blissful",
+      "aliases": ["bliss", "on cloud nine", "cloud 9"],
+      "pop": 3
+    },
+    {
+      "id": "ecstatic",
+      "display": "Ecstatic",
+      "aliases": [
+        "ecstasy",
+        "elated",
+        "elation",
+        "overjoyed",
+        "over the moon",
+        "on top of the world"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "peaceful",
+      "display": "Peaceful",
+      "aliases": ["peace", "serene", "tranquil"],
+      "pop": 3
+    },
+    {
+      "id": "chill",
+      "display": "Chill",
+      "aliases": [
+        "chilled out",
+        "relaxed",
+        "relaxing",
+        "relaxation",
+        "laid back",
+        "mellow"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "missing-them",
+      "display": "Missing them",
+      "aliases": ["I miss them", "miss them", "miss"],
+      "pop": 3
+    },
+    {
+      "id": "yearning",
+      "display": "Yearning",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fangirling",
+      "display": "Fangirling",
+      "aliases": ["fangirl", "like a fangirl", "like fangirling"],
+      "pop": 3
+    },
+    {
+      "id": "in-love",
+      "display": "In love",
+      "aliases": [
+        "smitten",
+        "lovesick",
+        "swooning",
+        "swoon",
+        "swoony",
+        "infatuated",
+        "crush",
+        "crushing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cringe",
+      "display": "Cringe",
+      "aliases": ["cringey", "cringy", "awkward"],
+      "pop": 3
+    },
+    {
+      "id": "shy",
+      "display": "Shy",
+      "aliases": ["sheepish"],
+      "pop": 5
+    },
+    {
+      "id": "shocked",
+      "display": "Shocked",
+      "aliases": ["shock", "astonished"],
+      "pop": 4
+    },
+    {
+      "id": "wow",
+      "display": "Wow",
+      "aliases": ["amazed", "amazement", "in awe", "awe"],
+      "pop": 4
+    },
+    {
+      "id": "angry",
+      "display": "Angry",
+      "aliases": ["anger", "irritated", "irritation", "mad about it"],
+      "pop": 4
+    },
+    {
+      "id": "indifferent",
+      "display": "Indifferent",
+      "aliases": ["meh", "nothing", "numb", "uninterested"],
+      "pop": 4
+    },
+    {
+      "id": "connected",
+      "display": "Connected",
+      "aliases": [
+        "connection",
+        "belonging",
+        "like I belong",
+        "togetherness",
+        "together",
+        "part of something",
+        "community",
+        "unity",
+        "united",
+        "included"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "friendship",
+      "display": "Friendship",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "magical",
+      "display": "Magical",
+      "aliases": ["magic", "enchanted"],
+      "pop": 3
+    },
+    {
+      "id": "floating",
+      "display": "Floating",
+      "aliases": [
+        "floaty",
+        "flying",
+        "like flying",
+        "like I can fly",
+        "light as air"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buzzing",
+      "display": "Buzzing",
+      "aliases": ["buzz", "buzzed", "buzzin"],
+      "pop": 3
+    },
+    {
+      "id": "electric",
+      "display": "Electric",
+      "aliases": ["electrified"],
+      "pop": 4
+    },
+    {
+      "id": "thrilled",
+      "display": "Thrilled",
+      "aliases": ["thrill"],
+      "pop": 3
+    },
+    {
+      "id": "rush",
+      "display": "Rush",
+      "aliases": [
+        "rush of happiness",
+        "serotonin",
+        "serotonin rush",
+        "serotonin boost",
+        "dopamine",
+        "dopamine rush",
+        "dopamine hit",
+        "endorphins",
+        "endorphin rush"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "speechless",
+      "display": "Speechless",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hate",
+      "display": "Hate",
+      "aliases": [
+        "hatred",
+        "disgust",
+        "disgusted",
+        "dread",
+        "horror",
+        "tired of it",
+        "disappointed",
+        "disappointment"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "giggly",
+      "display": "Giggly",
+      "aliases": ["giggling", "laughing", "laugh", "like laughing"],
+      "pop": 4
+    },
+    {
+      "id": "awake",
+      "display": "Awake",
+      "aliases": ["woken up", "revived", "recharged"],
+      "pop": 5
+    },
+    {
+      "id": "anxious",
+      "display": "Anxious",
+      "aliases": ["anxiety", "on edge", "jittery", "nerves"],
+      "pop": 4
+    },
+    {
+      "id": "escapism",
+      "display": "Escapism",
+      "aliases": ["escape", "forget my problems", "escaping", "carried away"],
+      "pop": 4
+    },
+    {
+      "id": "innocent",
+      "display": "Innocent",
+      "aliases": ["innocence", "pure", "wholesome"],
+      "pop": 5
+    },
+    {
+      "id": "glowing",
+      "display": "Glowing",
+      "aliases": ["glowy", "glow"],
+      "pop": 4
+    },
+    {
+      "id": "addicted",
+      "display": "Addicted",
+      "aliases": ["hooked", "addiction"],
+      "pop": 4
+    },
+    {
+      "id": "hot",
+      "display": "Hot",
+      "aliases": ["heat"],
+      "pop": 4
+    },
+    {
+      "id": "stressed",
+      "display": "Stressed",
+      "aliases": ["stress", "pressure"],
+      "pop": 4
+    },
+    {
+      "id": "dancing-around-my-room",
+      "display": "Dancing around my room",
+      "aliases": ["dance around my room", "dancing in my room"],
+      "pop": 4
+    },
+    {
+      "id": "like-headbanging",
+      "display": "Like headbanging",
+      "aliases": ["headbanging", "head bopping", "bopping"],
+      "pop": 4
+    },
+    {
+      "id": "swaying",
+      "display": "Swaying",
+      "aliases": ["like swaying", "sway"],
+      "pop": 4
+    },
+    {
+      "id": "like-driving-with-the-windows-down",
+      "display": "Like driving with the windows down",
+      "aliases": [
+        "like driving",
+        "windows down",
+        "like going for a drive",
+        "drive"
+      ],
+      "pop": 4
+    }
+  ]
+}

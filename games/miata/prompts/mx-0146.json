@@ -1,191 +1,1037 @@
 {
   "id": "mx-0146",
-  "text": "Name a part of a Miata soft top, hardtop or retractable roof",
+  "text": "Name a part of a Miata's roof (soft top, hardtop or power top)",
   "tags": ["roof", "bodies"],
+  "loose": true,
   "answers": [
     {
       "id": "soft-top",
       "display": "Soft top",
-      "aliases": ["convertible top", "ragtop", "top"],
+      "aliases": [
+        "convertible top",
+        "ragtop",
+        "top",
+        "roof",
+        "rag top",
+        "canvas top",
+        "fabric roof",
+        "softtop",
+        "hood",
+        "cabriolet top",
+        "folding top"
+      ],
       "pop": 1
     },
     {
       "id": "hardtop",
       "display": "Hardtop",
-      "aliases": ["removable hardtop", "hard top"],
+      "aliases": [
+        "removable hardtop",
+        "hard top",
+        "hard roof",
+        "detachable hardtop",
+        "OEM hardtop",
+        "factory hardtop"
+      ],
       "pop": 1
     },
     {
       "id": "rear-window",
       "display": "Rear window",
-      "aliases": ["back window"],
+      "aliases": [
+        "back window",
+        "window",
+        "back glass",
+        "rear windscreen",
+        "rear screen"
+      ],
       "pop": 1
     },
     {
       "id": "glass-rear-window",
       "display": "Glass rear window",
-      "aliases": ["glass window"],
+      "aliases": ["glass window", "glass", "rear glass"],
       "pop": 2
     },
     {
       "id": "plastic-rear-window",
       "display": "Plastic rear window",
-      "aliases": ["vinyl window", "vinyl rear window", "plastic window"],
+      "aliases": [
+        "vinyl window",
+        "vinyl rear window",
+        "plastic window",
+        "plastic back window",
+        "clear vinyl"
+      ],
       "pop": 2
     },
     {
       "id": "zipper",
       "display": "Zipper",
-      "aliases": ["rear window zipper", "zip-out window"],
+      "aliases": [
+        "rear window zipper",
+        "zip-out window",
+        "zip",
+        "zippers",
+        "back window zipper"
+      ],
       "pop": 2
     },
     {
       "id": "rear-window-defroster",
       "display": "Rear window defroster",
-      "aliases": ["defroster", "defogger", "defrost"],
+      "aliases": [
+        "defroster",
+        "defogger",
+        "defrost",
+        "grid lines",
+        "defroster grid",
+        "rear defrost",
+        "defogger lines",
+        "heated rear window",
+        "defroster lines",
+        "rear defogger",
+        "heating element"
+      ],
       "pop": 2
     },
     {
       "id": "top-latches",
       "display": "Top latches",
-      "aliases": ["latches", "header latches", "latch"],
+      "aliases": [
+        "latches",
+        "header latches",
+        "latch",
+        "roof latches",
+        "clamps",
+        "clips",
+        "roof clips",
+        "top clips",
+        "locks",
+        "roof lock",
+        "top clamps",
+        "windshield latches",
+        "front latches",
+        "lock",
+        "clasp",
+        "clasps",
+        "clamp"
+      ],
       "pop": 1
     },
     {
       "id": "center-latch",
       "display": "Center latch",
-      "aliases": ["single latch", "center handle"],
+      "aliases": [
+        "single latch",
+        "center handle",
+        "centre latch",
+        "main latch"
+      ],
       "pop": 4,
       "note": "NC and ND"
     },
     {
       "id": "header-rail",
       "display": "Header rail",
-      "aliases": ["header", "front header", "header bow"],
+      "aliases": [
+        "header",
+        "front header",
+        "header bow",
+        "front rail",
+        "front bow",
+        "header panel",
+        "windshield header",
+        "front edge"
+      ],
       "pop": 3
     },
     {
       "id": "top-frame",
       "display": "Top frame",
-      "aliases": ["frame"],
+      "aliases": [
+        "frame",
+        "metal frame",
+        "roof frame",
+        "soft top frame",
+        "skeleton",
+        "convertible frame",
+        "structure"
+      ],
       "pop": 2
     },
     {
       "id": "bows",
       "display": "Bows",
-      "aliases": ["top bows"],
+      "aliases": [
+        "top bows",
+        "bow",
+        "support bows",
+        "crossbars",
+        "cross bars",
+        "roof bows",
+        "ribs",
+        "main bow",
+        "rods",
+        "poles",
+        "supports",
+        "metal bars",
+        "bars",
+        "bar",
+        "metal bar",
+        "tension rod",
+        "tension rods",
+        "tension bar",
+        "support bar",
+        "number 3 bow",
+        "bow 3",
+        "number 2 bow",
+        "3 bow"
+      ],
       "pop": 3
     },
     {
       "id": "fabric",
       "display": "Fabric",
-      "aliases": ["cloth", "canvas", "cloth top"],
+      "aliases": [
+        "cloth",
+        "canvas",
+        "cloth top",
+        "material",
+        "mohair",
+        "top material",
+        "stayfast",
+        "canvas fabric",
+        "textile",
+        "twill",
+        "haartz"
+      ],
       "pop": 2
     },
     {
       "id": "vinyl",
       "display": "Vinyl",
-      "aliases": ["vinyl top"],
+      "aliases": [
+        "vinyl top",
+        "plastic",
+        "pvc",
+        "leather",
+        "faux leather",
+        "vinyl fabric"
+      ],
       "pop": 2
     },
     {
       "id": "drain-holes",
       "display": "Drain holes",
-      "aliases": ["drain hole"],
+      "aliases": [
+        "drain hole",
+        "drains",
+        "drain",
+        "drainage",
+        "drainage holes"
+      ],
       "pop": 3
     },
     {
       "id": "drain-tubes",
       "display": "Drain tubes",
-      "aliases": ["drain tube", "drain hoses"],
+      "aliases": ["drain tube", "drain hoses", "drain pipes", "tubes"],
       "pop": 2
     },
     {
       "id": "weatherstripping",
       "display": "Weatherstripping",
-      "aliases": ["seals", "weatherstrip", "rubber seals", "weather seals"],
+      "aliases": [
+        "seals",
+        "weatherstrip",
+        "rubber seals",
+        "weather seals",
+        "seal",
+        "rubber",
+        "rubber seal",
+        "gasket",
+        "rubber strip",
+        "weather stripping",
+        "rubber stripping",
+        "gaskets",
+        "trim seal",
+        "rubbers"
+      ],
       "pop": 2
     },
     {
       "id": "top-boot",
       "display": "Top boot",
-      "aliases": ["boot cover", "boot"],
+      "aliases": [
+        "boot cover",
+        "boot",
+        "roof cover",
+        "top cover",
+        "soft top cover",
+        "convertible boot",
+        "folded top cover"
+      ],
       "pop": 3
     },
     {
       "id": "tonneau-cover",
       "display": "Tonneau cover",
-      "aliases": ["tonneau"],
+      "aliases": ["tonneau", "tonneau cover panel", "tonneau panel"],
       "pop": 3
     },
     {
       "id": "rain-rails",
       "display": "Rain rails",
-      "aliases": ["rain rail"],
+      "aliases": ["rain rail", "rain gutter", "gutter", "rain rail seal"],
       "pop": 4
     },
     {
       "id": "top-storage-well",
       "display": "Top storage well",
-      "aliases": ["top well", "storage well"],
+      "aliases": [
+        "top well",
+        "storage well",
+        "parcel shelf",
+        "roof storage",
+        "storage compartment",
+        "roof compartment",
+        "storage area"
+      ],
       "pop": 4
     },
     {
       "id": "snaps",
       "display": "Snaps",
-      "aliases": ["boot snaps"],
+      "aliases": [
+        "boot snaps",
+        "buttons",
+        "snap buttons",
+        "poppers",
+        "press studs",
+        "button snaps",
+        "fasteners"
+      ],
       "pop": 4
     },
     {
       "id": "hardtop-mounting-bolts",
       "display": "Hardtop mounting bolts",
-      "aliases": ["hardtop bolts", "hardtop clamps"],
+      "aliases": [
+        "hardtop bolts",
+        "hardtop clamps",
+        "bolts",
+        "mounting bolts",
+        "bolt",
+        "hardtop hardware",
+        "hardware",
+        "frost bolts",
+        "carriage bolts",
+        "hardtop screws"
+      ],
       "pop": 4
     },
     {
       "id": "headliner",
       "display": "Headliner",
-      "aliases": ["hardtop headliner"],
+      "aliases": [
+        "hardtop headliner",
+        "head liner",
+        "liner",
+        "lining",
+        "inner lining",
+        "ceiling",
+        "roof lining",
+        "inside fabric"
+      ],
       "pop": 4
     },
     {
       "id": "retractable-roof-panels",
       "display": "Retractable roof panels",
-      "aliases": ["roof panels", "RF roof panels", "roof panel"],
+      "aliases": [
+        "roof panels",
+        "RF roof panels",
+        "roof panel",
+        "panels",
+        "targa panel",
+        "roof section",
+        "targa top",
+        "panel"
+      ],
       "pop": 3
     },
     {
       "id": "buttresses",
       "display": "Buttresses",
-      "aliases": ["flying buttresses", "sail panels", "fastback buttresses"],
+      "aliases": [
+        "flying buttresses",
+        "sail panels",
+        "fastback buttresses",
+        "fastback",
+        "rear buttresses",
+        "sail panel"
+      ],
       "pop": 3,
       "note": "RF"
     },
     {
       "id": "roof-switch",
       "display": "Roof switch",
-      "aliases": ["top switch", "roof button"],
+      "aliases": [
+        "top switch",
+        "roof button",
+        "switch",
+        "button",
+        "roof control",
+        "open close button"
+      ],
       "pop": 3
     },
     {
       "id": "roof-motor",
       "display": "Roof motor",
-      "aliases": ["PRHT motor", "RF motor", "top motor"],
+      "aliases": [
+        "PRHT motor",
+        "RF motor",
+        "top motor",
+        "motor",
+        "motors",
+        "electric motor",
+        "roof motors",
+        "actuator",
+        "power motor"
+      ],
       "pop": 3
     },
     {
       "id": "power-retractable-hard-top",
       "display": "Power Retractable Hard Top",
-      "aliases": ["PRHT", "retractable hardtop"],
+      "aliases": [
+        "PRHT",
+        "retractable hardtop",
+        "power hardtop",
+        "retractable roof",
+        "power top",
+        "folding hardtop",
+        "retractable hard roof"
+      ],
       "pop": 2,
       "note": "NC"
     },
     {
       "id": "retractable-fastback",
       "display": "Retractable Fastback",
-      "aliases": ["RF"],
+      "aliases": ["RF", "RF roof", "RF top"],
       "pop": 2,
       "note": "ND"
+    },
+    {
+      "id": "latch-handles",
+      "display": "Latch handles",
+      "aliases": [
+        "handle",
+        "handles",
+        "lever",
+        "levers",
+        "latch lever",
+        "pull handle",
+        "grab handle",
+        "top handle"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "latch-hooks",
+      "display": "Latch hooks",
+      "aliases": [
+        "hook",
+        "hooks",
+        "latch hook",
+        "J-hook",
+        "J hooks",
+        "front hook",
+        "front hooks",
+        "hook latch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "striker-plates",
+      "display": "Striker plates",
+      "aliases": [
+        "striker",
+        "strikers",
+        "strike plate",
+        "catches",
+        "catch",
+        "latch strikers"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "latch-safety-button",
+      "display": "Latch safety button",
+      "aliases": [
+        "lock button",
+        "safety catch",
+        "red button",
+        "latch lock",
+        "release button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hinges",
+      "display": "Hinges",
+      "aliases": [
+        "hinge",
+        "pivots",
+        "pivot",
+        "joints",
+        "pivot points",
+        "folding joints"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seams",
+      "display": "Seams",
+      "aliases": ["seam", "seam tape"],
+      "pop": 3
+    },
+    {
+      "id": "stitching",
+      "display": "Stitching",
+      "aliases": ["stitches", "thread", "sewing", "threads"],
+      "pop": 3
+    },
+    {
+      "id": "tension-cables",
+      "display": "Tension cables",
+      "aliases": [
+        "cables",
+        "cable",
+        "side cables",
+        "side tension cables",
+        "wires",
+        "wire"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tension-straps",
+      "display": "Tension straps",
+      "aliases": [
+        "straps",
+        "strap",
+        "elastic straps",
+        "webbing straps",
+        "webbing",
+        "elastic"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "side-rails",
+      "display": "Side rails",
+      "aliases": [
+        "rails",
+        "side rail",
+        "side frame rails",
+        "roof rails",
+        "roof rail"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "side-arms",
+      "display": "Side arms",
+      "aliases": [
+        "arms",
+        "arm",
+        "linkage",
+        "links",
+        "link arms",
+        "scissor arms",
+        "folding arms",
+        "linkages"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "header-seal",
+      "display": "Header seal",
+      "aliases": ["front seal", "windshield seal", "front header seal"],
+      "pop": 4
+    },
+    {
+      "id": "side-window-seals",
+      "display": "Side window seals",
+      "aliases": [
+        "window seals",
+        "window seal",
+        "door seals",
+        "door seal",
+        "door window seal",
+        "side seals"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "a-pillar-seals",
+      "display": "A-pillar seals",
+      "aliases": [
+        "A-pillar",
+        "A-pillar weatherstrip",
+        "pillar seal",
+        "A pillar trim"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "quarter-window-seal",
+      "display": "Quarter window seal",
+      "aliases": ["quarter seal", "corner seals", "rear corner seal"],
+      "pop": 4
+    },
+    {
+      "id": "rear-retaining-rails",
+      "display": "Rear retaining rails",
+      "aliases": [
+        "retainer",
+        "retaining bracket",
+        "retaining strip",
+        "rear rail",
+        "retainer rails",
+        "rear retainer",
+        "mounting rail"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mounting-studs",
+      "display": "Mounting studs",
+      "aliases": [
+        "studs",
+        "stud",
+        "nuts",
+        "nuts and bolts",
+        "10mm nuts",
+        "nut"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rivets",
+      "display": "Rivets",
+      "aliases": ["rivet", "pop rivets"],
+      "pop": 4
+    },
+    {
+      "id": "staples",
+      "display": "Staples",
+      "aliases": ["staple", "tacks"],
+      "pop": 4
+    },
+    {
+      "id": "velcro",
+      "display": "Velcro",
+      "aliases": ["velcro strips", "hook and loop"],
+      "pop": 4
+    },
+    {
+      "id": "glue",
+      "display": "Glue",
+      "aliases": ["adhesive", "contact cement", "sealant"],
+      "pop": 4
+    },
+    {
+      "id": "screws",
+      "display": "Screws",
+      "aliases": ["screw", "frame screws"],
+      "pop": 4
+    },
+    {
+      "id": "tack-strip",
+      "display": "Tack strip",
+      "aliases": ["tack rail", "tacking strip"],
+      "pop": 4
+    },
+    {
+      "id": "rear-bow",
+      "display": "Rear bow",
+      "aliases": ["back bow", "fifth bow", "number 4 bow"],
+      "pop": 4
+    },
+    {
+      "id": "pivot-bolts",
+      "display": "Pivot bolts",
+      "aliases": ["hinge bolts", "frame bolts"],
+      "pop": 4
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["bushing", "plastic bushings", "washers"],
+      "pop": 4
+    },
+    {
+      "id": "pads",
+      "display": "Pads",
+      "aliases": [
+        "padding",
+        "roof pads",
+        "foam",
+        "pad",
+        "insulation",
+        "foam padding",
+        "sound insulation",
+        "sound deadening"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-quarter-panels",
+      "display": "Rear quarter panels",
+      "aliases": [
+        "sides",
+        "quarters",
+        "sail",
+        "side panel",
+        "rear quarter",
+        "corner",
+        "corners",
+        "C-pillar"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "defroster-connector",
+      "display": "Defroster connector",
+      "aliases": [
+        "defroster plug",
+        "defrost connector",
+        "plug",
+        "wiring plug",
+        "connector"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wiring-harness",
+      "display": "Wiring harness",
+      "aliases": [
+        "wiring",
+        "electrical",
+        "electronics",
+        "harness",
+        "roof wiring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-side-latches",
+      "display": "Hardtop side latches",
+      "aliases": [
+        "side latches",
+        "hardtop side latch",
+        "side brackets",
+        "side strikers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-front-latches",
+      "display": "Hardtop front latches",
+      "aliases": ["hardtop latch", "hardtop latches"],
+      "pop": 4
+    },
+    {
+      "id": "frankenstein-bolts",
+      "display": "Frankenstein bolts",
+      "aliases": ["frankenstein hardware", "deck plates", "rear deck bolts"],
+      "pop": 4,
+      "note": "hold the rear of a hardtop"
+    },
+    {
+      "id": "hardtop-brackets",
+      "display": "Hardtop brackets",
+      "aliases": [
+        "brackets",
+        "bracket",
+        "mounts",
+        "mounting brackets",
+        "mounting points",
+        "mount"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-shell",
+      "display": "Hardtop shell",
+      "aliases": [
+        "shell",
+        "fiberglass",
+        "fibreglass",
+        "fiberglass shell",
+        "SMC shell",
+        "composite",
+        "carbon fiber"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-seal",
+      "display": "Hardtop seal",
+      "aliases": ["hardtop weatherstrip", "hardtop rubber"],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-trim",
+      "display": "Hardtop trim",
+      "aliases": ["trim", "chrome trim", "moulding", "molding", "trim strip"],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-spoiler",
+      "display": "Hardtop spoiler",
+      "aliases": ["roof spoiler", "spoiler", "wing"],
+      "pop": 4
+    },
+    {
+      "id": "paint",
+      "display": "Paint",
+      "aliases": ["clear coat", "body color paint", "roof paint"],
+      "pop": 3
+    },
+    {
+      "id": "dome-light",
+      "display": "Dome light",
+      "aliases": ["interior light", "light", "map light"],
+      "pop": 4
+    },
+    {
+      "id": "window-tint",
+      "display": "Window tint",
+      "aliases": ["tint", "tinted window"],
+      "pop": 4
+    },
+    {
+      "id": "rain-channel",
+      "display": "Rain channel",
+      "aliases": [
+        "channel",
+        "channels",
+        "water channel",
+        "drip rail",
+        "drip channel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-deck-lid",
+      "display": "Rear deck lid",
+      "aliases": [
+        "deck lid",
+        "deck cover",
+        "roof lid",
+        "rear deck",
+        "decklid",
+        "tonneau lid"
+      ],
+      "pop": 4,
+      "note": "PRHT and RF"
+    },
+    {
+      "id": "front-roof-panel",
+      "display": "Front roof panel",
+      "aliases": ["front panel"],
+      "pop": 4
+    },
+    {
+      "id": "middle-roof-panel",
+      "display": "Middle roof panel",
+      "aliases": ["middle panel", "center panel"],
+      "pop": 4
+    },
+    {
+      "id": "rear-roof-panel",
+      "display": "Rear roof panel",
+      "aliases": ["rear panel", "back panel"],
+      "pop": 4
+    },
+    {
+      "id": "roof-control-module",
+      "display": "Roof control module",
+      "aliases": [
+        "control module",
+        "roof computer",
+        "roof module",
+        "ECU",
+        "computer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "relay",
+      "display": "Relay",
+      "aliases": ["roof relay", "relays"],
+      "pop": 4
+    },
+    {
+      "id": "fuse",
+      "display": "Fuse",
+      "aliases": ["roof fuse", "fuses"],
+      "pop": 4
+    },
+    {
+      "id": "limit-switch",
+      "display": "Limit switch",
+      "aliases": [
+        "limit switches",
+        "microswitch",
+        "position sensor",
+        "sensor",
+        "sensors",
+        "roof sensor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "latch-motor",
+      "display": "Latch motor",
+      "aliases": ["top lock motor", "roof lock motor"],
+      "pop": 4
+    },
+    {
+      "id": "gears",
+      "display": "Gears",
+      "aliases": ["gear", "roof gears", "drive gear"],
+      "pop": 4
+    },
+    {
+      "id": "springs",
+      "display": "Springs",
+      "aliases": [
+        "spring",
+        "lift spring",
+        "assist spring",
+        "lift assist",
+        "lift assist springs",
+        "gas struts",
+        "struts",
+        "strut"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stow-latch",
+      "display": "Stow latch",
+      "aliases": [
+        "stowing latch",
+        "down latch",
+        "stowed top latch",
+        "locking latch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wind-deflector",
+      "display": "Wind deflector",
+      "aliases": [
+        "windblocker",
+        "wind blocker",
+        "windscreen",
+        "wind screen",
+        "windblock",
+        "wind stop",
+        "draft stop",
+        "air guard"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "boot-clips",
+      "display": "Boot clips",
+      "aliases": ["boot fasteners", "boot tabs", "plastic clips"],
+      "pop": 4
+    },
+    {
+      "id": "boot-straps",
+      "display": "Boot straps",
+      "aliases": ["boot strap", "strap for the boot"],
+      "pop": 4
+    },
+    {
+      "id": "window-zipper-pull",
+      "display": "Window zipper pull",
+      "aliases": ["zipper pull", "zipper tab", "zipper slider"],
+      "pop": 4
+    },
+    {
+      "id": "bumpers-and-stops",
+      "display": "Bumpers and stops",
+      "aliases": [
+        "rubber stops",
+        "rubber bumper",
+        "rubber bumpers",
+        "alignment pin",
+        "guide pin",
+        "pins",
+        "pin",
+        "alignment pins",
+        "guide pins"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trim-clips",
+      "display": "Trim clips",
+      "aliases": ["push clips"],
+      "pop": 4
+    },
+    {
+      "id": "windshield-frame",
+      "display": "Windshield frame",
+      "aliases": [
+        "windshield",
+        "windscreen frame",
+        "windshield surround",
+        "A-frame"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "black-trim-piece",
+      "display": "Black trim piece",
+      "aliases": ["B-pillar", "B-pillar trim", "piano black trim"],
+      "pop": 5
+    },
+    {
+      "id": "belt-line-trim",
+      "display": "Belt line trim",
+      "aliases": ["beltline molding", "belt molding", "windows trim"],
+      "pop": 5
+    },
+    {
+      "id": "side-windows",
+      "display": "Side windows",
+      "aliases": ["door window", "door windows", "side window", "door glass"],
+      "pop": 4
+    },
+    {
+      "id": "folding-mechanism",
+      "display": "Folding mechanism",
+      "aliases": [
+        "mechanism",
+        "roof mechanism",
+        "hydraulics",
+        "hydraulic",
+        "hydraulic pump",
+        "folding system"
+      ],
+      "pop": 5
     }
   ]
 }

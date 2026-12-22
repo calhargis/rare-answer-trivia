@@ -48,7 +48,7 @@ const data = {
     share: live.length ? Math.round((easy.length / live.length) * 100) : 0,
   },
   schedulable: live.filter(
-    (p) => !openPromptProblem(game.config, p, "9999-12-31"),
+    (p) => !p.retired && !openPromptProblem(game.config, p, "9999-12-31"),
   ).length,
   needed: game.config.promptsPerDay * game.config.reuseCooldownDays,
   primaryTags: Object.fromEntries(

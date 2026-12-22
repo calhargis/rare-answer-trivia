@@ -1,0 +1,995 @@
+{
+  "id": "od-0192",
+  "text": "Name something you'd find in a concert arena or stadium",
+  "tags": ["concert", "arena-things", "live"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "seats",
+      "display": "Seats",
+      "aliases": [
+        "chairs",
+        "seat",
+        "chair",
+        "seating",
+        "stands",
+        "bleachers",
+        "folding chairs",
+        "folding seats",
+        "rows",
+        "row",
+        "plastic chairs"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "stage",
+      "display": "Stage",
+      "aliases": ["main stage", "catwalk", "stage area"],
+      "pop": 1
+    },
+    {
+      "id": "fans",
+      "display": "Fans",
+      "aliases": [
+        "people",
+        "crowd",
+        "audience",
+        "spectators",
+        "directioners",
+        "screaming fans",
+        "girls"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "toilets",
+      "display": "Toilets",
+      "aliases": [
+        "bathroom",
+        "bathrooms",
+        "restroom",
+        "toilet",
+        "loos",
+        "restrooms",
+        "loo",
+        "washrooms",
+        "urinals"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "food-stand",
+      "display": "Food stand",
+      "aliases": [
+        "food",
+        "food stalls",
+        "concession stand",
+        "concessions",
+        "snack bar",
+        "food trucks",
+        "kiosk",
+        "snacks",
+        "food vendors",
+        "food court",
+        "cafe"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lights",
+      "display": "Lights",
+      "aliases": [
+        "floodlights",
+        "lighting",
+        "stage lights",
+        "spotlights",
+        "light",
+        "spotlight"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "security",
+      "display": "Security",
+      "aliases": [
+        "security guards",
+        "security guard",
+        "bouncers",
+        "guards",
+        "bouncer"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": [
+        "speaker",
+        "sound system",
+        "pa system",
+        "loudspeakers",
+        "tannoy"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "merch-stand",
+      "display": "Merch stand",
+      "aliases": [
+        "merch",
+        "merchandise",
+        "merch stall",
+        "t shirts",
+        "souvenir shop",
+        "gift shop",
+        "shop",
+        "merch table",
+        "club shop",
+        "souvenir stand"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "big-screen",
+      "display": "Big screen",
+      "aliases": [
+        "screens",
+        "screen",
+        "jumbotron",
+        "scoreboard",
+        "video screen",
+        "big screens",
+        "tv screens"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bar",
+      "display": "Bar",
+      "aliases": ["bars", "beer stand", "beer tent", "alcohol"],
+      "pop": 2
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": ["beers", "pints", "pint", "lager"],
+      "pop": 2
+    },
+    {
+      "id": "hot-dogs",
+      "display": "Hot dogs",
+      "aliases": ["hot dog", "hotdog", "hot dog stand"],
+      "pop": 2
+    },
+    {
+      "id": "popcorn",
+      "display": "Popcorn",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "doors",
+      "display": "Doors",
+      "aliases": [
+        "door",
+        "entrance",
+        "gates",
+        "gate",
+        "entrances",
+        "main entrance",
+        "turnstiles entrance"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "stairs",
+      "display": "Stairs",
+      "aliases": ["steps", "staircase", "stairways", "escalator", "escalators"],
+      "pop": 2
+    },
+    {
+      "id": "microphone",
+      "display": "Microphone",
+      "aliases": ["mic", "microphones", "mics"],
+      "pop": 2
+    },
+    {
+      "id": "tickets",
+      "display": "Tickets",
+      "aliases": ["ticket", "e tickets", "ticket stub"],
+      "pop": 2
+    },
+    {
+      "id": "car-park",
+      "display": "Car park",
+      "aliases": [
+        "parking lot",
+        "parking",
+        "parking garage",
+        "cars",
+        "parking spaces"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "singer",
+      "display": "Singer",
+      "aliases": [
+        "the band",
+        "one direction",
+        "singers",
+        "performer",
+        "performers",
+        "artist"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "dressing-rooms",
+      "display": "Dressing rooms",
+      "aliases": [
+        "changing rooms",
+        "dressing room",
+        "locker room",
+        "locker rooms",
+        "changing room",
+        "green room"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "turnstiles",
+      "display": "Turnstiles",
+      "aliases": ["turnstile"],
+      "pop": 3
+    },
+    {
+      "id": "box-office",
+      "display": "Box office",
+      "aliases": ["ticket office", "ticket booth", "will call"],
+      "pop": 3
+    },
+    {
+      "id": "exit",
+      "display": "Exit",
+      "aliases": [
+        "exits",
+        "exit sign",
+        "exit signs",
+        "fire exit",
+        "emergency exit",
+        "fire exits"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "barriers",
+      "display": "Barriers",
+      "aliases": [
+        "barrier",
+        "barricades",
+        "barricade",
+        "railings",
+        "railing",
+        "fence",
+        "crowd barriers",
+        "handrail"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ushers",
+      "display": "Ushers",
+      "aliases": [
+        "stewards",
+        "usher",
+        "steward",
+        "staff",
+        "ticket checker",
+        "workers",
+        "employees"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pitch",
+      "display": "Pitch",
+      "aliases": [
+        "grass",
+        "field",
+        "football pitch",
+        "turf",
+        "football field",
+        "standing area",
+        "the floor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "goalposts",
+      "display": "Goalposts",
+      "aliases": ["goals", "goal", "goal posts", "nets"],
+      "pop": 3
+    },
+    {
+      "id": "roof",
+      "display": "Roof",
+      "aliases": ["retractable roof", "ceiling", "dome", "rafters"],
+      "pop": 3
+    },
+    {
+      "id": "drinks",
+      "display": "Drinks",
+      "aliases": [
+        "soda",
+        "coke",
+        "water",
+        "soft drinks",
+        "water bottles",
+        "slushies",
+        "fizzy drinks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nachos",
+      "display": "Nachos",
+      "aliases": [
+        "crisps",
+        "chips",
+        "fries",
+        "burgers",
+        "pizza",
+        "pretzels",
+        "burger",
+        "pretzel",
+        "pie",
+        "candy",
+        "sweets",
+        "ice cream"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "queues",
+      "display": "Queues",
+      "aliases": ["queue", "lines", "long lines", "line", "long queues"],
+      "pop": 3
+    },
+    {
+      "id": "drinks-machine",
+      "display": "Drinks machine",
+      "aliases": ["vending machine", "vending machines"],
+      "pop": 3
+    },
+    {
+      "id": "metal-detectors",
+      "display": "Metal detectors",
+      "aliases": [
+        "metal detector",
+        "bag check",
+        "bag search",
+        "scanners",
+        "security check"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vip-area",
+      "display": "VIP area",
+      "aliases": [
+        "vip box",
+        "vip boxes",
+        "boxes",
+        "suites",
+        "executive boxes",
+        "luxury boxes",
+        "hospitality suite",
+        "vip lounge",
+        "private box",
+        "corporate box",
+        "vip section",
+        "vip seats",
+        "skybox",
+        "club level"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "signs",
+      "display": "Signs",
+      "aliases": [
+        "sign",
+        "directions",
+        "section signs",
+        "seat numbers",
+        "posters",
+        "banners",
+        "row numbers",
+        "poster",
+        "retired jerseys",
+        "championship banners",
+        "jerseys",
+        "hanging jerseys"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bins",
+      "display": "Bins",
+      "aliases": [
+        "trash cans",
+        "bin",
+        "trash",
+        "rubbish",
+        "garbage cans",
+        "trash can",
+        "litter",
+        "recycling bins"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "first-aid",
+      "display": "First aid",
+      "aliases": [
+        "medics",
+        "first aid room",
+        "first aid station",
+        "paramedics",
+        "medical room",
+        "first aid tent",
+        "ambulance",
+        "defibrillator"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "instruments",
+      "display": "Instruments",
+      "aliases": ["guitars", "drums", "guitar", "drum kit", "piano"],
+      "pop": 3
+    },
+    {
+      "id": "sound-desk",
+      "display": "Sound desk",
+      "aliases": [
+        "mixing desk",
+        "sound booth",
+        "sound engineer",
+        "soundboard",
+        "lighting desk",
+        "control booth"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "backstage",
+      "display": "Backstage",
+      "aliases": ["backstage area", "wings"],
+      "pop": 3
+    },
+    {
+      "id": "phones",
+      "display": "Phones",
+      "aliases": [
+        "phone",
+        "phone lights",
+        "cameras",
+        "camera",
+        "mobile phones"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "glow-sticks",
+      "display": "Glow sticks",
+      "aliases": ["glowsticks", "light sticks"],
+      "pop": 3
+    },
+    {
+      "id": "confetti",
+      "display": "Confetti",
+      "aliases": [
+        "confetti cannons",
+        "streamers",
+        "fireworks",
+        "pyrotechnics",
+        "flames",
+        "smoke machine"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mosh-pit",
+      "display": "Mosh pit",
+      "aliases": ["pit", "golden circle", "front row", "standing pit"],
+      "pop": 3
+    },
+    {
+      "id": "tunnel",
+      "display": "Tunnel",
+      "aliases": [
+        "players tunnel",
+        "tunnels",
+        "corridors",
+        "hallway",
+        "concourse",
+        "corridor",
+        "hallways",
+        "concourses",
+        "vomitory",
+        "vomitories",
+        "walkway"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lift",
+      "display": "Lift",
+      "aliases": [
+        "elevator",
+        "elevators",
+        "lifts",
+        "wheelchair ramp",
+        "ramp",
+        "ramps"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wheelchair-spaces",
+      "display": "Wheelchair spaces",
+      "aliases": [
+        "wheelchairs",
+        "accessible seating",
+        "wheelchair area",
+        "disabled seating",
+        "accessible platform",
+        "disabled toilets",
+        "ada section",
+        "ada seating",
+        "accessible section",
+        "accessible seats"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "flags",
+      "display": "Flags",
+      "aliases": ["flag", "flagpole"],
+      "pop": 4
+    },
+    {
+      "id": "atm",
+      "display": "Atm",
+      "aliases": ["cash machine", "cashpoint", "cash point", "atms"],
+      "pop": 4
+    },
+    {
+      "id": "cloakroom",
+      "display": "Cloakroom",
+      "aliases": ["coat check", "lockers", "locker", "coat room", "bag drop"],
+      "pop": 4
+    },
+    {
+      "id": "lost-property",
+      "display": "Lost property",
+      "aliases": ["lost and found"],
+      "pop": 4
+    },
+    {
+      "id": "cctv",
+      "display": "CCTV",
+      "aliases": ["security cameras", "cctv cameras", "surveillance cameras"],
+      "pop": 4
+    },
+    {
+      "id": "press-box",
+      "display": "Press box",
+      "aliases": [
+        "commentary box",
+        "media room",
+        "press room",
+        "press area",
+        "commentators",
+        "commentator",
+        "announcers",
+        "announcer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dugout",
+      "display": "Dugout",
+      "aliases": ["team bench", "bench", "substitutes bench"],
+      "pop": 4
+    },
+    {
+      "id": "track",
+      "display": "Track",
+      "aliases": [
+        "running track",
+        "ice rink",
+        "ice",
+        "basketball court",
+        "basketball hoop",
+        "court",
+        "hockey rink"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "statue",
+      "display": "Statue",
+      "aliases": [
+        "statues",
+        "trophy cabinet",
+        "trophies",
+        "museum",
+        "mural",
+        "hall of fame"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fire-extinguisher",
+      "display": "Fire extinguisher",
+      "aliases": [
+        "fire alarm",
+        "fire extinguishers",
+        "sprinklers",
+        "smoke alarm",
+        "fire hose"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hand-dryers",
+      "display": "Hand dryers",
+      "aliases": [
+        "sinks",
+        "soap",
+        "toilet paper",
+        "mirror",
+        "mirrors",
+        "hand dryer",
+        "sink",
+        "paper towels"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cup-holders",
+      "display": "Cup holders",
+      "aliases": ["cup holder", "plastic cups", "cups", "cup"],
+      "pop": 4
+    },
+    {
+      "id": "curtain",
+      "display": "Curtain",
+      "aliases": ["curtains", "black curtain", "backdrop"],
+      "pop": 4
+    },
+    {
+      "id": "scaffolding",
+      "display": "Scaffolding",
+      "aliases": [
+        "rigging",
+        "trusses",
+        "lighting rig",
+        "truss",
+        "cables",
+        "wires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "loading-dock",
+      "display": "Loading dock",
+      "aliases": [
+        "loading bay",
+        "trucks",
+        "lorries",
+        "tour bus",
+        "tour buses",
+        "flight cases"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roadies",
+      "display": "Roadies",
+      "aliases": ["crew", "stagehands", "technicians", "stage crew"],
+      "pop": 4
+    },
+    {
+      "id": "cleaners",
+      "display": "Cleaners",
+      "aliases": [
+        "janitor",
+        "cleaner",
+        "mops",
+        "cleaning crew",
+        "janitors",
+        "mop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chewing-gum",
+      "display": "Chewing gum",
+      "aliases": [
+        "gum",
+        "gum under seats",
+        "sticky floor",
+        "spilled drinks",
+        "puddles"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "police",
+      "display": "Police",
+      "aliases": [
+        "police officers",
+        "sniffer dogs",
+        "police dogs",
+        "police officer",
+        "horses",
+        "sniffer dog"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "map",
+      "display": "Map",
+      "aliases": ["seating plan", "seating chart", "venue map", "floor plan"],
+      "pop": 4
+    },
+    {
+      "id": "sponsor-logos",
+      "display": "Sponsor logos",
+      "aliases": [
+        "adverts",
+        "advertising boards",
+        "adverts on walls",
+        "ads",
+        "advertising",
+        "advertisements",
+        "sponsors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parents",
+      "display": "Parents",
+      "aliases": [
+        "mums",
+        "moms",
+        "dads",
+        "families",
+        "children",
+        "kids",
+        "bored dads"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "celebrities",
+      "display": "Celebrities",
+      "aliases": ["famous people", "celebrity"],
+      "pop": 4
+    },
+    {
+      "id": "wifi",
+      "display": "Wifi",
+      "aliases": [
+        "wi fi",
+        "phone charging station",
+        "charging points",
+        "charging station",
+        "plug sockets",
+        "phone chargers",
+        "charging point"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smoking-area",
+      "display": "Smoking area",
+      "aliases": ["smokers", "ashtray"],
+      "pop": 4
+    },
+    {
+      "id": "water-fountain",
+      "display": "Water fountain",
+      "aliases": ["drinking fountain", "water refill station", "water station"],
+      "pop": 4
+    },
+    {
+      "id": "photo-wall",
+      "display": "Photo wall",
+      "aliases": ["photo booth", "photo op", "photobooth", "selfie wall"],
+      "pop": 4
+    },
+    {
+      "id": "balcony",
+      "display": "Balcony",
+      "aliases": [
+        "upper tier",
+        "nosebleeds",
+        "upper deck",
+        "nosebleed seats",
+        "gods",
+        "tiers",
+        "lower bowl",
+        "top tier"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bag",
+      "display": "Bag",
+      "aliases": [
+        "handbags",
+        "coats",
+        "jackets",
+        "backpacks",
+        "purse",
+        "bags",
+        "purses"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "generators",
+      "display": "Generators",
+      "aliases": [
+        "generator",
+        "air conditioning",
+        "heating",
+        "heaters",
+        "power supply",
+        "ventilation",
+        "fans blowing air"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pillars",
+      "display": "Pillars",
+      "aliases": [
+        "walls",
+        "concrete",
+        "pillar",
+        "concrete walls",
+        "columns",
+        "wall",
+        "windows",
+        "glass doors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "programme-sellers",
+      "display": "Programme sellers",
+      "aliases": [
+        "programmes",
+        "programs",
+        "programme seller",
+        "program",
+        "ticket touts",
+        "touts",
+        "scalpers",
+        "ticket tout"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["scoreboard clock", "big clock"],
+      "pop": 4
+    },
+    {
+      "id": "escape-route-map",
+      "display": "Escape route map",
+      "aliases": ["emergency lighting", "assembly point", "evacuation plan"],
+      "pop": 4
+    },
+    {
+      "id": "helipad",
+      "display": "Helipad",
+      "aliases": ["helicopter"],
+      "pop": 5
+    },
+    {
+      "id": "referees-room",
+      "display": "Referee's room",
+      "aliases": ["team bus", "coach", "physio room", "treatment room"],
+      "pop": 5
+    },
+    {
+      "id": "prayer-room",
+      "display": "Prayer room",
+      "aliases": [
+        "quiet room",
+        "sensory room",
+        "chapel",
+        "baby changing",
+        "family room",
+        "multi faith room",
+        "baby changing room"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "seagulls",
+      "display": "Seagulls",
+      "aliases": ["pigeons", "birds", "rats", "bugs", "mice", "pigeon"],
+      "pop": 5
+    },
+    {
+      "id": "forklift",
+      "display": "Forklift",
+      "aliases": [
+        "golf cart",
+        "tractor",
+        "golf buggy",
+        "lawnmower",
+        "floor covering",
+        "sprinkler"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "aisle",
+      "display": "Aisle",
+      "aliases": ["aisles", "aisle seat"],
+      "pop": 4
+    },
+    {
+      "id": "spilled-beer",
+      "display": "Spilled beer",
+      "aliases": [
+        "puddle of beer",
+        "spilt beer",
+        "spilled drink",
+        "empty cups"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dancers",
+      "display": "Dancers",
+      "aliases": ["backup dancers"],
+      "pop": 4
+    },
+    {
+      "id": "shuttle-bus",
+      "display": "Shuttle bus",
+      "aliases": ["shuttle", "buses", "bus stop"],
+      "pop": 5
+    },
+    {
+      "id": "earplugs",
+      "display": "Earplugs",
+      "aliases": ["ear plugs", "ear defenders"],
+      "pop": 4
+    },
+    {
+      "id": "mascot",
+      "display": "Mascot",
+      "aliases": ["mascots", "team mascot"],
+      "pop": 4
+    },
+    {
+      "id": "echo",
+      "display": "Echo",
+      "aliases": ["acoustics", "echoes", "bad acoustics", "reverb"],
+      "pop": 4
+    }
+  ]
+}

@@ -6,91 +6,132 @@
     {
       "id": "classic-red",
       "display": "Classic Red",
-      "aliases": ["red"],
+      "aliases": [
+        "red",
+        "miata red",
+        "bright red",
+        "standard red",
+        "cherry red"
+      ],
       "pop": 1,
       "note": "NA and NB"
     },
     {
       "id": "mariner-blue",
       "display": "Mariner Blue",
-      "aliases": ["mariner"],
-      "pop": 2,
+      "aliases": ["mariner", "blue", "miata blue", "light blue", "bright blue"],
+      "pop": 1,
       "note": "NA, 1990-1993"
     },
     {
       "id": "crystal-white",
       "display": "Crystal White",
-      "aliases": ["white"],
-      "pop": 3,
+      "aliases": ["white", "plain white"],
+      "pop": 1,
       "note": "NA and NB"
     },
     {
       "id": "silver-stone-metallic",
       "display": "Silver Stone Metallic",
-      "aliases": ["silverstone", "silver stone"],
-      "pop": 3,
+      "aliases": ["silverstone", "silver stone", "silver", "silver metallic"],
+      "pop": 2,
       "note": "NA, 1990-1993"
     },
     {
       "id": "british-racing-green",
       "display": "British Racing Green",
-      "aliases": ["brg", "neo green"],
-      "pop": 2,
+      "aliases": [
+        "brg",
+        "neo green",
+        "green",
+        "racing green",
+        "dark green",
+        "british green",
+        "miata green",
+        "racing green metallic",
+        "brg green"
+      ],
+      "pop": 1,
       "note": "NA 1991 and NB 2001 Special Editions"
     },
     {
       "id": "sunburst-yellow",
       "display": "Sunburst Yellow",
-      "aliases": ["sunburst"],
+      "aliases": [
+        "sunburst",
+        "yellow",
+        "bright yellow",
+        "miata yellow",
+        "gold",
+        "yellow one",
+        "bright yellow one",
+        "sunrise yellow"
+      ],
       "pop": 2,
       "note": "NA 1992 Sunburst edition; Japan J-Limited"
     },
     {
       "id": "brilliant-black",
       "display": "Brilliant Black",
-      "aliases": ["black"],
-      "pop": 3,
+      "aliases": ["black", "shiny black", "blk"],
+      "pop": 2,
       "note": "NA, NB, NC, ND"
     },
     {
       "id": "montego-blue-mica",
       "display": "Montego Blue Mica",
       "aliases": ["montego blue", "montego"],
-      "pop": 3,
+      "pop": 2,
       "note": "NA, 1994 M-Edition"
     },
     {
       "id": "laguna-blue-mica",
       "display": "Laguna Blue Mica",
-      "aliases": ["laguna blue", "laguna"],
-      "pop": 3,
+      "aliases": ["laguna blue", "laguna", "teal"],
+      "pop": 2,
       "note": "NA, 1994-1995"
     },
     {
       "id": "merlot-mica",
       "display": "Merlot Mica",
-      "aliases": ["merlot", "vin rouge"],
-      "pop": 4,
+      "aliases": [
+        "merlot",
+        "vin rouge",
+        "burgundy",
+        "maroon",
+        "wine red",
+        "dark red",
+        "wine",
+        "merlot red"
+      ],
+      "pop": 2,
       "note": "NA, 1995 M-Edition; UK Merlot edition"
     },
     {
       "id": "starlight-blue-mica",
       "display": "Starlight Blue Mica",
-      "aliases": ["starlight blue", "starlight mica", "starlight"],
+      "aliases": ["starlight blue", "starlight mica", "starlight", "dark blue"],
       "pop": 4,
       "note": "NA, 1996 M-Edition"
     },
     {
       "id": "marina-green-mica",
       "display": "Marina Green Mica",
-      "aliases": ["marina green", "marina"],
+      "aliases": ["marina green", "marina", "blue green"],
       "pop": 4,
       "note": "NA, 1997 M-Edition"
     },
     {
       "id": "twilight-blue-mica",
       "display": "Twilight Blue Mica",
-      "aliases": ["twilight blue", "twilight"],
+      "aliases": [
+        "twilight blue",
+        "twilight",
+        "navy blue",
+        "navy",
+        "blue mica",
+        "twilight blue pearl"
+      ],
       "pop": 4,
       "note": "NA 1997 STO and NB 1999"
     },
@@ -111,77 +152,88 @@
     {
       "id": "highlight-silver-metallic",
       "display": "Highlight Silver Metallic",
-      "aliases": ["highlight silver", "hilight silver"],
+      "aliases": ["highlight silver", "hilight silver", "highlight"],
       "pop": 4,
       "note": "NB, 1999-2000"
     },
     {
       "id": "emerald-mica",
       "display": "Emerald Mica",
-      "aliases": ["emerald green", "emerald"],
+      "aliases": ["emerald green", "emerald", "forest green"],
       "pop": 4,
       "note": "NB, 1999-2003"
     },
     {
       "id": "sapphire-blue-mica",
       "display": "Sapphire Blue Mica",
-      "aliases": ["sapphire blue", "innocent blue"],
+      "aliases": [
+        "sapphire blue",
+        "innocent blue",
+        "sapphire",
+        "10th anniversary blue",
+        "royal blue"
+      ],
       "pop": 3,
       "note": "NB, 1999 10th Anniversary"
     },
     {
       "id": "evolution-orange-mica",
       "display": "Evolution Orange Mica",
-      "aliases": ["evolution orange", "evo orange"],
-      "pop": 3,
+      "aliases": ["evolution orange", "evo orange", "evo orange mica"],
+      "pop": 2,
       "note": "NB, 2000"
     },
     {
       "id": "mahogany-mica",
       "display": "Mahogany Mica",
-      "aliases": ["mahogany"],
+      "aliases": ["mahogany", "brown", "mahogany red"],
       "pop": 4,
       "note": "NB, 2000 Special Edition"
     },
     {
       "id": "sunlight-silver-metallic",
       "display": "Sunlight Silver Metallic",
-      "aliases": ["sunlight silver"],
+      "aliases": ["sunlight silver", "sunlight"],
       "pop": 4,
       "note": "NB and NC"
     },
     {
       "id": "midnight-blue-mica",
       "display": "Midnight Blue Mica",
-      "aliases": ["midnight blue"],
+      "aliases": ["midnight blue", "midnight"],
       "pop": 4,
       "note": "NB, 2001-2003"
     },
     {
       "id": "crystal-blue-metallic",
       "display": "Crystal Blue Metallic",
-      "aliases": ["crystal blue"],
+      "aliases": ["crystal blue", "crystal blue mica", "metallic blue"],
       "pop": 4,
       "note": "NB, 2001-2002"
     },
     {
       "id": "titanium-gray-metallic",
       "display": "Titanium Gray Metallic",
-      "aliases": ["titanium gray", "titanium grey"],
-      "pop": 3,
+      "aliases": [
+        "titanium gray",
+        "titanium grey",
+        "titanium",
+        "titanium grey metallic"
+      ],
+      "pop": 2,
       "note": "NB, 2002 SE, Shinsen, Mazdaspeed"
     },
     {
       "id": "blazing-yellow-mica",
       "display": "Blazing Yellow Mica",
-      "aliases": ["blazing yellow", "blaze yellow"],
+      "aliases": ["blazing yellow", "blaze yellow", "blazing"],
       "pop": 4,
       "note": "NB, 2002 Special Edition"
     },
     {
       "id": "vivid-yellow",
       "display": "Vivid Yellow",
-      "aliases": [],
+      "aliases": ["vivid"],
       "pop": 4,
       "note": "NB, 2002 special order"
     },
@@ -195,29 +247,29 @@
     {
       "id": "strato-blue-mica",
       "display": "Strato Blue Mica",
-      "aliases": ["strato blue"],
+      "aliases": ["strato blue", "strato"],
       "pop": 4,
       "note": "NB, 2003 Special Edition"
     },
     {
       "id": "garnet-red-mica",
       "display": "Garnet Red Mica",
-      "aliases": ["garnet red"],
+      "aliases": ["garnet red", "garnet"],
       "pop": 4,
       "note": "NB, 2003"
     },
     {
       "id": "splash-green-mica",
       "display": "Splash Green Mica",
-      "aliases": ["splash green"],
+      "aliases": ["splash green", "splash"],
       "pop": 4,
       "note": "NB, 2003"
     },
     {
       "id": "velocity-red-mica",
       "display": "Velocity Red Mica",
-      "aliases": ["velocity red"],
-      "pop": 3,
+      "aliases": ["velocity red", "velocity", "red mica"],
+      "pop": 2,
       "note": "NB Mazdaspeed and NC"
     },
     {
@@ -230,7 +282,13 @@
     {
       "id": "lava-orange-mica",
       "display": "Lava Orange Mica",
-      "aliases": ["lava orange", "chilli orange"],
+      "aliases": [
+        "lava orange",
+        "chilli orange",
+        "lava",
+        "mazdaspeed orange",
+        "burnt orange"
+      ],
       "pop": 4,
       "note": "NB, 2005 Mazdaspeed MX-5 (Chilli Orange in Europe)"
     },
@@ -244,14 +302,14 @@
     {
       "id": "art-vin-red-mica",
       "display": "Art Vin Red Mica",
-      "aliases": ["art vin red"],
+      "aliases": ["art vin red", "art vin", "art vin rouge"],
       "pop": 5,
       "note": "NB, UK Icon 2000"
     },
     {
       "id": "cerion-silver-metallic",
       "display": "Cerion Silver Metallic",
-      "aliases": ["cerion silver", "cerrion silver"],
+      "aliases": ["cerion silver", "cerrion silver", "cerion"],
       "pop": 5,
       "note": "NB, Europe"
     },
@@ -265,7 +323,13 @@
     {
       "id": "radiant-ebony-mica",
       "display": "Radiant Ebony Mica",
-      "aliases": ["radiant ebony"],
+      "aliases": [
+        "radiant ebony",
+        "ebony",
+        "ebony mica",
+        "black cherry",
+        "black cherry mica"
+      ],
       "pop": 5,
       "note": "NB and NC, Japan and Europe"
     },
@@ -293,35 +357,35 @@
     {
       "id": "nordic-green-mica",
       "display": "Nordic Green Mica",
-      "aliases": ["nordic green"],
+      "aliases": ["nordic green", "nordic"],
       "pop": 5,
       "note": "NB, late, mostly Japan"
     },
     {
       "id": "copper-red-mica",
       "display": "Copper Red Mica",
-      "aliases": ["copper red"],
-      "pop": 3,
+      "aliases": ["copper red", "copper"],
+      "pop": 2,
       "note": "NC, 2006-2015"
     },
     {
       "id": "galaxy-gray-mica",
       "display": "Galaxy Gray Mica",
-      "aliases": ["galaxy gray", "galaxy grey"],
+      "aliases": ["galaxy gray", "galaxy grey", "galaxy", "galaxy grey mica"],
       "pop": 4,
       "note": "NC, 2006-2008"
     },
     {
       "id": "marble-white",
       "display": "Marble White",
-      "aliases": [],
+      "aliases": ["marble"],
       "pop": 4,
       "note": "NC, 2006-2008"
     },
     {
       "id": "winning-blue-metallic",
       "display": "Winning Blue Metallic",
-      "aliases": ["winning blue"],
+      "aliases": ["winning blue", "winning"],
       "pop": 4,
       "note": "NC, 2006-2008"
     },
@@ -335,7 +399,7 @@
     {
       "id": "stormy-blue-mica",
       "display": "Stormy Blue Mica",
-      "aliases": ["stormy blue"],
+      "aliases": ["stormy blue", "stormy", "storm blue"],
       "pop": 4,
       "note": "NC"
     },
@@ -353,105 +417,145 @@
     {
       "id": "icy-blue-metallic",
       "display": "Icy Blue Metallic",
-      "aliases": ["icy blue"],
+      "aliases": ["icy blue", "ice blue", "icy", "baby blue", "sky blue"],
       "pop": 4,
       "note": "NC, 2008 Special Edition; UK Niseko"
     },
     {
       "id": "liquid-silver-metallic",
       "display": "Liquid Silver Metallic",
-      "aliases": ["liquid silver", "aluminium silver", "aluminum silver"],
+      "aliases": [
+        "liquid silver",
+        "aluminium silver",
+        "aluminum silver",
+        "aluminum metallic",
+        "aluminium metallic"
+      ],
       "pop": 4,
       "note": "NC, 2009-2015"
     },
     {
       "id": "dolphin-gray-mica",
       "display": "Dolphin Gray Mica",
-      "aliases": ["dolphin gray", "dolphin grey"],
+      "aliases": [
+        "dolphin gray",
+        "dolphin grey",
+        "dolphin",
+        "dolphin grey mica"
+      ],
       "pop": 4,
       "note": "NC, 2011 Special Edition"
     },
     {
       "id": "spirited-green-metallic",
       "display": "Spirited Green Metallic",
-      "aliases": ["spirited green"],
+      "aliases": ["spirited green", "spirited", "lime green", "bright green"],
       "pop": 4,
       "note": "NC, 2011-2012"
     },
     {
       "id": "sparkling-black-mica",
       "display": "Sparkling Black Mica",
-      "aliases": ["sparkling black"],
+      "aliases": ["sparkling black", "metallic black"],
       "pop": 4,
       "note": "NC, 2011 Special Edition"
     },
     {
       "id": "aurora-blue-mica",
       "display": "Aurora Blue Mica",
-      "aliases": ["aurora blue"],
+      "aliases": ["aurora blue", "aurora"],
       "pop": 4,
       "note": "NC, Europe 20th Anniversary"
     },
     {
       "id": "metropolitan-gray-mica",
       "display": "Metropolitan Gray Mica",
-      "aliases": ["metropolitan gray", "metropolitan grey"],
+      "aliases": [
+        "metropolitan gray",
+        "metropolitan grey",
+        "metropolitan",
+        "metropolitan grey mica"
+      ],
       "pop": 4,
       "note": "NC, Europe"
     },
     {
       "id": "meteor-gray-mica",
       "display": "Meteor Gray Mica",
-      "aliases": ["meteor gray", "meteor grey"],
+      "aliases": ["meteor gray", "meteor grey", "meteor", "meteor grey mica"],
       "pop": 4,
       "note": "late NC and early ND"
     },
     {
       "id": "soul-red-metallic",
       "display": "Soul Red Metallic",
-      "aliases": ["soul red"],
-      "pop": 3,
+      "aliases": ["soul red", "metallic red"],
+      "pop": 2,
       "note": "NC 25th Anniversary; ND 2016-2017"
     },
     {
       "id": "zeal-red-mica",
       "display": "Zeal Red Mica",
-      "aliases": ["zeal red"],
+      "aliases": ["zeal red", "zeal"],
       "pop": 4,
       "note": "NC, late"
     },
     {
       "id": "aquatic-blue-mica",
       "display": "Aquatic Blue Mica",
-      "aliases": ["aquatic blue"],
+      "aliases": ["aquatic blue", "aquatic"],
       "pop": 5,
       "note": "NC, UK Sport Graphite"
     },
     {
       "id": "deep-crystal-blue-mica",
       "display": "Deep Crystal Blue Mica",
-      "aliases": ["deep crystal blue"],
+      "aliases": ["deep crystal blue", "deep blue", "deep crystal"],
       "pop": 3,
       "note": "NC (UK) and ND"
     },
     {
       "id": "titanium-flash-mica",
       "display": "Titanium Flash Mica",
-      "aliases": ["titanium flash"],
+      "aliases": ["titanium flash", "bronze"],
       "pop": 5,
       "note": "NC, UK Sport Venture 2014"
     },
     {
       "id": "soul-red-crystal-metallic",
       "display": "Soul Red Crystal Metallic",
-      "aliases": ["soul red crystal", "src"],
+      "aliases": [
+        "soul red crystal",
+        "src",
+        "candy red",
+        "mazda red",
+        "soul crystal red",
+        "crystal red"
+      ],
       "pop": 1,
       "note": "ND, from 2018"
     },
     {
       "id": "machine-gray-metallic",
       "display": "Machine Gray Metallic",
-      "aliases": ["machine gray", "machine grey"],
+      "aliases": [
+        "machine gray",
+        "machine grey",
+        "gray",
+        "grey",
+        "dark gray",
+        "dark grey",
+        "machine",
+        "metallic gray",
+        "metallic grey",
+        "gunmetal",
+        "gunmetal gray",
+        "charcoal",
+        "gray metallic",
+        "machine grey metallic",
+        "gunmetal grey",
+        "grey metallic"
+      ],
       "pop": 2,
       "note": "ND"
     },
@@ -459,92 +563,157 @@
       "id": "jet-black-mica",
       "display": "Jet Black Mica",
       "aliases": ["jet black"],
-      "pop": 3,
+      "pop": 2,
       "note": "ND"
     },
     {
       "id": "snowflake-white-pearl-mica",
       "display": "Snowflake White Pearl Mica",
-      "aliases": ["snowflake white", "snowflake white pearl"],
+      "aliases": [
+        "snowflake white",
+        "snowflake white pearl",
+        "snowflake",
+        "snow white",
+        "white pearl",
+        "snowflake pearl",
+        "pearl"
+      ],
       "pop": 3,
       "note": "ND"
     },
     {
       "id": "ceramic-metallic",
       "display": "Ceramic Metallic",
-      "aliases": ["ceramic"],
+      "aliases": [
+        "ceramic",
+        "off white",
+        "ceramic white",
+        "ceramic gray",
+        "ceramic grey"
+      ],
       "pop": 3,
       "note": "ND"
     },
     {
       "id": "polymetal-gray-metallic",
       "display": "Polymetal Gray Metallic",
-      "aliases": ["polymetal gray", "polymetal grey", "polymetal"],
-      "pop": 3,
+      "aliases": [
+        "polymetal gray",
+        "polymetal grey",
+        "polymetal",
+        "light gray",
+        "light grey",
+        "gray blue",
+        "polymetal grey metallic",
+        "grey blue"
+      ],
+      "pop": 2,
       "note": "ND, from 2021"
     },
     {
       "id": "zircon-sand-metallic",
       "display": "Zircon Sand Metallic",
-      "aliases": ["zircon sand"],
-      "pop": 3,
+      "aliases": ["zircon sand", "tan", "beige", "sand", "zircon", "khaki"],
+      "pop": 2,
       "note": "ND, 2023"
     },
     {
       "id": "racing-orange",
       "display": "Racing Orange",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["orange", "30th anniversary orange", "bright orange"],
+      "pop": 2,
       "note": "ND, 2019 30th Anniversary"
     },
     {
       "id": "arctic-white",
       "display": "Arctic White",
-      "aliases": [],
+      "aliases": ["arctic", "bright white"],
       "pop": 4,
       "note": "ND"
     },
     {
       "id": "blue-reflex-mica",
       "display": "Blue Reflex Mica",
-      "aliases": ["blue reflex", "reflex blue"],
+      "aliases": ["blue reflex", "reflex blue", "reflex"],
       "pop": 4,
       "note": "ND, early"
     },
     {
       "id": "eternal-blue-mica",
       "display": "Eternal Blue Mica",
-      "aliases": ["eternal blue"],
+      "aliases": ["eternal blue", "eternal"],
       "pop": 4,
       "note": "ND, 2018-2020"
     },
     {
       "id": "platinum-quartz-metallic",
       "display": "Platinum Quartz Metallic",
-      "aliases": ["platinum quartz"],
+      "aliases": ["platinum quartz", "platinum", "quartz", "champagne"],
       "pop": 4,
       "note": "ND"
     },
     {
       "id": "artisan-red-metallic",
       "display": "Artisan Red Metallic",
-      "aliases": ["artisan red"],
+      "aliases": ["artisan red", "artisan", "35th anniversary red"],
       "pop": 4,
       "note": "ND, 35th Anniversary"
     },
     {
       "id": "aero-gray-metallic",
       "display": "Aero Gray Metallic",
-      "aliases": ["aero gray", "aero grey"],
+      "aliases": ["aero gray", "aero grey", "aero", "aero grey metallic"],
       "pop": 4,
       "note": "ND, from 2024"
     },
     {
       "id": "zinc-green-metallic",
       "display": "Zinc Green Metallic",
-      "aliases": ["zinc green"],
+      "aliases": ["zinc green", "zinc"],
       "pop": 4,
       "note": "ND, 2027 model year"
+    },
+    {
+      "id": "highland-green-mica",
+      "display": "Highland Green Mica",
+      "aliases": ["highland green", "highland"],
+      "pop": 4,
+      "note": "NC, 2008"
+    },
+    {
+      "id": "competition-yellow",
+      "display": "Competition Yellow",
+      "aliases": ["competition yellow mica"],
+      "pop": 4,
+      "note": "NC, 2009-2010"
+    },
+    {
+      "id": "satellite-blue-mica",
+      "display": "Satellite Blue Mica",
+      "aliases": ["satellite blue"],
+      "pop": 5,
+      "note": "NA, Japan R Limited"
+    },
+    {
+      "id": "excellent-green-mica",
+      "display": "Excellent Green Mica",
+      "aliases": ["excellent green"],
+      "pop": 5,
+      "note": "NA, Japan VR Limited"
+    },
+    {
+      "id": "sunflower-yellow",
+      "display": "Sunflower Yellow",
+      "aliases": ["sunflower"],
+      "pop": 5,
+      "note": "ND, Japan FSW Ver.2, 6 cars"
+    },
+    {
+      "id": "hunter-green",
+      "display": "Hunter Green",
+      "aliases": ["hunter"],
+      "pop": 4,
+      "note": "ND, Japan FSW Ver.1, 5 cars"
     }
   ]
 }

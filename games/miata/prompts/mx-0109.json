@@ -2,240 +2,1682 @@
   "id": "mx-0109",
   "text": "Name something to check when buying a used Miata",
   "tags": ["ownership", "buying"],
+  "loose": true,
   "answers": [
     {
       "id": "rust",
       "display": "Rust",
-      "aliases": [],
+      "aliases": [
+        "corrosion",
+        "rust spots",
+        "body rust",
+        "rusty",
+        "rust underneath"
+      ],
       "pop": 1
     },
     {
       "id": "service-records",
       "display": "Service records",
-      "aliases": ["maintenance records", "records"],
+      "aliases": [
+        "maintenance records",
+        "records",
+        "service history",
+        "maintenance history",
+        "maintenance",
+        "receipts",
+        "paperwork",
+        "documentation",
+        "maintenance log",
+        "history",
+        "service"
+      ],
       "pop": 1
     },
     {
       "id": "timing-belt-history",
       "display": "Timing belt history",
-      "aliases": ["timing belt"],
+      "aliases": [
+        "timing belt",
+        "timing belt change",
+        "last timing belt",
+        "timing belt age",
+        "timing belt replaced",
+        "belts"
+      ],
       "pop": 2
     },
     {
       "id": "soft-top-condition",
       "display": "Soft top condition",
-      "aliases": ["soft top", "top"],
+      "aliases": [
+        "soft top",
+        "top",
+        "convertible top",
+        "soft top tears",
+        "rips in the top",
+        "roof",
+        "tears in the top",
+        "canvas"
+      ],
       "pop": 1
     },
     {
       "id": "rear-window",
       "display": "Rear window",
-      "aliases": [],
+      "aliases": [
+        "back window",
+        "plastic window",
+        "plastic rear window",
+        "foggy rear window"
+      ],
       "pop": 2
     },
     {
       "id": "oil-leaks",
       "display": "Oil leaks",
-      "aliases": ["leaks"],
+      "aliases": [
+        "leaks",
+        "oil leak",
+        "leaking",
+        "fluid leaks",
+        "puddles",
+        "leaks underneath"
+      ],
       "pop": 2
     },
     {
       "id": "clutch-slip",
       "display": "Clutch slip",
-      "aliases": ["clutch"],
+      "aliases": [
+        "clutch",
+        "clutch slipping",
+        "slipping clutch",
+        "clutch wear",
+        "clutch condition",
+        "clutch pedal",
+        "clutch feel"
+      ],
       "pop": 2
     },
     {
       "id": "mileage",
       "display": "Mileage",
-      "aliases": ["odometer", "miles"],
+      "aliases": [
+        "odometer",
+        "miles",
+        "how many miles",
+        "kilometers",
+        "odometer reading",
+        "kms",
+        "low miles",
+        "high mileage"
+      ],
       "pop": 1
     },
     {
       "id": "title",
       "display": "Title",
-      "aliases": ["clean title"],
+      "aliases": [
+        "clean title",
+        "salvage title",
+        "rebuilt title",
+        "branded title",
+        "title status",
+        "pink slip",
+        "ownership papers",
+        "V5",
+        "registration",
+        "V5C"
+      ],
       "pop": 2
     },
     {
       "id": "accident-history",
       "display": "Accident history",
-      "aliases": ["carfax", "vehicle history report"],
+      "aliases": [
+        "carfax",
+        "vehicle history report",
+        "car fax",
+        "accidents",
+        "crash history",
+        "crash damage",
+        "accident",
+        "been in a crash",
+        "wrecks",
+        "autocheck",
+        "accident damage",
+        "collision history",
+        "HPI check",
+        "car history"
+      ],
       "pop": 2
     },
     {
       "id": "test-drive",
       "display": "Test drive",
-      "aliases": [],
+      "aliases": [
+        "drive it",
+        "how it drives",
+        "take it for a drive",
+        "driving feel",
+        "the way it drives"
+      ],
       "pop": 1
     },
     {
       "id": "tires",
       "display": "Tires",
-      "aliases": ["tire age"],
+      "aliases": [
+        "tire age",
+        "tyres",
+        "tire tread",
+        "tread depth",
+        "tread",
+        "tire condition",
+        "tire wear",
+        "tire date code"
+      ],
       "pop": 2
     },
     {
       "id": "crank-pulley-wobble",
       "display": "Crank pulley wobble",
-      "aliases": ["crank pulley"],
+      "aliases": [
+        "crank pulley",
+        "short nose crank",
+        "crankshaft",
+        "SNC",
+        "crank wobble",
+        "crank keyway"
+      ],
       "pop": 3
     },
     {
       "id": "sills",
       "display": "Sills",
-      "aliases": ["rockers", "rocker panels"],
+      "aliases": [
+        "rockers",
+        "rocker panels",
+        "rocker rust",
+        "rust on the rockers",
+        "sill rust",
+        "rusty rockers"
+      ],
       "pop": 2
     },
     {
       "id": "frame-rails",
       "display": "Frame rails",
-      "aliases": [],
+      "aliases": [
+        "frame",
+        "frame damage",
+        "chassis",
+        "frame rust",
+        "bent frame",
+        "chassis rails",
+        "frame rail rust",
+        "straight frame",
+        "rusted frame",
+        "rusty frame",
+        "frame rust damage"
+      ],
       "pop": 3
     },
     {
       "id": "drain-tubes",
       "display": "Drain tubes",
-      "aliases": [],
+      "aliases": ["drains", "clogged drains", "drain holes", "soft top drains"],
       "pop": 3
     },
     {
       "id": "compression-test",
       "display": "Compression test",
-      "aliases": ["compression"],
+      "aliases": [
+        "compression",
+        "engine compression",
+        "leakdown test",
+        "leak down test",
+        "leakdown"
+      ],
       "pop": 3
     },
     {
       "id": "check-engine-light",
       "display": "Check engine light",
-      "aliases": ["cel"],
+      "aliases": [
+        "cel",
+        "warning lights",
+        "engine light",
+        "dash lights",
+        "dashboard lights",
+        "engine codes",
+        "OBD codes",
+        "fault codes",
+        "trouble codes",
+        "error codes",
+        "scan for codes",
+        "codes",
+        "OBD2 scan"
+      ],
       "pop": 2
     },
     {
       "id": "exhaust-smoke",
       "display": "Exhaust smoke",
-      "aliases": ["smoke"],
-      "pop": 2
+      "aliases": [
+        "smoke",
+        "blue smoke",
+        "white smoke",
+        "smoke from the exhaust",
+        "tailpipe smoke",
+        "burning oil"
+      ],
+      "pop": 3
     },
     {
       "id": "lifter-tick",
       "display": "Lifter tick",
-      "aliases": [],
+      "aliases": [
+        "engine noise",
+        "ticking",
+        "lifters",
+        "tick",
+        "engine tick",
+        "strange noises",
+        "noises",
+        "weird noises",
+        "weird sounds",
+        "engine sound",
+        "sounds"
+      ],
       "pop": 3
     },
     {
       "id": "shifting",
       "display": "Shifting",
-      "aliases": ["gears grind", "synchros"],
+      "aliases": [
+        "gears grind",
+        "synchros",
+        "shifter",
+        "gears",
+        "shifts smoothly",
+        "grinding gears",
+        "second gear",
+        "gear grind",
+        "smooth shifting",
+        "gear changes",
+        "how it shifts"
+      ],
       "pop": 2
     },
     {
       "id": "pop-up-headlights",
       "display": "Pop-up headlights",
-      "aliases": ["headlights"],
-      "pop": 2
+      "aliases": [
+        "headlights",
+        "pop ups",
+        "do the pop ups work",
+        "headlight motors",
+        "lights go up and down",
+        "popups work",
+        "flip up headlights"
+      ],
+      "pop": 3
     },
     {
       "id": "ac",
       "display": "AC",
-      "aliases": ["air conditioning"],
+      "aliases": [
+        "air conditioning",
+        "A/C works",
+        "does the AC work",
+        "cold AC",
+        "air con",
+        "aircon"
+      ],
       "pop": 3
     },
     {
       "id": "heater",
       "display": "Heater",
-      "aliases": ["heat"],
+      "aliases": [
+        "heat",
+        "heater works",
+        "heater core",
+        "heater hoses",
+        "does the heat work",
+        "defroster"
+      ],
       "pop": 3
     },
     {
       "id": "power-windows",
       "display": "Power windows",
-      "aliases": ["windows"],
+      "aliases": [
+        "windows",
+        "window regulator",
+        "window motors",
+        "do the windows work",
+        "windows roll down",
+        "window switches"
+      ],
       "pop": 3
     },
     {
       "id": "suspension-clunks",
       "display": "Suspension clunks",
-      "aliases": ["clunks"],
+      "aliases": [
+        "clunks",
+        "suspension",
+        "shocks",
+        "suspension condition",
+        "bushings",
+        "worn bushings",
+        "shock absorbers",
+        "springs",
+        "coilovers",
+        "struts",
+        "suspension noise"
+      ],
       "pop": 3
     },
     {
       "id": "alignment",
       "display": "Alignment",
-      "aliases": [],
+      "aliases": [
+        "pulls to one side",
+        "tracks straight",
+        "drives straight",
+        "wheel alignment",
+        "steering pull"
+      ],
       "pop": 3
     },
     {
       "id": "brakes",
       "display": "Brakes",
-      "aliases": [],
+      "aliases": [
+        "brake pads",
+        "brake rotors",
+        "rotors",
+        "brake condition",
+        "calipers",
+        "brake wear",
+        "pads",
+        "brake discs",
+        "stopping"
+      ],
       "pop": 2
     },
     {
       "id": "coolant-condition",
       "display": "Coolant condition",
-      "aliases": ["coolant"],
+      "aliases": [
+        "coolant",
+        "coolant level",
+        "coolant leaks",
+        "coolant leak",
+        "antifreeze",
+        "milky coolant"
+      ],
       "pop": 3
     },
     {
       "id": "oil-condition",
       "display": "Oil condition",
-      "aliases": ["dipstick", "oil cap"],
+      "aliases": [
+        "dipstick",
+        "oil cap",
+        "oil level",
+        "oil",
+        "oil change",
+        "last oil change",
+        "engine oil",
+        "milky oil",
+        "oil color"
+      ],
       "pop": 3
     },
     {
       "id": "pre-purchase-inspection",
       "display": "Pre-purchase inspection",
-      "aliases": ["ppi"],
+      "aliases": [
+        "ppi",
+        "mechanic inspection",
+        "take it to a mechanic",
+        "inspection",
+        "get it inspected",
+        "mechanic"
+      ],
       "pop": 2
     },
     {
       "id": "modifications",
       "display": "Modifications",
-      "aliases": ["mods"],
-      "pop": 2
+      "aliases": [
+        "mods",
+        "aftermarket parts",
+        "modded",
+        "is it stock",
+        "stock or modified",
+        "modified",
+        "mod list"
+      ],
+      "pop": 3
     },
     {
       "id": "hardtop",
       "display": "Hardtop",
-      "aliases": [],
+      "aliases": ["hard top", "does it have a hardtop", "hardtop included"],
       "pop": 3
     },
     {
       "id": "spare-key",
       "display": "Spare key",
-      "aliases": ["keys"],
+      "aliases": [
+        "keys",
+        "key",
+        "both keys",
+        "number of keys",
+        "extra key",
+        "key fob"
+      ],
       "pop": 3
     },
     {
       "id": "vin",
       "display": "VIN",
-      "aliases": [],
+      "aliases": [
+        "VIN number",
+        "VIN plate",
+        "matching VINs",
+        "VIN stickers",
+        "body panel VINs"
+      ],
       "pop": 3
     },
     {
       "id": "flood-damage",
       "display": "Flood damage",
-      "aliases": [],
+      "aliases": ["water damage", "flood", "flooded", "flood car"],
       "pop": 3
     },
     {
       "id": "paint-condition",
       "display": "Paint condition",
-      "aliases": ["paint"],
+      "aliases": [
+        "paint",
+        "repaint",
+        "respray",
+        "clear coat",
+        "overspray",
+        "faded paint",
+        "original paint",
+        "paint chips",
+        "scratches",
+        "scratch",
+        "paint match"
+      ],
       "pop": 2
     },
     {
       "id": "interior",
       "display": "Interior",
-      "aliases": ["seats"],
-      "pop": 2
+      "aliases": [
+        "interior condition",
+        "cabin",
+        "upholstery",
+        "inside",
+        "carpet",
+        "ripped interior"
+      ],
+      "pop": 1
     },
     {
       "id": "price",
       "display": "Price",
-      "aliases": ["market value"],
+      "aliases": [
+        "market value",
+        "asking price",
+        "cost",
+        "value",
+        "KBB",
+        "kelley blue book",
+        "comps",
+        "is it overpriced",
+        "how much"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "engine",
+      "display": "Engine",
+      "aliases": [
+        "motor",
+        "engine condition",
+        "engine bay",
+        "under the hood",
+        "condition of the engine",
+        "does it run",
+        "runs well",
+        "engine health",
+        "runs"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "transmission",
+      "display": "Transmission",
+      "aliases": [
+        "gearbox",
+        "trans",
+        "transmission condition",
+        "manual or automatic",
+        "manual transmission",
+        "automatic",
+        "tranny",
+        "transmission slipping"
+      ],
       "pop": 2
+    },
+    {
+      "id": "seats",
+      "display": "Seats",
+      "aliases": [
+        "seat condition",
+        "ripped seats",
+        "torn seats",
+        "seat bolsters",
+        "leather seats",
+        "driver seat"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wheel-wells",
+      "display": "Wheel wells",
+      "aliases": [
+        "wheel arches",
+        "rear wheel arches",
+        "fender rust",
+        "wheel arch rust",
+        "rear quarter panels",
+        "quarter panels",
+        "fenders",
+        "rear arches",
+        "rear quarter behind the wheel",
+        "behind the rear wheel",
+        "rust behind the rear wheels"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "undercarriage",
+      "display": "Undercarriage",
+      "aliases": [
+        "underneath",
+        "underbody",
+        "look underneath",
+        "under the car",
+        "floor pans",
+        "underside",
+        "floor"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "previous-owners",
+      "display": "Previous owners",
+      "aliases": [
+        "number of owners",
+        "how many owners",
+        "one owner",
+        "owner history",
+        "the owner",
+        "previous owner",
+        "seller"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "body-damage",
+      "display": "Body damage",
+      "aliases": [
+        "dents",
+        "dings",
+        "bodywork",
+        "body",
+        "dents and scratches",
+        "body condition",
+        "exterior",
+        "hail damage",
+        "exterior condition"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "body-panel-gaps",
+      "display": "Body panel gaps",
+      "aliases": [
+        "panel gaps",
+        "panel fit",
+        "panel alignment",
+        "door gaps",
+        "misaligned panels",
+        "gaps"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cold-start",
+      "display": "Cold start",
+      "aliases": [
+        "starts easily",
+        "starting",
+        "does it start",
+        "start it cold",
+        "idle",
+        "smooth idle",
+        "rough idle",
+        "how it idles",
+        "if it starts",
+        "starts",
+        "starts up",
+        "start it"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": [
+        "battery age",
+        "trunk battery",
+        "battery condition",
+        "dead battery",
+        "battery tray rust",
+        "battery tray",
+        "battery box rust"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "convertible-top-operation",
+      "display": "Convertible top operation",
+      "aliases": [
+        "does the top work",
+        "top goes up and down",
+        "top latches",
+        "latches",
+        "roof mechanism",
+        "top operation",
+        "latch",
+        "roof latches"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "water-leaks",
+      "display": "Water leaks",
+      "aliases": [
+        "leaky roof",
+        "wet carpets",
+        "wet carpet",
+        "leaks in the rain",
+        "damp",
+        "mold",
+        "wet floor",
+        "water in the cabin",
+        "musty smell",
+        "mildew",
+        "smell",
+        "odor",
+        "roof leaks",
+        "top leaks",
+        "does it leak"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "head-gasket",
+      "display": "Head gasket",
+      "aliases": ["blown head gasket"],
+      "pop": 3
+    },
+    {
+      "id": "steering",
+      "display": "Steering",
+      "aliases": [
+        "steering play",
+        "steering feel",
+        "steering wheel",
+        "power steering",
+        "steering rack",
+        "loose steering"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wheels",
+      "display": "Wheels",
+      "aliases": [
+        "rims",
+        "curb rash",
+        "bent wheels",
+        "wheel condition",
+        "alloys",
+        "wheel damage",
+        "original wheels"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "generation",
+      "display": "Generation",
+      "aliases": [
+        "year",
+        "model year",
+        "NA or NB",
+        "which generation",
+        "what year is it",
+        "trim level",
+        "model",
+        "1.6 or 1.8",
+        "engine size"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "do-i-fit-in-it",
+      "display": "Do I fit in it",
+      "aliases": [
+        "fit",
+        "legroom",
+        "headroom",
+        "leg room",
+        "your height",
+        "am I too tall",
+        "sit in it",
+        "seat comfort",
+        "comfort"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": [
+        "cooling system",
+        "radiator condition",
+        "cracked radiator",
+        "radiator hoses",
+        "hoses",
+        "cooling"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "overheating",
+      "display": "Overheating",
+      "aliases": [
+        "temperature gauge",
+        "temp gauge",
+        "engine temperature",
+        "coolant temperature",
+        "runs hot"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "oil-pressure",
+      "display": "Oil pressure",
+      "aliases": ["oil pressure gauge", "oil gauge"],
+      "pop": 3
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": ["water pump age"],
+      "pop": 3
+    },
+    {
+      "id": "differential",
+      "display": "Differential",
+      "aliases": [
+        "diff",
+        "limited slip",
+        "LSD",
+        "limited slip diff",
+        "rear end",
+        "diff noise",
+        "torsen",
+        "does it have an LSD"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trunk",
+      "display": "Trunk",
+      "aliases": [
+        "trunk rust",
+        "boot",
+        "trunk floor",
+        "trunk condition",
+        "water in the trunk",
+        "spare tire well"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spare-tire-and-jack",
+      "display": "Spare tire and jack",
+      "aliases": [
+        "spare tire",
+        "jack",
+        "tool kit",
+        "spare wheel",
+        "jack and tools"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "valve-cover-gasket",
+      "display": "Valve cover gasket",
+      "aliases": ["valve cover", "valve cover leak"],
+      "pop": 3
+    },
+    {
+      "id": "cam-angle-sensor-leak",
+      "display": "Cam angle sensor leak",
+      "aliases": ["CAS", "cam angle sensor", "CAS o-ring"],
+      "pop": 3
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": ["rear main", "rear main seal leak"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-slave-cylinder",
+      "display": "Clutch slave cylinder",
+      "aliases": [
+        "slave cylinder",
+        "clutch hydraulics",
+        "clutch master cylinder",
+        "clutch fluid",
+        "clutch slave"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["wheel bearing", "wheel bearing noise", "hubs"],
+      "pop": 3
+    },
+    {
+      "id": "ball-joints",
+      "display": "Ball joints",
+      "aliases": ["tie rods", "ball joint", "control arms", "tie rod ends"],
+      "pop": 3
+    },
+    {
+      "id": "cv-boots",
+      "display": "CV boots",
+      "aliases": ["axles", "CV joints", "CV axles", "torn boots", "driveshaft"],
+      "pop": 3
+    },
+    {
+      "id": "engine-mounts",
+      "display": "Engine mounts",
+      "aliases": ["motor mounts", "engine mount"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": [
+        "exhaust leak",
+        "muffler",
+        "exhaust system",
+        "exhaust condition",
+        "exhaust noise",
+        "exhaust rust"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": [
+        "cat",
+        "emissions",
+        "still has the cat",
+        "catalytic converter still there"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smog-check",
+      "display": "Smog check",
+      "aliases": [
+        "emissions test",
+        "smog",
+        "passes smog",
+        "state inspection",
+        "MOT",
+        "MOT history",
+        "does it pass inspection",
+        "inspection sticker"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "recently-cleared-codes",
+      "display": "Recently cleared codes",
+      "aliases": ["cleared codes", "readiness monitors"],
+      "pop": 4
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": [
+        "stereo",
+        "speakers",
+        "sound system",
+        "does the radio work",
+        "infotainment",
+        "screen",
+        "touchscreen",
+        "bluetooth"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "electronics",
+      "display": "Electronics",
+      "aliases": [
+        "electrical",
+        "wiring",
+        "electrical system",
+        "electrics",
+        "switches",
+        "all the buttons",
+        "hacked wiring",
+        "electrical gremlins",
+        "buttons"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lights",
+      "display": "Lights",
+      "aliases": [
+        "turn signals",
+        "tail lights",
+        "brake lights",
+        "bulbs",
+        "blinkers",
+        "turn signals work",
+        "exterior lights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gauges",
+      "display": "Gauges",
+      "aliases": [
+        "speedometer",
+        "gauge cluster",
+        "instrument cluster",
+        "tachometer",
+        "do the gauges work"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "door-seals",
+      "display": "Door seals",
+      "aliases": [
+        "weatherstripping",
+        "seals",
+        "weather stripping",
+        "window seals",
+        "rubber seals",
+        "weatherstrip"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "doors",
+      "display": "Doors",
+      "aliases": [
+        "door handles",
+        "door locks",
+        "door hinges",
+        "locks",
+        "doors close properly"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "windshield",
+      "display": "Windshield",
+      "aliases": [
+        "cracked windshield",
+        "windshield chips",
+        "windscreen",
+        "glass",
+        "chips in the windshield"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dashboard",
+      "display": "Dashboard",
+      "aliases": ["dash", "cracked dash", "dash cracks"],
+      "pop": 3
+    },
+    {
+      "id": "trim",
+      "display": "Trim",
+      "aliases": [
+        "plastics",
+        "exterior trim",
+        "missing trim",
+        "interior trim",
+        "missing parts",
+        "tombstone",
+        "missing pieces"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": ["rollbar", "style bar", "roll cage", "hoop"],
+      "pop": 3
+    },
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["supercharger", "forced induction", "turbo kit", "boost"],
+      "pop": 3
+    },
+    {
+      "id": "signs-of-racing",
+      "display": "Signs of racing",
+      "aliases": [
+        "track use",
+        "was it tracked",
+        "track car",
+        "raced",
+        "autocrossed",
+        "abuse",
+        "drifted",
+        "been to the track",
+        "how it was driven"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "roll-bar-holes",
+      "display": "Roll bar holes",
+      "aliases": [
+        "holes in the body",
+        "drilled holes",
+        "holes from a roll bar",
+        "rear deck holes",
+        "tow hook holes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "insurance-quote",
+      "display": "Insurance quote",
+      "aliases": ["insurance", "insurance cost"],
+      "pop": 3
+    },
+    {
+      "id": "liens",
+      "display": "Liens",
+      "aliases": [
+        "lien",
+        "outstanding finance",
+        "money owed",
+        "loan",
+        "unpaid loan"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "recalls",
+      "display": "Recalls",
+      "aliases": [
+        "open recalls",
+        "recall history",
+        "recall",
+        "takata airbag recall"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "airbags",
+      "display": "Airbags",
+      "aliases": ["airbag light", "airbag", "deployed airbags", "SRS light"],
+      "pop": 3
+    },
+    {
+      "id": "seat-belts",
+      "display": "Seat belts",
+      "aliases": ["seatbelts", "seatbelt"],
+      "pop": 3
+    },
+    {
+      "id": "special-edition-proof",
+      "display": "Special edition proof",
+      "aliases": [
+        "special edition",
+        "limited edition",
+        "special edition plaque",
+        "M edition",
+        "edition badge"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "color",
+      "display": "Color",
+      "aliases": ["colour", "original color", "paint code", "repainted color"],
+      "pop": 3
+    },
+    {
+      "id": "reputation-of-the-seller",
+      "display": "Reputation of the seller",
+      "aliases": [
+        "dealer or private",
+        "dealer",
+        "dealership",
+        "dealer reviews",
+        "seller honesty",
+        "why are they selling",
+        "reason for selling",
+        "why selling"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "common-problems-for-that-year",
+      "display": "Common problems for that year",
+      "aliases": [
+        "known issues",
+        "common issues",
+        "problem areas",
+        "common problems"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spark-plugs-and-wires",
+      "display": "Spark plugs and wires",
+      "aliases": [
+        "spark plugs",
+        "plug wires",
+        "coil packs",
+        "coil pack",
+        "spark plug wires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": ["filters", "engine air filter", "fuel filter"],
+      "pop": 3
+    },
+    {
+      "id": "storage-history",
+      "display": "Storage history",
+      "aliases": [
+        "where it was stored",
+        "garage kept",
+        "garaged",
+        "stored inside",
+        "kept in a garage",
+        "how long it sat",
+        "sitting",
+        "where it was parked"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "where-it-came-from",
+      "display": "Where it came from",
+      "aliases": [
+        "salt belt",
+        "rust belt",
+        "state it's from",
+        "salt",
+        "location",
+        "winter driven",
+        "road salt",
+        "snow car",
+        "climate",
+        "was it driven in winter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "acceleration",
+      "display": "Acceleration",
+      "aliases": [
+        "power",
+        "pickup",
+        "how fast it is",
+        "pulls hard",
+        "does it pull",
+        "horsepower"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vibration",
+      "display": "Vibration",
+      "aliases": [
+        "shakes",
+        "vibrates",
+        "shaking",
+        "vibrations",
+        "steering wheel shake"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hidden-damage",
+      "display": "Hidden damage",
+      "aliases": [
+        "filler",
+        "bondo",
+        "body filler",
+        "magnet test",
+        "paint thickness",
+        "paint thickness gauge",
+        "prior repairs",
+        "repairs",
+        "past repairs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rain-rail",
+      "display": "Rain rail",
+      "aliases": ["rain rail condition"],
+      "pop": 4
+    },
+    {
+      "id": "subframe",
+      "display": "Subframe",
+      "aliases": [
+        "subframes",
+        "rear subframe",
+        "control arm rust",
+        "front subframe"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pinch-welds",
+      "display": "Pinch welds",
+      "aliases": [
+        "jacking points",
+        "jack points",
+        "crushed pinch welds",
+        "pinch weld"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-support",
+      "display": "Radiator support",
+      "aliases": [
+        "core support",
+        "front crash beam",
+        "crash bar",
+        "front end damage",
+        "front end"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-manifold",
+      "display": "Exhaust manifold",
+      "aliases": [
+        "header",
+        "cracked manifold",
+        "manifold heat shield",
+        "heat shields",
+        "heat shield"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "second-gear-synchro",
+      "display": "Second gear synchro",
+      "aliases": ["second gear grind", "third gear", "2nd gear", "3rd gear"],
+      "pop": 4
+    },
+    {
+      "id": "prht-operation",
+      "display": "PRHT operation",
+      "aliases": [
+        "power hardtop",
+        "retractable hardtop",
+        "folding hardtop",
+        "does the hardtop fold",
+        "PRHT",
+        "RF roof"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "power-antenna",
+      "display": "Power antenna",
+      "aliases": ["antenna"],
+      "pop": 4
+    },
+    {
+      "id": "tonneau-cover",
+      "display": "Tonneau cover",
+      "aliases": ["boot cover", "top boot", "tonneau"],
+      "pop": 4
+    },
+    {
+      "id": "windblocker",
+      "display": "Windblocker",
+      "aliases": ["wind deflector", "windbreaker"],
+      "pop": 4
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["mats", "original floor mats"],
+      "pop": 4
+    },
+    {
+      "id": "owners-manual",
+      "display": "Owner's manual",
+      "aliases": [
+        "manual book",
+        "books and manuals",
+        "window sticker",
+        "original window sticker"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tune-and-ecu",
+      "display": "Tune and ECU",
+      "aliases": ["ECU", "tune", "standalone ECU", "aftermarket ECU", "tuned"],
+      "pop": 4
+    },
+    {
+      "id": "belts-and-hoses",
+      "display": "Belts and hoses",
+      "aliases": [
+        "serpentine belt",
+        "accessory belts",
+        "drive belt",
+        "belt condition"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parking-brake",
+      "display": "Parking brake",
+      "aliases": ["handbrake", "e-brake", "emergency brake", "hand brake"],
+      "pop": 4
+    },
+    {
+      "id": "brake-lines",
+      "display": "Brake lines",
+      "aliases": [
+        "brake line rust",
+        "rusty brake lines",
+        "brake fluid",
+        "ABS",
+        "ABS light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "transmission-replaced-on-an-nd1",
+      "display": "Transmission replaced on an ND1",
+      "aliases": [
+        "ND transmission",
+        "transmission recall",
+        "was the transmission replaced"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "engine-swap",
+      "display": "Engine swap",
+      "aliases": [
+        "engine number",
+        "original engine",
+        "matching numbers",
+        "swapped engine",
+        "numbers matching"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rust-proofing",
+      "display": "Rust proofing",
+      "aliases": [
+        "undercoating",
+        "undercoat",
+        "underseal",
+        "fresh undercoating",
+        "rustproofing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "full-lock-turn",
+      "display": "Full-lock turn",
+      "aliases": [
+        "tight circles",
+        "turn the wheel lock to lock",
+        "u-turn test"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pump-whine",
+      "display": "Fuel pump whine",
+      "aliases": [
+        "fuel pump",
+        "fuel tank",
+        "gas tank",
+        "fuel smell",
+        "gas smell",
+        "fuel leak"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "horn",
+      "display": "Horn",
+      "aliases": ["does the horn work"],
+      "pop": 4
+    },
+    {
+      "id": "wipers",
+      "display": "Wipers",
+      "aliases": ["windshield wipers", "washer fluid", "wiper blades"],
+      "pop": 4
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": ["does the cruise control work"],
+      "pop": 4
+    },
+    {
+      "id": "mirrors",
+      "display": "Mirrors",
+      "aliases": ["side mirrors", "broken mirror", "mirror"],
+      "pop": 4
+    },
+    {
+      "id": "resale-value",
+      "display": "Resale value",
+      "aliases": ["depreciation", "resale"],
+      "pop": 4
+    },
+    {
+      "id": "stolen-check",
+      "display": "Stolen check",
+      "aliases": [
+        "is it stolen",
+        "stolen",
+        "stolen vehicle check",
+        "theft history"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parts-availability",
+      "display": "Parts availability",
+      "aliases": [
+        "cost of repairs",
+        "repair costs",
+        "repair cost",
+        "parts cost"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "photos-before-you-drive-out",
+      "display": "Photos before you drive out",
+      "aliases": [
+        "photos",
+        "pictures",
+        "ask for photos",
+        "more pictures",
+        "pics"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gut-feeling",
+      "display": "Gut feeling",
+      "aliases": ["vibes", "red flags", "bad vibes", "sketchy seller", "gut"],
+      "pop": 4
+    },
+    {
+      "id": "owners-forum-history",
+      "display": "Owner's forum history",
+      "aliases": [
+        "forum history",
+        "forums",
+        "facebook group",
+        "forum posts",
+        "google the VIN"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gas-mileage",
+      "display": "Gas mileage",
+      "aliases": ["MPG", "fuel economy"],
+      "pop": 4
+    },
+    {
+      "id": "oil-filler-cap-sludge",
+      "display": "Oil filler cap sludge",
+      "aliases": [
+        "sludge",
+        "valvetrain sludge",
+        "look under the oil cap",
+        "engine sludge"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "timing-belt-sticker",
+      "display": "Timing belt sticker",
+      "aliases": ["belt change sticker"],
+      "pop": 5
+    },
+    {
+      "id": "clutch-engagement-point",
+      "display": "Clutch engagement point",
+      "aliases": ["clutch bite point", "bite point", "where the clutch grabs"],
+      "pop": 5
+    },
+    {
+      "id": "heater-box-leaves",
+      "display": "Heater box leaves",
+      "aliases": ["cowl leaves", "leaves in the cowl", "cabin air filter"],
+      "pop": 5
+    },
+    {
+      "id": "date-codes",
+      "display": "Date codes",
+      "aliases": ["glass date codes", "date code"],
+      "pop": 5
+    },
+    {
+      "id": "fluids",
+      "display": "Fluids",
+      "aliases": [
+        "fluid levels",
+        "all the fluids",
+        "fluid condition",
+        "check the fluids"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "reliability",
+      "display": "Reliability",
+      "aliases": ["reliable"],
+      "pop": 4
+    },
+    {
+      "id": "hood",
+      "display": "Hood",
+      "aliases": [
+        "hood alignment",
+        "bonnet",
+        "hood struts",
+        "hood latch",
+        "bumper",
+        "bumpers"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "general-wear",
+      "display": "General wear",
+      "aliases": [
+        "wear and tear",
+        "overall condition",
+        "condition",
+        "how clean it is",
+        "cleanliness"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "thrust-bearing",
+      "display": "Thrust bearing",
+      "aliases": ["crankshaft thrust bearing", "crank end play"],
+      "pop": 5
     }
   ]
 }

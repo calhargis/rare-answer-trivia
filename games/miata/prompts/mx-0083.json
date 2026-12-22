@@ -1,114 +1,292 @@
 {
   "id": "mx-0083",
   "text": "Name a standalone ECU or engine tuning brand",
-  "tags": ["tuning", "power"],
+  "tags": ["brands-a", "tuning", "power"],
   "answers": [
     {
       "id": "megasquirt",
       "display": "Megasquirt",
-      "aliases": ["MS", "MSPNP"],
+      "aliases": [
+        "MS",
+        "MSPNP",
+        "Mega Squirt",
+        "MS3",
+        "MS2",
+        "MS1",
+        "MSPNP2",
+        "MS3Pro",
+        "MicroSquirt",
+        "MSPNP Pro",
+        "AMP EFI",
+        "DIYPNP",
+        "MegaSquirt PNP",
+        "Megasquirt ECU",
+        "Megasquirt tuning",
+        "Megasquirt tune",
+        "mspro",
+        "MS3 Pro Evo",
+        "MS3Pro Evo",
+        "DIY megasquirt",
+        "megasquirt 3",
+        "megasquirt 2",
+        "MS3X",
+        "MS3 basic"
+      ],
       "pop": 1
     },
     {
       "id": "haltech",
       "display": "Haltech",
-      "aliases": [],
+      "aliases": [
+        "Haltech Elite",
+        "Elite 1500",
+        "Haltech Nexus",
+        "Haltech ECU",
+        "Haltech tuning",
+        "Haltech tune",
+        "Haltech 1500",
+        "Haltech 2500",
+        "Elite 2500",
+        "Nexus R3",
+        "Haltech Platinum"
+      ],
       "pop": 1
     },
     {
       "id": "aem",
       "display": "AEM",
-      "aliases": ["AEM Infinity"],
-      "pop": 2
+      "aliases": [
+        "AEM Infinity",
+        "AEM EMS",
+        "AEM Electronics",
+        "AEM ECU",
+        "AEM tuning",
+        "AEM tune",
+        "infinity",
+        "AEM Infinity 506",
+        "AEM series 2"
+      ],
+      "pop": 1
     },
     {
       "id": "link",
       "display": "Link",
-      "aliases": ["Link ECU", "Link G4"],
+      "aliases": [
+        "Link ECU",
+        "Link G4",
+        "Link G4X",
+        "G4X",
+        "Link MiataLink",
+        "MiataLink",
+        "Link Fury",
+        "Link tuning",
+        "Link tune",
+        "g5",
+        "Link G5",
+        "Link Atom",
+        "G4+",
+        "Link Storm",
+        "Link MX5"
+      ],
       "pop": 2
     },
     {
       "id": "motec",
       "display": "MoTeC",
-      "aliases": [],
+      "aliases": [
+        "MoTeC M1",
+        "MoTeC M150",
+        "M150",
+        "MoTeC ECU",
+        "MoTeC tuning",
+        "MoTeC tune",
+        "M130",
+        "MoTeC M130",
+        "M1",
+        "M84"
+      ],
       "pop": 2
     },
     {
       "id": "cobb",
       "display": "Cobb",
-      "aliases": ["Cobb Accessport"],
-      "pop": 2
+      "aliases": [
+        "Cobb Accessport",
+        "Accessport",
+        "Cobb Tuning",
+        "Cobb ECU",
+        "Cobb tune",
+        "Cobb AP",
+        "AP",
+        "Cobb access port"
+      ],
+      "pop": 1
     },
     {
       "id": "hondata",
       "display": "Hondata",
-      "aliases": [],
+      "aliases": [
+        "FlashPro",
+        "Hondata FlashPro",
+        "Hondata ECU",
+        "Hondata tuning",
+        "Hondata tune",
+        "KPro",
+        "S300",
+        "Hondata KPro"
+      ],
       "pop": 2
     },
     {
       "id": "hp-tuners",
       "display": "HP Tuners",
-      "aliases": [],
+      "aliases": [
+        "HPT",
+        "HP Tuner",
+        "HP Tuners ECU",
+        "HP Tuners tuning",
+        "HP Tuners tune",
+        "MPVI",
+        "MPVI2",
+        "MPVI3",
+        "MPVI4"
+      ],
       "pop": 2
     },
     {
       "id": "ecutek",
       "display": "EcuTek",
-      "aliases": [],
+      "aliases": [
+        "EcuTek ECU",
+        "EcuTek tuning",
+        "EcuTek tune",
+        "racerom",
+        "EcuTek racerom",
+        "race rom"
+      ],
       "pop": 2
     },
     {
       "id": "holley-efi",
       "display": "Holley EFI",
-      "aliases": ["Holley"],
+      "aliases": [
+        "Holley",
+        "Terminator X",
+        "Holley Terminator X",
+        "Holley Sniper",
+        "Sniper",
+        "Dominator",
+        "Holley Dominator",
+        "Holley EFI ECU",
+        "Holley EFI tuning",
+        "Holley EFI tune"
+      ],
       "pop": 2
     },
     {
       "id": "hydra",
       "display": "Hydra",
-      "aliases": ["Hydra Nemesis"],
-      "pop": 3
+      "aliases": [
+        "Hydra Nemesis",
+        "Hydra EMS",
+        "Hydra ECU",
+        "Hydra tuning",
+        "Hydra tune",
+        "fm hydra",
+        "flyin miata hydra"
+      ],
+      "pop": 2
     },
     {
       "id": "greddy-e-manage",
       "display": "Greddy e-Manage",
-      "aliases": ["e-Manage"],
+      "aliases": [
+        "e-Manage",
+        "GReddy",
+        "Emanage Ultimate",
+        "Trust",
+        "Greddy e-Manage ECU",
+        "Greddy e-Manage tuning",
+        "Greddy e-Manage tune"
+      ],
       "pop": 3
     },
     {
       "id": "fueltech",
       "display": "FuelTech",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "FT450",
+        "Fuel Tech",
+        "FuelTech ECU",
+        "FuelTech tuning",
+        "FuelTech tune",
+        "Fueltech FT450",
+        "Fueltech FT550",
+        "FT550",
+        "FT600"
+      ],
+      "pop": 2
     },
     {
       "id": "ecumaster",
       "display": "ECUMaster",
-      "aliases": ["EMU Black", "ECU Master"],
-      "pop": 3
+      "aliases": [
+        "EMU Black",
+        "ECU Master",
+        "EMU",
+        "Ecumaster EMU",
+        "ECUMaster ECU",
+        "ECUMaster tuning",
+        "ECUMaster tune",
+        "ECU Master Black",
+        "EMU Classic",
+        "Ecumaster EMU Black",
+        "EMU Pro"
+      ],
+      "pop": 2
     },
     {
       "id": "speeduino",
       "display": "Speeduino",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Speeduino ECU", "Speeduino tuning", "Speeduino tune"],
+      "pop": 2
     },
     {
       "id": "apexi-power-fc",
       "display": "Apexi Power FC",
-      "aliases": ["Power FC", "Apexi"],
+      "aliases": [
+        "Power FC",
+        "Apexi",
+        "SAFC",
+        "Apexi SAFC",
+        "Apexi Power FC ECU",
+        "Apexi Power FC tuning",
+        "Apexi Power FC tune"
+      ],
       "pop": 3
     },
     {
       "id": "versatuner",
       "display": "Versatuner",
-      "aliases": ["Versa Tuner"],
+      "aliases": [
+        "Versa Tuner",
+        "Versatuner ECU",
+        "Versatuner tuning",
+        "Versatuner tune",
+        "versa",
+        "versa tune"
+      ],
       "pop": 3
     },
     {
       "id": "diyautotune",
       "display": "DIYAutoTune",
-      "aliases": ["DIY Auto Tune"],
+      "aliases": [
+        "DIY Auto Tune",
+        "DIYAutoTune.com",
+        "DIYAutoTune ECU",
+        "DIYAutoTune tuning"
+      ],
       "pop": 3
     },
     {
@@ -120,19 +298,19 @@
     {
       "id": "syvecs",
       "display": "Syvecs",
-      "aliases": [],
+      "aliases": ["Syvecs S6"],
       "pop": 4
     },
     {
       "id": "rusefi",
       "display": "rusEFI",
-      "aliases": ["rus EFI"],
-      "pop": 4
+      "aliases": ["rus EFI", "rusEFI ECU", "rusEFI tuning", "rusEFI tune"],
+      "pop": 3
     },
     {
       "id": "adaptronic",
       "display": "Adaptronic",
-      "aliases": [],
+      "aliases": ["Adaptronic Modular"],
       "pop": 4
     },
     {
@@ -156,8 +334,13 @@
     {
       "id": "bosch-motorsport",
       "display": "Bosch Motorsport",
-      "aliases": ["Bosch"],
-      "pop": 4
+      "aliases": [
+        "Bosch",
+        "Bosch Motorsport ECU",
+        "Bosch Motorsport tuning",
+        "Bosch Motorsport tune"
+      ],
+      "pop": 3
     },
     {
       "id": "ots-tuning",
@@ -188,6 +371,638 @@
       "display": "DTA",
       "aliases": ["DTA Fast"],
       "pop": 5
+    },
+    {
+      "id": "sct",
+      "display": "SCT",
+      "aliases": [
+        "SCT Performance",
+        "SCT X4",
+        "SCT ECU",
+        "SCT tuning",
+        "SCT tune"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "diablosport",
+      "display": "DiabloSport",
+      "aliases": [
+        "Diablo",
+        "Diablo Sport",
+        "DiabloSport ECU",
+        "DiabloSport tuning",
+        "DiabloSport tune"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "motorsport-electronics",
+      "display": "Motorsport Electronics",
+      "aliases": [
+        "ME221",
+        "ME442",
+        "ME Classic",
+        "Motorsport Electronics ECU",
+        "Motorsport Electronics tuning",
+        "Motorsport Electronics tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hypertech",
+      "display": "Hypertech",
+      "aliases": ["Hypertech ECU", "Hypertech tuning", "Hypertech tune"],
+      "pop": 3
+    },
+    {
+      "id": "superchips",
+      "display": "Superchips",
+      "aliases": ["Superchips ECU", "Superchips tuning", "Superchips tune"],
+      "pop": 3
+    },
+    {
+      "id": "jb4",
+      "display": "JB4",
+      "aliases": [
+        "Burger Motorsports",
+        "Burger Tuning",
+        "BMS",
+        "JB4 ECU",
+        "JB4 tuning",
+        "JB4 tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "apr",
+      "display": "APR",
+      "aliases": ["APR Tuning", "APR ECU", "APR tune"],
+      "pop": 3
+    },
+    {
+      "id": "mhd",
+      "display": "MHD",
+      "aliases": ["MHD Tuning", "MHD ECU", "MHD tune"],
+      "pop": 3
+    },
+    {
+      "id": "bootmod3",
+      "display": "bootmod3",
+      "aliases": [
+        "BM3",
+        "Bootmod",
+        "bootmod3 ECU",
+        "bootmod3 tuning",
+        "bootmod3 tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ktuner",
+      "display": "KTuner",
+      "aliases": ["KTuner ECU", "KTuner tuning", "KTuner tune"],
+      "pop": 3
+    },
+    {
+      "id": "uprev",
+      "display": "UpRev",
+      "aliases": ["UpRev ECU", "UpRev tuning", "UpRev tune"],
+      "pop": 3
+    },
+    {
+      "id": "fitech",
+      "display": "FiTech",
+      "aliases": ["FiTech ECU", "FiTech tuning", "FiTech tune"],
+      "pop": 3
+    },
+    {
+      "id": "fast",
+      "display": "FAST",
+      "aliases": [
+        "FAST EFI",
+        "FAST XFI",
+        "Fuel Air Spark Technology",
+        "FAST ECU",
+        "FAST tuning",
+        "FAST tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "edelbrock",
+      "display": "Edelbrock",
+      "aliases": [
+        "Edelbrock Pro-Flo",
+        "Edelbrock ECU",
+        "Edelbrock tuning",
+        "Edelbrock tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "msd",
+      "display": "MSD",
+      "aliases": [
+        "MSD Atomic",
+        "Atomic EFI",
+        "MSD ECU",
+        "MSD tuning",
+        "MSD tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fome",
+      "display": "FOME",
+      "aliases": ["FOME ECU", "FOME tuning", "FOME tune"],
+      "pop": 3
+    },
+    {
+      "id": "flyin-miata",
+      "display": "Flyin' Miata",
+      "aliases": [
+        "FM",
+        "Flying Miata",
+        "Voodoo Box",
+        "FM Voodoo",
+        "Flyin' Miata ECU",
+        "Flyin' Miata tuning",
+        "Flyin' Miata tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ecuflash",
+      "display": "EcuFlash",
+      "aliases": [
+        "OpenECU",
+        "Tactrix",
+        "EcuFlash ECU",
+        "EcuFlash tuning",
+        "EcuFlash tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hks",
+      "display": "HKS",
+      "aliases": ["F-Con", "HKS F-Con", "HKS ECU", "HKS tuning", "HKS tune"],
+      "pop": 3
+    },
+    {
+      "id": "edge-products",
+      "display": "Edge Products",
+      "aliases": [
+        "Edge",
+        "Edge Products ECU",
+        "Edge Products tuning",
+        "Edge Products tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "efilive",
+      "display": "EFILive",
+      "aliases": ["EFI Live", "EFILive ECU", "EFILive tuning", "EFILive tune"],
+      "pop": 3
+    },
+    {
+      "id": "banks",
+      "display": "Banks",
+      "aliases": ["Banks Power", "Banks ECU", "Banks tuning", "Banks tune"],
+      "pop": 3
+    },
+    {
+      "id": "bbr",
+      "display": "BBR",
+      "aliases": ["BBR GTi", "BBR ECU", "BBR tuning", "BBR tune"],
+      "pop": 3
+    },
+    {
+      "id": "ovtune",
+      "display": "OVTune",
+      "aliases": [
+        "OV Tune",
+        "OVTuned",
+        "OVTune ECU",
+        "OVTune tuning",
+        "orange tune",
+        "orange virus",
+        "orange virus tune",
+        "orange virus tuning",
+        "orange"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "epifan",
+      "display": "Epifan",
+      "aliases": ["Epifan Software", "Epifan Tuning"],
+      "pop": 4
+    },
+    {
+      "id": "fab9-tuning",
+      "display": "FAB9 Tuning",
+      "aliases": ["FAB9"],
+      "pop": 4
+    },
+    {
+      "id": "unitronic",
+      "display": "Unitronic",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "integrated-engineering",
+      "display": "Integrated Engineering",
+      "aliases": ["IE"],
+      "pop": 4
+    },
+    {
+      "id": "revo",
+      "display": "Revo",
+      "aliases": ["Revo Technik"],
+      "pop": 4
+    },
+    {
+      "id": "giac",
+      "display": "GIAC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dinan",
+      "display": "Dinan",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "electromotive",
+      "display": "Electromotive",
+      "aliases": ["TEC3", "Electromotive TEC"],
+      "pop": 4
+    },
+    {
+      "id": "bigstuff3",
+      "display": "BigStuff3",
+      "aliases": ["Big Stuff 3", "Big Stuff"],
+      "pop": 4
+    },
+    {
+      "id": "proefi",
+      "display": "ProEFI",
+      "aliases": ["Pro EFI"],
+      "pop": 4
+    },
+    {
+      "id": "cosworth",
+      "display": "Cosworth",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "magneti-marelli",
+      "display": "Magneti Marelli",
+      "aliases": ["Marelli"],
+      "pop": 4
+    },
+    {
+      "id": "omex",
+      "display": "Omex",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "emerald",
+      "display": "Emerald",
+      "aliases": ["Emerald K6"],
+      "pop": 4
+    },
+    {
+      "id": "kms",
+      "display": "KMS",
+      "aliases": ["Van Kronenburg"],
+      "pop": 4
+    },
+    {
+      "id": "perfect-power",
+      "display": "Perfect Power",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bully-dog",
+      "display": "Bully Dog",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tunerpro",
+      "display": "TunerPro",
+      "aliases": ["Tuner Pro"],
+      "pop": 4
+    },
+    {
+      "id": "romraider",
+      "display": "RomRaider",
+      "aliases": ["Rom Raider"],
+      "pop": 4
+    },
+    {
+      "id": "alientech",
+      "display": "Alientech",
+      "aliases": ["KESS", "Kess V2"],
+      "pop": 4
+    },
+    {
+      "id": "winols",
+      "display": "WinOLS",
+      "aliases": ["EVC"],
+      "pop": 4
+    },
+    {
+      "id": "mountune",
+      "display": "Mountune",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "steeda",
+      "display": "Steeda",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "livernois",
+      "display": "Livernois",
+      "aliases": ["Livernois Motorsports"],
+      "pop": 4
+    },
+    {
+      "id": "lund-racing",
+      "display": "Lund Racing",
+      "aliases": ["Lund"],
+      "pop": 4
+    },
+    {
+      "id": "neptune",
+      "display": "Neptune",
+      "aliases": ["Neptune RTP"],
+      "pop": 4
+    },
+    {
+      "id": "crome",
+      "display": "Crome",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nistune",
+      "display": "Nistune",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dynojet",
+      "display": "Dynojet",
+      "aliases": ["Power Commander"],
+      "pop": 4
+    },
+    {
+      "id": "jet-performance",
+      "display": "JET Performance",
+      "aliases": ["JET", "JET Chips"],
+      "pop": 4
+    },
+    {
+      "id": "mines",
+      "display": "Mine's",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tomei",
+      "display": "Tomei",
+      "aliases": ["Reytec"],
+      "pop": 4
+    },
+    {
+      "id": "spoon",
+      "display": "Spoon",
+      "aliases": ["Spoon Sports"],
+      "pop": 4
+    },
+    {
+      "id": "jim-wolf-technology",
+      "display": "Jim Wolf Technology",
+      "aliases": ["JWT", "Jim Wolf"],
+      "pop": 4
+    },
+    {
+      "id": "j-and-s",
+      "display": "J&S",
+      "aliases": ["J&S Safeguard", "Safeguard"],
+      "pop": 4
+    },
+    {
+      "id": "split-second",
+      "display": "Split Second",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mslabs",
+      "display": "MSLabs",
+      "aliases": [
+        "MS Labs",
+        "Reverant",
+        "reverant ms3",
+        "reverant megasquirt",
+        "MSLabs MS3"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trackspeed-engineering",
+      "display": "Trackspeed Engineering",
+      "aliases": ["Trackspeed", "TSE"],
+      "pop": 4
+    },
+    {
+      "id": "034motorsport",
+      "display": "034Motorsport",
+      "aliases": ["034"],
+      "pop": 4
+    },
+    {
+      "id": "vishnu",
+      "display": "Vishnu",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "protuning-freaks",
+      "display": "ProTuning Freaks",
+      "aliases": ["PTF"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-applied",
+      "display": "McLaren Applied",
+      "aliases": ["McLaren Electronics", "McLaren"],
+      "pop": 4
+    },
+    {
+      "id": "mazdaspeed",
+      "display": "Mazdaspeed",
+      "aliases": ["Mazda Speed"],
+      "pop": 4
+    },
+    {
+      "id": "accel",
+      "display": "ACCEL",
+      "aliases": ["Accel DFI"],
+      "pop": 5
+    },
+    {
+      "id": "xede",
+      "display": "Xede",
+      "aliases": ["Chiptorque", "Chiptorque Xede"],
+      "pop": 5
+    },
+    {
+      "id": "mazdaedit",
+      "display": "MazdaEdit",
+      "aliases": ["Mazda Edit"],
+      "pop": 5
+    },
+    {
+      "id": "pectel",
+      "display": "Pectel",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "efi-technology",
+      "display": "EFI Technology",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gems",
+      "display": "GEMS",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "canems",
+      "display": "Canems",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wolf-ems",
+      "display": "Wolf EMS",
+      "aliases": ["Wolf 3D", "Wolf"],
+      "pop": 5
+    },
+    {
+      "id": "simple-digital-systems",
+      "display": "Simple Digital Systems",
+      "aliases": ["SDS"],
+      "pop": 5
+    },
+    {
+      "id": "dicktator",
+      "display": "Dicktator",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spitronics",
+      "display": "Spitronics",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gotech",
+      "display": "Gotech",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dimsport",
+      "display": "Dimsport",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "viezu",
+      "display": "Viezu",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "celtic-tuning",
+      "display": "Celtic Tuning",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "technosquare",
+      "display": "Technosquare",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "turboxs",
+      "display": "TurboXS",
+      "aliases": ["UTEC", "Turbo XS"],
+      "pop": 5
+    },
+    {
+      "id": "ecotrons",
+      "display": "Ecotrons",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "autotuner",
+      "display": "Autotuner",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "palm-beach-dyno",
+      "display": "Palm Beach Dyno",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "powerchip",
+      "display": "Powerchip",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "moates",
+      "display": "Moates",
+      "aliases": ["Ostrich", "Moates Ostrich", "Moates Demon"],
+      "pop": 4
+    },
+    {
+      "id": "racechip",
+      "display": "RaceChip",
+      "aliases": ["race chip"],
+      "pop": 4
+    },
+    {
+      "id": "tunerstudio",
+      "display": "TunerStudio",
+      "aliases": ["tuner studio", "EFI Analytics"],
+      "pop": 4,
+      "note": "tuning software from EFI Analytics"
     }
   ]
 }

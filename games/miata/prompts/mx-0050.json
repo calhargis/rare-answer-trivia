@@ -2,65 +2,120 @@
   "id": "mx-0050",
   "text": "Name a switch, knob, lever or pedal in a Miata cabin",
   "tags": ["interior", "controls"],
+  "loose": true,
   "answers": [
     {
       "id": "steering-wheel",
       "display": "Steering wheel",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["wheel"],
+      "pop": 2
     },
     {
       "id": "gear-shifter",
       "display": "Gear shifter",
-      "aliases": ["shifter", "gear stick", "shift lever", "stick"],
+      "aliases": [
+        "shifter",
+        "gear stick",
+        "shift lever",
+        "stick",
+        "stick shift",
+        "gear lever",
+        "gear selector",
+        "gearstick",
+        "gear shift"
+      ],
       "pop": 1
     },
     {
       "id": "gas-pedal",
       "display": "Gas pedal",
-      "aliases": ["accelerator", "throttle pedal", "accelerator pedal"],
+      "aliases": [
+        "accelerator",
+        "throttle pedal",
+        "accelerator pedal",
+        "gas",
+        "throttle",
+        "go pedal"
+      ],
       "pop": 1
     },
     {
       "id": "brake-pedal",
       "display": "Brake pedal",
-      "aliases": [],
+      "aliases": ["brake", "brakes", "stop pedal"],
       "pop": 1
     },
     {
       "id": "clutch-pedal",
       "display": "Clutch pedal",
-      "aliases": ["clutch"],
+      "aliases": ["clutch", "third pedal"],
       "pop": 1
     },
     {
       "id": "parking-brake-lever",
       "display": "Parking brake lever",
-      "aliases": ["handbrake", "e-brake", "emergency brake", "parking brake"],
+      "aliases": [
+        "handbrake",
+        "e-brake",
+        "emergency brake",
+        "parking brake",
+        "handbrake button",
+        "parking brake release button",
+        "hand brake",
+        "e brake lever",
+        "park brake",
+        "parking brake handle"
+      ],
       "pop": 1
     },
     {
       "id": "horn",
       "display": "Horn",
-      "aliases": ["horn button"],
-      "pop": 1
+      "aliases": ["horn button", "horn pad"],
+      "pop": 2
     },
     {
       "id": "turn-signal-stalk",
       "display": "Turn signal stalk",
-      "aliases": ["turn signal", "blinker stalk", "indicator stalk"],
+      "aliases": [
+        "turn signal",
+        "blinker stalk",
+        "indicator stalk",
+        "blinker",
+        "blinkers",
+        "indicator",
+        "turn signal lever",
+        "turn signal switch",
+        "blinker lever",
+        "signal"
+      ],
       "pop": 2
     },
     {
       "id": "wiper-stalk",
       "display": "Wiper stalk",
-      "aliases": ["wiper switch", "wipers"],
+      "aliases": [
+        "wiper switch",
+        "wipers",
+        "windshield wiper switch",
+        "wiper lever",
+        "windshield wipers",
+        "wiper control"
+      ],
       "pop": 2
     },
     {
       "id": "headlight-switch",
       "display": "Headlight switch",
-      "aliases": ["light switch", "headlights"],
+      "aliases": [
+        "light switch",
+        "headlights",
+        "lights",
+        "headlight knob",
+        "headlight button",
+        "light knob",
+        "headlight stalk"
+      ],
       "pop": 2
     },
     {
@@ -69,181 +124,924 @@
       "aliases": [
         "retract button",
         "pop-up button",
-        "headlight retractor switch"
+        "headlight retractor switch",
+        "pop up headlight button",
+        "pop up switch",
+        "headlight up button",
+        "pop ups",
+        "headlight raise button",
+        "the popup lights button",
+        "pop up lights switch",
+        "light raise button"
       ],
-      "pop": 4,
+      "pop": 2,
       "note": "NA"
     },
     {
       "id": "hazard-switch",
       "display": "Hazard switch",
-      "aliases": ["hazards", "hazard lights", "hazard button"],
+      "aliases": [
+        "hazards",
+        "hazard lights",
+        "hazard button",
+        "hazard",
+        "hazard light button",
+        "emergency lights",
+        "flashers",
+        "four way flashers",
+        "emergency flashers"
+      ],
       "pop": 2
     },
     {
       "id": "window-switches",
       "display": "Window switches",
-      "aliases": ["power window switch", "window switch"],
+      "aliases": [
+        "power window switch",
+        "window switch",
+        "power windows",
+        "window button",
+        "windows",
+        "window buttons",
+        "window controls"
+      ],
       "pop": 2
     },
     {
       "id": "window-crank",
       "display": "Window crank",
-      "aliases": ["window cranks", "crank windows"],
+      "aliases": [
+        "window cranks",
+        "crank windows",
+        "window handle",
+        "window winder",
+        "crank",
+        "roll up windows"
+      ],
       "pop": 3,
       "note": "NA without power windows"
     },
     {
       "id": "mirror-adjuster",
       "display": "Mirror adjuster",
-      "aliases": ["mirror switch", "mirror control"],
+      "aliases": [
+        "mirror switch",
+        "mirror control",
+        "mirror knob",
+        "mirror adjustment",
+        "power mirror switch",
+        "mirror joystick"
+      ],
       "pop": 3
     },
     {
       "id": "ignition",
       "display": "Ignition",
-      "aliases": ["ignition switch", "key"],
+      "aliases": [
+        "ignition switch",
+        "key",
+        "key ignition",
+        "ignition key",
+        "ignition barrel"
+      ],
       "pop": 2
     },
     {
       "id": "start-button",
       "display": "Start button",
-      "aliases": ["push button start", "start stop button"],
+      "aliases": [
+        "push button start",
+        "start stop button",
+        "push start",
+        "engine start button",
+        "start stop",
+        "push to start"
+      ],
       "pop": 2
     },
     {
       "id": "fan-speed-knob",
       "display": "Fan speed knob",
-      "aliases": ["fan knob", "blower switch", "fan control"],
+      "aliases": [
+        "fan knob",
+        "blower switch",
+        "fan control",
+        "fan speed",
+        "fan",
+        "blower knob",
+        "blower",
+        "fan switch",
+        "air speed"
+      ],
       "pop": 2
     },
     {
       "id": "temperature-knob",
       "display": "Temperature knob",
-      "aliases": ["temp knob", "temperature control"],
+      "aliases": [
+        "temp knob",
+        "temperature control",
+        "temperature",
+        "temp",
+        "heat knob",
+        "heater knob",
+        "heat",
+        "heater control",
+        "hot cold knob",
+        "temp slider",
+        "temperature slider",
+        "heat slider",
+        "temp lever",
+        "heat lever"
+      ],
       "pop": 2
     },
     {
       "id": "ac-button",
       "display": "AC button",
-      "aliases": ["ac switch"],
+      "aliases": [
+        "ac switch",
+        "ac",
+        "air conditioning",
+        "air conditioning button",
+        "ac knob",
+        "ac dial"
+      ],
       "pop": 2
     },
     {
       "id": "recirculation-button",
       "display": "Recirculation button",
-      "aliases": ["recirc", "recirculation"],
+      "aliases": [
+        "recirc",
+        "recirculation",
+        "air recirculation",
+        "fresh air lever",
+        "recirc button",
+        "fresh air button",
+        "recirculate lever",
+        "recirculate button",
+        "recirc lever"
+      ],
       "pop": 3
     },
     {
       "id": "rear-defrost-button",
       "display": "Rear defrost button",
-      "aliases": ["defrost button", "defroster switch"],
+      "aliases": [
+        "defrost button",
+        "defroster switch",
+        "defrost",
+        "defroster",
+        "rear defroster",
+        "rear defrost",
+        "defog button",
+        "defogger"
+      ],
       "pop": 3
     },
     {
       "id": "radio-volume-knob",
       "display": "Radio volume knob",
-      "aliases": ["volume knob", "volume"],
+      "aliases": [
+        "volume knob",
+        "volume",
+        "volume dial",
+        "stereo volume",
+        "radio knob"
+      ],
       "pop": 2
     },
     {
       "id": "cruise-control-buttons",
       "display": "Cruise control buttons",
-      "aliases": ["cruise control", "cruise buttons"],
+      "aliases": [
+        "cruise control",
+        "cruise buttons",
+        "cruise",
+        "cruise control switch",
+        "cruise stalk"
+      ],
       "pop": 2
     },
     {
       "id": "trunk-release",
       "display": "Trunk release",
-      "aliases": ["trunk opener", "trunk button"],
-      "pop": 3
+      "aliases": [
+        "trunk opener",
+        "trunk button",
+        "trunk lever",
+        "trunk pull",
+        "boot release",
+        "trunk latch",
+        "trunk",
+        "trunk popper"
+      ],
+      "pop": 2
     },
     {
       "id": "fuel-door-release",
       "display": "Fuel door release",
-      "aliases": ["gas door release", "fuel lid opener"],
+      "aliases": [
+        "gas door release",
+        "fuel lid opener",
+        "gas door",
+        "gas door lever",
+        "fuel door lever",
+        "gas cap release",
+        "gas lid release",
+        "gas cap lever",
+        "fuel door",
+        "gas cap button"
+      ],
       "pop": 3
     },
     {
       "id": "hood-release",
       "display": "Hood release",
-      "aliases": ["hood latch", "bonnet release"],
+      "aliases": [
+        "hood latch",
+        "bonnet release",
+        "hood lever",
+        "hood pull",
+        "bonnet lever",
+        "hood"
+      ],
       "pop": 3
     },
     {
       "id": "top-latches",
       "display": "Top latches",
-      "aliases": ["roof latches", "soft top latches", "latch"],
-      "pop": 2
+      "aliases": [
+        "roof latches",
+        "soft top latches",
+        "latch",
+        "roof latch",
+        "top latch",
+        "convertible latch",
+        "soft top latch",
+        "roof handle",
+        "latches",
+        "windshield latches",
+        "roof clamp",
+        "top clamp",
+        "roof lever",
+        "top lever"
+      ],
+      "pop": 3
     },
     {
       "id": "seat-adjuster-lever",
       "display": "Seat adjuster lever",
-      "aliases": ["seat lever", "seat slider", "seat adjust"],
+      "aliases": [
+        "seat lever",
+        "seat slider",
+        "seat adjust",
+        "seat adjuster",
+        "seat slide lever",
+        "seat bar",
+        "seat adjustment"
+      ],
       "pop": 3
     },
     {
       "id": "seatback-recline-lever",
       "display": "Seatback recline lever",
-      "aliases": ["recline lever", "seat recline"],
+      "aliases": [
+        "recline lever",
+        "seat recline",
+        "seat back lever",
+        "recline",
+        "recliner"
+      ],
       "pop": 3
     },
     {
       "id": "seat-heater-switches",
       "display": "Seat heater switches",
-      "aliases": ["heated seat switch", "seat heater"],
+      "aliases": [
+        "heated seat switch",
+        "seat heater",
+        "heated seats",
+        "heated seat button",
+        "seat warmer button"
+      ],
       "pop": 3
     },
     {
       "id": "dsc-off-button",
       "display": "DSC off button",
-      "aliases": ["traction control button", "dsc off", "tcs off"],
+      "aliases": [
+        "traction control button",
+        "dsc off",
+        "tcs off",
+        "traction control",
+        "stability control button",
+        "tcs",
+        "dsc",
+        "traction button",
+        "traction off"
+      ],
       "pop": 3
     },
     {
       "id": "trip-meter-reset",
       "display": "Trip meter reset",
-      "aliases": ["trip reset", "odometer button"],
+      "aliases": [
+        "trip reset",
+        "odometer button",
+        "trip button",
+        "trip meter button",
+        "trip meter",
+        "odometer reset"
+      ],
       "pop": 3
     },
     {
       "id": "dimmer-switch",
       "display": "Dimmer switch",
-      "aliases": ["dash dimmer", "brightness knob"],
+      "aliases": [
+        "dash dimmer",
+        "brightness knob",
+        "dash brightness",
+        "brightness",
+        "dimmer",
+        "gauge brightness knob",
+        "dash light knob"
+      ],
       "pop": 4
     },
     {
       "id": "paddle-shifters",
       "display": "Paddle shifters",
-      "aliases": ["paddles"],
+      "aliases": ["paddles", "paddle shift", "flappy paddles"],
       "pop": 3,
       "note": "Automatic NC and ND"
     },
     {
       "id": "commander-knob",
       "display": "Commander knob",
-      "aliases": ["mazda connect knob", "infotainment knob"],
+      "aliases": [
+        "mazda connect knob",
+        "infotainment knob",
+        "infotainment controller",
+        "control knob",
+        "multimedia knob",
+        "rotary controller"
+      ],
       "pop": 3,
       "note": "ND"
     },
     {
       "id": "rf-roof-switch",
       "display": "RF roof switch",
-      "aliases": ["roof switch", "top button"],
+      "aliases": [
+        "roof switch",
+        "top button",
+        "roof button",
+        "hardtop switch",
+        "hard top button",
+        "convertible top button",
+        "power roof switch"
+      ],
       "pop": 3,
       "note": "RF and PRHT"
     },
     {
       "id": "steering-wheel-audio-buttons",
       "display": "Steering wheel audio buttons",
-      "aliases": ["audio controls"],
+      "aliases": [
+        "audio controls",
+        "steering wheel buttons",
+        "steering wheel controls",
+        "volume buttons"
+      ],
       "pop": 3
     },
     {
       "id": "dead-pedal",
       "display": "Dead pedal",
-      "aliases": ["footrest"],
+      "aliases": ["footrest", "foot rest", "left foot rest"],
+      "pop": 4
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": ["shifter knob", "gear knob"],
+      "pop": 2
+    },
+    {
+      "id": "door-handle",
+      "display": "Door handle",
+      "aliases": [
+        "inside door handle",
+        "interior door handle",
+        "door lever",
+        "door latch",
+        "door pull"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "door-lock-switch",
+      "display": "Door lock switch",
+      "aliases": [
+        "door lock",
+        "door locks",
+        "lock button",
+        "power lock switch",
+        "locks",
+        "unlock button",
+        "lock knob"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mode-knob",
+      "display": "Mode knob",
+      "aliases": [
+        "air mode knob",
+        "vent knob",
+        "air direction knob",
+        "vent selector",
+        "airflow knob",
+        "vent control",
+        "mode dial"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "radio-power-button",
+      "display": "Radio power button",
+      "aliases": [
+        "radio button",
+        "power button",
+        "radio",
+        "stereo",
+        "radio on off"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tuning-knob",
+      "display": "Tuning knob",
+      "aliases": ["tuner knob", "radio tuner", "tune knob", "tuning dial"],
+      "pop": 3
+    },
+    {
+      "id": "radio-presets",
+      "display": "Radio presets",
+      "aliases": [
+        "preset buttons",
+        "station buttons",
+        "preset button",
+        "radio station"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seek-button",
+      "display": "Seek button",
+      "aliases": ["seek", "track button", "skip button", "next track"],
+      "pop": 4
+    },
+    {
+      "id": "eject-button",
+      "display": "Eject button",
+      "aliases": ["cd eject", "cd button", "cd player", "tape eject"],
+      "pop": 4
+    },
+    {
+      "id": "am-fm-button",
+      "display": "AM/FM button",
+      "aliases": ["band button", "am fm", "fm button"],
+      "pop": 4
+    },
+    {
+      "id": "mute-button",
+      "display": "Mute button",
+      "aliases": ["mute"],
+      "pop": 4
+    },
+    {
+      "id": "bass-knob",
+      "display": "Bass knob",
+      "aliases": [
+        "treble knob",
+        "balance knob",
+        "fader knob",
+        "equalizer",
+        "eq"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "climate-control-knobs",
+      "display": "Climate control knobs",
+      "aliases": [
+        "hvac controls",
+        "climate knobs",
+        "hvac knobs",
+        "climate control",
+        "hvac",
+        "climate controls"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "auto-climate-button",
+      "display": "Auto climate button",
+      "aliases": ["auto button", "automatic climate control"],
+      "pop": 4
+    },
+    {
+      "id": "front-defrost-button",
+      "display": "Front defrost button",
+      "aliases": [
+        "windshield defrost button",
+        "front defroster",
+        "windshield defroster"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "high-beam-lever",
+      "display": "High beam lever",
+      "aliases": [
+        "high beams",
+        "brights",
+        "high beam switch",
+        "flash to pass",
+        "high beam"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fog-light-switch",
+      "display": "Fog light switch",
+      "aliases": ["fog lights", "fogs", "fog light button", "fog lamp switch"],
+      "pop": 4
+    },
+    {
+      "id": "washer-button",
+      "display": "Washer button",
+      "aliases": [
+        "windshield washer",
+        "washer spray",
+        "washer fluid",
+        "wiper fluid",
+        "washer lever"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "intermittent-wiper-dial",
+      "display": "Intermittent wiper dial",
+      "aliases": ["wiper speed", "wiper speed knob", "intermittent wipers"],
+      "pop": 4
+    },
+    {
+      "id": "glove-box-latch",
+      "display": "Glove box latch",
+      "aliases": [
+        "glovebox",
+        "glove box",
+        "glove box handle",
+        "glovebox latch",
+        "glove compartment latch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "center-console-latch",
+      "display": "Center console latch",
+      "aliases": [
+        "console latch",
+        "console lid",
+        "center console",
+        "armrest latch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "console-lock",
+      "display": "Console lock",
+      "aliases": ["locking console", "console key"],
+      "pop": 4
+    },
+    {
+      "id": "seatbelt-buckle-button",
+      "display": "Seatbelt buckle button",
+      "aliases": [
+        "seatbelt button",
+        "seat belt buckle",
+        "seatbelt release",
+        "seatbelt",
+        "buckle"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seat-tilt-knob",
+      "display": "Seat tilt knob",
+      "aliases": [
+        "seat height knob",
+        "seat tilt dial",
+        "seat height adjuster",
+        "thigh support knob"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lumbar-knob",
+      "display": "Lumbar knob",
+      "aliases": ["lumbar", "lumbar support"],
+      "pop": 4
+    },
+    {
+      "id": "headrest-button",
+      "display": "Headrest button",
+      "aliases": ["headrest adjuster", "headrest"],
+      "pop": 4
+    },
+    {
+      "id": "steering-tilt-lever",
+      "display": "Steering tilt lever",
+      "aliases": [
+        "tilt lever",
+        "steering wheel adjuster",
+        "tilt wheel",
+        "steering column lever",
+        "steering wheel lever",
+        "telescoping lever",
+        "tilt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sport-mode-switch",
+      "display": "Sport mode switch",
+      "aliases": [
+        "sport mode",
+        "sport button",
+        "drive mode switch",
+        "drive selection switch",
+        "drive mode",
+        "sport switch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "i-stop-off-button",
+      "display": "i-Stop off button",
+      "aliases": ["istop button", "stop start button", "auto stop button"],
+      "pop": 4
+    },
+    {
+      "id": "info-button",
+      "display": "Info button",
+      "aliases": ["info switch", "trip computer button", "display button"],
+      "pop": 4
+    },
+    {
+      "id": "clock-buttons",
+      "display": "Clock buttons",
+      "aliases": ["clock set button", "clock knob", "clock", "hour button"],
+      "pop": 4
+    },
+    {
+      "id": "cigarette-lighter",
+      "display": "Cigarette lighter",
+      "aliases": ["lighter", "12v socket"],
+      "pop": 3
+    },
+    {
+      "id": "voice-command-button",
+      "display": "Voice command button",
+      "aliases": ["voice button", "talk button", "voice control"],
+      "pop": 4
+    },
+    {
+      "id": "phone-button",
+      "display": "Phone button",
+      "aliases": [
+        "answer button",
+        "call button",
+        "phone answer button",
+        "hang up button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "home-button",
+      "display": "Home button",
+      "aliases": [
+        "menu button",
+        "back button",
+        "favorites button",
+        "navigation button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "touchscreen-buttons",
+      "display": "Touchscreen buttons",
+      "aliases": ["touchscreen", "screen"],
+      "pop": 3
+    },
+    {
+      "id": "vent-adjuster",
+      "display": "Vent adjuster",
+      "aliases": [
+        "vents",
+        "air vent",
+        "vent wheel",
+        "vent tab",
+        "eyeball vent",
+        "air vents"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dome-light-switch",
+      "display": "Dome light switch",
+      "aliases": [
+        "dome light",
+        "map light switch",
+        "interior light",
+        "interior light switch",
+        "map light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rearview-mirror-tab",
+      "display": "Rearview mirror tab",
+      "aliases": [
+        "day night mirror",
+        "mirror tab",
+        "rearview mirror",
+        "day night lever"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "homelink-buttons",
+      "display": "HomeLink buttons",
+      "aliases": ["homelink", "garage door button", "garage door opener"],
+      "pop": 4
+    },
+    {
+      "id": "sun-visor",
+      "display": "Sun visor",
+      "aliases": ["visor", "sun visors"],
+      "pop": 4
+    },
+    {
+      "id": "ashtray",
+      "display": "Ashtray",
+      "aliases": ["ash tray", "ashtray lid"],
+      "pop": 4
+    },
+    {
+      "id": "automatic-shift-lever",
+      "display": "Automatic shift lever",
+      "aliases": [
+        "automatic shifter",
+        "prnd shifter",
+        "auto shifter",
+        "prndl",
+        "gear selector lever"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shift-lock-release",
+      "display": "Shift lock release",
+      "aliases": [
+        "shift lock",
+        "shift release button",
+        "overdrive button",
+        "hold button",
+        "hold switch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "reverse-lockout",
+      "display": "Reverse lockout",
+      "aliases": ["shift ring", "reverse lock"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-leveling-switch",
+      "display": "Headlight leveling switch",
+      "aliases": [
+        "headlight leveler",
+        "headlight adjuster",
+        "headlight level knob"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lane-departure-button",
+      "display": "Lane departure button",
+      "aliases": [
+        "ldws button",
+        "lane assist button",
+        "lane departure switch",
+        "safety off button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "blind-spot-monitor-button",
+      "display": "Blind spot monitor button",
+      "aliases": ["bsm button", "bsm off", "blind spot button"],
+      "pop": 4
+    },
+    {
+      "id": "parking-sensor-button",
+      "display": "Parking sensor button",
+      "aliases": ["parking sensor switch"],
+      "pop": 4
+    },
+    {
+      "id": "tpms-set-button",
+      "display": "TPMS set button",
+      "aliases": ["tpms button", "tire pressure button", "tpms reset", "tpms"],
+      "pop": 4
+    },
+    {
+      "id": "passenger-airbag-switch",
+      "display": "Passenger airbag switch",
+      "aliases": [
+        "airbag switch",
+        "airbag key switch",
+        "passenger airbag cutoff",
+        "passenger airbag key"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tonneau-release",
+      "display": "Tonneau release",
+      "aliases": ["tonneau cover latch", "top cover release"],
+      "pop": 4
+    },
+    {
+      "id": "rear-window-zipper",
+      "display": "Rear window zipper",
+      "aliases": ["zipper", "window zipper"],
+      "pop": 4,
+      "note": "NA and early NB"
+    },
+    {
+      "id": "fuse-box-cover",
+      "display": "Fuse box cover",
+      "aliases": ["fuse panel", "fuse box"],
+      "pop": 4
+    },
+    {
+      "id": "antenna-switch",
+      "display": "Antenna switch",
+      "aliases": ["power antenna switch", "antenna button"],
+      "pop": 4
+    },
+    {
+      "id": "seatback-release",
+      "display": "Seatback release",
+      "aliases": ["seat release", "seat fold lever"],
+      "pop": 4
+    },
+    {
+      "id": "kill-switch",
+      "display": "Kill switch",
+      "aliases": ["fuel cutoff", "battery kill switch"],
+      "pop": 4
+    },
+    {
+      "id": "boost-controller",
+      "display": "Boost controller",
+      "aliases": ["boost knob"],
+      "pop": 4
+    },
+    {
+      "id": "cruise-main-switch",
+      "display": "Cruise main switch",
+      "aliases": ["cruise on button", "cruise on off", "cruise master switch"],
+      "pop": 4
+    },
+    {
+      "id": "set-button",
+      "display": "Set button",
+      "aliases": [
+        "resume button",
+        "cruise set button",
+        "cruise cancel button",
+        "cancel button",
+        "resume"
+      ],
       "pop": 4
     }
   ]

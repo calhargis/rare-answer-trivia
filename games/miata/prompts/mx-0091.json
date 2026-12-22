@@ -1,54 +1,124 @@
 {
   "id": "mx-0091",
-  "text": "Name an engine upgrade for more Miata power",
+  "text": "Name a way to make a Miata faster",
   "tags": ["power", "mods"],
   "answers": [
     {
       "id": "turbo",
       "display": "Turbo",
-      "aliases": ["turbo kit", "turbocharger", "turbocharged"],
+      "aliases": [
+        "turbo kit",
+        "turbocharger",
+        "turbocharged",
+        "bigger turbo",
+        "turbo it",
+        "boost",
+        "big turbo"
+      ],
       "pop": 1
     },
     {
       "id": "supercharger",
       "display": "Supercharger",
-      "aliases": ["supercharger kit", "supercharged"],
+      "aliases": [
+        "supercharger kit",
+        "supercharged",
+        "supercharge it",
+        "blower",
+        "Rotrex",
+        "roots blower",
+        "M45",
+        "M62",
+        "M45 supercharger",
+        "M62 supercharger",
+        "eaton",
+        "MP62",
+        "Jackson Racing"
+      ],
       "pop": 1
     },
     {
       "id": "intake",
       "display": "Intake",
-      "aliases": ["cold air intake", "air intake", "CAI"],
+      "aliases": [
+        "cold air intake",
+        "air intake",
+        "CAI",
+        "cold air",
+        "short ram intake",
+        "ram air",
+        "cowl intake"
+      ],
       "pop": 1
     },
     {
       "id": "exhaust",
       "display": "Exhaust",
-      "aliases": ["cat-back exhaust", "catback", "cat back"],
+      "aliases": [
+        "cat-back exhaust",
+        "catback",
+        "cat back",
+        "exhaust system",
+        "bigger exhaust",
+        "muffler",
+        "better exhaust"
+      ],
       "pop": 1
     },
     {
       "id": "headers",
       "display": "Headers",
-      "aliases": ["header", "exhaust manifold"],
+      "aliases": [
+        "header",
+        "exhaust manifold",
+        "4-1 header",
+        "4-2-1 header",
+        "racing header"
+      ],
       "pop": 2
     },
     {
       "id": "ecu-tune",
       "display": "ECU tune",
-      "aliases": ["tune", "tuning", "ecu", "reflash", "standalone ECU"],
+      "aliases": [
+        "tune",
+        "tuning",
+        "ecu",
+        "reflash",
+        "chip",
+        "remap",
+        "dyno tune",
+        "engine tune",
+        "tune it",
+        "ecutek"
+      ],
       "pop": 2
     },
     {
       "id": "engine-swap",
       "display": "Engine swap",
-      "aliases": ["swap", "motor swap"],
+      "aliases": [
+        "swap",
+        "motor swap",
+        "bigger engine",
+        "new engine",
+        "swap the engine",
+        "new motor"
+      ],
       "pop": 2
     },
     {
       "id": "camshafts",
       "display": "Camshafts",
-      "aliases": ["cams", "cam", "camshaft"],
+      "aliases": [
+        "cams",
+        "cam",
+        "camshaft",
+        "hot cams",
+        "race cams",
+        "bigger cams",
+        "performance cams"
+      ],
       "pop": 2
     },
     {
@@ -60,7 +130,13 @@
     {
       "id": "nitrous",
       "display": "Nitrous",
-      "aliases": ["NOS", "nitrous oxide"],
+      "aliases": [
+        "NOS",
+        "nitrous oxide",
+        "laughing gas",
+        "nitrous kit",
+        "nitro"
+      ],
       "pop": 2
     },
     {
@@ -84,31 +160,61 @@
     {
       "id": "throttle-body",
       "display": "Throttle body",
-      "aliases": ["big throttle body"],
+      "aliases": [
+        "big throttle body",
+        "skunk2 throttle body",
+        "64mm throttle body"
+      ],
       "pop": 2
     },
     {
       "id": "intake-manifold",
       "display": "Intake manifold",
-      "aliases": [],
+      "aliases": [
+        "square top intake",
+        "square top",
+        "flat top manifold",
+        "flat top",
+        "flattop"
+      ],
       "pop": 2
     },
     {
       "id": "ported-head",
       "display": "Ported head",
-      "aliases": ["head porting", "porting"],
+      "aliases": [
+        "head porting",
+        "porting",
+        "port and polish",
+        "ported and polished head",
+        "head work",
+        "port the head"
+      ],
       "pop": 2
     },
     {
       "id": "high-compression-pistons",
       "display": "High-compression pistons",
-      "aliases": ["pistons", "forged pistons"],
+      "aliases": [
+        "pistons",
+        "forged pistons",
+        "high compression",
+        "forged internals",
+        "built motor",
+        "built engine",
+        "bigger pistons",
+        "higher compression pistons",
+        "high comp pistons",
+        "more compression",
+        "raise compression",
+        "higher compression"
+      ],
       "pop": 3
     },
     {
       "id": "lightweight-flywheel",
       "display": "Lightweight flywheel",
-      "aliases": ["flywheel"],
+      "aliases": ["flywheel", "light flywheel", "lighter flywheel"],
       "pop": 2
     },
     {
@@ -120,7 +226,15 @@
     {
       "id": "high-flow-cat",
       "display": "High-flow cat",
-      "aliases": ["cat", "test pipe", "catless"],
+      "aliases": [
+        "cat",
+        "test pipe",
+        "catless",
+        "cat delete",
+        "delete the cat",
+        "decat",
+        "high flow catalytic converter"
+      ],
       "pop": 2
     },
     {
@@ -138,7 +252,7 @@
     {
       "id": "e85",
       "display": "E85",
-      "aliases": ["flex fuel", "ethanol"],
+      "aliases": ["flex fuel", "ethanol", "corn"],
       "pop": 2
     },
     {
@@ -180,7 +294,15 @@
     {
       "id": "coil-packs",
       "display": "Coil packs",
-      "aliases": ["coils", "ignition coils"],
+      "aliases": [
+        "coils",
+        "ignition coils",
+        "msd",
+        "msd ignition",
+        "toyota coils",
+        "LS coils",
+        "COPs"
+      ],
       "pop": 4
     },
     {
@@ -193,7 +315,1063 @@
       "id": "bigger-radiator",
       "display": "Bigger radiator",
       "aliases": ["radiator", "aluminum radiator"],
+      "pop": 3
+    },
+    {
+      "id": "weight-reduction",
+      "display": "Weight reduction",
+      "aliases": [
+        "lose weight",
+        "make it lighter",
+        "reduce weight",
+        "lighter",
+        "drop weight",
+        "lighten it",
+        "shed weight",
+        "strip it",
+        "weight loss",
+        "diet",
+        "less weight",
+        "add lightness",
+        "remove weight",
+        "cut weight"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "v8-swap",
+      "display": "V8 swap",
+      "aliases": [
+        "V8",
+        "LS swap",
+        "LS",
+        "LS1",
+        "LS3",
+        "LSX",
+        "5.0 swap",
+        "Coyote swap",
+        "Monster Miata"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "better-tires",
+      "display": "Better tires",
+      "aliases": [
+        "tires",
+        "sticky tires",
+        "grippy tires",
+        "wider tires",
+        "tyres",
+        "slicks",
+        "new tires"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lighter-wheels",
+      "display": "Lighter wheels",
+      "aliases": [
+        "wheels",
+        "lightweight wheels",
+        "rims",
+        "light wheels",
+        "new wheels",
+        "lighter rims"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "k-swap",
+      "display": "K swap",
+      "aliases": [
+        "K20 swap",
+        "K24 swap",
+        "K24",
+        "K20",
+        "Honda swap",
+        "K series",
+        "honda k24",
+        "honda engine"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": [
+        "suspension",
+        "lower it",
+        "lowering",
+        "stiffer suspension",
+        "better suspension",
+        "shocks"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "better-driver",
+      "display": "Better driver",
+      "aliases": [
+        "learn to drive",
+        "driver mod",
+        "driving lessons",
+        "practice",
+        "driving school",
+        "seat time",
+        "better driving",
+        "get good",
+        "track time",
+        "drive better",
+        "lessons",
+        "racing lessons",
+        "driver training",
+        "practice more"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lower-gears",
+      "display": "Lower gears",
+      "aliases": [
+        "gears",
+        "gearing",
+        "final drive",
+        "shorter final drive",
+        "4.30 gears",
+        "4.10 gears",
+        "4.3 diff",
+        "shorter gears",
+        "rear end gears",
+        "ring and pinion",
+        "gear ratio",
+        "4.30",
+        "4.3",
+        "4.10 rear end",
+        "4.10",
+        "4.1",
+        "4.30 rear end",
+        "4.77",
+        "4.56 gears",
+        "4.88"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "limited-slip-diff",
+      "display": "Limited-slip diff",
+      "aliases": [
+        "lsd",
+        "limited slip",
+        "Torsen",
+        "differential",
+        "diff",
+        "limited slip differential",
+        "locker"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "1-8-swap",
+      "display": "1.8 swap",
+      "aliases": ["1.8", "1.8L swap", "1.8 engine", "BP swap", "BP"],
+      "pop": 3
+    },
+    {
+      "id": "vvt-swap",
+      "display": "VVT swap",
+      "aliases": ["VVT", "VVT head", "VVT engine"],
       "pop": 4
+    },
+    {
+      "id": "2-5-swap",
+      "display": "2.5 swap",
+      "aliases": [
+        "2.5",
+        "2.5L swap",
+        "Duratec swap",
+        "MZR swap",
+        "2.5 liter engine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rotary-swap",
+      "display": "Rotary swap",
+      "aliases": [
+        "rotary",
+        "13B",
+        "13B swap",
+        "wankel",
+        "rx7 engine",
+        "rx8 engine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ecoboost-swap",
+      "display": "EcoBoost swap",
+      "aliases": ["EcoBoost", "2.3 EcoBoost"],
+      "pop": 4
+    },
+    {
+      "id": "electric-swap",
+      "display": "Electric swap",
+      "aliases": [
+        "EV swap",
+        "electric motor",
+        "Tesla motor",
+        "go electric",
+        "hybrid"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "j-swap",
+      "display": "J swap",
+      "aliases": ["J35 swap", "J32 swap", "V6 swap", "V6"],
+      "pop": 5
+    },
+    {
+      "id": "2jz-swap",
+      "display": "2JZ swap",
+      "aliases": ["2JZ", "JZ swap"],
+      "pop": 5
+    },
+    {
+      "id": "sr20-swap",
+      "display": "SR20 swap",
+      "aliases": ["SR20", "SR20DET", "Nissan swap"],
+      "pop": 5
+    },
+    {
+      "id": "hayabusa-swap",
+      "display": "Hayabusa swap",
+      "aliases": ["Hayabusa", "motorcycle engine", "bike engine"],
+      "pop": 5
+    },
+    {
+      "id": "f20c-swap",
+      "display": "F20C swap",
+      "aliases": ["S2000 engine", "F20C", "S2000 swap"],
+      "pop": 5
+    },
+    {
+      "id": "step-on-the-gas",
+      "display": "Step on the gas",
+      "aliases": [
+        "gas pedal",
+        "floor it",
+        "press the gas",
+        "more gas",
+        "push the pedal",
+        "give it gas",
+        "foot down",
+        "full throttle",
+        "pedal to the metal",
+        "drive faster",
+        "mash the pedal"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "race-gas",
+      "display": "Race gas",
+      "aliases": [
+        "race fuel",
+        "100 octane",
+        "high octane",
+        "premium gas",
+        "premium fuel",
+        "better gas",
+        "93 octane",
+        "octane booster",
+        "higher octane",
+        "fuel additive"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rev-higher",
+      "display": "Rev higher",
+      "aliases": [
+        "higher rev limit",
+        "raise the redline",
+        "raise the rev limiter",
+        "rev limiter",
+        "higher redline",
+        "more rpm",
+        "revs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "remove-the-ac",
+      "display": "Remove the AC",
+      "aliases": [
+        "ac delete",
+        "delete ac",
+        "take out the ac",
+        "remove air conditioning",
+        "no ac",
+        "delete the ac"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "remove-the-spare-tire",
+      "display": "Remove the spare tire",
+      "aliases": [
+        "spare tire delete",
+        "spare tire",
+        "take out the spare",
+        "no spare"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "racing-seats",
+      "display": "Racing seats",
+      "aliases": [
+        "lighter seats",
+        "bucket seats",
+        "seats",
+        "race seats",
+        "remove the passenger seat",
+        "passenger seat delete",
+        "take out seats",
+        "take out the seats",
+        "remove seats"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-delete",
+      "display": "Power steering delete",
+      "aliases": [
+        "remove power steering",
+        "manual rack",
+        "manual steering",
+        "depower steering",
+        "power steering"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "interior-removal",
+      "display": "Interior removal",
+      "aliases": [
+        "gut the interior",
+        "remove interior",
+        "strip the interior",
+        "gut it",
+        "remove carpet",
+        "interior",
+        "remove the seats"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lightweight-battery",
+      "display": "Lightweight battery",
+      "aliases": [
+        "lithium battery",
+        "light battery",
+        "small battery",
+        "smaller battery"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "carbon-fiber-hood",
+      "display": "Carbon fiber hood",
+      "aliases": [
+        "hood",
+        "fiberglass hood",
+        "light hood",
+        "carbon fiber",
+        "carbon hood",
+        "lightweight hood"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "carbon-fiber-body-parts",
+      "display": "Carbon fiber body parts",
+      "aliases": [
+        "fiberglass fenders",
+        "body panels",
+        "lightweight panels",
+        "light doors",
+        "carbon fiber trunk"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bumper-support-removal",
+      "display": "Bumper support removal",
+      "aliases": [
+        "rebar delete",
+        "remove bumpers",
+        "bumper delete",
+        "crash bar removal",
+        "bumper support"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["put the top up", "roof up", "top up", "close the top"],
+      "pop": 3
+    },
+    {
+      "id": "soft-top-delete",
+      "display": "Soft top delete",
+      "aliases": ["remove the soft top", "no top", "soft top removal"],
+      "pop": 4
+    },
+    {
+      "id": "aerodynamics",
+      "display": "Aerodynamics",
+      "aliases": [
+        "aero",
+        "better aero",
+        "body kit",
+        "aero kit",
+        "less drag",
+        "reduce drag"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wing",
+      "display": "Wing",
+      "aliases": ["spoiler", "rear wing", "big wing", "GT wing", "downforce"],
+      "pop": 3
+    },
+    {
+      "id": "splitter",
+      "display": "Splitter",
+      "aliases": ["front splitter", "air dam", "front lip"],
+      "pop": 4
+    },
+    {
+      "id": "fastback",
+      "display": "Fastback",
+      "aliases": ["hardtop fastback", "Fast back top", "chopped top"],
+      "pop": 4
+    },
+    {
+      "id": "flat-undertray",
+      "display": "Flat undertray",
+      "aliases": ["undertray", "flat floor", "diffuser", "underbody panels"],
+      "pop": 5
+    },
+    {
+      "id": "keep-the-headlights-down",
+      "display": "Keep the headlights down",
+      "aliases": ["headlights down", "pop ups down", "lights down"],
+      "pop": 4
+    },
+    {
+      "id": "sway-bars",
+      "display": "Sway bars",
+      "aliases": ["anti-roll bar", "stiffer sway bars"],
+      "pop": 2
+    },
+    {
+      "id": "alignment",
+      "display": "Alignment",
+      "aliases": [
+        "get an alignment",
+        "wheel alignment",
+        "more camber",
+        "camber",
+        "negative camber"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "better-brakes",
+      "display": "Better brakes",
+      "aliases": [
+        "brakes",
+        "big brake kit",
+        "brake pads",
+        "brake upgrade",
+        "BBK",
+        "ceramic brakes",
+        "brake later"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["poly bushings", "polyurethane bushings", "delrin bushings"],
+      "pop": 4
+    },
+    {
+      "id": "chassis-bracing",
+      "display": "Chassis bracing",
+      "aliases": [
+        "bracing",
+        "frame rails",
+        "strut bar",
+        "roll bar",
+        "strut tower brace",
+        "stiffen the chassis",
+        "butterfly brace"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "muffler-delete",
+      "display": "Muffler delete",
+      "aliases": [
+        "straight pipe",
+        "no muffler",
+        "take off the muffler",
+        "remove muffler"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "exhaust-cutout",
+      "display": "Exhaust cutout",
+      "aliases": ["cutout", "open headers"],
+      "pop": 5
+    },
+    {
+      "id": "midpipe",
+      "display": "Midpipe",
+      "aliases": ["resonator delete", "race pipe"],
+      "pop": 4
+    },
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": [
+        "new air filter",
+        "K&N filter",
+        "K&N",
+        "pod filter",
+        "cone filter",
+        "clean air filter",
+        "high flow filter"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tune-up",
+      "display": "Tune-up",
+      "aliases": [
+        "maintenance",
+        "service",
+        "fix it",
+        "regular maintenance",
+        "basic maintenance"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fresh-oil",
+      "display": "Fresh oil",
+      "aliases": [
+        "oil change",
+        "thinner oil",
+        "synthetic oil",
+        "change the oil",
+        "new oil",
+        "better oil"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "six-speed-transmission",
+      "display": "Six-speed transmission",
+      "aliases": [
+        "6 speed",
+        "6 speed swap",
+        "six speed",
+        "transmission",
+        "transmission swap",
+        "new transmission"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "five-speed-transmission",
+      "display": "Five-speed transmission",
+      "aliases": ["5 speed", "5 speed swap", "five speed"],
+      "pop": 3
+    },
+    {
+      "id": "manual-swap",
+      "display": "Manual swap",
+      "aliases": [
+        "manual transmission",
+        "stick shift",
+        "get a manual",
+        "swap to manual",
+        "drive stick"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sequential-gearbox",
+      "display": "Sequential gearbox",
+      "aliases": ["sequential", "dog box", "sequential transmission", "sadev"],
+      "pop": 4
+    },
+    {
+      "id": "short-shifter",
+      "display": "Short shifter",
+      "aliases": [
+        "short throw shifter",
+        "shift faster",
+        "faster shifts",
+        "quick shifter",
+        "shift kit"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "better-clutch",
+      "display": "Better clutch",
+      "aliases": [
+        "clutch",
+        "stage 2 clutch",
+        "performance clutch",
+        "upgraded clutch",
+        "new clutch",
+        "twin disc"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "engine-rebuild",
+      "display": "Engine rebuild",
+      "aliases": [
+        "rebuild the engine",
+        "rebuild",
+        "rebuilt engine",
+        "fresh engine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bored-out-engine",
+      "display": "Bored-out engine",
+      "aliases": [
+        "bore",
+        "bore it out",
+        "overbore",
+        "more displacement",
+        "bigger bore",
+        "2.0 stroker",
+        "displacement"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shaved-head",
+      "display": "Shaved head",
+      "aliases": [
+        "mill the head",
+        "decking the head",
+        "milled head",
+        "thinner head gasket",
+        "head gasket"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bigger-valves",
+      "display": "Bigger valves",
+      "aliases": ["oversized valves", "valves", "performance valves"],
+      "pop": 4
+    },
+    {
+      "id": "valve-springs",
+      "display": "Valve springs",
+      "aliases": [
+        "stiffer springs",
+        "dual valve springs",
+        "springs",
+        "valvetrain"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "solid-lifters",
+      "display": "Solid lifters",
+      "aliases": ["lifters", "solid lifter conversion", "shimless buckets"],
+      "pop": 5
+    },
+    {
+      "id": "adjustable-cam-gears",
+      "display": "Adjustable cam gears",
+      "aliases": ["cam gears", "cam timing"],
+      "pop": 4
+    },
+    {
+      "id": "advance-the-timing",
+      "display": "Advance the timing",
+      "aliases": [
+        "ignition timing",
+        "timing",
+        "timing advance",
+        "bump the timing",
+        "base timing",
+        "14 degrees"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "standalone-ecu",
+      "display": "Standalone ECU",
+      "aliases": [
+        "megasquirt",
+        "haltech",
+        "MS3",
+        "link ecu",
+        "aftermarket ecu",
+        "piggyback ecu",
+        "hydra",
+        "MS2"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "afm-delete",
+      "display": "AFM delete",
+      "aliases": [
+        "MAF delete",
+        "bigger MAF",
+        "remove the air flow meter",
+        "MAF",
+        "MAP sensor",
+        "speed density",
+        "afm"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "header-wrap",
+      "display": "Header wrap",
+      "aliases": ["heat wrap", "exhaust wrap", "heat shield"],
+      "pop": 4
+    },
+    {
+      "id": "electric-fan",
+      "display": "Electric fan",
+      "aliases": ["fan delete", "fan"],
+      "pop": 4
+    },
+    {
+      "id": "compound-boost",
+      "display": "Compound boost",
+      "aliases": [
+        "twin charge",
+        "twincharged",
+        "twin charging",
+        "twin turbo",
+        "turbo and supercharger"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smaller-supercharger-pulley",
+      "display": "Smaller supercharger pulley",
+      "aliases": [
+        "more boost",
+        "turn up the boost",
+        "raise the boost",
+        "boost it more",
+        "small pulley",
+        "nose pulley"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "launch-control",
+      "display": "Launch control",
+      "aliases": [
+        "launch",
+        "better launch",
+        "two step",
+        "2 step",
+        "traction control off"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "flat-shift",
+      "display": "Flat-shift",
+      "aliases": ["no-lift shift", "flat foot shift", "flat shifting"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-rail",
+      "display": "Fuel rail",
+      "aliases": [
+        "bigger fuel rail",
+        "return fuel system",
+        "fuel pressure regulator",
+        "fuel system",
+        "more fuel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aluminum-driveshaft",
+      "display": "Aluminum driveshaft",
+      "aliases": ["driveshaft", "carbon driveshaft", "lightweight driveshaft"],
+      "pop": 4
+    },
+    {
+      "id": "lighter-brake-rotors",
+      "display": "Lighter brake rotors",
+      "aliases": [
+        "two piece rotors",
+        "lightweight rotors",
+        "rotors",
+        "light brakes",
+        "aluminum hats"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "go-downhill",
+      "display": "Go downhill",
+      "aliases": [
+        "downhill",
+        "push it",
+        "hill",
+        "roll it down a hill",
+        "drive downhill",
+        "gravity",
+        "push it down a hill",
+        "roll down a hill",
+        "push it off a cliff",
+        "drop it off a cliff"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "leave-the-passenger-at-home",
+      "display": "Leave the passenger at home",
+      "aliases": [
+        "no passenger",
+        "drive alone",
+        "kick out the passenger",
+        "one person",
+        "drop the passenger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "empty-the-trunk",
+      "display": "Empty the trunk",
+      "aliases": [
+        "clean it out",
+        "take stuff out",
+        "empty trunk",
+        "remove junk",
+        "clean out the car"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "less-fuel-in-the-tank",
+      "display": "Less fuel in the tank",
+      "aliases": [
+        "less gas",
+        "low fuel",
+        "half tank",
+        "less fuel",
+        "run low on gas"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lose-some-pounds-yourself",
+      "display": "Lose some pounds yourself",
+      "aliases": [
+        "lose weight yourself",
+        "skip lunch",
+        "eat less",
+        "go on a diet",
+        "driver weight"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "paint-it-red",
+      "display": "Paint it red",
+      "aliases": [
+        "red paint",
+        "red",
+        "paint",
+        "racing stripes",
+        "stripes",
+        "flames"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vtec-sticker",
+      "display": "VTEC sticker",
+      "aliases": [
+        "decals",
+        "vtec",
+        "stickers add hp",
+        "type r badge",
+        "badge",
+        "sticker"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "rocket",
+      "display": "Rocket",
+      "aliases": ["jet engine", "rocket booster", "jet"],
+      "pop": 4
+    },
+    {
+      "id": "tow-it",
+      "display": "Tow it",
+      "aliases": [
+        "put it on a trailer",
+        "tow truck",
+        "trailer",
+        "put it on a plane"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dry-sump",
+      "display": "Dry sump",
+      "aliases": ["dry sump oil system"],
+      "pop": 5
+    },
+    {
+      "id": "catch-can",
+      "display": "Catch can",
+      "aliases": ["oil catch can", "pcv"],
+      "pop": 4
+    },
+    {
+      "id": "electric-water-pump",
+      "display": "Electric water pump",
+      "aliases": ["water pump", "electric water pump conversion"],
+      "pop": 4
+    },
+    {
+      "id": "correct-tire-pressure",
+      "display": "Correct tire pressure",
+      "aliases": [
+        "tire pressure",
+        "air in tires",
+        "air up the tires",
+        "inflate the tires",
+        "nitrogen",
+        "pump up the tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smaller-tires",
+      "display": "Smaller tires",
+      "aliases": [
+        "smaller wheels",
+        "smaller diameter tires",
+        "short tires",
+        "skinny tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wheel-spacers",
+      "display": "Wheel spacers",
+      "aliases": ["spacers", "wider wheels", "wide wheels", "wider track"],
+      "pop": 4
+    },
+    {
+      "id": "close-the-windows",
+      "display": "Close the windows",
+      "aliases": ["windows up", "roll up windows"],
+      "pop": 4
+    },
+    {
+      "id": "cylinder-head-swap",
+      "display": "Cylinder head swap",
+      "aliases": [
+        "BP4W head",
+        "head swap",
+        "better head",
+        "cylinder head",
+        "new head"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "intercooler-sprayer",
+      "display": "Intercooler sprayer",
+      "aliases": ["water spray", "chargecooler"],
+      "pop": 5
+    },
+    {
+      "id": "knife-edged-crank",
+      "display": "Knife-edged crank",
+      "aliases": [
+        "crankshaft",
+        "lightened crank",
+        "balanced crank",
+        "crank",
+        "balance and blueprint",
+        "blueprinting"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tailwind",
+      "display": "Tailwind",
+      "aliases": ["wind"],
+      "pop": 4
+    },
+    {
+      "id": "buy-a-different-car",
+      "display": "Buy a different car",
+      "aliases": [
+        "sell it",
+        "buy a new car",
+        "buy a corvette",
+        "trade it in",
+        "new car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "remove-the-top",
+      "display": "Remove the top",
+      "aliases": ["remove the roof", "top down", "drop the top"],
+      "pop": 3
+    },
+    {
+      "id": "ecotec-swap",
+      "display": "Ecotec swap",
+      "aliases": ["ecotec", "LE5 swap", "LNF swap", "GM ecotec swap"],
+      "pop": 4
+    },
+    {
+      "id": "draft-another-car",
+      "display": "Draft another car",
+      "aliases": ["draft a truck", "drafting", "slipstream", "draft"],
+      "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

@@ -44,6 +44,21 @@ describe("openPrompts rule", () => {
   });
 });
 
+it("never schedules a retired prompt again, but keeps its past days valid", () => {
+  const old = prompt({ id: "op-0004", pops: many(60, 2), retired: true });
+  const fresh = prompt({ id: "op-0005", pops: many(60, 2) });
+  const g = game(
+    [old, fresh],
+    { "2027-01-01": [old.id] },
+    { promptsPerDay: 1, reuseCooldownDays: 0 },
+  );
+  const { schedule } = extendSchedule(g, 20);
+  expect(Object.values(schedule).slice(1).flat()).toEqual(
+    Array(20).fill(fresh.id),
+  );
+  expect(validateGame({ ...g, schedule }, "2027-01-01").errors).toEqual([]);
+});
+
 it("a long list is easy when it has 15 common answers", () => {
   expect(isEasy(prompt({ pops: [...many(15, 2), ...many(80, 4)] }))).toBe(true);
   expect(isEasy(prompt({ pops: [...many(14, 2), ...many(80, 4)] }))).toBe(

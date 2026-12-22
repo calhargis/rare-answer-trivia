@@ -1,144 +1,184 @@
 {
   "id": "mx-0090",
-  "text": "Name a gauge or data logger brand",
-  "tags": ["gauges", "brands"],
+  "text": "Name a brand of car gauge, lap timer or code reader",
+  "tags": ["brands-b", "gauges", "brands"],
   "answers": [
     {
       "id": "auto-meter",
       "display": "Auto Meter",
-      "aliases": ["AutoMeter"],
+      "aliases": ["AutoMeter", "Autometer gauges", "Ultra-Lite", "Sport Comp"],
       "pop": 1
     },
     {
       "id": "aem",
       "display": "AEM",
-      "aliases": [],
+      "aliases": [
+        "AEM Wideband",
+        "AEM Electronics",
+        "AEM UEGO",
+        "AEM CD7",
+        "AEM gauges"
+      ],
       "pop": 1
     },
     {
       "id": "defi",
       "display": "Defi",
-      "aliases": [],
+      "aliases": ["Defi gauges", "Defi Link", "Defi Racer"],
       "pop": 2
     },
     {
       "id": "greddy",
       "display": "Greddy",
-      "aliases": [],
+      "aliases": ["Trust", "Greddy gauges"],
       "pop": 2
     },
     {
       "id": "innovate",
       "display": "Innovate",
-      "aliases": ["Innovate Motorsports"],
+      "aliases": [
+        "Innovate Motorsports",
+        "Innovate MTX-L",
+        "Innovate wideband",
+        "MTXL",
+        "Innovate LC-2",
+        "LC2",
+        "Innovate gauges"
+      ],
       "pop": 2
     },
     {
       "id": "aim",
       "display": "AiM",
-      "aliases": ["AIM Sports", "AiM Solo"],
+      "aliases": [
+        "AIM Sports",
+        "AiM Solo",
+        "AiM Solo 2",
+        "AiM Solo DL",
+        "Solo 2",
+        "MyChron",
+        "AiM Dash",
+        "Race Studio",
+        "AiM gauges",
+        "SmartyCam",
+        "Smarty Cam",
+        "AiM SmartyCam"
+      ],
       "pop": 2
     },
     {
       "id": "prosport",
       "display": "Prosport",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Prosport gauges"],
+      "pop": 2
     },
     {
       "id": "glowshift",
       "display": "GlowShift",
-      "aliases": ["Glow Shift"],
-      "pop": 3
+      "aliases": ["Glow Shift", "GlowShift gauges"],
+      "pop": 2
     },
     {
       "id": "plx",
       "display": "PLX",
-      "aliases": ["PLX Devices"],
+      "aliases": ["PLX Devices", "PLX gauges"],
       "pop": 3
     },
     {
       "id": "vdo",
       "display": "VDO",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Siemens VDO", "Continental", "VDO gauges"],
+      "pop": 2
     },
     {
       "id": "stewart-warner",
       "display": "Stewart Warner",
-      "aliases": [],
+      "aliases": ["SW", "Stewart Warner gauges"],
       "pop": 3
     },
     {
       "id": "apexi",
       "display": "Apexi",
-      "aliases": [],
+      "aliases": ["Apexi gauges"],
       "pop": 3
     },
     {
       "id": "hks",
       "display": "HKS",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["HKS gauges"],
+      "pop": 2
     },
     {
       "id": "racelogic",
       "display": "Racelogic",
-      "aliases": ["VBox"],
+      "aliases": [
+        "VBox",
+        "VBox Sport",
+        "VBox Mini",
+        "Performance Box",
+        "Racelogic gauges",
+        "Racelogic VBox",
+        "V Box"
+      ],
       "pop": 3
     },
     {
       "id": "racechrono",
       "display": "RaceChrono",
-      "aliases": [],
+      "aliases": ["RaceChrono gauges"],
       "pop": 3
     },
     {
       "id": "harrys-laptimer",
       "display": "Harry's Laptimer",
-      "aliases": ["Harry's Lap Timer"],
+      "aliases": [
+        "Harry's Lap Timer",
+        "Harrys",
+        "Harrys Lap",
+        "Harry's Laptimer gauges"
+      ],
       "pop": 3
     },
     {
       "id": "garmin-catalyst",
       "display": "Garmin Catalyst",
-      "aliases": ["Garmin"],
-      "pop": 3
+      "aliases": ["Garmin", "Catalyst", "Garmin Catalyst gauges"],
+      "pop": 2
     },
     {
       "id": "track-addict",
       "display": "Track Addict",
-      "aliases": ["TrackAddict"],
+      "aliases": ["TrackAddict", "Track Addict gauges"],
       "pop": 3
     },
     {
       "id": "motec",
       "display": "MoTeC",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["MoTeC dash", "MoTeC gauges"],
+      "pop": 2
     },
     {
       "id": "haltech",
       "display": "Haltech",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Haltech IQ3", "Haltech gauges"],
+      "pop": 2
     },
     {
       "id": "blitz",
       "display": "Blitz",
-      "aliases": [],
+      "aliases": ["Blitz gauges"],
       "pop": 3
     },
     {
       "id": "sunpro",
       "display": "Sunpro",
-      "aliases": [],
+      "aliases": ["Sunpro gauges"],
       "pop": 3
     },
     {
       "id": "stack",
       "display": "Stack",
-      "aliases": [],
+      "aliases": ["Stack Ltd"],
       "pop": 4
     },
     {
@@ -192,14 +232,674 @@
     {
       "id": "holley",
       "display": "Holley",
-      "aliases": ["Holley EFI"],
-      "pop": 4
+      "aliases": ["Holley EFI", "Holley Dash", "Holley gauges"],
+      "pop": 3
     },
     {
       "id": "obdlink",
       "display": "OBDLink",
+      "aliases": ["ScanTool"],
+      "pop": 4
+    },
+    {
+      "id": "autel",
+      "display": "Autel",
+      "aliases": ["Autel MaxiSys", "MaxiCOM", "Autel gauges"],
+      "pop": 2
+    },
+    {
+      "id": "innova",
+      "display": "Innova",
+      "aliases": ["Innova gauges"],
+      "pop": 2
+    },
+    {
+      "id": "bluedriver",
+      "display": "BlueDriver",
+      "aliases": ["BlueDriver gauges"],
+      "pop": 2
+    },
+    {
+      "id": "snap-on",
+      "display": "Snap-on",
+      "aliases": ["Solus", "Modis", "Snap-on gauges"],
+      "pop": 2
+    },
+    {
+      "id": "bosch",
+      "display": "Bosch",
+      "aliases": ["Bosch gauges"],
+      "pop": 2
+    },
+    {
+      "id": "fixd",
+      "display": "Fixd",
+      "aliases": ["Fixd gauges"],
+      "pop": 2
+    },
+    {
+      "id": "harbor-freight",
+      "display": "Harbor Freight",
+      "aliases": ["Pittsburgh", "Zurich", "Harbor Freight gauges"],
+      "pop": 2
+    },
+    {
+      "id": "launch",
+      "display": "Launch",
+      "aliases": ["Launch Tech", "Creader", "Launch gauges"],
+      "pop": 3
+    },
+    {
+      "id": "foxwell",
+      "display": "Foxwell",
+      "aliases": ["Foxwell gauges"],
+      "pop": 3
+    },
+    {
+      "id": "ancel",
+      "display": "Ancel",
+      "aliases": ["Ancel gauges"],
+      "pop": 3
+    },
+    {
+      "id": "topdon",
+      "display": "Topdon",
       "aliases": [],
       "pop": 4
+    },
+    {
+      "id": "thinkcar",
+      "display": "Thinkcar",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "veepeak",
+      "display": "Veepeak",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vgate",
+      "display": "Vgate",
+      "aliases": ["iCar"],
+      "pop": 5
+    },
+    {
+      "id": "carly",
+      "display": "Carly",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "autophix",
+      "display": "Autophix",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "actron",
+      "display": "Actron",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "otc",
+      "display": "OTC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "matco",
+      "display": "Matco",
+      "aliases": ["Matco Tools"],
+      "pop": 4
+    },
+    {
+      "id": "mac-tools",
+      "display": "Mac Tools",
+      "aliases": ["Mac"],
+      "pop": 4
+    },
+    {
+      "id": "carista",
+      "display": "Carista",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "torque",
+      "display": "Torque",
+      "aliases": ["Torque Pro", "Torque App", "Torque gauges"],
+      "pop": 3
+    },
+    {
+      "id": "forscan",
+      "display": "FORScan",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "obd-fusion",
+      "display": "OBD Fusion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dashcommand",
+      "display": "DashCommand",
+      "aliases": ["Palmer Performance"],
+      "pop": 5
+    },
+    {
+      "id": "scangauge",
+      "display": "ScanGauge",
+      "aliases": ["ScanGauge II", "Linear Logic", "ScanGauge gauges"],
+      "pop": 3
+    },
+    {
+      "id": "ultragauge",
+      "display": "UltraGauge",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dragy",
+      "display": "Dragy",
+      "aliases": ["Dragy gauges"],
+      "pop": 3
+    },
+    {
+      "id": "qstarz",
+      "display": "QStarz",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "revlimiter",
+      "display": "RevLimiter",
+      "aliases": ["Rev Limiter Gauges"],
+      "pop": 4
+    },
+    {
+      "id": "apex-pro",
+      "display": "Apex Pro",
+      "aliases": ["Apex Pro gauges"],
+      "pop": 3
+    },
+    {
+      "id": "podium",
+      "display": "Podium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "traqmate",
+      "display": "Traqmate",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "race-technology",
+      "display": "Race Technology",
+      "aliases": ["DL1"],
+      "pop": 5
+    },
+    {
+      "id": "starlane",
+      "display": "Starlane",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "alfano",
+      "display": "Alfano",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "unipro",
+      "display": "Unipro",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pzracing",
+      "display": "PZRacing",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "solostorm",
+      "display": "Solostorm",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "laptrophy",
+      "display": "LapTrophy",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gopro",
+      "display": "GoPro",
+      "aliases": ["GoPro gauges"],
+      "pop": 3
+    },
+    {
+      "id": "edelbrock",
+      "display": "Edelbrock",
+      "aliases": ["Edelbrock gauges"],
+      "pop": 3
+    },
+    {
+      "id": "megasquirt",
+      "display": "Megasquirt",
+      "aliases": ["TunerStudio", "DIYAutoTune", "MS3", "Megasquirt gauges"],
+      "pop": 3
+    },
+    {
+      "id": "link",
+      "display": "Link",
+      "aliases": ["Link ECU"],
+      "pop": 4
+    },
+    {
+      "id": "ecumaster",
+      "display": "ECUMaster",
+      "aliases": ["ECUMaster ADU"],
+      "pop": 4
+    },
+    {
+      "id": "maxxecu",
+      "display": "MaxxECU",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "emtron",
+      "display": "Emtron",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "syvecs",
+      "display": "Syvecs",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "life-racing",
+      "display": "Life Racing",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cosworth",
+      "display": "Cosworth",
+      "aliases": ["Pi Research", "Pi"],
+      "pop": 4
+    },
+    {
+      "id": "magneti-marelli",
+      "display": "Magneti Marelli",
+      "aliases": ["Marelli"],
+      "pop": 4
+    },
+    {
+      "id": "cobb",
+      "display": "Cobb",
+      "aliases": ["Cobb Accessport", "Accessport", "Cobb gauges"],
+      "pop": 3
+    },
+    {
+      "id": "hp-tuners",
+      "display": "HP Tuners",
+      "aliases": ["MPVI"],
+      "pop": 4
+    },
+    {
+      "id": "diablosport",
+      "display": "Diablosport",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hypertech",
+      "display": "Hypertech",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sct",
+      "display": "SCT",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "superchips",
+      "display": "Superchips",
+      "aliases": ["Edge Products"],
+      "pop": 5
+    },
+    {
+      "id": "banks",
+      "display": "Banks",
+      "aliases": ["Banks iDash", "iDash"],
+      "pop": 4
+    },
+    {
+      "id": "dynojet",
+      "display": "Dynojet",
+      "aliases": ["Wideband Commander"],
+      "pop": 4
+    },
+    {
+      "id": "ngk",
+      "display": "NGK",
+      "aliases": ["NGK AFX", "AFX"],
+      "pop": 4
+    },
+    {
+      "id": "zeitronix",
+      "display": "Zeitronix",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ballenger-motorsports",
+      "display": "Ballenger Motorsports",
+      "aliases": ["Ballenger", "AFR500"],
+      "pop": 5
+    },
+    {
+      "id": "14point7",
+      "display": "14point7",
+      "aliases": ["Spartan"],
+      "pop": 5
+    },
+    {
+      "id": "daytona-sensors",
+      "display": "Daytona Sensors",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fast",
+      "display": "FAST",
+      "aliases": ["FAST XFI"],
+      "pop": 5
+    },
+    {
+      "id": "smiths",
+      "display": "Smiths",
+      "aliases": ["Smiths gauges"],
+      "pop": 4
+    },
+    {
+      "id": "veglia",
+      "display": "Veglia",
+      "aliases": ["Veglia Borletti"],
+      "pop": 5
+    },
+    {
+      "id": "jaeger",
+      "display": "Jaeger",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "omori",
+      "display": "Omori",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lamco",
+      "display": "Lamco",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nismo",
+      "display": "Nismo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pivot",
+      "display": "Pivot",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "depo",
+      "display": "Depo",
+      "aliases": ["Depo Racing"],
+      "pop": 5
+    },
+    {
+      "id": "stri",
+      "display": "STRI",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "longacre",
+      "display": "Longacre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "joes-racing",
+      "display": "Joes Racing",
+      "aliases": ["Joes"],
+      "pop": 4
+    },
+    {
+      "id": "intercomp",
+      "display": "Intercomp",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "quickcar",
+      "display": "QuickCar",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "moroso",
+      "display": "Moroso",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "allstar-performance",
+      "display": "Allstar Performance",
+      "aliases": ["Allstar"],
+      "pop": 5
+    },
+    {
+      "id": "intellitronix",
+      "display": "Intellitronix",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "classic-instruments",
+      "display": "Classic Instruments",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "new-vintage",
+      "display": "New Vintage",
+      "aliases": ["New Vintage USA"],
+      "pop": 5
+    },
+    {
+      "id": "marshall",
+      "display": "Marshall",
+      "aliases": ["Marshall Instruments"],
+      "pop": 5
+    },
+    {
+      "id": "westach",
+      "display": "Westach",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spa-design",
+      "display": "SPA Design",
+      "aliases": ["SPA Technique", "SPA"],
+      "pop": 5
+    },
+    {
+      "id": "nordskog",
+      "display": "Nordskog",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "raptor",
+      "display": "Raptor",
+      "aliases": ["Raptor Performance"],
+      "pop": 5
+    },
+    {
+      "id": "turbosmart",
+      "display": "Turbosmart",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "snow-performance",
+      "display": "Snow Performance",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "p3",
+      "display": "P3",
+      "aliases": ["P3 Gauges", "P3 Cars"],
+      "pop": 5
+    },
+    {
+      "id": "milton",
+      "display": "Milton",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "slime",
+      "display": "Slime",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "accutire",
+      "display": "Accutire",
+      "aliases": ["Accu-Gage"],
+      "pop": 5
+    },
+    {
+      "id": "jaco",
+      "display": "Jaco",
+      "aliases": ["JacoPro"],
+      "pop": 5
+    },
+    {
+      "id": "rhino-usa",
+      "display": "Rhino USA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fluke",
+      "display": "Fluke",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "craftsman",
+      "display": "Craftsman",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "milwaukee",
+      "display": "Milwaukee",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "flyin-miata",
+      "display": "Flyin' Miata",
+      "aliases": ["FM"],
+      "pop": 4
+    },
+    {
+      "id": "speedway-motors",
+      "display": "Speedway Motors",
+      "aliases": ["Speedway"],
+      "pop": 5
+    },
+    {
+      "id": "summit-racing",
+      "display": "Summit Racing",
+      "aliases": ["Summit"],
+      "pop": 4
+    },
+    {
+      "id": "trail-tech",
+      "display": "Trail Tech",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nippon-seiki",
+      "display": "Nippon Seiki",
+      "aliases": ["NS"],
+      "pop": 5
+    },
+    {
+      "id": "racebox",
+      "display": "RaceBox",
+      "aliases": ["RaceBox gauges"],
+      "pop": 3
+    },
+    {
+      "id": "casio",
+      "display": "Casio",
+      "aliases": ["G-Shock"],
+      "pop": 5
+    },
+    {
+      "id": "timex",
+      "display": "Timex",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mazda",
+      "display": "Mazda",
+      "aliases": ["OEM", "stock", "factory", "Mazdaspeed", "Mazda gauges"],
+      "pop": 3
+    },
+    {
+      "id": "elm327",
+      "display": "ELM327",
+      "aliases": ["ELM", "ELM 327", "Elm Electronics"],
+      "pop": 4
+    },
+    {
+      "id": "lotek",
+      "display": "Lotek",
+      "aliases": ["Lotek gauge pod"],
+      "pop": 5
     }
   ]
 }

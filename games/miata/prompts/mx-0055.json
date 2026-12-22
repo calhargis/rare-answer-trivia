@@ -2,119 +2,276 @@
   "id": "mx-0055",
   "text": "Name a hallmark of Miata design or engineering",
   "tags": ["specs", "philosophy"],
+  "loose": true,
+  "rejects": [
+    "turbo",
+    "rotary",
+    "rotary engine",
+    "all wheel drive",
+    "front wheel drive"
+  ],
   "answers": [
     {
       "id": "rear-wheel-drive",
       "display": "Rear-wheel drive",
-      "aliases": ["rwd", "rear drive", "rear wheel drive"],
+      "aliases": [
+        "rwd",
+        "rear drive",
+        "rear wheel drive",
+        "rear wheel",
+        "rear drive wheels",
+        "rear engine drive"
+      ],
       "pop": 1
     },
     {
       "id": "lightweight",
       "display": "Lightweight",
-      "aliases": ["light weight", "low weight", "light"],
+      "aliases": [
+        "light weight",
+        "low weight",
+        "light",
+        "lightness",
+        "light weight car",
+        "lightweight chassis",
+        "weight",
+        "under 2500 pounds",
+        "feather weight",
+        "small and light",
+        "light and small"
+      ],
       "pop": 1
     },
     {
       "id": "50-50-weight-distribution",
       "display": "50:50 weight distribution",
-      "aliases": ["50/50", "50 50", "fifty fifty", "weight distribution"],
-      "pop": 1
+      "aliases": [
+        "50/50",
+        "50 50",
+        "fifty fifty",
+        "weight distribution",
+        "weight balance",
+        "perfect weight distribution",
+        "even weight distribution",
+        "50 50 balance",
+        "50 50 split",
+        "50/50 balance"
+      ],
+      "pop": 2
     },
     {
       "id": "convertible",
       "display": "Convertible",
-      "aliases": ["open top", "roadster", "drop top"],
+      "aliases": [
+        "open top",
+        "roadster",
+        "drop top",
+        "topless",
+        "open cockpit",
+        "open car",
+        "no roof"
+      ],
       "pop": 1
     },
     {
       "id": "two-seats",
       "display": "Two seats",
-      "aliases": ["two seater", "2 seater", "2 seats"],
-      "pop": 1
+      "aliases": [
+        "two seater",
+        "2 seater",
+        "2 seats",
+        "2 seat",
+        "two seat",
+        "two seat roadster",
+        "two door",
+        "2 door"
+      ],
+      "pop": 2
     },
     {
       "id": "manual-transmission",
       "display": "Manual transmission",
-      "aliases": ["manual", "stick shift", "stick"],
+      "aliases": [
+        "manual",
+        "stick shift",
+        "stick",
+        "5 speed",
+        "6 speed",
+        "five speed manual",
+        "manual gearbox",
+        "three pedals",
+        "6 speed manual"
+      ],
       "pop": 1
     },
     {
       "id": "pop-up-headlights",
       "display": "Pop-up headlights",
-      "aliases": ["pop ups", "popups", "pop-up lights"],
+      "aliases": [
+        "pop ups",
+        "popups",
+        "pop-up lights",
+        "round headlights",
+        "flip up headlights",
+        "hidden headlights",
+        "pop up",
+        "retractable headlights"
+      ],
       "pop": 1
     },
     {
       "id": "affordable",
       "display": "Affordable",
-      "aliases": ["cheap", "affordable price", "affordability"],
+      "aliases": [
+        "cheap",
+        "affordable price",
+        "affordability",
+        "inexpensive",
+        "low price",
+        "low cost",
+        "budget",
+        "value"
+      ],
       "pop": 2
     },
     {
       "id": "reliable",
       "display": "Reliable",
-      "aliases": ["reliability"],
-      "pop": 1
+      "aliases": [
+        "reliability",
+        "dependable",
+        "bulletproof",
+        "durability",
+        "durable"
+      ],
+      "pop": 2
     },
     {
       "id": "jinba-ittai",
       "display": "Jinba Ittai",
-      "aliases": ["horse and rider", "rider and horse as one"],
+      "aliases": [
+        "horse and rider",
+        "rider and horse as one",
+        "driver connection",
+        "horse and rider as one",
+        "oneness",
+        "driver and car as one"
+      ],
       "pop": 2
     },
     {
       "id": "double-wishbone-suspension",
       "display": "Double wishbone suspension",
-      "aliases": ["double wishbones", "double wishbone"],
+      "aliases": [
+        "double wishbones",
+        "double wishbone",
+        "wishbone suspension",
+        "dbl wishbone",
+        "double a arm",
+        "wishbones"
+      ],
       "pop": 2
     },
     {
       "id": "front-midship-engine",
       "display": "Front-midship engine",
-      "aliases": ["front mid engine", "front midship", "front engine"],
-      "pop": 2
+      "aliases": [
+        "front mid engine",
+        "front midship",
+        "front engine",
+        "engine behind front axle",
+        "front mid mounted engine"
+      ],
+      "pop": 3
     },
     {
       "id": "four-cylinder-engine",
       "display": "Four-cylinder engine",
-      "aliases": ["four cylinder", "4 cylinder", "inline 4", "i4"],
+      "aliases": [
+        "four cylinder",
+        "4 cylinder",
+        "inline 4",
+        "i4",
+        "engine",
+        "motor",
+        "inline four",
+        "4 cyl",
+        "4 cylinder engine",
+        "inline 4 engine",
+        "four banger"
+      ],
       "pop": 2
     },
     {
       "id": "naturally-aspirated",
       "display": "Naturally aspirated",
-      "aliases": ["no turbo", "naturally aspirated engine"],
+      "aliases": [
+        "no turbo",
+        "naturally aspirated engine",
+        "na engine",
+        "non turbo",
+        "n/a"
+      ],
       "pop": 2
     },
     {
       "id": "short-throw-shifter",
       "display": "Short-throw shifter",
-      "aliases": ["short throw", "short shifter", "snappy shifter"],
+      "aliases": [
+        "short throw",
+        "short shifter",
+        "snappy shifter",
+        "great shifter",
+        "shifter",
+        "shifter feel",
+        "shifting",
+        "crisp shifter",
+        "gear shift"
+      ],
       "pop": 2
     },
     {
       "id": "low-center-of-gravity",
       "display": "Low center of gravity",
-      "aliases": ["low cog"],
+      "aliases": [
+        "low cog",
+        "low to the ground",
+        "sits low",
+        "low",
+        "low slung",
+        "low ride height"
+      ],
       "pop": 2
     },
     {
       "id": "limited-slip-differential",
       "display": "Limited-slip differential",
-      "aliases": ["lsd", "limited slip"],
+      "aliases": [
+        "lsd",
+        "limited slip",
+        "torsen",
+        "torsen differential",
+        "lsd diff"
+      ],
       "pop": 2
     },
     {
       "id": "power-plant-frame",
       "display": "Power Plant Frame",
-      "aliases": ["ppf"],
+      "aliases": ["ppf", "powerplant frame"],
       "pop": 3
     },
     {
       "id": "dohc",
       "display": "DOHC",
-      "aliases": ["twin cam", "dual overhead cams", "dual overhead cam"],
+      "aliases": [
+        "twin cam",
+        "dual overhead cams",
+        "dual overhead cam",
+        "16 valve",
+        "16 valves",
+        "double overhead cam"
+      ],
       "pop": 3
     },
     {
@@ -128,50 +285,86 @@
       "display": "Independent suspension",
       "aliases": [
         "four wheel independent suspension",
-        "fully independent suspension"
+        "fully independent suspension",
+        "suspension",
+        "4 wheel independent suspension"
       ],
       "pop": 3
     },
     {
       "id": "rack-and-pinion-steering",
       "display": "Rack-and-pinion steering",
-      "aliases": ["rack and pinion"],
+      "aliases": ["rack and pinion", "steering rack"],
       "pop": 3
     },
     {
       "id": "fuel-injection",
       "display": "Fuel injection",
-      "aliases": ["efi"],
+      "aliases": ["efi", "direct injection", "multi point injection"],
       "pop": 3
     },
     {
       "id": "aluminum-hood",
       "display": "Aluminum hood",
-      "aliases": ["aluminum panels", "aluminium bonnet"],
+      "aliases": [
+        "aluminum panels",
+        "aluminium bonnet",
+        "aluminum",
+        "aluminum body panels",
+        "light hood",
+        "aluminium hood"
+      ],
       "pop": 3
     },
     {
       "id": "small-displacement",
       "display": "Small displacement",
-      "aliases": ["small engine"],
+      "aliases": [
+        "small engine",
+        "1.6 liter",
+        "1.8 liter",
+        "1.6",
+        "1.8",
+        "small motor",
+        "2.0",
+        "tiny engine"
+      ],
       "pop": 3
     },
     {
       "id": "high-revving-engine",
       "display": "High-revving engine",
-      "aliases": ["high revving", "revvy engine", "rev happy"],
+      "aliases": [
+        "high revving",
+        "revvy engine",
+        "rev happy",
+        "revs",
+        "high rpm",
+        "revvy",
+        "redline",
+        "high redline"
+      ],
       "pop": 3
     },
     {
       "id": "skyactiv",
       "display": "SKYACTIV",
-      "aliases": ["skyactiv technology"],
+      "aliases": ["skyactiv technology", "skyactiv engine", "sky active"],
       "pop": 3
     },
     {
       "id": "lotus-elan-inspiration",
       "display": "Lotus Elan inspiration",
-      "aliases": ["lotus elan", "elan inspired"],
+      "aliases": [
+        "lotus elan",
+        "elan inspired",
+        "lotus",
+        "british roadster inspiration",
+        "british roadsters",
+        "british sports car",
+        "classic british roadster",
+        "british inspired"
+      ],
       "pop": 4
     },
     {
@@ -184,7 +377,7 @@
     {
       "id": "gram-strategy",
       "display": "Gram strategy",
-      "aliases": ["gram by gram"],
+      "aliases": ["gram by gram", "weight saving", "weight reduction"],
       "pop": 4,
       "note": "ND weight-saving program"
     },
@@ -204,8 +397,673 @@
     {
       "id": "one-hand-soft-top",
       "display": "One-hand soft top",
-      "aliases": ["one handed top", "manual soft top", "easy top"],
+      "aliases": [
+        "one handed top",
+        "manual soft top",
+        "easy top",
+        "one handed roof",
+        "easy roof",
+        "easy to put top down",
+        "one hand top"
+      ],
       "pop": 3
+    },
+    {
+      "id": "fun-to-drive",
+      "display": "Fun to drive",
+      "aliases": [
+        "fun",
+        "fun factor",
+        "driving fun",
+        "enjoyable",
+        "driving pleasure",
+        "joy",
+        "easy to drive",
+        "driving experience",
+        "driver experience"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "small-size",
+      "display": "Small size",
+      "aliases": [
+        "small",
+        "compact",
+        "tiny",
+        "little",
+        "short",
+        "small car",
+        "compact size"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "simplicity",
+      "display": "Simplicity",
+      "aliases": [
+        "simple",
+        "basic",
+        "no frills",
+        "minimalist",
+        "simple design",
+        "analog",
+        "minimalism",
+        "raw",
+        "pure",
+        "purity"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "handling",
+      "display": "Handling",
+      "aliases": [
+        "cornering",
+        "good handling",
+        "great handling",
+        "curves",
+        "turning",
+        "agile",
+        "agility",
+        "nimble",
+        "corners",
+        "nimble handling",
+        "handles well",
+        "handles great"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "balance",
+      "display": "Balance",
+      "aliases": [
+        "balanced",
+        "balanced chassis",
+        "neutral handling",
+        "well balanced"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "steering-feel",
+      "display": "Steering feel",
+      "aliases": [
+        "steering",
+        "road feel",
+        "direct steering",
+        "responsive steering",
+        "feedback",
+        "driver feedback"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "driver-focused",
+      "display": "Driver-focused",
+      "aliases": [
+        "driver focused cockpit",
+        "driver oriented",
+        "drivers car",
+        "driver car",
+        "driver centered"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "go-kart-feel",
+      "display": "Go-kart feel",
+      "aliases": ["go kart", "go kart handling", "gokart", "kart like"],
+      "pop": 3
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "cloth top",
+        "ragtop",
+        "fabric roof",
+        "canvas top",
+        "folding roof",
+        "folding top",
+        "top down"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["removable hardtop", "hard top", "detachable hardtop"],
+      "pop": 3
+    },
+    {
+      "id": "retractable-hardtop",
+      "display": "Retractable hardtop",
+      "aliases": [
+        "prht",
+        "power hardtop",
+        "folding hardtop",
+        "rf",
+        "targa roof"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smiling-face",
+      "display": "Smiling face",
+      "aliases": [
+        "smile",
+        "smiley face",
+        "happy face",
+        "grille",
+        "smiling grille",
+        "front end",
+        "mouth"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rounded-shape",
+      "display": "Rounded shape",
+      "aliases": [
+        "round",
+        "curvy",
+        "rounded body",
+        "rounded",
+        "curvy body",
+        "round shape",
+        "smooth lines",
+        "organic shape"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cute-looks",
+      "display": "Cute looks",
+      "aliases": ["cute", "adorable", "friendly face", "cute design"],
+      "pop": 3
+    },
+    {
+      "id": "coke-bottle-curves",
+      "display": "Coke-bottle curves",
+      "aliases": ["coke bottle", "hips", "coke bottle shape", "wide hips"],
+      "pop": 4
+    },
+    {
+      "id": "long-hood-short-deck",
+      "display": "Long hood, short deck",
+      "aliases": ["long hood", "long nose", "short rear deck", "short deck"],
+      "pop": 4
+    },
+    {
+      "id": "timeless-design",
+      "display": "Timeless design",
+      "aliases": [
+        "classic look",
+        "timeless",
+        "retro",
+        "retro styling",
+        "classic",
+        "classic design",
+        "iconic design",
+        "styling"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "oval-taillights",
+      "display": "Oval taillights",
+      "aliases": [
+        "taillights",
+        "tail lights",
+        "round taillights",
+        "taillight design"
+      ],
+      "pop": 3,
+      "note": "The NA lamp is in the MoMA collection"
+    },
+    {
+      "id": "chrome-door-handles",
+      "display": "Chrome door handles",
+      "aliases": [
+        "door handles",
+        "flush door handles",
+        "finger pull door handles"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "eyeball-vents",
+      "display": "Eyeball vents",
+      "aliases": ["round vents", "air vents", "round air vents", "vents"],
+      "pop": 4
+    },
+    {
+      "id": "kodo-design",
+      "display": "Kodo design",
+      "aliases": ["kodo", "kodo design language", "soul of motion"],
+      "pop": 4
+    },
+    {
+      "id": "noh-mask-inspiration",
+      "display": "Noh mask inspiration",
+      "aliases": [
+        "noh mask",
+        "japanese mask",
+        "noh mask headlights",
+        "noh mask face",
+        "noh mask lights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "japanese-tea-room-interior",
+      "display": "Japanese tea room interior",
+      "aliases": ["tea room", "tatami seats", "tatami", "simple interior"],
+      "pop": 4
+    },
+    {
+      "id": "round-gauges",
+      "display": "Round gauges",
+      "aliases": [
+        "gauges",
+        "analog gauges",
+        "center tachometer",
+        "big tachometer",
+        "tachometer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "body-color-interior",
+      "display": "Body-color interior",
+      "aliases": [
+        "body color door panels",
+        "painted door tops",
+        "body colored trim"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cozy-cockpit",
+      "display": "Cozy cockpit",
+      "aliases": [
+        "small cabin",
+        "small cockpit",
+        "cabin",
+        "cockpit",
+        "snug cockpit",
+        "tight cabin",
+        "small interior"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "low-doors",
+      "display": "Low doors",
+      "aliases": ["low beltline", "low door line", "elbow on door"],
+      "pop": 4
+    },
+    {
+      "id": "short-overhangs",
+      "display": "Short overhangs",
+      "aliases": [
+        "short wheelbase",
+        "small overhangs",
+        "wheelbase",
+        "wheels at corners"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "low-hood-line",
+      "display": "Low hood line",
+      "aliases": ["low hood", "low nose", "low cowl"],
+      "pop": 4
+    },
+    {
+      "id": "wide-stance",
+      "display": "Wide stance",
+      "aliases": ["wide track", "stance"],
+      "pop": 4
+    },
+    {
+      "id": "small-wheels",
+      "display": "Small wheels",
+      "aliases": [
+        "14 inch wheels",
+        "daisy wheels",
+        "small tires",
+        "skinny tires",
+        "light wheels",
+        "lightweight wheels"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "slim-led-headlights",
+      "display": "Slim LED headlights",
+      "aliases": [
+        "led headlights",
+        "squinty headlights",
+        "nd headlights",
+        "angry eyes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "open-air-driving",
+      "display": "Open-air driving",
+      "aliases": [
+        "open air",
+        "wind in your hair",
+        "top down driving",
+        "fresh air",
+        "open sky"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-note",
+      "display": "Exhaust note",
+      "aliases": ["exhaust sound", "sound", "engine sound", "exhaust tuning"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-response",
+      "display": "Throttle response",
+      "aliases": [
+        "responsive throttle",
+        "responsive",
+        "responsiveness",
+        "quick throttle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "momentum-car",
+      "display": "Momentum car",
+      "aliases": [
+        "momentum",
+        "slow car fast",
+        "low power",
+        "no power",
+        "underpowered",
+        "low horsepower",
+        "slow",
+        "low hp"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "playful-body-roll",
+      "display": "Playful body roll",
+      "aliases": ["body roll", "soft suspension", "lean"],
+      "pop": 4
+    },
+    {
+      "id": "pedal-placement",
+      "display": "Pedal placement",
+      "aliases": [
+        "heel toe pedals",
+        "heel and toe",
+        "pedal spacing",
+        "pedals",
+        "floor hinged gas pedal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rigid-chassis",
+      "display": "Rigid chassis",
+      "aliases": [
+        "stiff chassis",
+        "chassis",
+        "frame rails",
+        "chassis stiffness",
+        "unibody",
+        "rigidity",
+        "monocoque"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "high-strength-steel",
+      "display": "High-strength steel",
+      "aliases": ["ultra high strength steel", "steel"],
+      "pop": 4
+    },
+    {
+      "id": "aluminum-suspension-arms",
+      "display": "Aluminum suspension arms",
+      "aliases": [
+        "aluminum control arms",
+        "aluminum subframe",
+        "aluminum calipers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trunk-mounted-battery",
+      "display": "Trunk-mounted battery",
+      "aliases": ["battery in trunk", "rear battery", "trunk battery"],
+      "pop": 4,
+      "note": "NA and NB"
+    },
+    {
+      "id": "tubular-exhaust-header",
+      "display": "Tubular exhaust header",
+      "aliases": ["tubular header", "stainless header", "exhaust header"],
+      "pop": 4
+    },
+    {
+      "id": "iron-block-aluminum-head",
+      "display": "Iron block, aluminum head",
+      "aliases": [
+        "iron block",
+        "cast iron block",
+        "aluminum head",
+        "bp engine",
+        "b6 engine",
+        "strong engine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "engine-from-the-323",
+      "display": "Engine from the 323",
+      "aliases": ["323 engine", "familia engine", "323 gtx engine"],
+      "pop": 4
+    },
+    {
+      "id": "longitudinal-engine",
+      "display": "Longitudinal engine",
+      "aliases": [
+        "front engine rear drive",
+        "front engine rear wheel drive",
+        "fr layout",
+        "longitudinally mounted engine",
+        "front engine rwd"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "easy-to-work-on",
+      "display": "Easy to work on",
+      "aliases": [
+        "easy to fix",
+        "easy maintenance",
+        "diy friendly",
+        "easy to maintain",
+        "easy repairs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "modifiable",
+      "display": "Modifiable",
+      "aliases": [
+        "easy to mod",
+        "customizable",
+        "aftermarket support",
+        "mods",
+        "tunable",
+        "modular"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "classic-roadster-formula",
+      "display": "Classic roadster formula",
+      "aliases": [
+        "lightweight sports car",
+        "light weight sports car",
+        "sports car",
+        "roadster formula",
+        "british roadster but reliable",
+        "sporty"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "track-ready",
+      "display": "Track-ready",
+      "aliases": ["racing", "autocross", "race car", "spec miata", "track car"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-efficient",
+      "display": "Fuel efficient",
+      "aliases": [
+        "good gas mileage",
+        "gas mileage",
+        "mpg",
+        "efficient",
+        "good mpg"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vented-front-discs",
+      "display": "Vented front discs",
+      "aliases": ["ventilated discs", "brakes", "good brakes", "big brakes"],
+      "pop": 4
+    },
+    {
+      "id": "headrest-speakers",
+      "display": "Headrest speakers",
+      "aliases": ["speakers in headrest"],
+      "pop": 4
+    },
+    {
+      "id": "plastic-rear-window",
+      "display": "Plastic rear window",
+      "aliases": ["zip out rear window", "zipper window", "zip down window"],
+      "pop": 4,
+      "note": "NA and early NB"
+    },
+    {
+      "id": "glass-rear-window",
+      "display": "Glass rear window",
+      "aliases": ["heated glass window"],
+      "pop": 4
+    },
+    {
+      "id": "no-driver-aids",
+      "display": "No driver aids",
+      "aliases": ["no electronics", "no traction control", "few electronics"],
+      "pop": 4
+    },
+    {
+      "id": "wind-management",
+      "display": "Wind management",
+      "aliases": ["aerodynamics", "aero", "aero board", "wind blocker"],
+      "pop": 4
+    },
+    {
+      "id": "bilstein-dampers",
+      "display": "Bilstein dampers",
+      "aliases": ["bilsteins", "bilstein shocks"],
+      "pop": 4
+    },
+    {
+      "id": "california-design",
+      "display": "California design",
+      "aliases": ["designed in california", "mana", "irvine design studio"],
+      "pop": 4
+    },
+    {
+      "id": "japanese-engineering",
+      "display": "Japanese engineering",
+      "aliases": [
+        "made in japan",
+        "japanese",
+        "hiroshima",
+        "built in hiroshima",
+        "japanese quality"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "best-selling-roadster",
+      "display": "Best-selling roadster",
+      "aliases": ["best seller", "best selling sports car", "guinness record"],
+      "pop": 4
+    },
+    {
+      "id": "tie-down-hooks",
+      "display": "Tie-down hooks",
+      "aliases": ["baby teeth", "bumper hooks"],
+      "pop": 4
+    },
+    {
+      "id": "roll-hoops",
+      "display": "Roll hoops",
+      "aliases": ["roll bar"],
+      "pop": 4
+    },
+    {
+      "id": "light-clutch",
+      "display": "Light clutch",
+      "aliases": ["clutch feel", "easy clutch"],
+      "pop": 4
+    },
+    {
+      "id": "active-bonnet",
+      "display": "Active bonnet",
+      "aliases": ["active hood"],
+      "pop": 4
+    },
+    {
+      "id": "kansei-engineering",
+      "display": "Kansei engineering",
+      "aliases": ["kansei", "human feeling engineering"],
+      "pop": 4
+    },
+    {
+      "id": "variable-valve-timing",
+      "display": "Variable valve timing",
+      "aliases": ["vvt", "vvt engine"],
+      "pop": 4
+    },
+    {
+      "id": "good-looks",
+      "display": "Good looks",
+      "aliases": [
+        "good looking",
+        "beautiful",
+        "looks",
+        "pretty",
+        "design",
+        "attractive"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tombstone-center-stack",
+      "display": "Tombstone center stack",
+      "aliases": ["tombstone", "tombstone console", "center stack"],
+      "pop": 5
     }
   ]
 }

@@ -6,49 +6,121 @@
     {
       "id": "wd-40",
       "display": "WD-40",
-      "aliases": [],
+      "aliases": [
+        "WD",
+        "wd forty",
+        "water displacer",
+        "lubricant spray",
+        "wd40 spray",
+        "the blue can",
+        "dw40",
+        "dw 40",
+        "blue and yellow can",
+        "wd 40 spray"
+      ],
       "pop": 1
     },
     {
       "id": "brake-cleaner",
       "display": "Brake cleaner",
-      "aliases": ["brakleen"],
+      "aliases": [
+        "brakleen",
+        "brake clean",
+        "brake parts cleaner",
+        "brake kleen",
+        "brake cleaner spray",
+        "CRC"
+      ],
       "pop": 1
     },
     {
       "id": "penetrating-oil",
       "display": "Penetrating oil",
-      "aliases": ["PB Blaster", "Kroil", "Liquid Wrench"],
+      "aliases": [
+        "PB Blaster",
+        "Kroil",
+        "Liquid Wrench",
+        "blaster",
+        "penetrating fluid",
+        "rust penetrant",
+        "rust buster",
+        "penetrant"
+      ],
       "pop": 2
     },
     {
       "id": "threadlocker",
       "display": "Threadlocker",
-      "aliases": ["Loctite", "blue loctite", "red loctite"],
+      "aliases": [
+        "Loctite",
+        "blue loctite",
+        "red loctite",
+        "thread lock",
+        "lock tight",
+        "locktite"
+      ],
       "pop": 2
     },
     {
       "id": "rtv-silicone",
       "display": "RTV silicone",
-      "aliases": ["RTV", "gasket maker", "silicone sealant"],
+      "aliases": [
+        "RTV",
+        "gasket maker",
+        "silicone sealant",
+        "silicone",
+        "black RTV",
+        "gasket sealer",
+        "liquid gasket",
+        "silicone gasket maker",
+        "permatex",
+        "sealant",
+        "sealer",
+        "hylomar",
+        "ultra black",
+        "ultra grey",
+        "ultra gray",
+        "ultra copper",
+        "right stuff",
+        "hondabond",
+        "yamabond",
+        "aviation form a gasket",
+        "indian head",
+        "copper spray",
+        "form a gasket",
+        "permatex ultra black",
+        "ultra blue",
+        "permatex rtv"
+      ],
       "pop": 2
     },
     {
       "id": "anti-seize",
       "display": "Anti-seize",
-      "aliases": ["copper grease", "copper slip"],
+      "aliases": [
+        "copper grease",
+        "copper slip",
+        "never seize",
+        "copper anti seize"
+      ],
       "pop": 2
     },
     {
       "id": "dielectric-grease",
       "display": "Dielectric grease",
-      "aliases": [],
+      "aliases": [
+        "bulb grease",
+        "electrical grease",
+        "spark plug grease",
+        "silicone grease",
+        "plumbers grease"
+      ],
       "pop": 3
     },
     {
       "id": "carb-cleaner",
       "display": "Carb cleaner",
-      "aliases": ["carburetor cleaner"],
+      "aliases": ["carburetor cleaner", "gumout", "choke cleaner"],
       "pop": 2
     },
     {
@@ -60,37 +132,51 @@
     {
       "id": "degreaser",
       "display": "Degreaser",
-      "aliases": ["engine degreaser", "Simple Green"],
+      "aliases": [
+        "engine degreaser",
+        "Simple Green",
+        "purple power",
+        "zep",
+        "super clean",
+        "engine cleaner",
+        "gunk"
+      ],
       "pop": 2
     },
     {
       "id": "hand-cleaner",
       "display": "Hand cleaner",
-      "aliases": ["Gojo", "Fast Orange"],
+      "aliases": [
+        "Gojo",
+        "Fast Orange",
+        "hand soap",
+        "soap",
+        "orange hand cleaner"
+      ],
       "pop": 3
     },
     {
       "id": "starting-fluid",
       "display": "Starting fluid",
-      "aliases": ["ether"],
+      "aliases": ["ether", "starter fluid", "engine starter", "easy start"],
       "pop": 3
     },
     {
       "id": "silicone-spray",
       "display": "Silicone spray",
-      "aliases": [],
+      "aliases": ["silicone lubricant", "silicone lube"],
       "pop": 3
     },
     {
       "id": "white-lithium-grease",
       "display": "White lithium grease",
-      "aliases": ["lithium grease", "grease"],
+      "aliases": ["lithium grease", "white grease"],
       "pop": 3
     },
     {
       "id": "jb-weld",
       "display": "JB Weld",
-      "aliases": ["epoxy"],
+      "aliases": ["epoxy", "cold weld", "two part epoxy"],
       "pop": 2
     },
     {
@@ -102,25 +188,38 @@
     {
       "id": "battery-terminal-protector",
       "display": "Battery terminal protector",
-      "aliases": ["terminal spray"],
+      "aliases": [
+        "terminal spray",
+        "battery cleaner",
+        "battery terminal cleaner",
+        "terminal protector"
+      ],
       "pop": 4
     },
     {
       "id": "rust-converter",
       "display": "Rust converter",
-      "aliases": [],
+      "aliases": ["rust remover", "evapo rust", "rust reformer", "naval jelly"],
       "pop": 4
     },
     {
       "id": "undercoating",
       "display": "Undercoating",
-      "aliases": ["rubberized undercoating"],
+      "aliases": [
+        "rubberized undercoating",
+        "undercoat",
+        "bedliner",
+        "truck bed liner",
+        "raptor liner",
+        "bed liner spray",
+        "u-pol raptor"
+      ],
       "pop": 3
     },
     {
       "id": "fluid-film",
       "display": "Fluid Film",
-      "aliases": [],
+      "aliases": ["lanolin spray", "woolwax"],
       "pop": 4
     },
     {
@@ -132,13 +231,21 @@
     {
       "id": "primer",
       "display": "Primer",
-      "aliases": [],
+      "aliases": ["primer spray", "filler primer"],
       "pop": 3
     },
     {
       "id": "spray-paint",
       "display": "Spray paint",
-      "aliases": ["rattle can"],
+      "aliases": [
+        "rattle can",
+        "paint",
+        "touch up paint",
+        "black paint",
+        "aerosol paint",
+        "krylon",
+        "rustoleum"
+      ],
       "pop": 2
     },
     {
@@ -150,44 +257,881 @@
     {
       "id": "fuel-injector-cleaner",
       "display": "Fuel injector cleaner",
-      "aliases": ["Techron"],
+      "aliases": [
+        "Techron",
+        "injector cleaner",
+        "fuel system cleaner",
+        "gas treatment",
+        "fuel additive"
+      ],
       "pop": 3
     },
     {
       "id": "sea-foam",
       "display": "Sea Foam",
-      "aliases": [],
+      "aliases": ["seafoam spray"],
       "pop": 3
     },
     {
       "id": "octane-booster",
       "display": "Octane booster",
-      "aliases": [],
+      "aliases": ["octane boost"],
       "pop": 3
     },
     {
       "id": "contact-cleaner",
       "display": "Contact cleaner",
-      "aliases": ["electrical contact cleaner"],
+      "aliases": [
+        "electrical contact cleaner",
+        "electrical cleaner",
+        "electronic cleaner",
+        "deoxit"
+      ],
       "pop": 4
     },
     {
       "id": "assembly-lube",
       "display": "Assembly lube",
-      "aliases": [],
+      "aliases": ["assembly grease", "camshaft lube"],
       "pop": 4
     },
     {
       "id": "super-glue",
       "display": "Super glue",
-      "aliases": ["CA glue"],
+      "aliases": ["CA glue", "krazy glue", "gorilla glue", "glue"],
       "pop": 3
     },
     {
       "id": "rubber-seal-conditioner",
       "display": "Rubber seal conditioner",
-      "aliases": ["Gummi Pflege"],
+      "aliases": [
+        "Gummi Pflege",
+        "gummi pflege stift",
+        "rubber conditioner",
+        "shin etsu",
+        "shin-etsu grease",
+        "honda shin etsu"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "grease",
+      "display": "Grease",
+      "aliases": [
+        "bearing grease",
+        "axle grease",
+        "wheel bearing grease",
+        "moly grease",
+        "chassis grease",
+        "moly lube",
+        "red n tacky",
+        "red and tacky",
+        "lucas red n tacky"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "motor-oil",
+      "display": "Motor oil",
+      "aliases": ["oil", "engine oil", "5w30", "mobil 1"],
+      "pop": 2
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze"],
+      "pop": 2
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": ["dot 4", "dot 3"],
+      "pop": 2
+    },
+    {
+      "id": "glass-cleaner",
+      "display": "Glass cleaner",
+      "aliases": ["windex", "window cleaner", "invisible glass"],
+      "pop": 2
+    },
+    {
+      "id": "wax",
+      "display": "Wax",
+      "aliases": [
+        "car wax",
+        "carnauba wax",
+        "spray wax",
+        "turtle wax",
+        "paste wax",
+        "meguiars"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "gasoline",
+      "display": "Gasoline",
+      "aliases": ["gas", "petrol", "fuel"],
+      "pop": 2
+    },
+    {
+      "id": "bondo",
+      "display": "Bondo",
+      "aliases": ["body filler", "filler", "putty"],
+      "pop": 2
+    },
+    {
+      "id": "acetone",
+      "display": "Acetone",
+      "aliases": ["nail polish remover"],
+      "pop": 2
+    },
+    {
+      "id": "clear-coat",
+      "display": "Clear coat",
+      "aliases": ["lacquer", "clear", "2k clear"],
+      "pop": 3
+    },
+    {
+      "id": "paint-thinner",
+      "display": "Paint thinner",
+      "aliases": ["thinner", "lacquer thinner", "turpentine"],
+      "pop": 3
+    },
+    {
+      "id": "mineral-spirits",
+      "display": "Mineral spirits",
+      "aliases": ["white spirit"],
+      "pop": 3
+    },
+    {
+      "id": "rubbing-alcohol",
+      "display": "Rubbing alcohol",
+      "aliases": [
+        "isopropyl alcohol",
+        "isopropyl",
+        "ipa",
+        "alcohol",
+        "denatured alcohol",
+        "iso"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tire-shine",
+      "display": "Tire shine",
+      "aliases": [
+        "tire dressing",
+        "tyre shine",
+        "tire foam",
+        "tire gel",
+        "black magic"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "armor-all",
+      "display": "Armor All",
+      "aliases": [
+        "trim restorer",
+        "interior protectant",
+        "back to black",
+        "dash cleaner",
+        "protectant"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rubbing-compound",
+      "display": "Rubbing compound",
+      "aliases": [
+        "polishing compound",
+        "cutting compound",
+        "compound",
+        "scratch remover",
+        "buffing compound"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "polish",
+      "display": "Polish",
+      "aliases": [
+        "car polish",
+        "chrome polish",
+        "metal polish",
+        "mothers",
+        "aluminum polish",
+        "flitz",
+        "blue magic",
+        "brasso",
+        "mothers mag polish",
+        "mag polish"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gear-oil",
+      "display": "Gear oil",
+      "aliases": [
+        "transmission fluid",
+        "differential fluid",
+        "75w90",
+        "diff fluid",
+        "transmission oil",
+        "trans fluid"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-fluid",
+      "display": "Power steering fluid",
+      "aliases": ["ATF", "automatic transmission fluid"],
+      "pop": 3
+    },
+    {
+      "id": "windshield-washer-fluid",
+      "display": "Windshield washer fluid",
+      "aliases": ["washer fluid", "screenwash", "wiper fluid"],
+      "pop": 3
+    },
+    {
+      "id": "car-wash-soap",
+      "display": "Car wash soap",
+      "aliases": [
+        "car soap",
+        "car shampoo",
+        "shampoo",
+        "foam soap",
+        "snow foam"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dish-soap",
+      "display": "Dish soap",
+      "aliases": ["dawn", "dawn dish soap", "washing up liquid"],
+      "pop": 3
+    },
+    {
+      "id": "kerosene",
+      "display": "Kerosene",
+      "aliases": ["paraffin", "diesel", "diesel fuel"],
+      "pop": 3
+    },
+    {
+      "id": "goo-gone",
+      "display": "Goo Gone",
+      "aliases": [
+        "adhesive remover",
+        "tar remover",
+        "goof off",
+        "bug and tar remover"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "plasti-dip",
+      "display": "Plasti Dip",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wheel-cleaner",
+      "display": "Wheel cleaner",
+      "aliases": [
+        "iron remover",
+        "rim cleaner",
+        "fallout remover",
+        "iron x",
+        "ironx",
+        "carpro iron x"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "quick-detailer",
+      "display": "Quick detailer",
+      "aliases": ["detail spray", "detailer", "detailing spray"],
+      "pop": 3
+    },
+    {
+      "id": "ceramic-coating",
+      "display": "Ceramic coating",
+      "aliases": ["ceramic spray", "graphene coating", "ceramic"],
+      "pop": 3
+    },
+    {
+      "id": "paint-stripper",
+      "display": "Paint stripper",
+      "aliases": ["paint remover", "aircraft stripper"],
+      "pop": 3
+    },
+    {
+      "id": "clay-bar",
+      "display": "Clay bar",
+      "aliases": ["clay", "clay lube"],
+      "pop": 4
+    },
+    {
+      "id": "high-temp-paint",
+      "display": "High-temp paint",
+      "aliases": [
+        "engine paint",
+        "engine enamel",
+        "caliper paint",
+        "header paint",
+        "exhaust paint",
+        "vht"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trim-paint",
+      "display": "Trim paint",
+      "aliases": ["bumper paint", "wheel paint", "vinyl dye", "bumper coat"],
+      "pop": 4
+    },
+    {
+      "id": "fabric-protector",
+      "display": "Fabric protector",
+      "aliases": [
+        "scotchgard",
+        "303",
+        "convertible top protectant",
+        "soft top protectant",
+        "303 protectant",
+        "aerospace 303",
+        "303 aerospace",
+        "303 spray"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vinyl-cleaner",
+      "display": "Vinyl cleaner",
+      "aliases": [
+        "soft top cleaner",
+        "plastic window cleaner",
+        "plastic polish",
+        "plexus",
+        "convertible top cleaner",
+        "novus",
+        "novus 2"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "leather-cleaner",
+      "display": "Leather cleaner",
+      "aliases": ["leather conditioner", "leather lotion", "lexol"],
+      "pop": 4
+    },
+    {
+      "id": "upholstery-cleaner",
+      "display": "Upholstery cleaner",
+      "aliases": ["carpet cleaner", "fabric cleaner", "interior cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "all-purpose-cleaner",
+      "display": "All-purpose cleaner",
+      "aliases": ["apc", "multi purpose cleaner", "all purpose", "cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "odor-eliminator",
+      "display": "Odor eliminator",
+      "aliases": ["febreze", "air freshener", "ozium", "odor spray"],
+      "pop": 4
+    },
+    {
+      "id": "contact-cement",
+      "display": "Contact cement",
+      "aliases": ["contact adhesive", "rubber cement", "headliner adhesive"],
+      "pop": 4
+    },
+    {
+      "id": "spray-adhesive",
+      "display": "Spray adhesive",
+      "aliases": [
+        "3m spray adhesive",
+        "spray glue",
+        "weatherstrip adhesive",
+        "gorilla snot",
+        "3m",
+        "adhesive",
+        "3m spray"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "silicone-caulk",
+      "display": "Silicone caulk",
+      "aliases": ["caulk", "seam sealer", "urethane", "windshield urethane"],
+      "pop": 4
+    },
+    {
+      "id": "gasket-remover",
+      "display": "Gasket remover",
+      "aliases": ["gasket stripper"],
+      "pop": 4
+    },
+    {
+      "id": "brake-grease",
+      "display": "Brake grease",
+      "aliases": [
+        "caliper grease",
+        "caliper lube",
+        "brake lube",
+        "sil glyde",
+        "slide pin grease",
+        "brake caliper grease"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "anti-squeal-compound",
+      "display": "Anti-squeal compound",
+      "aliases": ["brake quiet", "anti squeal spray", "disc brake quiet"],
+      "pop": 5
+    },
+    {
+      "id": "bearing-retainer",
+      "display": "Bearing retainer",
+      "aliases": ["sleeve retainer", "green loctite", "retaining compound"],
+      "pop": 5
+    },
+    {
+      "id": "thread-sealant",
+      "display": "Thread sealant",
+      "aliases": ["pipe dope", "pipe sealant"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-paste",
+      "display": "Exhaust paste",
+      "aliases": [
+        "exhaust putty",
+        "muffler cement",
+        "exhaust sealant",
+        "muffler putty"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stop-leak",
+      "display": "Stop leak",
+      "aliases": [
+        "radiator stop leak",
+        "bar's leaks",
+        "leak sealer",
+        "radiator sealant",
+        "k seal",
+        "kseal",
+        "blue devil"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-flush",
+      "display": "Radiator flush",
+      "aliases": ["coolant flush", "cooling system flush", "radiator cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "engine-flush",
+      "display": "Engine flush",
+      "aliases": ["oil flush"],
+      "pop": 4
+    },
+    {
+      "id": "water-wetter",
+      "display": "Water wetter",
+      "aliases": ["coolant additive"],
+      "pop": 4
+    },
+    {
+      "id": "distilled-water",
+      "display": "Distilled water",
+      "aliases": ["water"],
+      "pop": 4
+    },
+    {
+      "id": "oil-additive",
+      "display": "Oil additive",
+      "aliases": [
+        "stp",
+        "lucas oil stabilizer",
+        "oil stabilizer",
+        "oil treatment",
+        "zddp",
+        "marvel mystery oil",
+        "mmo",
+        "lucas",
+        "lucas oil",
+        "slick 50"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-stabilizer",
+      "display": "Fuel stabilizer",
+      "aliases": ["sta-bil", "gas stabilizer"],
+      "pop": 4
+    },
+    {
+      "id": "air-filter-oil",
+      "display": "Air filter oil",
+      "aliases": ["filter oil", "k&n filter oil", "k&n cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "ac-refrigerant",
+      "display": "AC refrigerant",
+      "aliases": ["r134a", "refrigerant", "freon", "ac recharge"],
+      "pop": 4
+    },
+    {
+      "id": "ac-leak-dye",
+      "display": "AC leak dye",
+      "aliases": ["uv dye", "leak detector dye"],
+      "pop": 5
+    },
+    {
+      "id": "ac-coil-cleaner",
+      "display": "AC coil cleaner",
+      "aliases": ["evaporator cleaner", "vent cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "compressed-air",
+      "display": "Compressed air",
+      "aliases": ["air duster", "canned air", "dust off"],
+      "pop": 4
+    },
+    {
+      "id": "dry-lube",
+      "display": "Dry lube",
+      "aliases": [
+        "graphite",
+        "graphite lube",
+        "ptfe spray",
+        "teflon spray",
+        "dry lubricant",
+        "dry film lube",
+        "tri flow",
+        "triflow",
+        "ptfe"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chain-lube",
+      "display": "Chain lube",
+      "aliases": ["chain wax"],
+      "pop": 4
+    },
+    {
+      "id": "lock-de-icer",
+      "display": "Lock de-icer",
+      "aliases": ["deicer", "ice melt"],
+      "pop": 5
+    },
+    {
+      "id": "3-in-one-oil",
+      "display": "3-in-One oil",
+      "aliases": ["3 in 1 oil", "sewing machine oil", "light oil", "3in1"],
+      "pop": 4
+    },
+    {
+      "id": "garage-door-lube",
+      "display": "Garage door lube",
+      "aliases": ["garage door lubricant", "lubricant", "lube"],
+      "pop": 4
+    },
+    {
+      "id": "cutting-oil",
+      "display": "Cutting oil",
+      "aliases": ["cutting fluid", "tapping fluid", "tap magic"],
+      "pop": 4
+    },
+    {
+      "id": "rust-inhibitor",
+      "display": "Rust inhibitor",
+      "aliases": [
+        "rust preventer",
+        "rust proofing",
+        "cavity wax",
+        "corrosion inhibitor",
+        "acf-50",
+        "boeshield",
+        "cosmoline"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oven-cleaner",
+      "display": "Oven cleaner",
+      "aliases": ["easy off"],
+      "pop": 4
+    },
+    {
+      "id": "bleach",
+      "display": "Bleach",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vinegar",
+      "display": "Vinegar",
+      "aliases": ["white vinegar"],
+      "pop": 4
+    },
+    {
+      "id": "baking-soda",
+      "display": "Baking soda",
+      "aliases": ["baking powder"],
+      "pop": 4
+    },
+    {
+      "id": "ammonia",
+      "display": "Ammonia",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hydrogen-peroxide",
+      "display": "Hydrogen peroxide",
+      "aliases": ["peroxide"],
+      "pop": 5
+    },
+    {
+      "id": "muriatic-acid",
+      "display": "Muriatic acid",
+      "aliases": [
+        "hydrochloric acid",
+        "acid",
+        "battery acid",
+        "phosphoric acid"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wax-and-grease-remover",
+      "display": "Wax and grease remover",
+      "aliases": ["prep solvent", "panel wipe", "prepsol", "surface prep"],
+      "pop": 4
+    },
+    {
+      "id": "solvent",
+      "display": "Solvent",
+      "aliases": [
+        "parts cleaner",
+        "parts washer fluid",
+        "naphtha",
+        "mek",
+        "methyl ethyl ketone"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hydraulic-fluid",
+      "display": "Hydraulic fluid",
+      "aliases": ["jack oil", "hydraulic oil", "compressor oil"],
+      "pop": 4
+    },
+    {
+      "id": "fiberglass-resin",
+      "display": "Fiberglass resin",
+      "aliases": ["resin", "hardener", "fiberglass"],
+      "pop": 4
+    },
+    {
+      "id": "lapping-compound",
+      "display": "Lapping compound",
+      "aliases": ["valve grinding compound", "lapping paste"],
+      "pop": 5
+    },
+    {
+      "id": "soldering-flux",
+      "display": "Soldering flux",
+      "aliases": ["flux", "solder", "rosin flux"],
+      "pop": 5
+    },
+    {
+      "id": "leak-detector-spray",
+      "display": "Leak detector spray",
+      "aliases": ["soapy water", "leak detector", "soap and water"],
+      "pop": 5
+    },
+    {
+      "id": "layout-fluid",
+      "display": "Layout fluid",
+      "aliases": ["dykem", "layout dye", "prussian blue"],
+      "pop": 5
+    },
+    {
+      "id": "glazing-putty",
+      "display": "Glazing putty",
+      "aliases": ["spot putty", "glaze", "spot filler"],
+      "pop": 5
+    },
+    {
+      "id": "guide-coat",
+      "display": "Guide coat",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "liquid-electrical-tape",
+      "display": "Liquid electrical tape",
+      "aliases": ["liquid tape"],
+      "pop": 5
+    },
+    {
+      "id": "rubber-lubricant",
+      "display": "Rubber lubricant",
+      "aliases": [
+        "rubber lube",
+        "bushing grease",
+        "polyurethane bushing grease",
+        "o-ring lube"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "oil-absorbent",
+      "display": "Oil absorbent",
+      "aliases": ["oil dry", "kitty litter", "speedy dry", "floor dry"],
+      "pop": 4
+    },
+    {
+      "id": "concrete-cleaner",
+      "display": "Concrete cleaner",
+      "aliases": ["garage floor cleaner", "driveway cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "bug-spray",
+      "display": "Bug spray",
+      "aliases": ["insect spray", "wasp spray", "raid"],
+      "pop": 4
+    },
+    {
+      "id": "rain-repellent",
+      "display": "Rain repellent",
+      "aliases": ["rain-x", "anti fog", "water repellent"],
+      "pop": 4
+    },
+    {
+      "id": "tire-sealant",
+      "display": "Tire sealant",
+      "aliases": ["fix a flat", "slime", "tire slime", "bead sealer"],
+      "pop": 4
+    },
+    {
+      "id": "tire-lube",
+      "display": "Tire lube",
+      "aliases": ["tire mounting paste", "bead lube"],
+      "pop": 4
+    },
+    {
+      "id": "water-methanol-mix",
+      "display": "Water-methanol mix",
+      "aliases": ["methanol", "nitrous", "nitrous oxide", "e85"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-restorer",
+      "display": "Headlight restorer",
+      "aliases": [
+        "headlight polish",
+        "headlight cleaner",
+        "headlight restoration kit",
+        "toothpaste"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "belt-dressing",
+      "display": "Belt dressing",
+      "aliases": ["belt conditioner", "belt spray"],
+      "pop": 5
+    },
+    {
+      "id": "propane",
+      "display": "Propane",
+      "aliases": ["mapp gas", "butane"],
+      "pop": 4
+    },
+    {
+      "id": "shielding-gas",
+      "display": "Shielding gas",
+      "aliases": ["argon", "co2", "welding gas"],
+      "pop": 4
+    },
+    {
+      "id": "xylene",
+      "display": "Xylene",
+      "aliases": ["toluene", "xylol"],
+      "pop": 5
+    },
+    {
+      "id": "freeze-spray",
+      "display": "Freeze spray",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hand-sanitizer",
+      "display": "Hand sanitizer",
+      "aliases": ["sanitizer"],
+      "pop": 4
+    },
+    {
+      "id": "krytox",
+      "display": "Krytox",
+      "aliases": ["krytox grease", "PFPE grease"],
+      "pop": 5,
+      "note": "a high-end fluorinated grease"
+    },
+    {
+      "id": "gas-line-antifreeze",
+      "display": "Gas line antifreeze",
+      "aliases": ["heet", "iso heet", "fuel dryer"],
+      "pop": 4
+    },
+    {
+      "id": "flex-seal",
+      "display": "Flex Seal",
+      "aliases": ["flex seal spray", "rubber spray", "flex paste"],
+      "pop": 4
+    },
+    {
+      "id": "construction-adhesive",
+      "display": "Construction adhesive",
+      "aliases": ["liquid nails"],
+      "pop": 5
+    },
+    {
+      "id": "laundry-detergent",
+      "display": "Laundry detergent",
+      "aliases": ["tide", "laundry soap", "washing powder"],
+      "pop": 5
+    },
+    {
+      "id": "coca-cola",
+      "display": "Coca-Cola",
+      "aliases": ["coke", "cola"],
+      "pop": 5,
+      "note": "people use it on rust and battery corrosion"
+    },
+    {
+      "id": "dry-ice",
+      "display": "Dry ice",
+      "aliases": [],
       "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

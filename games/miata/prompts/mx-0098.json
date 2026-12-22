@@ -1,18 +1,24 @@
 {
   "id": "mx-0098",
-  "text": "Name a piece of garage equipment (not a hand tool) for working on a Miata",
+  "text": "Name something you'd find in a Miata owner's garage",
   "tags": ["tools", "garage"],
   "answers": [
     {
       "id": "floor-jack",
       "display": "Floor jack",
-      "aliases": ["jack", "trolley jack"],
+      "aliases": [
+        "jack",
+        "trolley jack",
+        "low profile jack",
+        "hydraulic jack",
+        "car jack"
+      ],
       "pop": 1
     },
     {
       "id": "jack-stands",
       "display": "Jack stands",
-      "aliases": ["axle stands"],
+      "aliases": ["axle stands", "stands"],
       "pop": 1
     },
     {
@@ -24,7 +30,14 @@
     {
       "id": "car-lift",
       "display": "Car lift",
-      "aliases": ["lift", "two post lift"],
+      "aliases": [
+        "lift",
+        "two post lift",
+        "quickjack",
+        "scissor lift",
+        "4 post lift",
+        "hoist"
+      ],
       "pop": 2
     },
     {
@@ -36,7 +49,13 @@
     {
       "id": "impact-wrench",
       "display": "Impact wrench",
-      "aliases": ["impact gun", "rattle gun", "impact"],
+      "aliases": [
+        "impact gun",
+        "rattle gun",
+        "impact",
+        "impact driver",
+        "power tools"
+      ],
       "pop": 1
     },
     {
@@ -60,7 +79,7 @@
     {
       "id": "welder",
       "display": "Welder",
-      "aliases": ["mig welder", "tig welder"],
+      "aliases": ["mig welder", "tig welder", "welding machine"],
       "pop": 2
     },
     {
@@ -84,19 +103,19 @@
     {
       "id": "creeper",
       "display": "Creeper",
-      "aliases": [],
+      "aliases": ["mechanics creeper", "roller board"],
       "pop": 2
     },
     {
       "id": "shop-vac",
       "display": "Shop vac",
-      "aliases": ["wet dry vac"],
+      "aliases": ["wet dry vac", "vacuum", "vacuum cleaner"],
       "pop": 3
     },
     {
       "id": "workbench",
       "display": "Workbench",
-      "aliases": ["bench"],
+      "aliases": ["bench", "table", "work table"],
       "pop": 2
     },
     {
@@ -114,13 +133,25 @@
     {
       "id": "obd-scanner",
       "display": "OBD scanner",
-      "aliases": ["code reader", "obd2 scanner", "scan tool"],
+      "aliases": [
+        "code reader",
+        "obd2 scanner",
+        "scan tool",
+        "scanner",
+        "obd reader",
+        "obd2"
+      ],
       "pop": 2
     },
     {
       "id": "battery-charger",
       "display": "Battery charger",
-      "aliases": ["trickle charger", "battery tender", "battery maintainer"],
+      "aliases": [
+        "trickle charger",
+        "battery tender",
+        "battery maintainer",
+        "charger"
+      ],
       "pop": 2
     },
     {
@@ -132,7 +163,15 @@
     {
       "id": "work-light",
       "display": "Work light",
-      "aliases": ["shop light", "trouble light"],
+      "aliases": [
+        "shop light",
+        "trouble light",
+        "led light",
+        "lights",
+        "garage light",
+        "overhead lights",
+        "lamp"
+      ],
       "pop": 2
     },
     {
@@ -240,7 +279,7 @@
     {
       "id": "oil-drain-pan",
       "display": "Oil drain pan",
-      "aliases": ["drain pan"],
+      "aliases": ["drain pan", "oil pan", "drip pan", "oil catch pan"],
       "pop": 2
     },
     {
@@ -282,8 +321,897 @@
     {
       "id": "tool-chest",
       "display": "Tool chest",
-      "aliases": ["toolbox", "rolling tool chest"],
+      "aliases": [
+        "toolbox",
+        "rolling tool chest",
+        "tools",
+        "tool cabinet",
+        "tool cart",
+        "tool bag"
+      ],
       "pop": 2
+    },
+    {
+      "id": "miata",
+      "display": "Miata",
+      "aliases": ["mx5", "the car", "my miata", "their miata"],
+      "pop": 1
+    },
+    {
+      "id": "wrench",
+      "display": "Wrench",
+      "aliases": ["spanner", "wrench set", "combination wrench"],
+      "pop": 1
+    },
+    {
+      "id": "socket-set",
+      "display": "Socket set",
+      "aliases": ["sockets", "10mm socket", "10mm", "socket wrench"],
+      "pop": 2
+    },
+    {
+      "id": "motor-oil",
+      "display": "Motor oil",
+      "aliases": ["oil", "engine oil", "spare oil", "quart of oil"],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["spare hardtop", "removable hardtop"],
+      "pop": 2
+    },
+    {
+      "id": "spare-tires",
+      "display": "Spare tires",
+      "aliases": [
+        "tires",
+        "extra tires",
+        "tyres",
+        "old tires",
+        "track tires",
+        "autocross tires",
+        "winter tires"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "screwdriver",
+      "display": "Screwdriver",
+      "aliases": ["screwdriver set"],
+      "pop": 2
+    },
+    {
+      "id": "ratchet",
+      "display": "Ratchet",
+      "aliases": ["ratchet wrench"],
+      "pop": 2
+    },
+    {
+      "id": "torque-wrench",
+      "display": "Torque wrench",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "hammer",
+      "display": "Hammer",
+      "aliases": [
+        "mallet",
+        "rubber mallet",
+        "dead blow hammer",
+        "sledgehammer"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "spare-parts",
+      "display": "Spare parts",
+      "aliases": [
+        "parts",
+        "old parts",
+        "car parts",
+        "miata parts",
+        "extra parts",
+        "junk parts",
+        "slave cylinder",
+        "spare coil pack",
+        "coil pack",
+        "clutch slave",
+        "spare slave cylinder",
+        "alternator"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "spare-wheels",
+      "display": "Spare wheels",
+      "aliases": ["wheels", "rims", "extra wheels", "extra rims"],
+      "pop": 2
+    },
+    {
+      "id": "wd-40",
+      "display": "WD-40",
+      "aliases": ["penetrating oil", "pb blaster", "lubricant"],
+      "pop": 2
+    },
+    {
+      "id": "car-cover",
+      "display": "Car cover",
+      "aliases": ["cover", "dust cover"],
+      "pop": 2
+    },
+    {
+      "id": "second-miata",
+      "display": "Second Miata",
+      "aliases": [
+        "another miata",
+        "parts car",
+        "more miatas",
+        "two miatas",
+        "project car",
+        "other miata",
+        "parts miata"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "refrigerator",
+      "display": "Refrigerator",
+      "aliases": ["fridge", "mini fridge", "beer fridge", "freezer"],
+      "pop": 2
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": [
+        "drinks",
+        "soda",
+        "cold beer",
+        "energy drinks",
+        "monster energy",
+        "coffee"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rags",
+      "display": "Rags",
+      "aliases": [
+        "shop towels",
+        "towels",
+        "microfiber towels",
+        "paper towels",
+        "shop rags"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "car-wax",
+      "display": "Car wax",
+      "aliases": [
+        "wax",
+        "polish",
+        "detailing supplies",
+        "car wash soap",
+        "car cleaning supplies",
+        "soap"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bucket",
+      "display": "Bucket",
+      "aliases": ["wash bucket"],
+      "pop": 3
+    },
+    {
+      "id": "hose",
+      "display": "Hose",
+      "aliases": ["garden hose", "water hose"],
+      "pop": 3
+    },
+    {
+      "id": "broom",
+      "display": "Broom",
+      "aliases": ["push broom", "dustpan", "mop"],
+      "pop": 3
+    },
+    {
+      "id": "trash-can",
+      "display": "Trash can",
+      "aliases": ["garbage can", "bin", "trash bin", "trash", "rubbish"],
+      "pop": 3
+    },
+    {
+      "id": "shelves",
+      "display": "Shelves",
+      "aliases": ["shelf", "shelving", "storage rack", "rack", "cabinets"],
+      "pop": 3
+    },
+    {
+      "id": "stool",
+      "display": "Stool",
+      "aliases": [
+        "chair",
+        "rolling stool",
+        "seat",
+        "mechanics stool",
+        "old miata seat"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fan",
+      "display": "Fan",
+      "aliases": ["shop fan", "box fan"],
+      "pop": 3
+    },
+    {
+      "id": "heater",
+      "display": "Heater",
+      "aliases": ["space heater", "garage heater"],
+      "pop": 3
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["speaker", "bluetooth speaker", "stereo", "boombox"],
+      "pop": 3
+    },
+    {
+      "id": "gloves",
+      "display": "Gloves",
+      "aliases": ["nitrile gloves", "work gloves", "mechanic gloves"],
+      "pop": 3
+    },
+    {
+      "id": "zip-ties",
+      "display": "Zip ties",
+      "aliases": ["cable ties", "zipties"],
+      "pop": 3
+    },
+    {
+      "id": "duct-tape",
+      "display": "Duct tape",
+      "aliases": ["tape", "electrical tape"],
+      "pop": 3
+    },
+    {
+      "id": "extension-cord",
+      "display": "Extension cord",
+      "aliases": ["cord reel", "power strip"],
+      "pop": 3
+    },
+    {
+      "id": "hardtop-hoist",
+      "display": "Hardtop hoist",
+      "aliases": [
+        "hardtop lift",
+        "hardtop stand",
+        "hardtop cart",
+        "pulley system"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "posters",
+      "display": "Posters",
+      "aliases": [
+        "neon sign",
+        "mazda sign",
+        "sign",
+        "banner",
+        "flag",
+        "garage sign",
+        "wall art",
+        "art"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pliers",
+      "display": "Pliers",
+      "aliases": [
+        "needle nose pliers",
+        "vise grips",
+        "locking pliers",
+        "channel locks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "allen-keys",
+      "display": "Allen keys",
+      "aliases": ["hex keys", "allen wrench", "torx bits"],
+      "pop": 3
+    },
+    {
+      "id": "breaker-bar",
+      "display": "Breaker bar",
+      "aliases": ["cheater bar", "pry bar", "crowbar"],
+      "pop": 3
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze", "coolant jug"],
+      "pop": 3
+    },
+    {
+      "id": "brake-cleaner",
+      "display": "Brake cleaner",
+      "aliases": ["brake clean", "degreaser", "cleaner", "chemicals", "sprays"],
+      "pop": 3
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "oil-filter",
+      "display": "Oil filter",
+      "aliases": ["filters"],
+      "pop": 3
+    },
+    {
+      "id": "funnel",
+      "display": "Funnel",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "flashlight",
+      "display": "Flashlight",
+      "aliases": ["torch light", "headlamp", "head torch"],
+      "pop": 3
+    },
+    {
+      "id": "bicycle",
+      "display": "Bicycle",
+      "aliases": ["bike", "mountain bike"],
+      "pop": 3
+    },
+    {
+      "id": "lawn-mower",
+      "display": "Lawn mower",
+      "aliases": [
+        "mower",
+        "weed whacker",
+        "leaf blower",
+        "rake",
+        "shovel",
+        "garden tools"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ladder",
+      "display": "Ladder",
+      "aliases": ["step ladder", "step stool"],
+      "pop": 3
+    },
+    {
+      "id": "boxes",
+      "display": "Boxes",
+      "aliases": [
+        "cardboard boxes",
+        "storage bins",
+        "cardboard",
+        "storage totes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "christmas-decorations",
+      "display": "Christmas decorations",
+      "aliases": ["holiday decorations", "christmas tree", "christmas lights"],
+      "pop": 4
+    },
+    {
+      "id": "garage-door-opener",
+      "display": "Garage door opener",
+      "aliases": ["garage door", "opener"],
+      "pop": 3
+    },
+    {
+      "id": "kitty-litter",
+      "display": "Kitty litter",
+      "aliases": ["cat litter", "oil dry"],
+      "pop": 4
+    },
+    {
+      "id": "gas-can",
+      "display": "Gas can",
+      "aliases": ["gas", "jerry can", "fuel can", "gasoline"],
+      "pop": 4
+    },
+    {
+      "id": "tire-inflator",
+      "display": "Tire inflator",
+      "aliases": ["air pump", "tire pump", "bike pump"],
+      "pop": 3
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "display": "Tire pressure gauge",
+      "aliases": ["tire gauge"],
+      "pop": 4
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["rug", "carpet", "garage tiles", "race deck", "rubber mat"],
+      "pop": 3
+    },
+    {
+      "id": "epoxy-floor",
+      "display": "Epoxy floor",
+      "aliases": ["concrete floor", "floor", "checkered floor", "oil stains"],
+      "pop": 4
+    },
+    {
+      "id": "helmet",
+      "display": "Helmet",
+      "aliases": ["racing helmet", "racing gear", "race suit"],
+      "pop": 3
+    },
+    {
+      "id": "trophy",
+      "display": "Trophy",
+      "aliases": ["autocross trophy", "plaques"],
+      "pop": 4
+    },
+    {
+      "id": "autocross-cones",
+      "display": "Autocross cones",
+      "aliases": ["cones", "traffic cones", "orange cone"],
+      "pop": 4
+    },
+    {
+      "id": "trailer",
+      "display": "Trailer",
+      "aliases": ["car trailer", "hitch", "trailer hitch"],
+      "pop": 4
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": ["roll cage"],
+      "pop": 3
+    },
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": [
+        "springs",
+        "old shocks",
+        "suspension parts",
+        "old springs",
+        "shocks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "racing-seats",
+      "display": "Racing seats",
+      "aliases": [
+        "race seat",
+        "bucket seat",
+        "spare seats",
+        "extra seats",
+        "old seats"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["turbo kit", "supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "spare-engine",
+      "display": "Spare engine",
+      "aliases": [
+        "engine",
+        "engine block",
+        "extra engine",
+        "spare motor",
+        "motor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spare-transmission",
+      "display": "Spare transmission",
+      "aliases": ["transmission", "gearbox", "differential", "spare diff"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": ["old exhaust", "muffler", "stock exhaust", "exhaust pipe"],
+      "pop": 4
+    },
+    {
+      "id": "brake-pads",
+      "display": "Brake pads",
+      "aliases": ["brakes", "brake rotors", "rotors", "old brakes"],
+      "pop": 4
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["plug wires"],
+      "pop": 4
+    },
+    {
+      "id": "bumper",
+      "display": "Bumper",
+      "aliases": [
+        "spare bumper",
+        "body panels",
+        "fender",
+        "hood",
+        "spare hood",
+        "door"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pop-up-headlight",
+      "display": "Pop-up headlight",
+      "aliases": ["headlights", "spare headlights"],
+      "pop": 4
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "spare soft top",
+        "old soft top",
+        "convertible top",
+        "tonneau cover",
+        "boot cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "car-battery",
+      "display": "Car battery",
+      "aliases": ["battery", "spare battery", "old battery"],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": ["old steering wheel", "spare steering wheel", "shift knob"],
+      "pop": 4
+    },
+    {
+      "id": "service-manual",
+      "display": "Service manual",
+      "aliases": [
+        "haynes manual",
+        "repair manual",
+        "manual",
+        "owners manual",
+        "books",
+        "factory service manual"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "laptop",
+      "display": "Laptop",
+      "aliases": ["computer", "tablet", "phone", "tuning laptop"],
+      "pop": 4
+    },
+    {
+      "id": "tv",
+      "display": "TV",
+      "aliases": ["television", "monitor"],
+      "pop": 4
+    },
+    {
+      "id": "couch",
+      "display": "Couch",
+      "aliases": ["sofa", "recliner"],
+      "pop": 4
+    },
+    {
+      "id": "model-cars",
+      "display": "Model cars",
+      "aliases": [
+        "hot wheels",
+        "toy cars",
+        "die cast",
+        "lego miata",
+        "toy miata"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "license-plates",
+      "display": "License plates",
+      "aliases": ["old license plates", "number plate"],
+      "pop": 4
+    },
+    {
+      "id": "car-keys",
+      "display": "Car keys",
+      "aliases": ["keys", "spare key"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-chocks",
+      "display": "Wheel chocks",
+      "aliases": ["chocks"],
+      "pop": 4
+    },
+    {
+      "id": "bolts",
+      "display": "Bolts",
+      "aliases": [
+        "nuts and bolts",
+        "nuts",
+        "screws",
+        "hardware",
+        "jar of screws",
+        "nails",
+        "washers",
+        "lug nuts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "magnetic-tray",
+      "display": "Magnetic tray",
+      "aliases": ["parts tray", "magnet", "magnetic dish", "pickup tool"],
+      "pop": 4
+    },
+    {
+      "id": "paint",
+      "display": "Paint",
+      "aliases": [
+        "spray paint",
+        "rattle can",
+        "touch up paint",
+        "paint cans",
+        "primer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mirror",
+      "display": "Mirror",
+      "aliases": ["parking mirror", "convex mirror"],
+      "pop": 5
+    },
+    {
+      "id": "parking-stop",
+      "display": "Parking stop",
+      "aliases": [
+        "tennis ball",
+        "parking block",
+        "wheel stop",
+        "tennis ball on a string"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smoke-detector",
+      "display": "Smoke detector",
+      "aliases": ["smoke alarm", "carbon monoxide detector"],
+      "pop": 5
+    },
+    {
+      "id": "knee-pad",
+      "display": "Knee pad",
+      "aliases": ["kneeling pad", "garden kneeler"],
+      "pop": 4
+    },
+    {
+      "id": "dehumidifier",
+      "display": "Dehumidifier",
+      "aliases": ["desiccant", "damp rid"],
+      "pop": 5
+    },
+    {
+      "id": "mouse-trap",
+      "display": "Mouse trap",
+      "aliases": ["mice", "spiders", "mouse", "cobwebs", "rat trap"],
+      "pop": 4
+    },
+    {
+      "id": "dog",
+      "display": "Dog",
+      "aliases": ["cat", "garage cat", "pets"],
+      "pop": 4
+    },
+    {
+      "id": "water-heater",
+      "display": "Water heater",
+      "aliases": ["washing machine", "dryer", "laundry"],
+      "pop": 4
+    },
+    {
+      "id": "golf-clubs",
+      "display": "Golf clubs",
+      "aliases": [
+        "skis",
+        "sports equipment",
+        "basketball",
+        "camping gear",
+        "fishing rod"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "3d-printer",
+      "display": "3D printer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "saw",
+      "display": "Saw",
+      "aliases": [
+        "hacksaw",
+        "table saw",
+        "miter saw",
+        "chainsaw",
+        "circular saw"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tap-and-die-set",
+      "display": "Tap and die set",
+      "aliases": ["taps", "screw extractor", "drill bits", "easy out"],
+      "pop": 4
+    },
+    {
+      "id": "tape-measure",
+      "display": "Tape measure",
+      "aliases": ["ruler", "measuring tape", "level", "calipers"],
+      "pop": 4
+    },
+    {
+      "id": "safety-glasses",
+      "display": "Safety glasses",
+      "aliases": ["goggles", "ear protection", "safety goggles", "face shield"],
+      "pop": 4
+    },
+    {
+      "id": "foam-cannon",
+      "display": "Foam cannon",
+      "aliases": ["foam gun", "wash mitt", "car wash kit"],
+      "pop": 4
+    },
+    {
+      "id": "buffer",
+      "display": "Buffer",
+      "aliases": ["polisher", "orbital polisher", "da polisher", "sander"],
+      "pop": 4
+    },
+    {
+      "id": "clay-bar",
+      "display": "Clay bar",
+      "aliases": ["glass cleaner", "windex", "tire shine", "detail spray"],
+      "pop": 4
+    },
+    {
+      "id": "grease-gun",
+      "display": "Grease gun",
+      "aliases": ["grease", "tub of grease"],
+      "pop": 4
+    },
+    {
+      "id": "hat",
+      "display": "Hat",
+      "aliases": ["driving gloves", "sunglasses", "driving cap", "jacket"],
+      "pop": 4
+    },
+    {
+      "id": "stickers",
+      "display": "Stickers",
+      "aliases": ["decals", "miata sticker"],
+      "pop": 4
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["wall clock", "calendar", "thermometer", "neon clock"],
+      "pop": 4
+    },
+    {
+      "id": "charging-station",
+      "display": "Charging station",
+      "aliases": ["ev charger", "outlet"],
+      "pop": 4
+    },
+    {
+      "id": "dead-leaves",
+      "display": "Dead leaves",
+      "aliases": ["leaves", "dirt", "dust"],
+      "pop": 4
+    },
+    {
+      "id": "kids-toys",
+      "display": "Kids' toys",
+      "aliases": ["toys", "stroller", "wagon"],
+      "pop": 4
+    },
+    {
+      "id": "motorcycle",
+      "display": "Motorcycle",
+      "aliases": ["dirt bike", "moped"],
+      "pop": 4
+    },
+    {
+      "id": "daily-driver",
+      "display": "Daily driver",
+      "aliases": [
+        "truck",
+        "other car",
+        "suv",
+        "second car",
+        "pickup truck",
+        "family car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kayak",
+      "display": "Kayak",
+      "aliases": ["surfboard", "canoe", "paddleboard"],
+      "pop": 4
+    },
+    {
+      "id": "skateboard",
+      "display": "Skateboard",
+      "aliases": ["scooter", "roller skates"],
+      "pop": 4
+    },
+    {
+      "id": "tarp",
+      "display": "Tarp",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "glue",
+      "display": "Glue",
+      "aliases": ["super glue", "epoxy", "jb weld"],
+      "pop": 4
+    },
+    {
+      "id": "sandpaper",
+      "display": "Sandpaper",
+      "aliases": ["sandblaster sand"],
+      "pop": 4
+    },
+    {
+      "id": "air-filter",
+      "display": "Air filter",
+      "aliases": ["k&n filter"],
+      "pop": 4
+    },
+    {
+      "id": "tire-rack",
+      "display": "Tire rack",
+      "aliases": [
+        "wheel rack",
+        "tire storage",
+        "tire storage rack",
+        "wheel hanger"
+      ],
+      "pop": 4
     }
-  ]
+  ],
+  "loose": true
 }

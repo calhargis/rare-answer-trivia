@@ -1,7 +1,7 @@
 {
   "id": "mx-0148",
   "text": "Name a Mazda model other than the MX-5, past or present",
-  "tags": ["mazda", "models"],
+  "tags": ["cars", "mazda", "models"],
   "rejects": [
     "MX-5",
     "Miata",
@@ -14,13 +14,21 @@
     {
       "id": "mazda3",
       "display": "Mazda3",
-      "aliases": ["Mazda 3", "Axela"],
+      "aliases": [
+        "Mazda 3",
+        "Axela",
+        "3",
+        "Mazda 3 hatchback",
+        "Mazda3 Turbo",
+        "Mazda 3 sedan",
+        "Mazda Axela"
+      ],
       "pop": 1
     },
     {
       "id": "mazda6",
       "display": "Mazda6",
-      "aliases": ["Mazda 6", "Atenza"],
+      "aliases": ["Mazda 6", "Atenza", "6", "Mazda Atenza", "Mazda 6 wagon"],
       "pop": 1
     },
     {
@@ -32,13 +40,28 @@
     {
       "id": "rx-7",
       "display": "RX-7",
-      "aliases": ["Savanna RX-7", "Mazda RX-7"],
+      "aliases": [
+        "Savanna RX-7",
+        "Mazda RX-7",
+        "RX7 FD",
+        "FD RX7",
+        "FD",
+        "FC",
+        "FB",
+        "FC RX7",
+        "RX7 FC",
+        "RX7 FB",
+        "Efini RX-7",
+        "FD3S",
+        "FC3S",
+        "RX-7 Turbo"
+      ],
       "pop": 1
     },
     {
       "id": "rx-8",
       "display": "RX-8",
-      "aliases": ["Mazda RX-8"],
+      "aliases": ["Mazda RX-8", "SE3P", "RX8 R3"],
       "pop": 1
     },
     {
@@ -80,13 +103,13 @@
     {
       "id": "mazda2",
       "display": "Mazda2",
-      "aliases": ["Mazda 2", "Demio"],
+      "aliases": ["Mazda 2", "Demio", "2", "Mazda Demio"],
       "pop": 2
     },
     {
       "id": "mazda5",
       "display": "Mazda5",
-      "aliases": ["Mazda 5", "Premacy"],
+      "aliases": ["Mazda 5", "Premacy", "5", "Mazda Premacy"],
       "pop": 2
     },
     {
@@ -98,13 +121,13 @@
     {
       "id": "626",
       "display": "626",
-      "aliases": ["Capella", "Mazda 626"],
+      "aliases": ["Capella", "Mazda 626", "Mazda Capella"],
       "pop": 2
     },
     {
       "id": "323",
       "display": "323",
-      "aliases": ["Familia", "Mazda 323"],
+      "aliases": ["Familia", "Mazda 323", "Mazda Familia"],
       "pop": 3
     },
     {
@@ -131,14 +154,37 @@
         "B4000",
         "Mazda pickup",
         "Mazda truck",
-        "Mazda B-Series"
+        "Mazda B-Series",
+        "pickup",
+        "pickup truck",
+        "truck",
+        "Mazda pickup truck",
+        "B Series truck",
+        "Mazda B2200",
+        "Mazda B2000",
+        "Mazda B2300",
+        "Mazda B2500",
+        "Mazda B3000",
+        "Mazda B4000",
+        "B2600",
+        "Mazda B2600",
+        "B1600",
+        "B1800"
       ],
-      "pop": 2
+      "pop": 1
     },
     {
       "id": "millenia",
       "display": "Millenia",
-      "aliases": ["Eunos 800", "Xedos 9", "Mazda Millenia"],
+      "aliases": [
+        "Eunos 800",
+        "Xedos 9",
+        "Mazda Millenia",
+        "Millennia",
+        "Mazda Eunos 800",
+        "Mazda Xedos 9",
+        "Millenia S"
+      ],
       "pop": 3
     },
     {
@@ -150,7 +196,13 @@
     {
       "id": "mx-3",
       "display": "MX-3",
-      "aliases": ["Eunos Presso", "Mazda MX-3"],
+      "aliases": [
+        "Eunos Presso",
+        "Mazda MX-3",
+        "Mazda Presso",
+        "MX-3 GS",
+        "Eunos 30X"
+      ],
       "pop": 3
     },
     {
@@ -162,13 +214,13 @@
     {
       "id": "glc",
       "display": "GLC",
-      "aliases": ["Mazda GLC"],
+      "aliases": ["Mazda GLC", "Great Little Car"],
       "pop": 3
     },
     {
       "id": "929",
       "display": "929",
-      "aliases": ["Luce", "Mazda 929"],
+      "aliases": ["Luce", "Mazda 929", "Mazda Luce"],
       "pop": 3
     },
     {
@@ -180,7 +232,7 @@
     {
       "id": "rx-3",
       "display": "RX-3",
-      "aliases": ["Savanna", "Mazda RX-3"],
+      "aliases": ["Savanna", "Mazda RX-3", "Mazda Savanna", "RX-3 SP"],
       "pop": 3
     },
     {
@@ -192,25 +244,38 @@
     {
       "id": "cosmo",
       "display": "Cosmo",
-      "aliases": ["Cosmo Sport", "Eunos Cosmo", "Mazda Cosmo"],
+      "aliases": [
+        "Cosmo Sport",
+        "Eunos Cosmo",
+        "Mazda Cosmo",
+        "Mazda 110S",
+        "110S",
+        "Mazda Cosmo Sport",
+        "Mazda Eunos Cosmo"
+      ],
       "pop": 3
     },
     {
       "id": "r100",
       "display": "R100",
-      "aliases": ["Mazda R100"],
+      "aliases": ["Mazda R100", "Familia Rotary Coupe", "Mazda Familia Rotary"],
       "pop": 4
     },
     {
       "id": "rotary-pickup",
       "display": "Rotary Pickup",
-      "aliases": ["REPU", "Mazda Rotary Pickup"],
+      "aliases": [
+        "REPU",
+        "Mazda Rotary Pickup",
+        "Rotary truck",
+        "Mazda Rotary truck"
+      ],
       "pop": 4
     },
     {
       "id": "mx-30",
       "display": "MX-30",
-      "aliases": ["Mazda MX-30"],
+      "aliases": ["Mazda MX-30", "MX-30 EV", "MX-30 R-EV"],
       "pop": 3
     },
     {
@@ -222,7 +287,7 @@
     {
       "id": "cx-60",
       "display": "CX-60",
-      "aliases": ["Mazda CX-60"],
+      "aliases": ["Mazda CX-60", "CX60 PHEV"],
       "pop": 3
     },
     {
@@ -240,37 +305,58 @@
     {
       "id": "bt-50",
       "display": "BT-50",
-      "aliases": ["Mazda BT-50"],
+      "aliases": ["Mazda BT-50", "BT50 pickup"],
       "pop": 3
     },
     {
       "id": "mazdaspeed3",
       "display": "Mazdaspeed3",
-      "aliases": ["Mazdaspeed 3", "Mazda3 MPS"],
+      "aliases": [
+        "Mazdaspeed 3",
+        "Mazda3 MPS",
+        "Speed3",
+        "MS3",
+        "MPS3",
+        "Mazda 3 MPS"
+      ],
       "pop": 2
     },
     {
       "id": "mazdaspeed6",
       "display": "Mazdaspeed6",
-      "aliases": ["Mazdaspeed 6", "Mazda6 MPS"],
+      "aliases": ["Mazdaspeed 6", "Mazda6 MPS", "Speed6", "MS6", "Mazda 6 MPS"],
       "pop": 3
     },
     {
       "id": "mazdaspeed-protege",
       "display": "Mazdaspeed Protegé",
-      "aliases": [],
+      "aliases": ["Mazdaspeed Protege Turbo", "MSP"],
       "pop": 3
     },
     {
       "id": "az-1",
       "display": "AZ-1",
-      "aliases": ["Autozam AZ-1", "Mazda AZ-1"],
+      "aliases": [
+        "Autozam AZ-1",
+        "Mazda AZ-1",
+        "AZ1 Mazdaspeed",
+        "Suzuki Cara",
+        "Autozam"
+      ],
       "pop": 4
     },
     {
       "id": "bongo",
       "display": "Bongo",
-      "aliases": ["Mazda Bongo"],
+      "aliases": [
+        "Mazda Bongo",
+        "Bongo van",
+        "Mazda van",
+        "E2000",
+        "E2200",
+        "E-Series",
+        "Mazda E2000"
+      ],
       "pop": 4
     },
     {
@@ -282,20 +368,498 @@
     {
       "id": "xedos-6",
       "display": "Xedos 6",
-      "aliases": ["Eunos 500", "Mazda Xedos 6"],
+      "aliases": ["Eunos 500", "Mazda Xedos 6", "Xedos"],
       "pop": 4
     },
     {
       "id": "121",
       "display": "121",
-      "aliases": ["Mazda 121"],
+      "aliases": [
+        "Mazda 121",
+        "Mazda 121 bubble",
+        "Autozam Revue",
+        "Revue",
+        "Mazda Revue"
+      ],
       "pop": 4
     },
     {
       "id": "r360",
       "display": "R360",
-      "aliases": ["Mazda R360"],
+      "aliases": ["Mazda R360", "R360 Coupe"],
       "pop": 4
+    },
+    {
+      "id": "protege5",
+      "display": "Protegé5",
+      "aliases": ["Protege 5", "P5", "Mazda Protege5"],
+      "pop": 2
+    },
+    {
+      "id": "787b",
+      "display": "787B",
+      "aliases": ["Mazda 787B", "Mazda 787", "787", "Le Mans car"],
+      "pop": 3,
+      "note": "1991 Le Mans winner"
+    },
+    {
+      "id": "767b",
+      "display": "767B",
+      "aliases": ["Mazda 767B", "Mazda 767", "767"],
+      "pop": 5,
+      "note": "Le Mans race car"
+    },
+    {
+      "id": "757",
+      "display": "757",
+      "aliases": ["Mazda 757"],
+      "pop": 5,
+      "note": "Le Mans race car"
+    },
+    {
+      "id": "717c",
+      "display": "717C",
+      "aliases": ["Mazda 717C", "727C"],
+      "pop": 5,
+      "note": "Le Mans race car"
+    },
+    {
+      "id": "rx-792p",
+      "display": "RX-792P",
+      "aliases": ["Mazda RX-792P", "792P"],
+      "pop": 5,
+      "note": "IMSA race car"
+    },
+    {
+      "id": "rt24-p",
+      "display": "RT24-P",
+      "aliases": ["Mazda RT24-P", "Mazda DPi", "DPi", "Mazda prototype"],
+      "pop": 4,
+      "note": "IMSA race car"
+    },
+    {
+      "id": "cx-4",
+      "display": "CX-4",
+      "aliases": ["Mazda CX-4"],
+      "pop": 4
+    },
+    {
+      "id": "mazda6e",
+      "display": "Mazda6e",
+      "aliases": ["Mazda 6e", "EZ-6", "Mazda EZ-6", "6e"],
+      "pop": 4
+    },
+    {
+      "id": "cx-6e",
+      "display": "CX-6e",
+      "aliases": ["Mazda CX-6e", "EZ-60", "Mazda EZ-60"],
+      "pop": 4
+    },
+    {
+      "id": "mazda2-hybrid",
+      "display": "Mazda2 Hybrid",
+      "aliases": ["Mazda 2 Hybrid"],
+      "pop": 4
+    },
+    {
+      "id": "323-gtx",
+      "display": "323 GTX",
+      "aliases": ["Mazda 323 GTX", "Familia GTX", "GTX", "323 Turbo"],
+      "pop": 4
+    },
+    {
+      "id": "323f",
+      "display": "323F",
+      "aliases": [
+        "Mazda 323F",
+        "Astina",
+        "Mazda Astina",
+        "Familia Astina",
+        "323 Astina"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lantis",
+      "display": "Lantis",
+      "aliases": ["Mazda Lantis"],
+      "pop": 4
+    },
+    {
+      "id": "sentia",
+      "display": "Sentia",
+      "aliases": ["Mazda Sentia", "Efini MS-9", "MS-9"],
+      "pop": 4
+    },
+    {
+      "id": "efini-ms-6",
+      "display": "Efini MS-6",
+      "aliases": ["Mazda MS-6"],
+      "pop": 5
+    },
+    {
+      "id": "efini-ms-8",
+      "display": "Efini MS-8",
+      "aliases": ["MS-8", "Mazda MS-8"],
+      "pop": 5
+    },
+    {
+      "id": "cronos",
+      "display": "Cronos",
+      "aliases": ["Mazda Cronos"],
+      "pop": 5
+    },
+    {
+      "id": "autozam-clef",
+      "display": "Autozam Clef",
+      "aliases": ["Clef", "Mazda Clef"],
+      "pop": 5
+    },
+    {
+      "id": "persona",
+      "display": "Persona",
+      "aliases": ["Mazda Persona", "Eunos 300"],
+      "pop": 5
+    },
+    {
+      "id": "eunos-100",
+      "display": "Eunos 100",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "eunos-cargo",
+      "display": "Eunos Cargo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "etude",
+      "display": "Etude",
+      "aliases": ["Mazda Etude", "Familia Etude"],
+      "pop": 5
+    },
+    {
+      "id": "proceed",
+      "display": "Proceed",
+      "aliases": ["Mazda Proceed"],
+      "pop": 4
+    },
+    {
+      "id": "proceed-levante",
+      "display": "Proceed Levante",
+      "aliases": ["Levante", "Mazda Levante", "Mazda Proceed Levante"],
+      "pop": 5
+    },
+    {
+      "id": "proceed-marvie",
+      "display": "Proceed Marvie",
+      "aliases": ["Marvie", "Mazda Proceed Marvie"],
+      "pop": 5
+    },
+    {
+      "id": "bongo-friendee",
+      "display": "Bongo Friendee",
+      "aliases": ["Friendee", "Mazda Bongo Friendee"],
+      "pop": 4
+    },
+    {
+      "id": "bongo-brawny",
+      "display": "Bongo Brawny",
+      "aliases": ["Brawny", "Mazda Bongo Brawny"],
+      "pop": 5
+    },
+    {
+      "id": "titan",
+      "display": "Titan",
+      "aliases": ["Mazda Titan", "T-Series", "Titan Dash"],
+      "pop": 4
+    },
+    {
+      "id": "parkway",
+      "display": "Parkway",
+      "aliases": [
+        "Mazda Parkway",
+        "Parkway Rotary 26",
+        "Rotary bus",
+        "Mazda bus"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "porter",
+      "display": "Porter",
+      "aliases": ["Mazda Porter", "Porter Cab"],
+      "pop": 5
+    },
+    {
+      "id": "chantez",
+      "display": "Chantez",
+      "aliases": ["Mazda Chantez"],
+      "pop": 4
+    },
+    {
+      "id": "scrum",
+      "display": "Scrum",
+      "aliases": [
+        "Mazda Scrum",
+        "Autozam Scrum",
+        "Scrum Truck",
+        "Scrum Wagon",
+        "Mazda kei truck",
+        "Scrum Van"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "flair",
+      "display": "Flair",
+      "aliases": ["Mazda Flair"],
+      "pop": 4
+    },
+    {
+      "id": "flair-wagon",
+      "display": "Flair Wagon",
+      "aliases": ["Mazda Flair Wagon"],
+      "pop": 5
+    },
+    {
+      "id": "flair-crossover",
+      "display": "Flair Crossover",
+      "aliases": ["Mazda Flair Crossover"],
+      "pop": 5
+    },
+    {
+      "id": "az-wagon",
+      "display": "AZ-Wagon",
+      "aliases": ["Mazda AZ-Wagon", "Autozam AZ-Wagon"],
+      "pop": 4
+    },
+    {
+      "id": "az-offroad",
+      "display": "AZ-Offroad",
+      "aliases": ["Mazda AZ-Offroad"],
+      "pop": 5
+    },
+    {
+      "id": "az-3",
+      "display": "AZ-3",
+      "aliases": ["Autozam AZ-3", "Mazda AZ-3"],
+      "pop": 5
+    },
+    {
+      "id": "laputa",
+      "display": "Laputa",
+      "aliases": ["Mazda Laputa"],
+      "pop": 5
+    },
+    {
+      "id": "spiano",
+      "display": "Spiano",
+      "aliases": ["Mazda Spiano"],
+      "pop": 5
+    },
+    {
+      "id": "biante",
+      "display": "Biante",
+      "aliases": ["Mazda Biante"],
+      "pop": 4
+    },
+    {
+      "id": "verisa",
+      "display": "Verisa",
+      "aliases": ["Mazda Verisa"],
+      "pop": 4
+    },
+    {
+      "id": "familia-van",
+      "display": "Familia Van",
+      "aliases": ["Mazda Familia Van", "Familia Wagon"],
+      "pop": 5
+    },
+    {
+      "id": "grand-familia",
+      "display": "Grand Familia",
+      "aliases": ["Mazda Grand Familia"],
+      "pop": 5
+    },
+    {
+      "id": "808",
+      "display": "808",
+      "aliases": ["Mazda 808", "818", "Mazda 818"],
+      "pop": 4
+    },
+    {
+      "id": "616",
+      "display": "616",
+      "aliases": ["Mazda 616", "618", "Mazda 618"],
+      "pop": 4
+    },
+    {
+      "id": "1200",
+      "display": "1200",
+      "aliases": ["Mazda 1200"],
+      "pop": 5
+    },
+    {
+      "id": "1300",
+      "display": "1300",
+      "aliases": ["Mazda 1300"],
+      "pop": 5
+    },
+    {
+      "id": "1000",
+      "display": "1000",
+      "aliases": ["Mazda 1000"],
+      "pop": 5
+    },
+    {
+      "id": "1500",
+      "display": "1500",
+      "aliases": ["Mazda 1500"],
+      "pop": 5
+    },
+    {
+      "id": "1800",
+      "display": "1800",
+      "aliases": ["Mazda 1800"],
+      "pop": 5
+    },
+    {
+      "id": "rx-5",
+      "display": "RX-5",
+      "aliases": ["Mazda RX-5", "Cosmo AP"],
+      "pop": 4
+    },
+    {
+      "id": "roadpacer",
+      "display": "Roadpacer",
+      "aliases": ["Mazda Roadpacer", "Roadpacer AP"],
+      "pop": 4
+    },
+    {
+      "id": "r130",
+      "display": "R130",
+      "aliases": ["Mazda R130", "Luce Rotary Coupe", "Luce R130"],
+      "pop": 4
+    },
+    {
+      "id": "mazda-go",
+      "display": "Mazda-Go",
+      "aliases": [
+        "Mazda Go",
+        "three-wheeler",
+        "3 wheeler",
+        "Mazda three wheeler",
+        "Autorickshaw"
+      ],
+      "pop": 4,
+      "note": "1931 three-wheeled truck"
+    },
+    {
+      "id": "k360",
+      "display": "K360",
+      "aliases": ["Mazda K360"],
+      "pop": 5,
+      "note": "three-wheeled kei truck"
+    },
+    {
+      "id": "t2000",
+      "display": "T2000",
+      "aliases": ["Mazda T2000"],
+      "pop": 5,
+      "note": "three-wheeled truck"
+    },
+    {
+      "id": "t1500",
+      "display": "T1500",
+      "aliases": ["Mazda T1500"],
+      "pop": 5,
+      "note": "three-wheeled truck"
+    },
+    {
+      "id": "t600",
+      "display": "T600",
+      "aliases": ["Mazda T600"],
+      "pop": 5,
+      "note": "three-wheeled truck"
+    },
+    {
+      "id": "b360",
+      "display": "B360",
+      "aliases": ["Mazda B360", "B600"],
+      "pop": 5
+    },
+    {
+      "id": "pathfinder-xv-1",
+      "display": "Pathfinder XV-1",
+      "aliases": ["Mazda Pathfinder", "Pathfinder"],
+      "pop": 5,
+      "note": "built for Burma"
+    },
+    {
+      "id": "metro",
+      "display": "Metro",
+      "aliases": ["Mazda Metro", "121 Metro"],
+      "pop": 4
+    },
+    {
+      "id": "cx-50-hybrid",
+      "display": "CX-50 Hybrid",
+      "aliases": ["Mazda CX-50 Hybrid"],
+      "pop": 3
+    },
+    {
+      "id": "cx-90-phev",
+      "display": "CX-90 PHEV",
+      "aliases": ["Mazda CX-90 PHEV"],
+      "pop": 4
+    },
+    {
+      "id": "rx-7-spirit-r",
+      "display": "RX-7 Spirit R",
+      "aliases": ["Spirit R"],
+      "pop": 4
+    },
+    {
+      "id": "rx-7-gsl-se",
+      "display": "RX-7 GSL-SE",
+      "aliases": ["GSL-SE", "GSL"],
+      "pop": 4
+    },
+    {
+      "id": "rx-7-turbo-ii",
+      "display": "RX-7 Turbo II",
+      "aliases": ["Turbo II", "Turbo 2"],
+      "pop": 4
+    },
+    {
+      "id": "rx-vision",
+      "display": "RX-Vision",
+      "aliases": ["Mazda RX-Vision", "Vision Coupe"],
+      "pop": 4,
+      "note": "concept car"
+    },
+    {
+      "id": "furai",
+      "display": "Furai",
+      "aliases": ["Mazda Furai"],
+      "pop": 4,
+      "note": "concept car"
+    },
+    {
+      "id": "iconic-sp",
+      "display": "Iconic SP",
+      "aliases": ["Mazda Iconic SP"],
+      "pop": 4,
+      "note": "concept car"
+    },
+    {
+      "id": "rx-500",
+      "display": "RX-500",
+      "aliases": ["Mazda RX-500"],
+      "pop": 5,
+      "note": "concept car"
     }
   ]
 }

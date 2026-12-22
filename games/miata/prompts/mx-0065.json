@@ -360,7 +360,14 @@
     {
       "id": "frame-rails",
       "display": "Frame rails",
-      "aliases": ["frame rail"],
+      "aliases": [
+        "frame rail",
+        "frame rail reinforcement",
+        "frame rail reinforcements",
+        "frame rail braces",
+        "frame reinforcement",
+        "chassis stiffening"
+      ],
       "pop": 4
     },
     {
@@ -428,7 +435,13 @@
     {
       "id": "fender-flares",
       "display": "Fender flares",
-      "aliases": ["flares", "overfenders"],
+      "aliases": [
+        "flares",
+        "overfenders",
+        "wider fenders",
+        "wide fenders",
+        "fenders"
+      ],
       "pop": 4
     },
     {
@@ -441,7 +454,7 @@
     {
       "id": "hood-vents",
       "display": "Hood vents",
-      "aliases": ["vented hood"],
+      "aliases": ["vented hood", "hood louvers", "louvers"],
       "pop": 4
     },
     {
@@ -516,7 +529,15 @@
     {
       "id": "brakes",
       "display": "Brakes",
-      "aliases": ["brake upgrade", "better brakes", "upgraded brakes"],
+      "aliases": [
+        "brake upgrade",
+        "better brakes",
+        "upgraded brakes",
+        "bigger brakes",
+        "big brakes",
+        "larger brakes",
+        "good brakes"
+      ],
       "pop": 2
     },
     {
@@ -777,7 +798,14 @@
     {
       "id": "tail-lights",
       "display": "Tail lights",
-      "aliases": ["LED tail lights", "tail light swap"],
+      "aliases": [
+        "LED tail lights",
+        "tail light swap",
+        "5x tail lights",
+        "5x racing tail lights",
+        "new tail lights",
+        "custom tail lights"
+      ],
       "pop": 3
     },
     {
@@ -901,7 +929,14 @@
     {
       "id": "luggage-rack",
       "display": "Luggage rack",
-      "aliases": ["trunk rack", "boot rack"],
+      "aliases": [
+        "trunk rack",
+        "boot rack",
+        "ski rack",
+        "roof rack",
+        "bike rack",
+        "surfboard rack"
+      ],
       "pop": 4
     },
     {
@@ -949,13 +984,28 @@
     {
       "id": "foamectomy",
       "display": "Foamectomy",
-      "aliases": ["seat foam removal", "seat foam", "foam removal"],
+      "aliases": [
+        "seat foam removal",
+        "seat foam",
+        "foam removal",
+        "tall driver mods",
+        "more legroom",
+        "more headroom",
+        "seat lowering"
+      ],
       "pop": 4
     },
     {
       "id": "seat-rails",
       "display": "Seat rails",
-      "aliases": ["seat lowering rails", "seat brackets", "seat mounts"],
+      "aliases": [
+        "seat lowering rails",
+        "seat brackets",
+        "seat mounts",
+        "seat risers",
+        "lowered seat",
+        "seat spacers"
+      ],
       "pop": 4
     },
     {
@@ -1007,7 +1057,13 @@
     {
       "id": "vent-rings",
       "display": "Vent rings",
-      "aliases": ["air vent rings", "eyeball vents", "AC vent rings"],
+      "aliases": [
+        "air vent rings",
+        "eyeball vents",
+        "AC vent rings",
+        "vents",
+        "air vents"
+      ],
       "pop": 4
     },
     {
@@ -1299,7 +1355,13 @@
     {
       "id": "lightweight-pulley",
       "display": "Lightweight pulley",
-      "aliases": ["underdrive pulley", "crank pulley", "light pulley"],
+      "aliases": [
+        "underdrive pulley",
+        "crank pulley",
+        "light pulley",
+        "smaller pulley",
+        "pulleys"
+      ],
       "pop": 4
     },
     {
@@ -1459,6 +1521,30 @@
       "display": "Fuel cell",
       "aliases": ["gas tank", "racing fuel cell"],
       "pop": 5
+    },
+    {
+      "id": "headlight-eyelashes",
+      "display": "Headlight eyelashes",
+      "aliases": ["eyelashes", "car lashes", "lashes"],
+      "pop": 4
+    },
+    {
+      "id": "fuzzy-dice",
+      "display": "Fuzzy dice",
+      "aliases": ["dice", "hanging dice", "air freshener"],
+      "pop": 4
+    },
+    {
+      "id": "window-switches",
+      "display": "Window switches",
+      "aliases": [
+        "window switch covers",
+        "faster windows",
+        "window motors",
+        "power windows",
+        "window regulator"
+      ],
+      "pop": 4
     }
   ]
 }

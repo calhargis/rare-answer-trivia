@@ -118,9 +118,18 @@ describe("matchAnswer: typos", () => {
     expect(hit(p, "fiat")).toBe("fiat");
   });
 
-  it("uses the shorter string's length for the edit allowance", () => {
-    const p: MatchablePrompt = { answers: [{ id: "redd", display: "Redd" }] };
-    expect(hit(p, "Reddz")).toBeNull(); // 4-char answer allows 0 edits
+  it("forgives one missing or extra letter between 4 and 5 characters", () => {
+    const p: MatchablePrompt = {
+      answers: [
+        { id: "japan", display: "Japan" },
+        { id: "redd", display: "Redd" },
+        { id: "bmw", display: "BMW" },
+      ],
+    };
+    expect(hit(p, "japn")).toBe("japan");
+    expect(hit(p, "Reddz")).toBe("redd");
+    expect(hit(p, "rede")).toBeNull(); // same length: still no edits
+    expect(hit(p, "bmwx")).toBeNull();
   });
 });
 
@@ -203,19 +212,20 @@ describe("matchAnswer: options and limits", () => {
     expect(hit(p, "Venas")).toBeNull();
   });
 
-  it("misses inputs under 2 or over 60 characters", () => {
+  it("misses inputs over 60 characters, and single ones that aren't an answer", () => {
     const p: MatchablePrompt = {
       answers: [
-        { id: "a", display: "A" },
-        { id: "x", display: "x".repeat(61) },
+        { id: "x", display: "X (Twitter)", aliases: ["X"] },
+        { id: "long", display: "x".repeat(61) },
       ],
     };
-    expect(matchOnce(p, "A")).toMatchObject({ kind: "miss", reason: "length" });
+    expect(hit(p, "x")).toBe("x");
+    expect(matchOnce(p, "y")).toMatchObject({ kind: "miss", reason: "length" });
+    expect(matchOnce(p, " ")).toMatchObject({ kind: "miss", reason: "length" });
     expect(matchOnce(p, "x".repeat(61))).toMatchObject({
       kind: "miss",
       reason: "length",
     });
-    expect(matchOnce(p, " ")).toMatchObject({ kind: "miss", reason: "length" });
   });
 
   it("misses punctuation-only input", () => {

@@ -2,192 +2,1266 @@
   "id": "mx-0080",
   "text": "Name an aero or body part people add to a Miata",
   "tags": ["aero", "parts"],
+  "loose": true,
   "answers": [
     {
       "id": "wing",
       "display": "Wing",
-      "aliases": ["rear wing", "GT wing"],
+      "aliases": [
+        "rear wing",
+        "GT wing",
+        "big wing",
+        "racing wing",
+        "trunk wing",
+        "chassis mount wing",
+        "swan neck wing",
+        "wings",
+        "carbon fiber wing",
+        "aero wing",
+        "airfoil",
+        "Voltex wing",
+        "9 lives wing",
+        "nine lives wing",
+        "9 lives racing",
+        "nine lives racing",
+        "nine lives",
+        "9 lives",
+        "9LR",
+        "APR wing",
+        "9 lives big wang",
+        "big wang"
+      ],
       "pop": 1
     },
     {
       "id": "spoiler",
       "display": "Spoiler",
-      "aliases": ["rear spoiler", "trunk spoiler", "lip spoiler"],
+      "aliases": [
+        "rear spoiler",
+        "trunk spoiler",
+        "roof spoiler",
+        "roof wing",
+        "boot spoiler",
+        "spoilers",
+        "R package spoiler"
+      ],
       "pop": 1
     },
     {
       "id": "front-lip",
       "display": "Front lip",
-      "aliases": ["lip", "chin spoiler"],
+      "aliases": [
+        "lip",
+        "chin spoiler",
+        "front spoiler",
+        "lip kit",
+        "front lip spoiler",
+        "bumper lip",
+        "R package lip",
+        "chin",
+        "front chin",
+        "NB lip",
+        "Garage Vary lip",
+        "gv lip",
+        "garage vary",
+        "rs lip",
+        "mazdaspeed lip",
+        "mazda speed lip",
+        "mazdaspeed front lip",
+        "GV front lip",
+        "KG Works lip"
+      ],
       "pop": 1
     },
     {
       "id": "splitter",
       "display": "Splitter",
-      "aliases": ["front splitter"],
+      "aliases": [
+        "front splitter",
+        "carbon splitter",
+        "wood splitter",
+        "plywood splitter"
+      ],
       "pop": 2
     },
     {
       "id": "diffuser",
       "display": "Diffuser",
-      "aliases": ["rear diffuser"],
+      "aliases": ["rear diffuser", "carbon diffuser", "diffusor"],
       "pop": 2
     },
     {
       "id": "canards",
       "display": "Canards",
-      "aliases": ["canard", "dive planes"],
+      "aliases": [
+        "canard",
+        "dive planes",
+        "dive plane",
+        "bumper canards",
+        "winglets"
+      ],
       "pop": 2
     },
     {
       "id": "side-skirts",
       "display": "Side skirts",
-      "aliases": ["side skirt", "skirts"],
+      "aliases": [
+        "side skirt",
+        "skirts",
+        "sideskirts",
+        "side sills",
+        "rocker panels",
+        "rockers",
+        "sill extensions",
+        "side skirt extensions",
+        "side extensions"
+      ],
       "pop": 2
     },
     {
       "id": "fender-flares",
       "display": "Fender flares",
-      "aliases": ["flares", "overfenders", "over fenders"],
+      "aliases": [
+        "flares",
+        "overfenders",
+        "over fenders",
+        "fender flare",
+        "bolt on flares",
+        "wheel arches",
+        "arch extensions",
+        "arches",
+        "wide fenders",
+        "wheel arch extensions",
+        "wide arches",
+        "rivet on flares"
+      ],
       "pop": 2
     },
     {
       "id": "widebody-kit",
       "display": "Widebody kit",
-      "aliases": ["widebody", "wide body", "body kit"],
+      "aliases": [
+        "widebody",
+        "wide body",
+        "wide-body fenders",
+        "Pandem kit",
+        "Rocket Bunny kit"
+      ],
       "pop": 2
     },
     {
       "id": "hardtop",
       "display": "Hardtop",
-      "aliases": ["hard top"],
+      "aliases": [
+        "hard top",
+        "OEM hardtop",
+        "roof",
+        "carbon hardtop",
+        "detachable hardtop",
+        "removable hardtop"
+      ],
       "pop": 2
     },
     {
       "id": "front-bumper",
       "display": "Front bumper",
-      "aliases": ["bumper"],
+      "aliases": [
+        "bumper",
+        "bumpers",
+        "new bumper",
+        "custom bumper",
+        "aftermarket bumper",
+        "front bumper cover",
+        "m2 bumper",
+        "racing beat bumper",
+        "racing beat nose",
+        "racing beat front bumper",
+        "MSM bumper"
+      ],
       "pop": 2
     },
     {
       "id": "ducktail",
       "display": "Ducktail",
-      "aliases": ["duck tail"],
+      "aliases": ["duck tail", "duck tail spoiler", "ducktail spoiler"],
       "pop": 3
     },
     {
       "id": "duckbill",
       "display": "Duckbill",
-      "aliases": ["duck bill"],
+      "aliases": ["duck bill", "duckbill spoiler"],
       "pop": 3
     },
     {
       "id": "air-dam",
       "display": "Air dam",
-      "aliases": ["front air dam"],
+      "aliases": ["front air dam", "airdam"],
       "pop": 3
     },
     {
       "id": "hood-vents",
       "display": "Hood vents",
-      "aliases": ["vented hood", "hood louvers"],
+      "aliases": [
+        "vented hood",
+        "hood louvers",
+        "vents",
+        "vent",
+        "louvers",
+        "hood vent",
+        "bonnet vents",
+        "heat extractors",
+        "louvered hood",
+        "Singular hood louvers",
+        "hood extractor"
+      ],
       "pop": 3
     },
     {
       "id": "rear-bumper",
       "display": "Rear bumper",
-      "aliases": [],
+      "aliases": [
+        "back bumper",
+        "rear bumper cover",
+        "tube bumper",
+        "bash bar"
+      ],
       "pop": 3
     },
     {
       "id": "carbon-hood",
       "display": "Carbon hood",
-      "aliases": ["hood", "carbon fiber hood"],
+      "aliases": [
+        "hood",
+        "carbon fiber hood",
+        "carbon bonnet",
+        "bonnet",
+        "lightweight hood",
+        "fiberglass hood",
+        "aluminum hood"
+      ],
       "pop": 3
     },
     {
       "id": "tow-hook",
       "display": "Tow hook",
-      "aliases": ["tow hooks", "tow strap"],
+      "aliases": [
+        "tow hooks",
+        "tow strap",
+        "tow loop",
+        "tow eye",
+        "tow ring",
+        "tow hitch",
+        "hitch",
+        "race tow hook"
+      ],
       "pop": 3
     },
     {
       "id": "wind-blocker",
       "display": "Wind blocker",
-      "aliases": ["wind deflector", "windblocker"],
+      "aliases": [
+        "wind deflector",
+        "windblocker",
+        "windstop",
+        "wind break",
+        "draft stop"
+      ],
       "pop": 3
     },
     {
       "id": "racing-stripes",
       "display": "Racing stripes",
-      "aliases": ["stripes"],
+      "aliases": [
+        "stripes",
+        "stripe",
+        "racing stripe",
+        "rally stripes",
+        "side stripe",
+        "hood stripes"
+      ],
       "pop": 3
     },
     {
       "id": "decals",
       "display": "Decals",
-      "aliases": ["stickers", "livery"],
+      "aliases": [
+        "stickers",
+        "livery",
+        "sticker",
+        "decal",
+        "graphics",
+        "roundels",
+        "race numbers",
+        "vinyl stickers",
+        "side decals",
+        "bumper sticker"
+      ],
       "pop": 3
     },
     {
       "id": "headlight-covers",
       "display": "Headlight covers",
-      "aliases": ["headlight cover"],
+      "aliases": [
+        "headlight cover",
+        "headlight lids",
+        "pop up covers",
+        "pop-up headlight covers",
+        "headlight cover panel",
+        "lids"
+      ],
       "pop": 4
     },
     {
       "id": "brake-ducts",
       "display": "Brake ducts",
-      "aliases": ["brake duct"],
+      "aliases": [
+        "brake duct",
+        "brake cooling ducts",
+        "brake duct inlet",
+        "air ducts",
+        "ducts",
+        "ducting",
+        "naca duct",
+        "air duct"
+      ],
       "pop": 4
     },
     {
       "id": "undertray",
       "display": "Undertray",
-      "aliases": ["flat bottom", "belly pan"],
+      "aliases": [
+        "flat bottom",
+        "belly pan",
+        "under tray",
+        "underbody panel",
+        "splash shield",
+        "skid plate",
+        "flat floor",
+        "underbody tray",
+        "underpanel",
+        "floor"
+      ],
       "pop": 4
     },
     {
       "id": "mirror-caps",
       "display": "Mirror caps",
-      "aliases": ["side mirrors", "mirrors"],
+      "aliases": [
+        "mirror covers",
+        "side mirror caps",
+        "carbon mirror caps",
+        "mirror cap"
+      ],
       "pop": 4
     },
     {
       "id": "fastback",
       "display": "Fastback",
-      "aliases": ["fastback hardtop"],
+      "aliases": [
+        "fastback hardtop",
+        "fast back",
+        "coupe top",
+        "coupe roof",
+        "coupe conversion",
+        "fastback top",
+        "DG motorsports fastback",
+        "DG fastback"
+      ],
       "pop": 4
     },
     {
       "id": "side-vents",
       "display": "Side vents",
-      "aliases": ["fender vents"],
+      "aliases": [
+        "fender vents",
+        "side vent",
+        "fender vent",
+        "side scoops",
+        "side scoop",
+        "side ducts",
+        "fender louvers",
+        "vented fenders"
+      ],
       "pop": 4
     },
     {
       "id": "license-plate-relocation",
       "display": "License plate relocation",
-      "aliases": ["plate relocation"],
+      "aliases": [
+        "plate relocation",
+        "license plate mount",
+        "license plate holder",
+        "front plate bracket",
+        "license plate",
+        "license plate frame",
+        "side license plate",
+        "number plate holder",
+        "tow hook license plate",
+        "plate holder",
+        "license plate delete",
+        "plate frame",
+        "license plate bracket"
+      ],
       "pop": 4
     },
     {
       "id": "rear-fenders",
       "display": "Rear fenders",
-      "aliases": ["rear quarter panels"],
+      "aliases": [
+        "rear quarter panels",
+        "quarter panels",
+        "quarter panel",
+        "rear fender",
+        "rear quarters",
+        "tub fenders",
+        "rear over fenders"
+      ],
       "pop": 5
     },
     {
       "id": "gurney-flap",
       "display": "Gurney flap",
-      "aliases": ["gurney"],
+      "aliases": ["gurney", "wicker", "wickerbill", "wicker bill"],
       "pop": 5
     },
     {
       "id": "rear-bumper-delete",
       "display": "Rear bumper delete",
-      "aliases": ["bumper delete"],
+      "aliases": ["bumper delete", "bumper cut", "rear bumper cut"],
       "pop": 5
+    },
+    {
+      "id": "lip-spoiler",
+      "display": "Lip spoiler",
+      "aliases": [
+        "trunk lip",
+        "trunk lip spoiler",
+        "rear lip",
+        "boot lip spoiler"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blade-spoiler",
+      "display": "Blade spoiler",
+      "aliases": ["spoiler blade", "kick up spoiler", "blackbird spoiler"],
+      "pop": 3
+    },
+    {
+      "id": "splitter-rods",
+      "display": "Splitter rods",
+      "aliases": [
+        "splitter supports",
+        "splitter rod",
+        "splitter struts",
+        "support rods",
+        "splitter mounts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "splitter-end-plates",
+      "display": "Splitter end plates",
+      "aliases": ["end plates", "endplates", "spats", "wing end plates"],
+      "pop": 4
+    },
+    {
+      "id": "body-kit",
+      "display": "Body kit",
+      "aliases": [
+        "bodykit",
+        "aero kit",
+        "kit",
+        "full body kit",
+        "ground effects",
+        "ground effect",
+        "ground effects kit",
+        "ground kit"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "convertible top",
+        "new top",
+        "ragtop",
+        "canvas top",
+        "soft roof",
+        "black top"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hood-scoop",
+      "display": "Hood scoop",
+      "aliases": [
+        "scoop",
+        "bonnet scoop",
+        "air scoop",
+        "air intake",
+        "ram air intake",
+        "hood bulge"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hood-pins",
+      "display": "Hood pins",
+      "aliases": [
+        "bonnet pins",
+        "aerocatch",
+        "hood pin",
+        "hood latches",
+        "aerocatches"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hood-struts",
+      "display": "Hood struts",
+      "aliases": ["hood dampers", "bonnet struts", "hood lifts", "hood strut"],
+      "pop": 4
+    },
+    {
+      "id": "hood-deflector",
+      "display": "Hood deflector",
+      "aliases": ["bug deflector", "bug shield", "hood bra"],
+      "pop": 4
+    },
+    {
+      "id": "vinyl-wrap",
+      "display": "Vinyl wrap",
+      "aliases": ["wrap", "car wrap", "full wrap", "wrapping"],
+      "pop": 3
+    },
+    {
+      "id": "paint",
+      "display": "Paint",
+      "aliases": ["paint job", "new paint", "custom paint", "respray"],
+      "pop": 3
+    },
+    {
+      "id": "paint-protection-film",
+      "display": "Paint protection film",
+      "aliases": ["PPF", "clear bra"],
+      "pop": 3
+    },
+    {
+      "id": "front-bra",
+      "display": "Front bra",
+      "aliases": ["bra", "car bra", "nose mask", "nose bra", "mask"],
+      "pop": 4
+    },
+    {
+      "id": "headlights",
+      "display": "Headlights",
+      "aliases": [
+        "pop ups",
+        "pop up headlights",
+        "popups",
+        "pop up lights",
+        "LED headlights",
+        "new headlights",
+        "headlight",
+        "sealed beam conversion",
+        "projector headlights",
+        "lights",
+        "low profile headlights",
+        "fixed headlights",
+        "aftermarket headlights",
+        "headlamps"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "eyelids",
+      "display": "Eyelids",
+      "aliases": [
+        "eyelid",
+        "headlight eyelids",
+        "eyebrows",
+        "eye lids",
+        "headlight eyebrows",
+        "sleepy eyes",
+        "headlight spacers",
+        "sleepy eye"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tail-lights",
+      "display": "Tail lights",
+      "aliases": [
+        "taillight",
+        "taillights",
+        "rear lights",
+        "LED tail lights",
+        "tail light",
+        "smoked tail lights",
+        "brake lights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fog-lights",
+      "display": "Fog lights",
+      "aliases": [
+        "fogs",
+        "foglight",
+        "fog lamps",
+        "driving lights",
+        "fog light"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rally-lights",
+      "display": "Rally lights",
+      "aliases": [
+        "light pod",
+        "light bar",
+        "rally light",
+        "light pods",
+        "hood lights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "turn-signals",
+      "display": "Turn signals",
+      "aliases": [
+        "blinkers",
+        "turn signal",
+        "indicators",
+        "clear turn signals",
+        "turn signal lights",
+        "smoked turn signals",
+        "turn signal lenses"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "side-markers",
+      "display": "Side markers",
+      "aliases": [
+        "side marker lights",
+        "side marker",
+        "marker lights",
+        "clear side markers",
+        "smoked side markers"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "third-brake-light",
+      "display": "Third brake light",
+      "aliases": [
+        "third brake light cover",
+        "3rd brake light",
+        "brake light cover",
+        "high mount brake light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "turn-signal-intake",
+      "display": "Turn signal intake",
+      "aliases": [
+        "turn signal ducts",
+        "intake turn signals",
+        "parking light intake",
+        "blinker intake",
+        "turn signal delete"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "light-covers",
+      "display": "Light covers",
+      "aliases": ["tail light covers", "light tint", "smoked lights"],
+      "pop": 4
+    },
+    {
+      "id": "side-splitters",
+      "display": "Side splitters",
+      "aliases": ["side splitter", "side blades", "side skirt splitters"],
+      "pop": 4
+    },
+    {
+      "id": "vortex-generators",
+      "display": "Vortex generators",
+      "aliases": ["vortex generator", "shark fins", "roof fins", "vortex fins"],
+      "pop": 4
+    },
+    {
+      "id": "shark-fin",
+      "display": "Shark fin",
+      "aliases": ["shark fin antenna", "fin"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-spats",
+      "display": "Wheel spats",
+      "aliases": [
+        "tire spats",
+        "wheel deflectors",
+        "air deflectors",
+        "tire deflector",
+        "deflectors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "air-curtains",
+      "display": "Air curtains",
+      "aliases": ["air curtain"],
+      "pop": 4
+    },
+    {
+      "id": "side-mirrors",
+      "display": "Side mirrors",
+      "aliases": [
+        "mirrors",
+        "door mirrors",
+        "wing mirrors",
+        "racing mirrors",
+        "side mirror",
+        "mirror",
+        "aero mirrors",
+        "Spoon mirrors",
+        "ganador mirrors",
+        "vitaloni mirrors",
+        "sport mirrors"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "targa-top",
+      "display": "Targa top",
+      "aliases": ["targa", "targa roof", "half top", "bikini top"],
+      "pop": 4
+    },
+    {
+      "id": "fenders",
+      "display": "Fenders",
+      "aliases": [
+        "front fenders",
+        "fender",
+        "wide front fenders",
+        "front wings",
+        "new fenders"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wing-risers",
+      "display": "Wing risers",
+      "aliases": [
+        "wing stands",
+        "wing uprights",
+        "wing mounts",
+        "wing mount",
+        "spoiler risers",
+        "spoiler riser",
+        "wing stand"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "grille",
+      "display": "Grille",
+      "aliases": [
+        "grill",
+        "front grille",
+        "mesh grille",
+        "grille mesh",
+        "mesh",
+        "bumper mesh",
+        "front grill",
+        "grille insert",
+        "honeycomb grille",
+        "smile grill",
+        "smile grille",
+        "smile insert"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mouth-insert",
+      "display": "Mouth insert",
+      "aliases": [
+        "smile",
+        "mouth piece",
+        "mouth",
+        "front mouth",
+        "mouth trim",
+        "chrome mouth",
+        "bumper insert"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "badges",
+      "display": "Badges",
+      "aliases": [
+        "emblem",
+        "emblems",
+        "Mazda badge",
+        "badge",
+        "Miata badge",
+        "logo",
+        "Mazdaspeed badge",
+        "eunos badge",
+        "badge delete",
+        "debadge",
+        "Roadster badge"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mud-flaps",
+      "display": "Mud flaps",
+      "aliases": [
+        "mud guards",
+        "mudflap",
+        "mudflaps",
+        "splash guards",
+        "mud guard",
+        "rally flaps"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": [
+        "rollbar",
+        "roll hoop",
+        "roll cage",
+        "cage",
+        "hoops",
+        "roll hoops",
+        "style bars",
+        "style bar"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trunk-lid",
+      "display": "Trunk lid",
+      "aliases": [
+        "carbon trunk",
+        "trunk",
+        "boot lid",
+        "carbon fiber trunk lid",
+        "carbon trunk lid",
+        "decklid"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trunk-rack",
+      "display": "Trunk rack",
+      "aliases": [
+        "luggage rack",
+        "roof rack",
+        "rack",
+        "boot rack",
+        "ski rack",
+        "bike rack"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "doors",
+      "display": "Doors",
+      "aliases": ["lightweight doors", "half doors", "carbon doors", "door"],
+      "pop": 4
+    },
+    {
+      "id": "vertical-doors",
+      "display": "Vertical doors",
+      "aliases": ["lambo doors", "scissor doors", "butterfly doors"],
+      "pop": 3
+    },
+    {
+      "id": "door-handles",
+      "display": "Door handles",
+      "aliases": [
+        "door handle",
+        "billet door handles",
+        "shaved door handles",
+        "door handle covers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "door-edge-guards",
+      "display": "Door edge guards",
+      "aliases": [
+        "door guards",
+        "door protectors",
+        "door molding",
+        "body molding",
+        "side molding",
+        "side moldings"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "antenna",
+      "display": "Antenna",
+      "aliases": [
+        "stubby antenna",
+        "short antenna",
+        "antenna delete",
+        "aerial",
+        "shorty antenna"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fuel-door",
+      "display": "Fuel door",
+      "aliases": [
+        "gas cap",
+        "fuel lid",
+        "gas door",
+        "fuel cap",
+        "fuel filler door",
+        "chrome fuel door",
+        "gas lid"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "windshield-banner",
+      "display": "Windshield banner",
+      "aliases": [
+        "banner",
+        "windshield decal",
+        "sun strip",
+        "windscreen banner",
+        "sunstrip",
+        "window banner"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "window-tint",
+      "display": "Window tint",
+      "aliases": ["tint", "tinted windows"],
+      "pop": 4
+    },
+    {
+      "id": "windshield",
+      "display": "Windshield",
+      "aliases": [
+        "aero screen",
+        "aeroscreen",
+        "brooklands screens",
+        "brooklands aero screens",
+        "speedster windshield",
+        "small windshield"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "window-visors",
+      "display": "Window visors",
+      "aliases": [
+        "wind wings",
+        "rain guards",
+        "vent visors",
+        "wind visors",
+        "window deflectors",
+        "quarter windows",
+        "window rain guards"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tonneau-cover",
+      "display": "Tonneau cover",
+      "aliases": [
+        "tonneau",
+        "speedster cover",
+        "headrest fairing",
+        "speedster humps",
+        "humps",
+        "half tonneau",
+        "boot cover",
+        "double bubble",
+        "double hump cover",
+        "double bubble tonneau",
+        "double hump tonneau"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wiper-cowl",
+      "display": "Wiper cowl",
+      "aliases": [
+        "cowl",
+        "carbon cowl",
+        "cowl panel",
+        "wiper cowl cover",
+        "wiper delete",
+        "wipers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bumper-guards",
+      "display": "Bumper guards",
+      "aliases": [
+        "overriders",
+        "bumperettes",
+        "push bar",
+        "bull bar",
+        "nudge bar",
+        "bumper guard",
+        "bumper bar"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exposed-intercooler",
+      "display": "Exposed intercooler",
+      "aliases": ["intercooler", "front mount intercooler", "FMIC"],
+      "pop": 4
+    },
+    {
+      "id": "radiator-panel",
+      "display": "Radiator panel",
+      "aliases": [
+        "radiator ducting",
+        "radiator cover",
+        "cooling panel",
+        "radiator duct",
+        "cooling plate",
+        "radiator shroud"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-tip",
+      "display": "Exhaust tip",
+      "aliases": [
+        "exhaust",
+        "exhaust tips",
+        "muffler",
+        "tailpipe",
+        "side exhaust",
+        "muffler tip"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "underglow",
+      "display": "Underglow",
+      "aliases": [
+        "neon lights",
+        "under glow",
+        "neons",
+        "LED strips",
+        "underglow lights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheels",
+      "display": "Wheels",
+      "aliases": [
+        "rims",
+        "new wheels",
+        "alloy wheels",
+        "new rims",
+        "alloys",
+        "wheel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-spacers",
+      "display": "Wheel spacers",
+      "aliases": ["spacers"],
+      "pop": 4
+    },
+    {
+      "id": "lug-nuts",
+      "display": "Lug nuts",
+      "aliases": ["extended lug nuts", "spiked lug nuts", "lugs"],
+      "pop": 4
+    },
+    {
+      "id": "hubcaps",
+      "display": "Hubcaps",
+      "aliases": [
+        "turbofans",
+        "turbofan covers",
+        "aero discs",
+        "wheel covers",
+        "aero covers",
+        "hub caps",
+        "center caps",
+        "turbo fan wheel covers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-caliper-covers",
+      "display": "Brake caliper covers",
+      "aliases": ["caliper covers"],
+      "pop": 4
+    },
+    {
+      "id": "lift-kit",
+      "display": "Lift kit",
+      "aliases": ["lift", "off road bumper"],
+      "pop": 4
+    },
+    {
+      "id": "retro-front-end",
+      "display": "Retro front end",
+      "aliases": [
+        "nose conversion",
+        "front end conversion",
+        "front end",
+        "front clip",
+        "face swap",
+        "front end swap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kaminari-kit",
+      "display": "Kaminari kit",
+      "aliases": ["Kaminari"],
+      "pop": 4
+    },
+    {
+      "id": "fender-liners",
+      "display": "Fender liners",
+      "aliases": [
+        "inner fender",
+        "fender liner",
+        "wheel well liner",
+        "wheel arch liners"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "frame-rail-reinforcements",
+      "display": "Frame rail reinforcements",
+      "aliases": [
+        "frame rails",
+        "frame rail braces",
+        "jacking rails",
+        "pinch weld covers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rubber-lip",
+      "display": "Rubber lip",
+      "aliases": ["EZ lip", "universal lip", "lip protector"],
+      "pop": 4
+    },
+    {
+      "id": "rear-pods",
+      "display": "Rear pods",
+      "aliases": [
+        "rear corner spats",
+        "rear spats",
+        "bumper spats",
+        "rear splitters",
+        "rear side splitters",
+        "bumper extensions",
+        "rear aprons",
+        "rear bumper spats",
+        "rear valance",
+        "valance",
+        "rear apron",
+        "apron",
+        "front valance"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "carbon-fiber-panels",
+      "display": "Carbon fiber panels",
+      "aliases": ["carbon fiber", "carbon fiber body panels", "carbon parts"],
+      "pop": 4
+    },
+    {
+      "id": "eyelashes",
+      "display": "Eyelashes",
+      "aliases": ["headlight eyelashes", "lashes", "car eyelashes"],
+      "pop": 4
+    },
+    {
+      "id": "wing-fences",
+      "display": "Wing fences",
+      "aliases": ["side fences", "side fence", "wing end fence"],
+      "pop": 5
+    },
+    {
+      "id": "hood-spacers",
+      "display": "Hood spacers",
+      "aliases": ["hood risers", "hood spacer"],
+      "pop": 5
+    },
+    {
+      "id": "hood-ornament",
+      "display": "Hood ornament",
+      "aliases": ["bonnet ornament"],
+      "pop": 5
+    },
+    {
+      "id": "roof-scoop",
+      "display": "Roof scoop",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "snorkel",
+      "display": "Snorkel",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fender-mirrors",
+      "display": "Fender mirrors",
+      "aliases": ["JDM fender mirrors"],
+      "pop": 5
+    },
+    {
+      "id": "curb-feelers",
+      "display": "Curb feelers",
+      "aliases": ["curb feeler"],
+      "pop": 5
+    },
+    {
+      "id": "barge-boards",
+      "display": "Barge boards",
+      "aliases": ["bargeboard"],
+      "pop": 5
+    },
+    {
+      "id": "chop-top",
+      "display": "Chop top",
+      "aliases": [
+        "treasure coast chop top",
+        "treasure coast",
+        "chopped hardtop",
+        "chop top hardtop",
+        "chopped top",
+        "TCM chop top"
+      ],
+      "pop": 4
     }
   ]
 }

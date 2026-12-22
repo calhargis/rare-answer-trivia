@@ -1,0 +1,3836 @@
+{
+  "id": "mx-0212",
+  "text": "Name a car you can get as a convertible, other than the Miata",
+  "tags": ["cars", "convertibles", "rivals"],
+  "rejects": ["Miata", "MX-5", "Mazda MX-5 Miata", "Eunos Roadster"],
+  "answers": [
+    {
+      "id": "ford-mustang",
+      "display": "Ford Mustang",
+      "aliases": [
+        "Mustang",
+        "Mustang convertible",
+        "Mustang GT",
+        "stang",
+        "Mustang GT convertible",
+        "Shelby Mustang",
+        "Ford stang",
+        "Ford Mustang convertible",
+        "ford mustang gt",
+        "gt500",
+        "shelby gt500",
+        "67 mustang",
+        "65 mustang",
+        "mustang gt500",
+        "1967 mustang",
+        "66 mustang",
+        "64 mustang",
+        "fox body mustang",
+        "fox body",
+        "2024 mustang",
+        "mustang 5.0"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "chevrolet-corvette",
+      "display": "Chevrolet Corvette",
+      "aliases": [
+        "Corvette",
+        "vette",
+        "chevy corvette",
+        "C8",
+        "C7",
+        "C6",
+        "C5",
+        "Corvette Stingray",
+        "Stingray",
+        "C4 Corvette",
+        "Chevrolet vette",
+        "Chevrolet C8",
+        "Chevrolet C7",
+        "Chevrolet C6",
+        "Chevrolet C5",
+        "Chevrolet Stingray",
+        "chevy vette",
+        "chevy C8",
+        "chevy C7",
+        "chevy C6",
+        "chevy C5",
+        "chevy Stingray",
+        "Corvette convertible",
+        "Chevrolet Corvette convertible",
+        "chevy Corvette convertible",
+        "c8 corvette",
+        "c4",
+        "c7 corvette",
+        "c6 corvette",
+        "c5 corvette",
+        "c3 corvette",
+        "corvette c8",
+        "corvette z06",
+        "corvette c6",
+        "corvette c7",
+        "corvette c5"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "jeep-wrangler",
+      "display": "Jeep Wrangler",
+      "aliases": [
+        "Wrangler",
+        "jeep",
+        "Jeep Wrangler Rubicon",
+        "Wrangler convertible",
+        "Jeep Wrangler convertible"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "chevrolet-camaro",
+      "display": "Chevrolet Camaro",
+      "aliases": [
+        "Camaro",
+        "chevy camaro",
+        "Z28",
+        "Camaro SS",
+        "camaro convertible",
+        "Chevrolet Z28",
+        "Chevrolet Camaro SS",
+        "chevy Z28",
+        "chevy Camaro SS",
+        "Chevrolet Camaro convertible",
+        "chevy Camaro convertible",
+        "69 camaro",
+        "67 camaro",
+        "camaro zl1"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "honda-s2000",
+      "display": "Honda S2000",
+      "aliases": [
+        "S2000",
+        "S2K",
+        "AP1",
+        "AP2",
+        "Honda S2K",
+        "Honda AP1",
+        "Honda AP2",
+        "S2000 convertible",
+        "Honda S2000 convertible",
+        "Honda"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "bmw-z4",
+      "display": "BMW Z4",
+      "aliases": [
+        "Z4",
+        "Z4 convertible",
+        "Z4 Roadster",
+        "BMW Z4 convertible",
+        "bmw z"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "porsche-boxster",
+      "display": "Porsche Boxster",
+      "aliases": [
+        "Boxster",
+        "718 Boxster",
+        "718",
+        "Porche Boxster",
+        "986",
+        "987",
+        "981",
+        "Porsche 718",
+        "Porsche 986",
+        "Porsche 987",
+        "Porsche 981",
+        "Boxster convertible",
+        "Porsche Boxster convertible"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "porsche-911",
+      "display": "Porsche 911",
+      "aliases": [
+        "911",
+        "911 Cabriolet",
+        "Porsche Carrera",
+        "911 Convertible",
+        "911 cab",
+        "Carrera cabriolet",
+        "porsche",
+        "Porsche 911 cab",
+        "Porsche 911 convertible",
+        "carrera",
+        "911 turbo",
+        "911 carrera",
+        "porsche 911 cabriolet",
+        "porsche 911 turbo"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "volkswagen-beetle",
+      "display": "Volkswagen Beetle",
+      "aliases": [
+        "Beetle",
+        "bug",
+        "volkswagen",
+        "volkswagon",
+        "VW",
+        "VW bug",
+        "VW beetle",
+        "beetle convertible",
+        "VW bug convertible",
+        "punch buggy",
+        "new beetle",
+        "super beetle",
+        "Volkswagen bug",
+        "Volkswagen VW bug",
+        "Volkswagen VW beetle",
+        "VW VW bug",
+        "VW VW beetle",
+        "Volkswagen Beetle convertible",
+        "VW Beetle convertible"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "mini-cooper",
+      "display": "Mini Cooper",
+      "aliases": [
+        "Cooper",
+        "Mini",
+        "Mini convertible",
+        "Mini Cooper convertible",
+        "Cooper convertible"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bmw-z3",
+      "display": "BMW Z3",
+      "aliases": ["Z3", "Z3 roadster", "Z3 convertible", "BMW Z3 convertible"],
+      "pop": 2
+    },
+    {
+      "id": "fiat-124-spider",
+      "display": "Fiat 124 Spider",
+      "aliases": [
+        "124 Spider",
+        "124",
+        "Fiat Spider",
+        "Abarth 124",
+        "124 Abarth",
+        "Fiat 124"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "audi-tt",
+      "display": "Audi TT",
+      "aliases": ["TT", "TT roadster", "TT convertible", "Audi TT convertible"],
+      "pop": 2
+    },
+    {
+      "id": "mercedes-benz-slk",
+      "display": "Mercedes-Benz SLK",
+      "aliases": [
+        "SLK",
+        "Mercedes SLK",
+        "SLK 350",
+        "SLK55",
+        "Mercedes-Benz SLK 350",
+        "Mercedes-Benz SLK55",
+        "mercedes SLK 350",
+        "mercedes SLK55",
+        "SLK convertible",
+        "Mercedes-Benz SLK convertible",
+        "mercedes SLK convertible",
+        "slk 230",
+        "slk230",
+        "slk350"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "pontiac-solstice",
+      "display": "Pontiac Solstice",
+      "aliases": [
+        "Solstice",
+        "Solstice GXP",
+        "Solstice convertible",
+        "Pontiac Solstice convertible",
+        "pontiac"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "toyota-mr2",
+      "display": "Toyota MR2",
+      "aliases": [
+        "MR2",
+        "MR2 Spyder",
+        "MR-S",
+        "MR2 roadster",
+        "Toyota MR-S",
+        "MR2 convertible",
+        "Toyota MR2 convertible",
+        "toyota"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "mitsubishi-eclipse-spyder",
+      "display": "Mitsubishi Eclipse Spyder",
+      "aliases": [
+        "Eclipse Spyder",
+        "Eclipse",
+        "mitsubishi eclipse",
+        "Eclipse convertible",
+        "mitsubishi"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "chrysler-sebring",
+      "display": "Chrysler Sebring",
+      "aliases": [
+        "Sebring",
+        "Sebring convertible",
+        "Chrysler Sebring convertible",
+        "chrysler"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "saturn-sky",
+      "display": "Saturn Sky",
+      "aliases": [
+        "Sky",
+        "Sky Redline",
+        "Sky Red Line",
+        "Sky convertible",
+        "Saturn Sky convertible",
+        "saturn"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bmw-3-series",
+      "display": "BMW 3 Series",
+      "aliases": [
+        "3 Series",
+        "BMW convertible",
+        "bmw",
+        "E30",
+        "E36",
+        "E46",
+        "E93",
+        "325i",
+        "325ci",
+        "328i",
+        "335i",
+        "330ci",
+        "bimmer convertible",
+        "3 series convertible",
+        "BMW E30",
+        "BMW E36",
+        "BMW E46",
+        "BMW E93",
+        "BMW 325i",
+        "BMW 325ci",
+        "BMW 328i",
+        "BMW 335i",
+        "BMW 330ci",
+        "BMW 3 Series convertible"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "ford-bronco",
+      "display": "Ford Bronco",
+      "aliases": ["Bronco", "Bronco convertible", "Ford Bronco convertible"],
+      "pop": 2
+    },
+    {
+      "id": "mercedes-benz-sl",
+      "display": "Mercedes-Benz SL",
+      "aliases": [
+        "SL",
+        "Mercedes SL",
+        "SL500",
+        "SL550",
+        "SL-Class",
+        "300SL",
+        "SL63",
+        "560SL",
+        "mercedes convertible",
+        "mercedes",
+        "mercedes benz",
+        "benz",
+        "Mercedes-Benz SL500",
+        "Mercedes-Benz SL550",
+        "Mercedes-Benz SL-Class",
+        "Mercedes-Benz 300SL",
+        "Mercedes-Benz SL63",
+        "Mercedes-Benz 560SL",
+        "Mercedes-Benz benz",
+        "mercedes SL500",
+        "mercedes SL550",
+        "mercedes SL-Class",
+        "mercedes 300SL",
+        "mercedes SL63",
+        "mercedes 560SL",
+        "SL convertible",
+        "Mercedes-Benz SL convertible",
+        "mercedes SL convertible",
+        "sl55",
+        "sl 55 amg",
+        "sl600"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bmw-m3",
+      "display": "BMW M3",
+      "aliases": [
+        "M3",
+        "M3 convertible",
+        "BMW M3 convertible",
+        "e46 m3",
+        "e36 m3",
+        "e30 m3",
+        "e93 m3",
+        "bmw e46 m3"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bmw-4-series",
+      "display": "BMW 4 Series",
+      "aliases": [
+        "4 Series",
+        "4 series convertible",
+        "430i",
+        "440i",
+        "BMW 430i",
+        "BMW 440i",
+        "BMW 4 Series convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bmw-m4",
+      "display": "BMW M4",
+      "aliases": ["M4", "M4 convertible", "BMW M4 convertible"],
+      "pop": 3
+    },
+    {
+      "id": "bmw-2-series",
+      "display": "BMW 2 Series",
+      "aliases": [
+        "2 Series",
+        "2 series convertible",
+        "230i",
+        "M240i",
+        "BMW 230i",
+        "BMW M240i",
+        "BMW 2 Series convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bmw-1-series",
+      "display": "BMW 1 Series",
+      "aliases": [
+        "1 Series",
+        "1 series convertible",
+        "128i",
+        "135i",
+        "BMW 128i",
+        "BMW 135i",
+        "BMW 1 Series convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bmw-6-series",
+      "display": "BMW 6 Series",
+      "aliases": [
+        "6 Series",
+        "6 series convertible",
+        "650i",
+        "645ci",
+        "BMW 650i",
+        "BMW 645ci",
+        "BMW 6 Series convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bmw-m6",
+      "display": "BMW M6",
+      "aliases": ["M6", "M6 convertible", "BMW M6 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-8-series",
+      "display": "BMW 8 Series",
+      "aliases": [
+        "8 Series",
+        "8 series convertible",
+        "M850i",
+        "840i",
+        "BMW M850i",
+        "BMW 840i",
+        "BMW 8 Series convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bmw-m8",
+      "display": "BMW M8",
+      "aliases": ["M8", "M8 convertible", "BMW M8 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-i8",
+      "display": "BMW i8",
+      "aliases": ["i8", "i8 Roadster", "i8 convertible", "BMW i8 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-z1",
+      "display": "BMW Z1",
+      "aliases": ["Z1", "Z1 convertible", "BMW Z1 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-z8",
+      "display": "BMW Z8",
+      "aliases": ["Z8", "Z8 convertible", "BMW Z8 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-507",
+      "display": "BMW 507",
+      "aliases": ["507", "507 convertible", "BMW 507 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "bmw-z3-m",
+      "display": "BMW Z3 M",
+      "aliases": [
+        "Z3 M",
+        "M Roadster",
+        "Z3M",
+        "Z4M",
+        "Z4 M Roadster",
+        "BMW Z3M",
+        "BMW Z4M",
+        "Z3 M convertible",
+        "BMW Z3 M convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bmw-2002",
+      "display": "BMW 2002",
+      "aliases": ["2002", "2002 convertible", "BMW 2002 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "fiat-500",
+      "display": "Fiat 500",
+      "aliases": [
+        "500",
+        "500c",
+        "fiat 500c",
+        "abarth 595",
+        "abarth",
+        "cinquecento",
+        "fiat 500 abarth",
+        "fiat",
+        "Fiat abarth",
+        "500 convertible",
+        "Fiat 500 convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fiat-850-spider",
+      "display": "Fiat 850 Spider",
+      "aliases": ["850 Spider", "850", "Fiat 850"],
+      "pop": 4
+    },
+    {
+      "id": "fiat-barchetta",
+      "display": "Fiat Barchetta",
+      "aliases": [
+        "Barchetta",
+        "Barchetta convertible",
+        "Fiat Barchetta convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fiat-x1-9",
+      "display": "Fiat X1/9",
+      "aliases": ["X1/9", "X1/9 convertible", "Fiat X1/9 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "fiat-dino-spider",
+      "display": "Fiat Dino Spider",
+      "aliases": ["Dino Spider", "fiat dino"],
+      "pop": 4
+    },
+    {
+      "id": "nissan-350z",
+      "display": "Nissan 350Z",
+      "aliases": [
+        "350Z",
+        "350Z roadster",
+        "350Z convertible",
+        "Z33",
+        "Nissan Z33",
+        "Nissan 350Z convertible",
+        "nissan z",
+        "z car",
+        "nissan",
+        "nissan z convertible",
+        "nissan z roadster"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nissan-370z",
+      "display": "Nissan 370Z",
+      "aliases": [
+        "370Z",
+        "370Z roadster",
+        "370Z convertible",
+        "Z34",
+        "Nissan Z34",
+        "Nissan 370Z convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nissan-300zx",
+      "display": "Nissan 300ZX",
+      "aliases": [
+        "300ZX",
+        "300ZX convertible",
+        "Z32",
+        "Nissan Z32",
+        "Nissan 300ZX convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nissan-240sx",
+      "display": "Nissan 240SX",
+      "aliases": [
+        "240SX",
+        "240SX convertible",
+        "S13 convertible",
+        "Nissan 240SX convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nissan-murano-crosscabriolet",
+      "display": "Nissan Murano CrossCabriolet",
+      "aliases": [
+        "Murano CrossCabriolet",
+        "Murano",
+        "murano convertible",
+        "crosscabriolet",
+        "Nissan Murano",
+        "Murano CrossCabriolet convertible",
+        "Nissan Murano CrossCabriolet convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nissan-figaro",
+      "display": "Nissan Figaro",
+      "aliases": ["Figaro", "Figaro convertible", "Nissan Figaro convertible"],
+      "pop": 4
+    },
+    {
+      "id": "nissan-micra-c-plus-c",
+      "display": "Nissan Micra C+C",
+      "aliases": [
+        "Micra C+C",
+        "micra",
+        "Nissan micra",
+        "Micra C+C convertible",
+        "Nissan Micra C+C convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "nissan-silvia-varietta",
+      "display": "Nissan Silvia Varietta",
+      "aliases": [
+        "Silvia Varietta",
+        "Varietta",
+        "Nissan Varietta",
+        "Silvia Varietta convertible",
+        "Nissan Silvia Varietta convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "datsun-fairlady-roadster",
+      "display": "Datsun Fairlady Roadster",
+      "aliases": [
+        "Fairlady Roadster",
+        "Datsun Roadster",
+        "Datsun 2000",
+        "Datsun 1600",
+        "Fairlady",
+        "datsun sports",
+        "Datsun Fairlady"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "toyota-camry-solara",
+      "display": "Toyota Camry Solara",
+      "aliases": [
+        "Camry Solara",
+        "solara",
+        "camry solara convertible",
+        "Toyota solara",
+        "Toyota Camry Solara convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "toyota-celica",
+      "display": "Toyota Celica",
+      "aliases": ["Celica", "celica convertible", "Toyota Celica convertible"],
+      "pop": 3
+    },
+    {
+      "id": "toyota-paseo",
+      "display": "Toyota Paseo",
+      "aliases": ["Paseo", "paseo convertible", "Toyota Paseo convertible"],
+      "pop": 4
+    },
+    {
+      "id": "toyota-land-cruiser",
+      "display": "Toyota Land Cruiser",
+      "aliases": [
+        "Land Cruiser",
+        "FJ40",
+        "FJ40 Land Cruiser",
+        "Toyota FJ40",
+        "Land Cruiser convertible",
+        "Toyota Land Cruiser convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "toyota-sports-800",
+      "display": "Toyota Sports 800",
+      "aliases": [
+        "Sports 800",
+        "Sports 800 convertible",
+        "Toyota Sports 800 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "toyota-soarer",
+      "display": "Toyota Soarer",
+      "aliases": ["Soarer", "Soarer convertible", "Toyota Soarer convertible"],
+      "pop": 4
+    },
+    {
+      "id": "honda-del-sol",
+      "display": "Honda Del Sol",
+      "aliases": [
+        "Del Sol",
+        "CR-X Del Sol",
+        "Civic Del Sol",
+        "Del Sol convertible",
+        "Honda Del Sol convertible",
+        "civic",
+        "honda civic"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "honda-beat",
+      "display": "Honda Beat",
+      "aliases": ["Beat", "Beat convertible", "Honda Beat convertible"],
+      "pop": 3
+    },
+    {
+      "id": "honda-s660",
+      "display": "Honda S660",
+      "aliases": ["S660", "S660 convertible", "Honda S660 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "honda-s600",
+      "display": "Honda S600",
+      "aliases": [
+        "S600",
+        "S500",
+        "S800",
+        "Honda S500",
+        "Honda S800",
+        "S600 convertible",
+        "Honda S600 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "honda-city-cabriolet",
+      "display": "Honda City Cabriolet",
+      "aliases": [
+        "City Cabriolet",
+        "honda city",
+        "City Cabriolet convertible",
+        "Honda City Cabriolet convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "lexus-lc-500",
+      "display": "Lexus LC 500",
+      "aliases": [
+        "LC 500",
+        "lexus LC",
+        "LC500 convertible",
+        "LC convertible",
+        "lexus",
+        "LC 500 convertible",
+        "Lexus LC 500 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lexus-sc-430",
+      "display": "Lexus SC 430",
+      "aliases": [
+        "SC 430",
+        "SC430",
+        "Lexus SC430",
+        "SC 430 convertible",
+        "Lexus SC 430 convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lexus-is-250c",
+      "display": "Lexus IS 250C",
+      "aliases": [
+        "IS 250C",
+        "lexus IS convertible",
+        "IS250",
+        "IS350C",
+        "IS C",
+        "IS250 convertible",
+        "Lexus IS250",
+        "Lexus IS350C",
+        "Lexus IS C",
+        "IS 250C convertible",
+        "Lexus IS 250C convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "infiniti-g37",
+      "display": "Infiniti G37",
+      "aliases": [
+        "G37",
+        "G37 convertible",
+        "Q60",
+        "infiniti Q60",
+        "G37S",
+        "Infiniti G37S",
+        "Infiniti G37 convertible",
+        "infiniti",
+        "q60 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "volkswagen-cabrio",
+      "display": "Volkswagen Cabrio",
+      "aliases": [
+        "Cabrio",
+        "VW cabrio",
+        "VW cabriolet",
+        "Cabriolet",
+        "Volkswagen VW cabrio",
+        "Volkswagen Cabriolet",
+        "VW VW cabrio",
+        "Cabrio convertible",
+        "Volkswagen Cabrio convertible",
+        "VW Cabrio convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "volkswagen-golf",
+      "display": "Volkswagen Golf",
+      "aliases": [
+        "Golf",
+        "golf cabriolet",
+        "VW golf",
+        "golf convertible",
+        "Volkswagen VW golf",
+        "VW VW golf",
+        "Volkswagen Golf convertible",
+        "VW Golf convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "volkswagen-eos",
+      "display": "Volkswagen Eos",
+      "aliases": [
+        "Eos",
+        "VW eos",
+        "Volkswagen VW eos",
+        "VW VW eos",
+        "Eos convertible",
+        "Volkswagen Eos convertible",
+        "VW Eos convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "volkswagen-rabbit",
+      "display": "Volkswagen Rabbit",
+      "aliases": [
+        "Rabbit",
+        "rabbit convertible",
+        "VW rabbit",
+        "rabbit cabriolet",
+        "Volkswagen VW rabbit",
+        "VW VW rabbit",
+        "Volkswagen Rabbit convertible",
+        "VW Rabbit convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "volkswagen-karmann-ghia",
+      "display": "Volkswagen Karmann Ghia",
+      "aliases": [
+        "Karmann Ghia",
+        "VW karmann ghia",
+        "Karmann Ghia convertible",
+        "Volkswagen Karmann Ghia convertible",
+        "VW Karmann Ghia convertible",
+        "ghia"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "volkswagen-thing",
+      "display": "Volkswagen Thing",
+      "aliases": [
+        "Thing",
+        "VW thing",
+        "Kubelwagen",
+        "Volkswagen VW thing",
+        "VW VW thing",
+        "Thing convertible",
+        "Volkswagen Thing convertible",
+        "VW Thing convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "volkswagen-t-roc-cabriolet",
+      "display": "Volkswagen T-Roc Cabriolet",
+      "aliases": [
+        "T-Roc Cabriolet",
+        "T-Roc",
+        "VW t-roc",
+        "Volkswagen T-Roc",
+        "Volkswagen VW t-roc",
+        "VW T-Roc Cabriolet",
+        "VW VW t-roc",
+        "T-Roc Cabriolet convertible",
+        "Volkswagen T-Roc Cabriolet convertible",
+        "VW T-Roc Cabriolet convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "audi-a5",
+      "display": "Audi A5",
+      "aliases": [
+        "A5",
+        "A5 cabriolet",
+        "A5 convertible",
+        "Audi A5 convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "audi-a4",
+      "display": "Audi A4",
+      "aliases": [
+        "A4",
+        "A4 cabriolet",
+        "A4 convertible",
+        "Audi A4 convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "audi-a3",
+      "display": "Audi A3",
+      "aliases": [
+        "A3",
+        "A3 cabriolet",
+        "A3 convertible",
+        "Audi A3 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "audi-s5",
+      "display": "Audi S5",
+      "aliases": [
+        "S5",
+        "S5 cabriolet",
+        "S5 convertible",
+        "Audi S5 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "audi-rs5",
+      "display": "Audi RS5",
+      "aliases": ["RS5", "RS5 convertible", "Audi RS5 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "audi-r8",
+      "display": "Audi R8",
+      "aliases": [
+        "R8",
+        "R8 Spyder",
+        "Audi R8 Spyder",
+        "R8 convertible",
+        "Audi R8 convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "audi-cabriolet",
+      "display": "Audi Cabriolet",
+      "aliases": [
+        "audi 80",
+        "audi 80 cabriolet",
+        "audi",
+        "Cabriolet convertible",
+        "Audi Cabriolet convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "audi-rs4",
+      "display": "Audi RS4",
+      "aliases": ["RS4", "RS4 convertible", "Audi RS4 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-slc",
+      "display": "Mercedes-Benz SLC",
+      "aliases": [
+        "SLC",
+        "mercedes SLC",
+        "SLC convertible",
+        "Mercedes-Benz SLC convertible",
+        "mercedes SLC convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-c-class",
+      "display": "Mercedes-Benz C-Class",
+      "aliases": [
+        "C-Class",
+        "C class convertible",
+        "C300",
+        "C300 convertible",
+        "C63",
+        "C class",
+        "Mercedes-Benz C300",
+        "Mercedes-Benz C63",
+        "Mercedes-Benz C class",
+        "mercedes C-Class",
+        "mercedes C300",
+        "mercedes C63",
+        "mercedes C class",
+        "C-Class convertible",
+        "Mercedes-Benz C-Class convertible",
+        "mercedes C-Class convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-e-class",
+      "display": "Mercedes-Benz E-Class",
+      "aliases": [
+        "E-Class",
+        "E class convertible",
+        "E350",
+        "E class",
+        "E350 convertible",
+        "E400",
+        "W124",
+        "Mercedes-Benz E350",
+        "Mercedes-Benz E class",
+        "Mercedes-Benz E400",
+        "Mercedes-Benz W124",
+        "mercedes E-Class",
+        "mercedes E350",
+        "mercedes E class",
+        "mercedes E400",
+        "mercedes W124",
+        "E-Class convertible",
+        "Mercedes-Benz E-Class convertible",
+        "mercedes E-Class convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-clk",
+      "display": "Mercedes-Benz CLK",
+      "aliases": [
+        "CLK",
+        "CLK350",
+        "CLK convertible",
+        "mercedes CLK",
+        "CLK430",
+        "Mercedes-Benz CLK350",
+        "Mercedes-Benz CLK430",
+        "mercedes CLK350",
+        "mercedes CLK430",
+        "Mercedes-Benz CLK convertible",
+        "mercedes CLK convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-cle",
+      "display": "Mercedes-Benz CLE",
+      "aliases": [
+        "CLE",
+        "CLE convertible",
+        "mercedes CLE",
+        "Mercedes-Benz CLE convertible",
+        "mercedes CLE convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-s-class",
+      "display": "Mercedes-Benz S-Class",
+      "aliases": [
+        "S-Class",
+        "S class convertible",
+        "S550 cabriolet",
+        "S class",
+        "Mercedes-Benz S class",
+        "mercedes S-Class",
+        "mercedes S class",
+        "S-Class convertible",
+        "Mercedes-Benz S-Class convertible",
+        "mercedes S-Class convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-amg-gt",
+      "display": "Mercedes-AMG GT",
+      "aliases": ["AMG GT", "AMG GT Roadster", "AMG GTC"],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-sls-amg",
+      "display": "Mercedes-Benz SLS AMG",
+      "aliases": [
+        "SLS AMG",
+        "SLS",
+        "SLS roadster",
+        "Mercedes-Benz SLS",
+        "mercedes SLS AMG",
+        "mercedes SLS",
+        "SLS AMG convertible",
+        "Mercedes-Benz SLS AMG convertible",
+        "mercedes SLS AMG convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-slr-mclaren",
+      "display": "Mercedes-Benz SLR McLaren",
+      "aliases": [
+        "SLR McLaren",
+        "SLR",
+        "SLR roadster",
+        "Mercedes-Benz SLR",
+        "mercedes SLR McLaren",
+        "mercedes SLR",
+        "SLR McLaren convertible",
+        "Mercedes-Benz SLR McLaren convertible",
+        "mercedes SLR McLaren convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-190-sl",
+      "display": "Mercedes-Benz 190 SL",
+      "aliases": [
+        "190 SL",
+        "190SL",
+        "Mercedes-Benz 190SL",
+        "mercedes 190 SL",
+        "mercedes 190SL",
+        "190 SL convertible",
+        "Mercedes-Benz 190 SL convertible",
+        "mercedes 190 SL convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-g-class",
+      "display": "Mercedes-Benz G-Class",
+      "aliases": [
+        "G-Class",
+        "G wagon",
+        "G wagon convertible",
+        "G class",
+        "Mercedes-Benz G wagon",
+        "Mercedes-Benz G class",
+        "mercedes G-Class",
+        "mercedes G wagon",
+        "mercedes G class",
+        "G-Class convertible",
+        "Mercedes-Benz G-Class convertible",
+        "mercedes G-Class convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "porsche-356",
+      "display": "Porsche 356",
+      "aliases": [
+        "356",
+        "356 speedster",
+        "speedster",
+        "Porsche speedster",
+        "356 convertible",
+        "Porsche 356 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "porsche-944",
+      "display": "Porsche 944",
+      "aliases": [
+        "944",
+        "944 cabriolet",
+        "944 convertible",
+        "Porsche 944 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "porsche-968",
+      "display": "Porsche 968",
+      "aliases": ["968", "968 convertible", "Porsche 968 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "porsche-914",
+      "display": "Porsche 914",
+      "aliases": ["914", "914 convertible", "Porsche 914 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "porsche-550-spyder",
+      "display": "Porsche 550 Spyder",
+      "aliases": [
+        "550 Spyder",
+        "550",
+        "spyder",
+        "Porsche 550",
+        "Porsche spyder"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "porsche-918-spyder",
+      "display": "Porsche 918 Spyder",
+      "aliases": ["918 Spyder", "918", "Porsche 918"],
+      "pop": 4
+    },
+    {
+      "id": "porsche-carrera-gt",
+      "display": "Porsche Carrera GT",
+      "aliases": [
+        "Carrera GT",
+        "CGT",
+        "Porsche CGT",
+        "Carrera GT convertible",
+        "Porsche Carrera GT convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "porsche-911-targa",
+      "display": "Porsche 911 Targa",
+      "aliases": [
+        "911 Targa",
+        "targa",
+        "Porsche targa",
+        "911 Targa convertible",
+        "Porsche 911 Targa convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "porsche-718-spyder",
+      "display": "Porsche 718 Spyder",
+      "aliases": ["718 Spyder", "cayman spyder"],
+      "pop": 4
+    },
+    {
+      "id": "ford-thunderbird",
+      "display": "Ford Thunderbird",
+      "aliases": [
+        "Thunderbird",
+        "T-bird",
+        "Ford T-bird",
+        "Thunderbird convertible",
+        "Ford Thunderbird convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ford-escort",
+      "display": "Ford Escort",
+      "aliases": [
+        "Escort",
+        "escort cabriolet",
+        "Escort convertible",
+        "Ford Escort convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ford-falcon",
+      "display": "Ford Falcon",
+      "aliases": ["Falcon", "Falcon convertible", "Ford Falcon convertible"],
+      "pop": 4
+    },
+    {
+      "id": "ford-fairlane",
+      "display": "Ford Fairlane",
+      "aliases": [
+        "Fairlane",
+        "Fairlane Skyliner",
+        "Skyliner",
+        "Ford Skyliner",
+        "Fairlane convertible",
+        "Ford Fairlane convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ford-galaxie",
+      "display": "Ford Galaxie",
+      "aliases": ["Galaxie", "Galaxie convertible", "Ford Galaxie convertible"],
+      "pop": 4
+    },
+    {
+      "id": "ford-torino",
+      "display": "Ford Torino",
+      "aliases": ["Torino", "Torino convertible", "Ford Torino convertible"],
+      "pop": 4
+    },
+    {
+      "id": "ford-focus-cc",
+      "display": "Ford Focus CC",
+      "aliases": ["Focus CC", "focus", "Ford focus"],
+      "pop": 4
+    },
+    {
+      "id": "ford-streetka",
+      "display": "Ford StreetKa",
+      "aliases": [
+        "StreetKa",
+        "Ka",
+        "Ford Ka",
+        "StreetKa convertible",
+        "Ford StreetKa convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ford-model-t",
+      "display": "Ford Model T",
+      "aliases": ["Model T", "Model T convertible", "Ford Model T convertible"],
+      "pop": 4
+    },
+    {
+      "id": "ford-model-a",
+      "display": "Ford Model A",
+      "aliases": ["Model A", "Model A convertible", "Ford Model A convertible"],
+      "pop": 4
+    },
+    {
+      "id": "ford-deuce-roadster",
+      "display": "Ford Deuce Roadster",
+      "aliases": [
+        "Deuce Roadster",
+        "32 ford",
+        "deuce coupe",
+        "1932 ford",
+        "hot rod",
+        "Ford hot rod"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shelby-cobra",
+      "display": "Shelby Cobra",
+      "aliases": [
+        "Cobra",
+        "AC cobra",
+        "427 cobra",
+        "Shelby AC cobra",
+        "Shelby 427 cobra",
+        "Cobra convertible",
+        "Shelby Cobra convertible",
+        "shelby"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "shelby-series-1",
+      "display": "Shelby Series 1",
+      "aliases": [
+        "Series 1",
+        "Series 1 convertible",
+        "Shelby Series 1 convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "dodge-viper",
+      "display": "Dodge Viper",
+      "aliases": [
+        "Viper",
+        "viper RT/10",
+        "viper srt10",
+        "viper convertible",
+        "Dodge Viper convertible",
+        "dodge"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dodge-challenger",
+      "display": "Dodge Challenger",
+      "aliases": [
+        "Challenger",
+        "challenger convertible",
+        "Dodge Challenger convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dodge-dart",
+      "display": "Dodge Dart",
+      "aliases": ["Dart", "Dart convertible", "Dodge Dart convertible"],
+      "pop": 4
+    },
+    {
+      "id": "dodge-coronet",
+      "display": "Dodge Coronet",
+      "aliases": [
+        "Coronet",
+        "Coronet convertible",
+        "Dodge Coronet convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dodge-shadow",
+      "display": "Dodge Shadow",
+      "aliases": ["Shadow", "Shadow convertible", "Dodge Shadow convertible"],
+      "pop": 4
+    },
+    {
+      "id": "dodge-dakota",
+      "display": "Dodge Dakota",
+      "aliases": ["Dakota", "dakota convertible", "Dodge Dakota convertible"],
+      "pop": 4
+    },
+    {
+      "id": "dodge-600",
+      "display": "Dodge 600",
+      "aliases": ["600", "600 convertible", "Dodge 600 convertible"],
+      "pop": 5
+    },
+    {
+      "id": "dodge-polara",
+      "display": "Dodge Polara",
+      "aliases": ["Polara", "Polara convertible", "Dodge Polara convertible"],
+      "pop": 5
+    },
+    {
+      "id": "chrysler-lebaron",
+      "display": "Chrysler LeBaron",
+      "aliases": [
+        "LeBaron",
+        "lebaron convertible",
+        "Chrysler LeBaron convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chrysler-pt-cruiser",
+      "display": "Chrysler PT Cruiser",
+      "aliases": [
+        "PT Cruiser",
+        "PT Cruiser convertible",
+        "Chrysler PT Cruiser convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chrysler-200",
+      "display": "Chrysler 200",
+      "aliases": ["200", "200 convertible", "Chrysler 200 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-crossfire",
+      "display": "Chrysler Crossfire",
+      "aliases": [
+        "Crossfire",
+        "crossfire roadster",
+        "Crossfire convertible",
+        "Chrysler Crossfire convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-tc-by-maserati",
+      "display": "Chrysler TC by Maserati",
+      "aliases": [
+        "TC by Maserati",
+        "TC",
+        "chrysler TC",
+        "TC by Maserati convertible",
+        "Chrysler TC by Maserati convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-300",
+      "display": "Chrysler 300",
+      "aliases": [
+        "300",
+        "300 letter series",
+        "300 convertible",
+        "Chrysler 300 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-newport",
+      "display": "Chrysler Newport",
+      "aliases": [
+        "Newport",
+        "Newport convertible",
+        "Chrysler Newport convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-prowler",
+      "display": "Plymouth Prowler",
+      "aliases": [
+        "Prowler",
+        "chrysler prowler",
+        "Prowler convertible",
+        "Plymouth Prowler convertible",
+        "plymouth"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-barracuda",
+      "display": "Plymouth Barracuda",
+      "aliases": [
+        "Barracuda",
+        "cuda",
+        "hemi cuda",
+        "cuda convertible",
+        "Plymouth cuda",
+        "Plymouth hemi cuda",
+        "Barracuda convertible",
+        "Plymouth Barracuda convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-fury",
+      "display": "Plymouth Fury",
+      "aliases": [
+        "Fury",
+        "sport fury",
+        "Fury convertible",
+        "Plymouth Fury convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-road-runner",
+      "display": "Plymouth Road Runner",
+      "aliases": [
+        "Road Runner",
+        "roadrunner",
+        "Road Runner convertible",
+        "Plymouth Road Runner convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-gtx",
+      "display": "Plymouth GTX",
+      "aliases": ["GTX", "GTX convertible", "Plymouth GTX convertible"],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-satellite",
+      "display": "Plymouth Satellite",
+      "aliases": [
+        "Satellite",
+        "Satellite convertible",
+        "Plymouth Satellite convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-valiant",
+      "display": "Plymouth Valiant",
+      "aliases": [
+        "Valiant",
+        "Valiant convertible",
+        "Plymouth Valiant convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-belvedere",
+      "display": "Plymouth Belvedere",
+      "aliases": [
+        "Belvedere",
+        "Belvedere convertible",
+        "Plymouth Belvedere convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cadillac-eldorado",
+      "display": "Cadillac Eldorado",
+      "aliases": [
+        "Eldorado",
+        "caddy eldorado",
+        "cadillac",
+        "Eldorado convertible",
+        "Cadillac Eldorado convertible",
+        "caddy Eldorado convertible",
+        "pink cadillac",
+        "caddy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cadillac-xlr",
+      "display": "Cadillac XLR",
+      "aliases": [
+        "XLR",
+        "caddy XLR",
+        "XLR convertible",
+        "Cadillac XLR convertible",
+        "caddy XLR convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cadillac-allante",
+      "display": "Cadillac Allanté",
+      "aliases": [
+        "Allanté",
+        "caddy Allanté",
+        "Allanté convertible",
+        "Cadillac Allanté convertible",
+        "caddy Allanté convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cadillac-deville",
+      "display": "Cadillac DeVille",
+      "aliases": [
+        "DeVille",
+        "coupe deville",
+        "caddy DeVille",
+        "DeVille convertible",
+        "Cadillac DeVille convertible",
+        "caddy DeVille convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cadillac-series-62",
+      "display": "Cadillac Series 62",
+      "aliases": [
+        "Series 62",
+        "59 cadillac",
+        "caddy Series 62",
+        "Series 62 convertible",
+        "Cadillac Series 62 convertible",
+        "caddy Series 62 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-impala",
+      "display": "Chevrolet Impala",
+      "aliases": [
+        "Impala",
+        "chevy impala",
+        "64 impala",
+        "Chevrolet 64 impala",
+        "chevy 64 impala",
+        "Impala convertible",
+        "Chevrolet Impala convertible",
+        "chevy Impala convertible",
+        "59 impala"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chevrolet-bel-air",
+      "display": "Chevrolet Bel Air",
+      "aliases": [
+        "Bel Air",
+        "chevy bel air",
+        "57 chevy",
+        "Chevrolet 57 chevy",
+        "chevy 57 chevy",
+        "Bel Air convertible",
+        "Chevrolet Bel Air convertible",
+        "chevy Bel Air convertible",
+        "1957 chevy",
+        "57 bel air",
+        "55 chevy",
+        "1957 bel air"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-chevelle",
+      "display": "Chevrolet Chevelle",
+      "aliases": [
+        "Chevelle",
+        "chevy chevelle",
+        "Chevelle convertible",
+        "Chevrolet Chevelle convertible",
+        "chevy Chevelle convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chevrolet-cavalier",
+      "display": "Chevrolet Cavalier",
+      "aliases": [
+        "Cavalier",
+        "chevy cavalier",
+        "cavalier convertible",
+        "Z24",
+        "Chevrolet Z24",
+        "chevy Z24",
+        "Chevrolet Cavalier convertible",
+        "chevy Cavalier convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-ssr",
+      "display": "Chevrolet SSR",
+      "aliases": [
+        "SSR",
+        "chevy SSR",
+        "Chevrolet chevy SSR",
+        "chevy chevy SSR",
+        "SSR convertible",
+        "Chevrolet SSR convertible",
+        "chevy SSR convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-corvair",
+      "display": "Chevrolet Corvair",
+      "aliases": [
+        "Corvair",
+        "corvair monza",
+        "chevy Corvair",
+        "Corvair convertible",
+        "Chevrolet Corvair convertible",
+        "chevy Corvair convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-nova",
+      "display": "Chevrolet Nova",
+      "aliases": [
+        "Nova",
+        "chevy II",
+        "chevy nova",
+        "Chevrolet chevy II",
+        "chevy chevy II",
+        "Nova convertible",
+        "Chevrolet Nova convertible",
+        "chevy Nova convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-caprice",
+      "display": "Chevrolet Caprice",
+      "aliases": [
+        "Caprice",
+        "chevy Caprice",
+        "Caprice convertible",
+        "Chevrolet Caprice convertible",
+        "chevy Caprice convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-malibu",
+      "display": "Chevrolet Malibu",
+      "aliases": [
+        "Malibu",
+        "chevy Malibu",
+        "Malibu convertible",
+        "Chevrolet Malibu convertible",
+        "chevy Malibu convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-blazer",
+      "display": "Chevrolet Blazer",
+      "aliases": [
+        "Blazer",
+        "K5 blazer",
+        "K5",
+        "Chevrolet K5 blazer",
+        "Chevrolet K5",
+        "chevy Blazer",
+        "chevy K5 blazer",
+        "chevy K5",
+        "Blazer convertible",
+        "Chevrolet Blazer convertible",
+        "chevy Blazer convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-tracker",
+      "display": "Chevrolet Tracker",
+      "aliases": [
+        "Tracker",
+        "geo tracker",
+        "chevy Tracker",
+        "Tracker convertible",
+        "Chevrolet Tracker convertible",
+        "chevy Tracker convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gmc-jimmy",
+      "display": "GMC Jimmy",
+      "aliases": ["K5 jimmy"],
+      "pop": 4
+    },
+    {
+      "id": "geo-metro",
+      "display": "Geo Metro",
+      "aliases": ["Metro", "metro convertible", "Geo Metro convertible", "geo"],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-firebird",
+      "display": "Pontiac Firebird",
+      "aliases": [
+        "Firebird",
+        "trans am",
+        "firebird convertible",
+        "pontiac trans am",
+        "Pontiac Firebird convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pontiac-gto",
+      "display": "Pontiac GTO",
+      "aliases": [
+        "GTO",
+        "goat",
+        "Pontiac goat",
+        "GTO convertible",
+        "Pontiac GTO convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pontiac-sunfire",
+      "display": "Pontiac Sunfire",
+      "aliases": [
+        "Sunfire",
+        "sunfire convertible",
+        "Pontiac Sunfire convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-sunbird",
+      "display": "Pontiac Sunbird",
+      "aliases": [
+        "Sunbird",
+        "Sunbird convertible",
+        "Pontiac Sunbird convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-g6",
+      "display": "Pontiac G6",
+      "aliases": ["G6", "G6 convertible", "Pontiac G6 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-bonneville",
+      "display": "Pontiac Bonneville",
+      "aliases": [
+        "Bonneville",
+        "Bonneville convertible",
+        "Pontiac Bonneville convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-catalina",
+      "display": "Pontiac Catalina",
+      "aliases": [
+        "Catalina",
+        "Catalina convertible",
+        "Pontiac Catalina convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-lemans",
+      "display": "Pontiac LeMans",
+      "aliases": ["LeMans", "LeMans convertible", "Pontiac LeMans convertible"],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-grand-prix",
+      "display": "Pontiac Grand Prix",
+      "aliases": [
+        "Grand Prix",
+        "Grand Prix convertible",
+        "Pontiac Grand Prix convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-tempest",
+      "display": "Pontiac Tempest",
+      "aliases": [
+        "Tempest",
+        "Tempest convertible",
+        "Pontiac Tempest convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buick-skylark",
+      "display": "Buick Skylark",
+      "aliases": [
+        "Skylark",
+        "Skylark convertible",
+        "Buick Skylark convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buick-reatta",
+      "display": "Buick Reatta",
+      "aliases": ["Reatta", "Reatta convertible", "Buick Reatta convertible"],
+      "pop": 4
+    },
+    {
+      "id": "buick-cascada",
+      "display": "Buick Cascada",
+      "aliases": [
+        "Cascada",
+        "Cascada convertible",
+        "Buick Cascada convertible",
+        "buick"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buick-lesabre",
+      "display": "Buick LeSabre",
+      "aliases": [
+        "LeSabre",
+        "LeSabre convertible",
+        "Buick LeSabre convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buick-riviera",
+      "display": "Buick Riviera",
+      "aliases": [
+        "Riviera",
+        "Riviera convertible",
+        "Buick Riviera convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buick-electra",
+      "display": "Buick Electra",
+      "aliases": [
+        "Electra",
+        "electra 225",
+        "deuce and a quarter",
+        "Electra convertible",
+        "Buick Electra convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buick-gran-sport",
+      "display": "Buick Gran Sport",
+      "aliases": [
+        "Gran Sport",
+        "GS",
+        "buick GS 455",
+        "Buick GS",
+        "Gran Sport convertible",
+        "Buick Gran Sport convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oldsmobile-cutlass",
+      "display": "Oldsmobile Cutlass",
+      "aliases": [
+        "Cutlass",
+        "olds cutlass",
+        "cutlass supreme",
+        "Cutlass convertible",
+        "Oldsmobile Cutlass convertible",
+        "olds Cutlass convertible",
+        "oldsmobile",
+        "olds"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oldsmobile-442",
+      "display": "Oldsmobile 442",
+      "aliases": [
+        "442",
+        "olds 442",
+        "Oldsmobile olds 442",
+        "olds olds 442",
+        "442 convertible",
+        "Oldsmobile 442 convertible",
+        "olds 442 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oldsmobile-delta-88",
+      "display": "Oldsmobile Delta 88",
+      "aliases": [
+        "Delta 88",
+        "oldsmobile 88",
+        "olds Delta 88",
+        "Delta 88 convertible",
+        "Oldsmobile Delta 88 convertible",
+        "olds Delta 88 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oldsmobile-starfire",
+      "display": "Oldsmobile Starfire",
+      "aliases": [
+        "Starfire",
+        "olds Starfire",
+        "Starfire convertible",
+        "Oldsmobile Starfire convertible",
+        "olds Starfire convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lincoln-continental",
+      "display": "Lincoln Continental",
+      "aliases": [
+        "Continental",
+        "kennedy car",
+        "suicide door lincoln",
+        "Continental convertible",
+        "Lincoln Continental convertible",
+        "lincoln",
+        "61 continental",
+        "1961 lincoln"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercury-capri",
+      "display": "Mercury Capri",
+      "aliases": [
+        "Capri",
+        "ford capri",
+        "Capri convertible",
+        "Mercury Capri convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercury-cougar",
+      "display": "Mercury Cougar",
+      "aliases": ["Cougar", "Cougar convertible", "Mercury Cougar convertible"],
+      "pop": 4
+    },
+    {
+      "id": "mercury-comet",
+      "display": "Mercury Comet",
+      "aliases": ["Comet", "Comet convertible", "Mercury Comet convertible"],
+      "pop": 4
+    },
+    {
+      "id": "mercury-monterey",
+      "display": "Mercury Monterey",
+      "aliases": [
+        "Monterey",
+        "Monterey convertible",
+        "Mercury Monterey convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "amc-rambler",
+      "display": "AMC Rambler",
+      "aliases": [
+        "Rambler",
+        "rambler american",
+        "Rambler convertible",
+        "AMC Rambler convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "amc-rebel",
+      "display": "AMC Rebel",
+      "aliases": ["Rebel", "Rebel convertible", "AMC Rebel convertible"],
+      "pop": 5
+    },
+    {
+      "id": "studebaker-lark",
+      "display": "Studebaker Lark",
+      "aliases": ["Lark", "Lark convertible", "Studebaker Lark convertible"],
+      "pop": 5
+    },
+    {
+      "id": "studebaker-champion",
+      "display": "Studebaker Champion",
+      "aliases": [
+        "Champion",
+        "Champion convertible",
+        "Studebaker Champion convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "hudson-hornet",
+      "display": "Hudson Hornet",
+      "aliases": ["Hornet", "Hornet convertible", "Hudson Hornet convertible"],
+      "pop": 5
+    },
+    {
+      "id": "nash-metropolitan",
+      "display": "Nash Metropolitan",
+      "aliases": [
+        "Metropolitan",
+        "Metropolitan convertible",
+        "Nash Metropolitan convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "kaiser-darrin",
+      "display": "Kaiser Darrin",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "packard-caribbean",
+      "display": "Packard Caribbean",
+      "aliases": [
+        "Caribbean",
+        "Caribbean convertible",
+        "Packard Caribbean convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "mitsubishi-3000gt-spyder",
+      "display": "Mitsubishi 3000GT Spyder",
+      "aliases": ["3000GT Spyder", "3000GT", "3000gt vr4", "Mitsubishi 3000GT"],
+      "pop": 4
+    },
+    {
+      "id": "mitsubishi-colt-czc",
+      "display": "Mitsubishi Colt CZC",
+      "aliases": [
+        "Colt CZC",
+        "Colt CZC convertible",
+        "Mitsubishi Colt CZC convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "mazda-rx-7",
+      "display": "Mazda RX-7",
+      "aliases": [
+        "rx7 convertible",
+        "FC RX-7",
+        "FC convertible",
+        "mazda rx7 convertible",
+        "rx7",
+        "rx 7",
+        "rx7 fc",
+        "rx7 vert"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "subaru-360",
+      "display": "Subaru 360",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "suzuki-samurai",
+      "display": "Suzuki Samurai",
+      "aliases": [
+        "Samurai",
+        "suzuki jimny",
+        "jimny",
+        "Samurai convertible",
+        "Suzuki Samurai convertible",
+        "suzuki"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "suzuki-sidekick",
+      "display": "Suzuki Sidekick",
+      "aliases": [
+        "Sidekick",
+        "suzuki vitara",
+        "vitara",
+        "Sidekick convertible",
+        "Suzuki Sidekick convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "suzuki-cappuccino",
+      "display": "Suzuki Cappuccino",
+      "aliases": [
+        "Cappuccino",
+        "Cappuccino convertible",
+        "Suzuki Cappuccino convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "suzuki-swift",
+      "display": "Suzuki Swift",
+      "aliases": [
+        "Swift",
+        "swift convertible",
+        "swift cabriolet",
+        "Suzuki Swift convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "daihatsu-copen",
+      "display": "Daihatsu Copen",
+      "aliases": ["Copen", "Copen convertible", "Daihatsu Copen convertible"],
+      "pop": 4
+    },
+    {
+      "id": "alfa-romeo-spider",
+      "display": "Alfa Romeo Spider",
+      "aliases": [
+        "Spider",
+        "alfa spider",
+        "alfa romeo",
+        "duetto",
+        "alfa",
+        "GTV spider",
+        "Alfa Romeo duetto",
+        "alfa duetto"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "alfa-romeo-4c",
+      "display": "Alfa Romeo 4C",
+      "aliases": [
+        "4C",
+        "4C spider",
+        "alfa 4C",
+        "Alfa Romeo 4C spider",
+        "alfa 4C spider",
+        "4C convertible",
+        "Alfa Romeo 4C convertible",
+        "alfa 4C convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "alfa-romeo-giulietta-spider",
+      "display": "Alfa Romeo Giulietta Spider",
+      "aliases": [
+        "Giulietta Spider",
+        "giulietta",
+        "giulia spider",
+        "Alfa Romeo giulietta",
+        "alfa Giulietta Spider",
+        "alfa giulietta"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "alfa-romeo-8c",
+      "display": "Alfa Romeo 8C",
+      "aliases": [
+        "8C",
+        "8C spider",
+        "Alfa Romeo 8C spider",
+        "alfa 8C",
+        "alfa 8C spider",
+        "8C convertible",
+        "Alfa Romeo 8C convertible",
+        "alfa 8C convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lotus-elise",
+      "display": "Lotus Elise",
+      "aliases": [
+        "Elise",
+        "Elise convertible",
+        "Lotus Elise convertible",
+        "lotus"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lotus-elan",
+      "display": "Lotus Elan",
+      "aliases": ["Elan", "Elan convertible", "Lotus Elan convertible"],
+      "pop": 4
+    },
+    {
+      "id": "lotus-exige",
+      "display": "Lotus Exige",
+      "aliases": [
+        "Exige",
+        "exige roadster",
+        "Exige convertible",
+        "Lotus Exige convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lotus-seven",
+      "display": "Lotus Seven",
+      "aliases": [
+        "Seven",
+        "caterham seven",
+        "caterham",
+        "lotus 7",
+        "Lotus caterham",
+        "Seven convertible",
+        "Lotus Seven convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lotus-2-eleven",
+      "display": "Lotus 2-Eleven",
+      "aliases": [
+        "2-Eleven",
+        "3-eleven",
+        "Lotus 3-eleven",
+        "2-Eleven convertible",
+        "Lotus 2-Eleven convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mg-mgb",
+      "display": "MG MGB",
+      "aliases": ["MGB", "MG B", "MG"],
+      "pop": 3
+    },
+    {
+      "id": "mg-midget",
+      "display": "MG Midget",
+      "aliases": ["midget"],
+      "pop": 3
+    },
+    {
+      "id": "mg-mga",
+      "display": "MG MGA",
+      "aliases": ["MGA"],
+      "pop": 4
+    },
+    {
+      "id": "mg-tf",
+      "display": "MG TF",
+      "aliases": ["MGF", "MG F"],
+      "pop": 4
+    },
+    {
+      "id": "mg-td",
+      "display": "MG TD",
+      "aliases": ["MG TC", "T-type"],
+      "pop": 4
+    },
+    {
+      "id": "mg-cyberster",
+      "display": "MG Cyberster",
+      "aliases": ["cyberster"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-spitfire",
+      "display": "Triumph Spitfire",
+      "aliases": [
+        "Spitfire",
+        "Spitfire convertible",
+        "Triumph Spitfire convertible",
+        "triumph"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "triumph-tr6",
+      "display": "Triumph TR6",
+      "aliases": [
+        "TR6",
+        "TR 6",
+        "Triumph TR 6",
+        "TR6 convertible",
+        "Triumph TR6 convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "triumph-tr4",
+      "display": "Triumph TR4",
+      "aliases": [
+        "TR4",
+        "TR4A",
+        "Triumph TR4A",
+        "TR4 convertible",
+        "Triumph TR4 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "triumph-tr3",
+      "display": "Triumph TR3",
+      "aliases": ["TR3", "TR3 convertible", "Triumph TR3 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-tr2",
+      "display": "Triumph TR2",
+      "aliases": ["TR2", "TR2 convertible", "Triumph TR2 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-tr7",
+      "display": "Triumph TR7",
+      "aliases": ["TR7", "TR7 convertible", "Triumph TR7 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-tr8",
+      "display": "Triumph TR8",
+      "aliases": ["TR8", "TR8 convertible", "Triumph TR8 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-stag",
+      "display": "Triumph Stag",
+      "aliases": ["Stag", "Stag convertible", "Triumph Stag convertible"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-herald",
+      "display": "Triumph Herald",
+      "aliases": ["Herald", "Herald convertible", "Triumph Herald convertible"],
+      "pop": 4
+    },
+    {
+      "id": "triumph-vitesse",
+      "display": "Triumph Vitesse",
+      "aliases": [
+        "Vitesse",
+        "Vitesse convertible",
+        "Triumph Vitesse convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "austin-healey-3000",
+      "display": "Austin-Healey 3000",
+      "aliases": [
+        "3000",
+        "big healey",
+        "healey 3000",
+        "austin healey",
+        "3000 convertible",
+        "Austin-Healey 3000 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "austin-healey-sprite",
+      "display": "Austin-Healey Sprite",
+      "aliases": [
+        "Sprite",
+        "bugeye sprite",
+        "bugeye",
+        "frogeye sprite",
+        "Austin-Healey bugeye",
+        "Sprite convertible",
+        "Austin-Healey Sprite convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "austin-healey-100",
+      "display": "Austin-Healey 100",
+      "aliases": [
+        "100",
+        "healey 100",
+        "100 convertible",
+        "Austin-Healey 100 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "morris-minor",
+      "display": "Morris Minor",
+      "aliases": ["Minor", "Minor convertible", "Morris Minor convertible"],
+      "pop": 4
+    },
+    {
+      "id": "sunbeam-tiger",
+      "display": "Sunbeam Tiger",
+      "aliases": ["Tiger", "Tiger convertible", "Sunbeam Tiger convertible"],
+      "pop": 4
+    },
+    {
+      "id": "sunbeam-alpine",
+      "display": "Sunbeam Alpine",
+      "aliases": ["Alpine", "Alpine convertible", "Sunbeam Alpine convertible"],
+      "pop": 4
+    },
+    {
+      "id": "jensen-healey",
+      "display": "Jensen-Healey",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jensen-interceptor",
+      "display": "Jensen Interceptor",
+      "aliases": [
+        "Interceptor",
+        "Interceptor convertible",
+        "Jensen Interceptor convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "morgan-plus-4",
+      "display": "Morgan Plus 4",
+      "aliases": [
+        "Plus 4",
+        "morgan",
+        "plus four",
+        "Morgan plus four",
+        "Plus 4 convertible",
+        "Morgan Plus 4 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "morgan-plus-8",
+      "display": "Morgan Plus 8",
+      "aliases": ["Plus 8", "Plus 8 convertible", "Morgan Plus 8 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "morgan-3-wheeler",
+      "display": "Morgan 3 Wheeler",
+      "aliases": [
+        "3 Wheeler",
+        "super 3",
+        "three wheeler",
+        "Morgan super 3",
+        "3 Wheeler convertible",
+        "Morgan 3 Wheeler convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tvr-griffith",
+      "display": "TVR Griffith",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tvr-chimaera",
+      "display": "TVR Chimaera",
+      "aliases": ["TVR"],
+      "pop": 4
+    },
+    {
+      "id": "tvr-tuscan",
+      "display": "TVR Tuscan",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jaguar-f-type",
+      "display": "Jaguar F-Type",
+      "aliases": [
+        "F-Type",
+        "jag f type",
+        "jaguar",
+        "jag F-Type",
+        "F-Type convertible",
+        "Jaguar F-Type convertible",
+        "jag F-Type convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "jaguar-e-type",
+      "display": "Jaguar E-Type",
+      "aliases": [
+        "E-Type",
+        "XKE",
+        "jag e type",
+        "Jaguar XKE",
+        "jag E-Type",
+        "jag XKE",
+        "E-Type convertible",
+        "Jaguar E-Type convertible",
+        "jag E-Type convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "jaguar-xk8",
+      "display": "Jaguar XK8",
+      "aliases": [
+        "XK8",
+        "XKR",
+        "jaguar XK",
+        "XK",
+        "Jaguar XKR",
+        "jag XK8",
+        "jag XKR",
+        "jag XK",
+        "XK8 convertible",
+        "Jaguar XK8 convertible",
+        "jag XK8 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jaguar-xjs",
+      "display": "Jaguar XJS",
+      "aliases": [
+        "XJS",
+        "jag XJS",
+        "XJS convertible",
+        "Jaguar XJS convertible",
+        "jag XJS convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jaguar-xk120",
+      "display": "Jaguar XK120",
+      "aliases": [
+        "XK120",
+        "jag XK120",
+        "XK120 convertible",
+        "Jaguar XK120 convertible",
+        "jag XK120 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jaguar-xk140",
+      "display": "Jaguar XK140",
+      "aliases": [
+        "XK140",
+        "jag XK140",
+        "XK140 convertible",
+        "Jaguar XK140 convertible",
+        "jag XK140 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jaguar-xk150",
+      "display": "Jaguar XK150",
+      "aliases": [
+        "XK150",
+        "jag XK150",
+        "XK150 convertible",
+        "Jaguar XK150 convertible",
+        "jag XK150 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-db9",
+      "display": "Aston Martin DB9",
+      "aliases": [
+        "DB9",
+        "DB9 volante",
+        "aston DB9",
+        "DB9 convertible",
+        "Aston Martin DB9 convertible",
+        "aston DB9 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-db11",
+      "display": "Aston Martin DB11",
+      "aliases": [
+        "DB11",
+        "DB11 volante",
+        "aston martin",
+        "aston DB11",
+        "DB11 convertible",
+        "Aston Martin DB11 convertible",
+        "aston DB11 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-db12",
+      "display": "Aston Martin DB12",
+      "aliases": [
+        "DB12",
+        "aston DB12",
+        "DB12 convertible",
+        "Aston Martin DB12 convertible",
+        "aston DB12 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-db5",
+      "display": "Aston Martin DB5",
+      "aliases": [
+        "DB5",
+        "DB5 volante",
+        "aston DB5",
+        "DB5 convertible",
+        "Aston Martin DB5 convertible",
+        "aston DB5 convertible",
+        "james bond car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-db7",
+      "display": "Aston Martin DB7",
+      "aliases": [
+        "DB7",
+        "aston DB7",
+        "DB7 convertible",
+        "Aston Martin DB7 convertible",
+        "aston DB7 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-vantage",
+      "display": "Aston Martin Vantage",
+      "aliases": [
+        "Vantage",
+        "vantage roadster",
+        "V8 vantage",
+        "aston Vantage",
+        "Vantage convertible",
+        "Aston Martin Vantage convertible",
+        "aston Vantage convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-dbs",
+      "display": "Aston Martin DBS",
+      "aliases": [
+        "DBS",
+        "aston DBS",
+        "DBS convertible",
+        "Aston Martin DBS convertible",
+        "aston DBS convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-vanquish",
+      "display": "Aston Martin Vanquish",
+      "aliases": [
+        "Vanquish",
+        "aston Vanquish",
+        "Vanquish convertible",
+        "Aston Martin Vanquish convertible",
+        "aston Vanquish convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bentley-continental-gtc",
+      "display": "Bentley Continental GTC",
+      "aliases": [
+        "Continental GTC",
+        "continental GT",
+        "bentley convertible",
+        "bentley",
+        "bentley GTC",
+        "Continental GTC convertible",
+        "Bentley Continental GTC convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bentley-azure",
+      "display": "Bentley Azure",
+      "aliases": ["Azure", "Azure convertible", "Bentley Azure convertible"],
+      "pop": 4
+    },
+    {
+      "id": "rolls-royce-dawn",
+      "display": "Rolls-Royce Dawn",
+      "aliases": [
+        "Dawn",
+        "rolls royce",
+        "rolls Dawn",
+        "Dawn convertible",
+        "Rolls-Royce Dawn convertible",
+        "rolls Dawn convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rolls-royce-corniche",
+      "display": "Rolls-Royce Corniche",
+      "aliases": [
+        "Corniche",
+        "rolls Corniche",
+        "Corniche convertible",
+        "Rolls-Royce Corniche convertible",
+        "rolls Corniche convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rolls-royce-phantom-drophead-coupe",
+      "display": "Rolls-Royce Phantom Drophead Coupé",
+      "aliases": [
+        "Phantom Drophead Coupé",
+        "phantom drophead",
+        "phantom",
+        "rolls phantom",
+        "Rolls-Royce phantom",
+        "rolls Phantom Drophead Coupé",
+        "Phantom Drophead Coupé convertible",
+        "Rolls-Royce Phantom Drophead Coupé convertible",
+        "rolls Phantom Drophead Coupé convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "range-rover-evoque-convertible",
+      "display": "Range Rover Evoque Convertible",
+      "aliases": ["range rover evoque", "evoque", "range rover"],
+      "pop": 3
+    },
+    {
+      "id": "land-rover-defender",
+      "display": "Land Rover Defender",
+      "aliases": [
+        "Defender",
+        "land rover",
+        "Defender convertible",
+        "Land Rover Defender convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "land-rover-series-i",
+      "display": "Land Rover Series I",
+      "aliases": [
+        "Series I",
+        "Land Rover series 1",
+        "Series I convertible",
+        "Land Rover Series I convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "land-rover-freelander",
+      "display": "Land Rover Freelander",
+      "aliases": [
+        "Freelander",
+        "Freelander convertible",
+        "Land Rover Freelander convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-california",
+      "display": "Ferrari California",
+      "aliases": [
+        "California",
+        "ferrari",
+        "ferrari convertible",
+        "ferrari spider",
+        "california T",
+        "California convertible",
+        "Ferrari California convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-portofino",
+      "display": "Ferrari Portofino",
+      "aliases": [
+        "Portofino",
+        "Portofino convertible",
+        "Ferrari Portofino convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-458-spider",
+      "display": "Ferrari 458 Spider",
+      "aliases": ["458 Spider", "458", "Ferrari 458"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-488-spider",
+      "display": "Ferrari 488 Spider",
+      "aliases": ["488 Spider", "488", "Ferrari 488"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-360-spider",
+      "display": "Ferrari 360 Spider",
+      "aliases": ["360 Spider", "360 modena", "360", "Ferrari 360"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-f430-spider",
+      "display": "Ferrari F430 Spider",
+      "aliases": ["F430 Spider", "F430", "Ferrari F430"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-f355-spider",
+      "display": "Ferrari F355 Spider",
+      "aliases": ["F355 Spider", "F355", "355", "Ferrari F355", "Ferrari 355"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-348",
+      "display": "Ferrari 348",
+      "aliases": [
+        "348",
+        "348 spider",
+        "348 convertible",
+        "Ferrari 348 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-mondial",
+      "display": "Ferrari Mondial",
+      "aliases": [
+        "Mondial",
+        "Mondial convertible",
+        "Ferrari Mondial convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-roma-spider",
+      "display": "Ferrari Roma Spider",
+      "aliases": ["Roma Spider", "roma", "Ferrari roma"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-812-gts",
+      "display": "Ferrari 812 GTS",
+      "aliases": [
+        "812 GTS",
+        "812",
+        "Ferrari 812",
+        "812 GTS convertible",
+        "Ferrari 812 GTS convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-296-gts",
+      "display": "Ferrari 296 GTS",
+      "aliases": [
+        "296 GTS",
+        "296",
+        "Ferrari 296",
+        "296 GTS convertible",
+        "Ferrari 296 GTS convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-f8-spider",
+      "display": "Ferrari F8 Spider",
+      "aliases": ["F8 Spider", "F8", "Ferrari F8"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-sf90-spider",
+      "display": "Ferrari SF90 Spider",
+      "aliases": ["SF90 Spider", "SF90", "Ferrari SF90"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-f50",
+      "display": "Ferrari F50",
+      "aliases": ["F50", "F50 convertible", "Ferrari F50 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-laferrari-aperta",
+      "display": "Ferrari LaFerrari Aperta",
+      "aliases": [
+        "LaFerrari Aperta",
+        "laferrari",
+        "LaFerrari Aperta convertible",
+        "Ferrari LaFerrari Aperta convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-308-gts",
+      "display": "Ferrari 308 GTS",
+      "aliases": [
+        "308 GTS",
+        "308",
+        "magnum car",
+        "Ferrari 308",
+        "308 GTS convertible",
+        "Ferrari 308 GTS convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-328-gts",
+      "display": "Ferrari 328 GTS",
+      "aliases": [
+        "328 GTS",
+        "328",
+        "Ferrari 328",
+        "328 GTS convertible",
+        "Ferrari 328 GTS convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-250-california",
+      "display": "Ferrari 250 California",
+      "aliases": [
+        "250 California",
+        "250 GT california",
+        "250 California convertible",
+        "Ferrari 250 California convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-550-barchetta",
+      "display": "Ferrari 550 Barchetta",
+      "aliases": [
+        "550 Barchetta",
+        "Ferrari 550",
+        "550 Barchetta convertible",
+        "Ferrari 550 Barchetta convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-huracan-spyder",
+      "display": "Lamborghini Huracán Spyder",
+      "aliases": [
+        "Huracán Spyder",
+        "huracan",
+        "lamborghini",
+        "lambo",
+        "Lamborghini huracan",
+        "lambo Huracán Spyder",
+        "lambo huracan"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-gallardo-spyder",
+      "display": "Lamborghini Gallardo Spyder",
+      "aliases": [
+        "Gallardo Spyder",
+        "gallardo",
+        "Lamborghini gallardo",
+        "lambo Gallardo Spyder",
+        "lambo gallardo"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-aventador-roadster",
+      "display": "Lamborghini Aventador Roadster",
+      "aliases": [
+        "Aventador Roadster",
+        "aventador",
+        "Lamborghini aventador",
+        "lambo Aventador Roadster",
+        "lambo aventador"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-murcielago-roadster",
+      "display": "Lamborghini Murciélago Roadster",
+      "aliases": [
+        "Murciélago Roadster",
+        "murcielago",
+        "lambo Murciélago Roadster"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-diablo-roadster",
+      "display": "Lamborghini Diablo Roadster",
+      "aliases": [
+        "Diablo Roadster",
+        "diablo",
+        "Lamborghini diablo",
+        "lambo Diablo Roadster",
+        "lambo diablo"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-720s-spider",
+      "display": "McLaren 720S Spider",
+      "aliases": ["720S Spider", "720S", "mclaren", "McLaren 720S"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-650s-spider",
+      "display": "McLaren 650S Spider",
+      "aliases": ["650S Spider", "650S", "McLaren 650S"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-570s-spider",
+      "display": "McLaren 570S Spider",
+      "aliases": ["570S Spider", "570S", "McLaren 570S"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-12c-spider",
+      "display": "McLaren 12C Spider",
+      "aliases": ["12C Spider", "MP4-12C", "McLaren MP4-12C"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-artura-spider",
+      "display": "McLaren Artura Spider",
+      "aliases": ["Artura Spider", "artura", "McLaren artura"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-600lt-spider",
+      "display": "McLaren 600LT Spider",
+      "aliases": ["600LT Spider", "600LT", "McLaren 600LT"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-750s-spider",
+      "display": "McLaren 750S Spider",
+      "aliases": ["750S Spider", "750S", "McLaren 750S"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-765lt-spider",
+      "display": "McLaren 765LT Spider",
+      "aliases": ["765LT Spider", "765LT", "McLaren 765LT"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-675lt-spider",
+      "display": "McLaren 675LT Spider",
+      "aliases": ["675LT Spider", "675LT", "McLaren 675LT"],
+      "pop": 4
+    },
+    {
+      "id": "mclaren-elva",
+      "display": "McLaren Elva",
+      "aliases": ["Elva", "Elva convertible", "McLaren Elva convertible"],
+      "pop": 4
+    },
+    {
+      "id": "maserati-granturismo-convertible",
+      "display": "Maserati GranTurismo Convertible",
+      "aliases": [
+        "GranTurismo Convertible",
+        "maserati grancabrio",
+        "grancabrio",
+        "granturismo",
+        "maserati"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "maserati-mc20-cielo",
+      "display": "Maserati MC20 Cielo",
+      "aliases": [
+        "MC20 Cielo",
+        "MC20",
+        "Maserati MC20",
+        "MC20 Cielo convertible",
+        "Maserati MC20 Cielo convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "maserati-spyder",
+      "display": "Maserati Spyder",
+      "aliases": ["maserati biturbo spyder"],
+      "pop": 4
+    },
+    {
+      "id": "bugatti-veyron-grand-sport",
+      "display": "Bugatti Veyron Grand Sport",
+      "aliases": [
+        "Veyron Grand Sport",
+        "veyron",
+        "Bugatti veyron",
+        "Veyron Grand Sport convertible",
+        "Bugatti Veyron Grand Sport convertible",
+        "bugatti"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bugatti-mistral",
+      "display": "Bugatti Mistral",
+      "aliases": [
+        "Mistral",
+        "Mistral convertible",
+        "Bugatti Mistral convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "pagani-zonda-roadster",
+      "display": "Pagani Zonda Roadster",
+      "aliases": ["Zonda Roadster", "zonda", "Pagani zonda"],
+      "pop": 5
+    },
+    {
+      "id": "pagani-huayra-roadster",
+      "display": "Pagani Huayra Roadster",
+      "aliases": ["Huayra Roadster", "huayra", "Pagani huayra", "pagani"],
+      "pop": 5
+    },
+    {
+      "id": "koenigsegg-ccx",
+      "display": "Koenigsegg CCX",
+      "aliases": ["koenigsegg"],
+      "pop": 4
+    },
+    {
+      "id": "tesla-roadster",
+      "display": "Tesla Roadster",
+      "aliases": ["Roadster", "tesla"],
+      "pop": 4
+    },
+    {
+      "id": "spyker-c8",
+      "display": "Spyker C8",
+      "aliases": ["spyker"],
+      "pop": 4
+    },
+    {
+      "id": "smart-fortwo",
+      "display": "Smart Fortwo",
+      "aliases": [
+        "Fortwo",
+        "smart car",
+        "smart car convertible",
+        "smart",
+        "Fortwo convertible",
+        "Smart Fortwo convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smart-roadster",
+      "display": "Smart Roadster",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "volvo-c70",
+      "display": "Volvo C70",
+      "aliases": ["C70", "C70 convertible", "volvo", "Volvo C70 convertible"],
+      "pop": 3
+    },
+    {
+      "id": "saab-900",
+      "display": "Saab 900",
+      "aliases": [
+        "900",
+        "saab 900 turbo",
+        "saab convertible",
+        "saab",
+        "900 convertible",
+        "Saab 900 convertible",
+        "saab turbo"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "saab-9-3",
+      "display": "Saab 9-3",
+      "aliases": ["9-3", "93 convertible", "Saab 9-3 convertible"],
+      "pop": 3
+    },
+    {
+      "id": "peugeot-206-cc",
+      "display": "Peugeot 206 CC",
+      "aliases": ["206 CC", "peugeot", "206"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-205",
+      "display": "Peugeot 205",
+      "aliases": [
+        "205",
+        "205 CTI",
+        "Peugeot 205 CTI",
+        "205 convertible",
+        "Peugeot 205 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-207-cc",
+      "display": "Peugeot 207 CC",
+      "aliases": ["207 CC"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-306",
+      "display": "Peugeot 306",
+      "aliases": ["306", "306 convertible", "Peugeot 306 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-307-cc",
+      "display": "Peugeot 307 CC",
+      "aliases": ["307 CC"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-308-cc",
+      "display": "Peugeot 308 CC",
+      "aliases": ["308 CC"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-504",
+      "display": "Peugeot 504",
+      "aliases": ["504", "504 convertible", "Peugeot 504 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "peugeot-403",
+      "display": "Peugeot 403",
+      "aliases": [
+        "403",
+        "columbo car",
+        "403 convertible",
+        "Peugeot 403 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "renault-megane",
+      "display": "Renault Mégane",
+      "aliases": [
+        "Mégane",
+        "megane CC",
+        "Renault megane CC",
+        "Mégane convertible",
+        "Renault Mégane convertible",
+        "renault"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "renault-19",
+      "display": "Renault 19",
+      "aliases": ["19", "19 convertible", "Renault 19 convertible"],
+      "pop": 4
+    },
+    {
+      "id": "renault-caravelle",
+      "display": "Renault Caravelle",
+      "aliases": [
+        "Caravelle",
+        "Caravelle convertible",
+        "Renault Caravelle convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "renault-sport-spider",
+      "display": "Renault Sport Spider",
+      "aliases": ["Sport Spider"],
+      "pop": 5
+    },
+    {
+      "id": "renault-alliance",
+      "display": "Renault Alliance",
+      "aliases": [
+        "Alliance",
+        "Alliance convertible",
+        "Renault Alliance convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "citroen-2cv",
+      "display": "Citroën 2CV",
+      "aliases": [
+        "2CV",
+        "2CV convertible",
+        "Citroën 2CV convertible",
+        "citroen"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "citroen-ds",
+      "display": "Citroën DS",
+      "aliases": ["DS", "DS convertible", "Citroën DS convertible"],
+      "pop": 4
+    },
+    {
+      "id": "citroen-c3-pluriel",
+      "display": "Citroën C3 Pluriel",
+      "aliases": [
+        "C3 Pluriel",
+        "C3",
+        "Citroën C3",
+        "C3 Pluriel convertible",
+        "Citroën C3 Pluriel convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "citroen-mehari",
+      "display": "Citroën Méhari",
+      "aliases": ["Méhari", "Méhari convertible", "Citroën Méhari convertible"],
+      "pop": 4
+    },
+    {
+      "id": "citroen-ds3-cabrio",
+      "display": "Citroën DS3 Cabrio",
+      "aliases": [
+        "DS3 Cabrio",
+        "DS3",
+        "Citroën DS3",
+        "DS3 Cabrio convertible",
+        "Citroën DS3 Cabrio convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "opel-astra",
+      "display": "Opel Astra",
+      "aliases": [
+        "Astra",
+        "vauxhall astra",
+        "astra twintop",
+        "Astra convertible",
+        "Opel Astra convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "opel-tigra-twintop",
+      "display": "Opel Tigra TwinTop",
+      "aliases": [
+        "Tigra TwinTop",
+        "tigra",
+        "Opel tigra",
+        "Tigra TwinTop convertible",
+        "Opel Tigra TwinTop convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "opel-gt",
+      "display": "Opel GT",
+      "aliases": ["GT", "GT convertible", "Opel GT convertible", "opel"],
+      "pop": 5
+    },
+    {
+      "id": "opel-speedster",
+      "display": "Opel Speedster",
+      "aliases": ["VX220", "vauxhall VX220", "Opel VX220"],
+      "pop": 4
+    },
+    {
+      "id": "opel-kadett",
+      "display": "Opel Kadett",
+      "aliases": ["Kadett", "Kadett convertible", "Opel Kadett convertible"],
+      "pop": 4
+    },
+    {
+      "id": "lancia-beta",
+      "display": "Lancia Beta",
+      "aliases": ["Beta", "Beta convertible", "Lancia Beta convertible"],
+      "pop": 4
+    },
+    {
+      "id": "lancia-aurelia",
+      "display": "Lancia Aurelia",
+      "aliases": [
+        "Aurelia",
+        "aurelia spider",
+        "Aurelia convertible",
+        "Lancia Aurelia convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lancia-flaminia",
+      "display": "Lancia Flaminia",
+      "aliases": [
+        "Flaminia",
+        "Flaminia convertible",
+        "Lancia Flaminia convertible"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "kia-elan",
+      "display": "Kia Elan",
+      "aliases": ["Kia Elan convertible", "kia"],
+      "pop": 4
+    },
+    {
+      "id": "panoz-roadster",
+      "display": "Panoz Roadster",
+      "aliases": ["panoz"],
+      "pop": 4
+    },
+    {
+      "id": "ariel-atom",
+      "display": "Ariel Atom",
+      "aliases": ["atom"],
+      "pop": 4
+    },
+    {
+      "id": "ktm-x-bow",
+      "display": "KTM X-Bow",
+      "aliases": ["KTM"],
+      "pop": 5
+    },
+    {
+      "id": "meyers-manx",
+      "display": "Meyers Manx",
+      "aliases": ["dune buggy", "beach buggy"],
+      "pop": 4
+    },
+    {
+      "id": "mini-moke",
+      "display": "Mini Moke",
+      "aliases": ["Moke", "Moke convertible", "Mini Moke convertible"],
+      "pop": 4
+    },
+    {
+      "id": "jeep-gladiator",
+      "display": "Jeep Gladiator",
+      "aliases": [
+        "Gladiator",
+        "Gladiator convertible",
+        "Jeep Gladiator convertible"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "jeep-cj",
+      "display": "Jeep CJ",
+      "aliases": [
+        "CJ",
+        "CJ7",
+        "CJ5",
+        "jeep CJ7",
+        "willys",
+        "willys jeep",
+        "Jeep CJ5",
+        "Jeep willys",
+        "CJ convertible",
+        "Jeep CJ convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jeepster",
+      "display": "Jeepster",
+      "aliases": ["willys jeepster", "jeepster commando"],
+      "pop": 4
+    },
+    {
+      "id": "international-scout",
+      "display": "International Scout",
+      "aliases": ["scout", "scout II"],
+      "pop": 4
+    },
+    {
+      "id": "hummer-h1",
+      "display": "Hummer H1",
+      "aliases": ["hummer", "humvee"],
+      "pop": 4
+    },
+    {
+      "id": "amphicar",
+      "display": "Amphicar",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "yugo-cabrio",
+      "display": "Yugo Cabrio",
+      "aliases": ["yugo"],
+      "pop": 4
+    },
+    {
+      "id": "donkervoort",
+      "display": "Donkervoort",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "excalibur",
+      "display": "Excalibur",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "duesenberg-model-j",
+      "display": "Duesenberg Model J",
+      "aliases": ["duesenberg"],
+      "pop": 5
+    },
+    {
+      "id": "auburn-speedster",
+      "display": "Auburn Speedster",
+      "aliases": ["auburn"],
+      "pop": 5
+    },
+    {
+      "id": "cord-812",
+      "display": "Cord 812",
+      "aliases": ["cord 810", "cord"],
+      "pop": 5
+    },
+    {
+      "id": "pegaso-z-102",
+      "display": "Pegaso Z-102",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "volvo-p1900",
+      "display": "Volvo P1900",
+      "aliases": ["P1900", "P1900 convertible", "Volvo P1900 convertible"],
+      "pop": 5
+    },
+    {
+      "id": "daimler-sp250",
+      "display": "Daimler SP250",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "reliant-scimitar",
+      "display": "Reliant Scimitar",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nsu-spider",
+      "display": "NSU Spider",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "polaris-slingshot",
+      "display": "Polaris Slingshot",
+      "aliases": ["slingshot", "polaris"],
+      "pop": 5
+    },
+    {
+      "id": "triumph-tr5",
+      "display": "Triumph TR5",
+      "aliases": [
+        "TR5",
+        "TR250",
+        "Triumph TR250",
+        "TR5 convertible",
+        "Triumph TR5 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "infiniti-m30",
+      "display": "Infiniti M30",
+      "aliases": ["M30", "M30 convertible", "Infiniti M30 convertible"],
+      "pop": 5
+    },
+    {
+      "id": "audi-s4",
+      "display": "Audi S4",
+      "aliases": [
+        "S4",
+        "S4 cabriolet",
+        "S4 convertible",
+        "Audi S4 convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wiesmann-roadster",
+      "display": "Wiesmann Roadster",
+      "aliases": ["wiesmann"],
+      "pop": 4
+    },
+    {
+      "id": "tvr-tamora",
+      "display": "TVR Tamora",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "renault-wind",
+      "display": "Renault Wind",
+      "aliases": ["Wind", "Wind convertible", "Renault Wind convertible"],
+      "pop": 5
+    },
+    {
+      "id": "acura-nsx-t",
+      "display": "Acura NSX-T",
+      "aliases": ["nsx", "nsx t", "acura nsx", "honda nsx", "acura"],
+      "pop": 4,
+      "note": "a targa top"
+    }
+  ]
+}

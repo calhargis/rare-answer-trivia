@@ -1,97 +1,151 @@
 {
   "id": "mx-0077",
   "text": "Name a racing seat or harness brand",
-  "tags": ["interior-mods", "safety"],
+  "tags": ["brands-a", "interior-mods", "safety"],
   "answers": [
     {
       "id": "recaro",
       "display": "Recaro",
-      "aliases": [],
+      "aliases": [
+        "Recaro SPG",
+        "Recaro Pole Position",
+        "Recaro seats",
+        "Recaro harness",
+        "pole position",
+        "SPG",
+        "Recaro Speed",
+        "Recaro Sportster",
+        "recaros"
+      ],
       "pop": 1
     },
     {
       "id": "sparco",
       "display": "Sparco",
-      "aliases": [],
+      "aliases": [
+        "Sparco Evo",
+        "Sparco Sprint",
+        "Sparco seats",
+        "Sparco harness",
+        "Sparco Rev",
+        "sparko",
+        "Sparco Pro 2000"
+      ],
       "pop": 1
     },
     {
       "id": "bride",
       "display": "Bride",
-      "aliases": [],
+      "aliases": [
+        "Bride Zeta",
+        "Zeta",
+        "Edirb",
+        "Bride seats",
+        "Bride harness",
+        "Bride Low Max",
+        "Bride Zieg",
+        "Zeta III"
+      ],
       "pop": 2
     },
     {
       "id": "omp",
       "display": "OMP",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["OMP seats", "OMP harness", "OMP WRC", "OMP TRS", "OMP HTE"],
+      "pop": 1
     },
     {
       "id": "corbeau",
       "display": "Corbeau",
-      "aliases": [],
+      "aliases": [
+        "Corbeau FX1",
+        "Corbeau seats",
+        "Corbeau harness",
+        "corbo",
+        "corbou",
+        "FX1",
+        "corbeu"
+      ],
       "pop": 2
     },
     {
       "id": "momo",
       "display": "Momo",
-      "aliases": [],
+      "aliases": ["Momo seats", "Momo harness"],
       "pop": 2
     },
     {
       "id": "kirkey",
       "display": "Kirkey",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Kirkey Racing",
+        "Kirkey seats",
+        "Kirkey harness",
+        "Kirkey aluminum seat",
+        "Kirky"
+      ],
+      "pop": 2
     },
     {
       "id": "nrg",
       "display": "NRG",
-      "aliases": ["NRG Innovations"],
-      "pop": 3
+      "aliases": [
+        "NRG Innovations",
+        "NRG seat",
+        "NRG seats",
+        "NRG harness",
+        "NRG Prisma",
+        "NRG FRP"
+      ],
+      "pop": 2
     },
     {
       "id": "sabelt",
       "display": "Sabelt",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Sabelt seats", "Sabelt harness"],
+      "pop": 2
     },
     {
       "id": "schroth",
       "display": "Schroth",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Schroth seats", "Schroth harness"],
+      "pop": 2
     },
     {
       "id": "simpson",
       "display": "Simpson",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Simpson Racing", "Simpson seats", "Simpson harness"],
+      "pop": 2
     },
     {
       "id": "takata",
       "display": "Takata",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Takata green", "Takata seats", "Takata harness"],
+      "pop": 2
     },
     {
       "id": "racequip",
       "display": "RaceQuip",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Race Quip", "RaceQuip seats", "RaceQuip harness"],
+      "pop": 2
     },
     {
       "id": "g-force",
       "display": "G-Force",
-      "aliases": [],
+      "aliases": ["G-Force Racing Gear"],
       "pop": 4
     },
     {
       "id": "racetech",
       "display": "Racetech",
-      "aliases": [],
-      "pop": 4
+      "aliases": [
+        "Race Tech",
+        "Racetech seats",
+        "Racetech harness",
+        "Racetech 4009",
+        "Racetech 4119"
+      ],
+      "pop": 2
     },
     {
       "id": "ultrashield",
@@ -102,14 +156,20 @@
     {
       "id": "tillett",
       "display": "Tillett",
-      "aliases": [],
+      "aliases": ["Tillett B6"],
       "pop": 4
     },
     {
       "id": "cobra",
       "display": "Cobra",
-      "aliases": ["Cobra Seats"],
-      "pop": 4
+      "aliases": [
+        "Cobra Seats",
+        "Cobra Nogaro",
+        "Cobra harness",
+        "Nogaro",
+        "Cobra Suzuka"
+      ],
+      "pop": 2
     },
     {
       "id": "procar",
@@ -120,8 +180,8 @@
     {
       "id": "braum",
       "display": "Braum",
-      "aliases": ["Braum Racing"],
-      "pop": 4
+      "aliases": ["Braum Racing", "Braum seats", "Braum harness"],
+      "pop": 3
     },
     {
       "id": "buddy-club",
@@ -156,25 +216,25 @@
     {
       "id": "crow",
       "display": "Crow",
-      "aliases": ["Crow Enterprizes"],
+      "aliases": ["Crow Enterprizes", "Crow Safety", "Crow Enterprises"],
       "pop": 5
     },
     {
       "id": "willans",
       "display": "Willans",
-      "aliases": [],
+      "aliases": ["Willans Harnesses"],
       "pop": 5
     },
     {
       "id": "butler-built",
       "display": "Butler Built",
-      "aliases": [],
+      "aliases": ["ButlerBuilt"],
       "pop": 5
     },
     {
       "id": "trs",
       "display": "TRS",
-      "aliases": [],
+      "aliases": ["TRS Motorsport"],
       "pop": 5
     },
     {
@@ -188,6 +248,309 @@
       "display": "Teamtech",
       "aliases": [],
       "pop": 5
+    },
+    {
+      "id": "status-racing",
+      "display": "Status Racing",
+      "aliases": [
+        "Status",
+        "Status Racing seats",
+        "Status Racing harness",
+        "Status Ring"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "playseat",
+      "display": "Playseat",
+      "aliases": ["Play Seat", "Playseat seats", "Playseat harness"],
+      "pop": 3
+    },
+    {
+      "id": "next-level-racing",
+      "display": "Next Level Racing",
+      "aliases": ["Next Level Racing seats", "Next Level Racing harness"],
+      "pop": 3
+    },
+    {
+      "id": "prp",
+      "display": "PRP",
+      "aliases": ["PRP Seats", "PRP harness"],
+      "pop": 3
+    },
+    {
+      "id": "mastercraft",
+      "display": "MasterCraft",
+      "aliases": [
+        "MasterCraft Safety",
+        "MasterCraft seats",
+        "MasterCraft harness"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "summit-racing",
+      "display": "Summit Racing",
+      "aliases": ["Summit", "Summit Racing seats", "Summit Racing harness"],
+      "pop": 3
+    },
+    {
+      "id": "jegs",
+      "display": "JEGS",
+      "aliases": ["JEGS seats", "JEGS harness"],
+      "pop": 3
+    },
+    {
+      "id": "gt-omega",
+      "display": "GT Omega",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "beard",
+      "display": "Beard",
+      "aliases": ["Beard Seats"],
+      "pop": 4
+    },
+    {
+      "id": "pro-armor",
+      "display": "Pro Armor",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rjs",
+      "display": "RJS",
+      "aliases": ["RJS Racing", "RJS Safety"],
+      "pop": 4
+    },
+    {
+      "id": "hooker-harness",
+      "display": "Hooker Harness",
+      "aliases": ["Hooker", "Hooker Harnesses"],
+      "pop": 4
+    },
+    {
+      "id": "safecraft",
+      "display": "Safecraft",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jaz-products",
+      "display": "JAZ Products",
+      "aliases": ["JAZ"],
+      "pop": 4
+    },
+    {
+      "id": "scheel-mann",
+      "display": "Scheel-Mann",
+      "aliases": ["Scheel"],
+      "pop": 4
+    },
+    {
+      "id": "motordrive",
+      "display": "Motordrive",
+      "aliases": ["Motordrive Seats"],
+      "pop": 4
+    },
+    {
+      "id": "mirco",
+      "display": "Mirco",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "saas",
+      "display": "SAAS",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "apc",
+      "display": "APC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dna-motoring",
+      "display": "DNA Motoring",
+      "aliases": ["DNA"],
+      "pop": 4
+    },
+    {
+      "id": "spec-d-tuning",
+      "display": "Spec-D Tuning",
+      "aliases": ["Spec-D"],
+      "pop": 4
+    },
+    {
+      "id": "j2-engineering",
+      "display": "J2 Engineering",
+      "aliases": ["J2"],
+      "pop": 4
+    },
+    {
+      "id": "tanaka",
+      "display": "Tanaka",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tenzo-r",
+      "display": "Tenzo R",
+      "aliases": ["Tenzo"],
+      "pop": 4
+    },
+    {
+      "id": "beltenick",
+      "display": "Beltenick",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "speedway-motors",
+      "display": "Speedway Motors",
+      "aliases": ["Speedway"],
+      "pop": 4
+    },
+    {
+      "id": "flofit",
+      "display": "Flofit",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "konig",
+      "display": "König",
+      "aliases": ["Koenig", "Konig Seats"],
+      "pop": 5
+    },
+    {
+      "id": "cerullo",
+      "display": "Cerullo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "atech",
+      "display": "Atech",
+      "aliases": ["Atech Motorsports"],
+      "pop": 5
+    },
+    {
+      "id": "autotecnica",
+      "display": "Autotecnica",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gsm",
+      "display": "GSM",
+      "aliases": ["GSM Sport Seats"],
+      "pop": 5
+    },
+    {
+      "id": "intatrim",
+      "display": "Intatrim",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "jk-composites",
+      "display": "JK Composites",
+      "aliases": ["JK"],
+      "pop": 5
+    },
+    {
+      "id": "reverie",
+      "display": "Reverie",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "luke",
+      "display": "Luke",
+      "aliases": ["Luke Harnesses", "Luke Racewear"],
+      "pop": 5
+    },
+    {
+      "id": "securon",
+      "display": "Securon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dj-safety",
+      "display": "DJ Safety",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stroud",
+      "display": "Stroud",
+      "aliases": ["Stroud Safety"],
+      "pop": 5
+    },
+    {
+      "id": "richardson",
+      "display": "Richardson",
+      "aliases": ["Richardson Racing Seats"],
+      "pop": 5
+    },
+    {
+      "id": "lajoie",
+      "display": "LaJoie",
+      "aliases": ["The Joie of Seating"],
+      "pop": 5
+    },
+    {
+      "id": "isp-seats",
+      "display": "ISP Seats",
+      "aliases": ["ISP"],
+      "pop": 5
+    },
+    {
+      "id": "dragonfire",
+      "display": "Dragonfire",
+      "aliases": ["Dragonfire Racing"],
+      "pop": 5
+    },
+    {
+      "id": "juran",
+      "display": "Juran",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hpi",
+      "display": "HPI",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sandtler",
+      "display": "Sandtler",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "klippan",
+      "display": "Klippan",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "motamec",
+      "display": "Motamec",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lifeline",
+      "display": "Lifeline",
+      "aliases": ["lifeline harness"],
+      "pop": 4
     }
   ]
 }

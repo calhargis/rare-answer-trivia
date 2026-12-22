@@ -2,77 +2,103 @@
   "id": "mx-0117",
   "text": "Name a word you'd hear on a race weekend",
   "tags": ["racing", "race-weekend"],
+  "loose": true,
   "answers": [
     {
       "id": "pole-position",
       "display": "Pole position",
-      "aliases": ["pole"],
+      "aliases": ["pole", "P1", "on pole", "pole sitter"],
       "pop": 1
     },
     {
       "id": "grid",
       "display": "Grid",
-      "aliases": ["starting grid"],
-      "pop": 1
+      "aliases": ["starting grid", "grid position", "front row", "grid slot"],
+      "pop": 2
     },
     {
       "id": "pit-stop",
       "display": "Pit stop",
-      "aliases": [],
+      "aliases": ["pitstop", "box box", "pit", "box", "box box box", "pitting"],
       "pop": 1
     },
     {
       "id": "lap",
       "display": "Lap",
-      "aliases": ["laps"],
-      "pop": 1
+      "aliases": [
+        "laps",
+        "last lap",
+        "final lap",
+        "lap time",
+        "laps to go",
+        "lap count"
+      ],
+      "pop": 2
     },
     {
       "id": "fastest-lap",
       "display": "Fastest lap",
-      "aliases": [],
-      "pop": 2
+      "aliases": [
+        "fast lap",
+        "purple lap",
+        "flying lap",
+        "hot lap",
+        "purple sector"
+      ],
+      "pop": 3
     },
     {
       "id": "podium",
       "display": "Podium",
-      "aliases": [],
+      "aliases": ["podium finish", "top three", "podium ceremony", "top 3"],
       "pop": 1
     },
     {
       "id": "checkered-flag",
       "display": "Checkered flag",
-      "aliases": ["checkered", "chequered"],
+      "aliases": [
+        "checkered",
+        "chequered",
+        "chequered flag",
+        "black and white flag",
+        "finish flag"
+      ],
       "pop": 1
     },
     {
       "id": "dnf",
       "display": "DNF",
-      "aliases": ["did not finish"],
-      "pop": 2
+      "aliases": [
+        "did not finish",
+        "didn't finish",
+        "retired",
+        "retirement",
+        "out of the race"
+      ],
+      "pop": 3
     },
     {
       "id": "disqualified",
       "display": "Disqualified",
-      "aliases": ["DQ", "DSQ"],
+      "aliases": ["DQ", "DSQ", "disqualification", "black flagged"],
       "pop": 3
     },
     {
       "id": "safety-car",
       "display": "Safety car",
-      "aliases": [],
+      "aliases": ["virtual safety car", "VSC", "full course yellow"],
       "pop": 2
     },
     {
       "id": "pace-car",
       "display": "Pace car",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "formation-lap",
       "display": "Formation lap",
-      "aliases": ["parade lap", "pace lap"],
+      "aliases": ["parade lap", "pace lap", "warm up lap", "warm-up lap"],
       "pop": 3
     },
     {
@@ -84,80 +110,109 @@
     {
       "id": "overtake",
       "display": "Overtake",
-      "aliases": ["pass", "passing"],
-      "pop": 2
+      "aliases": [
+        "pass",
+        "passing",
+        "overtaking",
+        "double overtake",
+        "overtook"
+      ],
+      "pop": 3
     },
     {
       "id": "backmarker",
       "display": "Backmarker",
-      "aliases": ["lapped car"],
+      "aliases": ["lapped car", "lapped traffic", "traffic", "slow traffic"],
       "pop": 3
     },
     {
       "id": "stint",
       "display": "Stint",
-      "aliases": [],
+      "aliases": ["first stint", "long stint"],
       "pop": 3
     },
     {
       "id": "driver-change",
       "display": "Driver change",
-      "aliases": [],
+      "aliases": ["driver swap"],
       "pop": 3
     },
     {
       "id": "qualifying",
       "display": "Qualifying",
-      "aliases": ["quali"],
-      "pop": 1
+      "aliases": [
+        "quali",
+        "qualify",
+        "quali lap",
+        "qualifier",
+        "time attack",
+        "Q3",
+        "Q1",
+        "Q2"
+      ],
+      "pop": 2
     },
     {
       "id": "practice",
       "display": "Practice",
-      "aliases": ["free practice"],
-      "pop": 2
+      "aliases": ["free practice", "practice session", "FP1", "FP2", "FP3"],
+      "pop": 3
     },
     {
       "id": "heat-race",
       "display": "Heat race",
-      "aliases": ["heat"],
+      "aliases": ["heat", "heats"],
       "pop": 3
     },
     {
       "id": "green-flag",
       "display": "Green flag",
-      "aliases": [],
+      "aliases": ["green green green", "green", "going green"],
       "pop": 2
     },
     {
       "id": "yellow-flag",
       "display": "Yellow flag",
-      "aliases": ["caution"],
+      "aliases": ["caution", "yellow", "yellows", "local yellow"],
       "pop": 2
     },
     {
       "id": "victory-lane",
       "display": "Victory lane",
-      "aliases": [],
+      "aliases": ["winner's circle", "victory circle"],
       "pop": 3
     },
     {
       "id": "points",
       "display": "Points",
-      "aliases": ["championship points"],
-      "pop": 2
+      "aliases": [
+        "championship points",
+        "point",
+        "points leader",
+        "points finish"
+      ],
+      "pop": 3
     },
     {
       "id": "class-win",
       "display": "Class win",
-      "aliases": [],
+      "aliases": ["in class"],
       "pop": 4
     },
     {
       "id": "penalty",
       "display": "Penalty",
-      "aliases": [],
-      "pop": 2
+      "aliases": [
+        "time penalty",
+        "five second penalty",
+        "grid penalty",
+        "stop and go",
+        "stop-go penalty",
+        "penalties",
+        "5 second penalty",
+        "penalty box"
+      ],
+      "pop": 3
     },
     {
       "id": "drive-through-penalty",
@@ -168,19 +223,26 @@
     {
       "id": "paddock",
       "display": "Paddock",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["paddock club", "garage area"],
+      "pop": 3
     },
     {
       "id": "pit-lane",
       "display": "Pit lane",
-      "aliases": ["pits", "pit road"],
+      "aliases": [
+        "pits",
+        "pit road",
+        "pit row",
+        "pit box",
+        "pit wall",
+        "in the pits"
+      ],
       "pop": 2
     },
     {
       "id": "pit-crew",
       "display": "Pit crew",
-      "aliases": [],
+      "aliases": ["crew", "mechanics", "mechanic"],
       "pop": 2
     },
     {
@@ -198,7 +260,7 @@
     {
       "id": "cooldown-lap",
       "display": "Cooldown lap",
-      "aliases": [],
+      "aliases": ["in lap", "victory lap", "cool down lap"],
       "pop": 4
     },
     {
@@ -210,32 +272,1397 @@
     {
       "id": "refuel",
       "display": "Refuel",
-      "aliases": ["fuel"],
-      "pop": 2
+      "aliases": [
+        "gas",
+        "fueling",
+        "refueling",
+        "fuel stop",
+        "race fuel",
+        "splash and dash"
+      ],
+      "pop": 3
     },
     {
       "id": "tire-change",
       "display": "Tire change",
-      "aliases": ["new tires"],
-      "pop": 2
+      "aliases": [
+        "new tires",
+        "change tires",
+        "fresh tires",
+        "fresh rubber",
+        "tire swap"
+      ],
+      "pop": 3
     },
     {
       "id": "scrutineering",
       "display": "Scrutineering",
-      "aliases": ["tech inspection", "tech"],
+      "aliases": [
+        "tech inspection",
+        "tech",
+        "tech line",
+        "inspection",
+        "technical inspection"
+      ],
       "pop": 4
     },
     {
       "id": "lights-out",
       "display": "Lights out",
-      "aliases": [],
-      "pop": 2
+      "aliases": [
+        "lights out and away we go",
+        "five red lights",
+        "starting lights"
+      ],
+      "pop": 3
     },
     {
       "id": "red-flag",
       "display": "Red flag",
       "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "race",
+      "display": "Race",
+      "aliases": [
+        "racing",
+        "race day",
+        "racecar",
+        "race car",
+        "main race",
+        "feature race",
+        "formula 1",
+        "F1",
+        "NASCAR",
+        "IndyCar",
+        "IMSA",
+        "Le Mans",
+        "Grand Prix"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "win",
+      "display": "Win",
+      "aliases": [
+        "winner",
+        "won",
+        "first place",
+        "victory",
+        "winning",
+        "1st place",
+        "first"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "crash",
+      "display": "Crash",
+      "aliases": [
+        "wreck",
+        "accident",
+        "shunt",
+        "collision",
+        "pile up",
+        "incident",
+        "big one"
+      ],
       "pop": 2
+    },
+    {
+      "id": "fast",
+      "display": "Fast",
+      "aliases": ["speed", "quick", "faster", "fast car", "speedy"],
+      "pop": 2
+    },
+    {
+      "id": "start",
+      "display": "Start",
+      "aliases": [
+        "race start",
+        "starting line",
+        "go",
+        "start line",
+        "green light",
+        "starts"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "finish",
+      "display": "Finish",
+      "aliases": ["finish line", "finishing", "finisher"],
+      "pop": 2
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": [
+        "tyres",
+        "tire",
+        "soft tires",
+        "slicks",
+        "tyre",
+        "softs",
+        "hards",
+        "mediums",
+        "tire compound",
+        "compound"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "flag",
+      "display": "Flag",
+      "aliases": ["flags", "flagman", "flagger", "flag stand"],
+      "pop": 3
+    },
+    {
+      "id": "gentlemen-start-your-engines",
+      "display": "Gentlemen, start your engines",
+      "aliases": [
+        "start your engines",
+        "drivers start your engines",
+        "fire up the engines"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "engine",
+      "display": "Engine",
+      "aliases": [
+        "engines",
+        "motor",
+        "revving",
+        "engine noise",
+        "revs",
+        "V8",
+        "loud",
+        "noise",
+        "vroom",
+        "zoom",
+        "horsepower"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "helmet",
+      "display": "Helmet",
+      "aliases": ["helmets", "helmet on"],
+      "pop": 2
+    },
+    {
+      "id": "drivers",
+      "display": "Drivers",
+      "aliases": ["driver", "race driver", "racer", "racers"],
+      "pop": 2
+    },
+    {
+      "id": "team",
+      "display": "Team",
+      "aliases": [
+        "race team",
+        "team principal",
+        "teams",
+        "team radio",
+        "team orders"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spin",
+      "display": "Spin",
+      "aliases": ["spun out", "spins", "spin out", "spun"],
+      "pop": 2
+    },
+    {
+      "id": "turn",
+      "display": "Turn",
+      "aliases": [
+        "corner",
+        "turn one",
+        "turn 1",
+        "corners",
+        "turns",
+        "turn three"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "track",
+      "display": "Track",
+      "aliases": [
+        "circuit",
+        "racetrack",
+        "race track",
+        "speedway",
+        "raceway",
+        "course"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drafting",
+      "display": "Drafting",
+      "aliases": ["draft", "slipstream", "drafting partner", "in the draft"],
+      "pop": 2
+    },
+    {
+      "id": "trophy",
+      "display": "Trophy",
+      "aliases": ["trophies", "cup", "trophy presentation"],
+      "pop": 2
+    },
+    {
+      "id": "champagne",
+      "display": "Champagne",
+      "aliases": ["champagne spray", "bubbly"],
+      "pop": 3
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": [
+        "weather",
+        "wet track",
+        "wet",
+        "rain delay",
+        "rain tires",
+        "wets",
+        "wet race",
+        "weather delay",
+        "inters",
+        "intermediates"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fans",
+      "display": "Fans",
+      "aliases": [
+        "crowd",
+        "spectators",
+        "fan",
+        "spectator",
+        "grandstand",
+        "stands",
+        "grandstands",
+        "crowds"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tickets",
+      "display": "Tickets",
+      "aliases": ["ticket", "general admission", "sold out", "wristband"],
+      "pop": 3
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": ["drinks", "drink", "beers"],
+      "pop": 3
+    },
+    {
+      "id": "apex",
+      "display": "Apex",
+      "aliases": ["late apex", "clipping the apex"],
+      "pop": 3
+    },
+    {
+      "id": "championship",
+      "display": "Championship",
+      "aliases": [
+        "champion",
+        "title fight",
+        "title",
+        "championship lead",
+        "championship leader",
+        "season finale",
+        "finale"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "leader",
+      "display": "Leader",
+      "aliases": [
+        "lead",
+        "race leader",
+        "in the lead",
+        "leading",
+        "lead lap",
+        "lead change"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "second-place",
+      "display": "Second place",
+      "aliases": [
+        "P2",
+        "runner up",
+        "second",
+        "2nd place",
+        "P3",
+        "third place",
+        "last place"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "black-flag",
+      "display": "Black flag",
+      "aliases": ["meatball flag", "meatball"],
+      "pop": 3
+    },
+    {
+      "id": "white-flag",
+      "display": "White flag",
+      "aliases": ["one to go", "one lap to go", "white"],
+      "pop": 3
+    },
+    {
+      "id": "blue-flag",
+      "display": "Blue flag",
+      "aliases": ["blue flags", "move over"],
+      "pop": 3
+    },
+    {
+      "id": "debris",
+      "display": "Debris",
+      "aliases": ["debris on track", "debris caution"],
+      "pop": 3
+    },
+    {
+      "id": "racing-line",
+      "display": "Racing line",
+      "aliases": ["line", "off line"],
+      "pop": 3
+    },
+    {
+      "id": "oversteer",
+      "display": "Oversteer",
+      "aliases": ["loose"],
+      "pop": 3
+    },
+    {
+      "id": "understeer",
+      "display": "Understeer",
+      "aliases": ["tight", "push"],
+      "pop": 3
+    },
+    {
+      "id": "setup",
+      "display": "Setup",
+      "aliases": [
+        "car setup",
+        "set up",
+        "race setup",
+        "setup sheet",
+        "adjustments"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "telemetry",
+      "display": "Telemetry",
+      "aliases": [
+        "data",
+        "sector time",
+        "sector",
+        "sectors",
+        "sector times",
+        "timing sheet",
+        "timing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "strategy",
+      "display": "Strategy",
+      "aliases": [
+        "pit strategy",
+        "two stop",
+        "one stop",
+        "race strategy",
+        "undercut",
+        "overcut",
+        "plan B"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gap",
+      "display": "Gap",
+      "aliases": [
+        "interval",
+        "gap to the leader",
+        "delta",
+        "how far behind",
+        "tenths",
+        "tenth",
+        "two tenths"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "downforce",
+      "display": "Downforce",
+      "aliases": [
+        "aero",
+        "wing",
+        "spoiler",
+        "front wing",
+        "rear wing",
+        "wings",
+        "aerodynamics"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drs",
+      "display": "DRS",
+      "aliases": ["drag reduction system", "DRS zone", "DRS train"],
+      "pop": 3
+    },
+    {
+      "id": "marshal",
+      "display": "Marshal",
+      "aliases": [
+        "corner worker",
+        "corner workers",
+        "track marshal",
+        "marshals",
+        "stewards",
+        "steward"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "race-control",
+      "display": "Race control",
+      "aliases": [
+        "race director",
+        "officials",
+        "official",
+        "under investigation",
+        "investigation"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "protest",
+      "display": "Protest",
+      "aliases": ["appeal", "complaint", "rulebook", "rules", "illegal"],
+      "pop": 3
+    },
+    {
+      "id": "track-limits",
+      "display": "Track limits",
+      "aliases": [
+        "lap time deleted",
+        "deleted lap",
+        "off track",
+        "off",
+        "went off"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "contact",
+      "display": "Contact",
+      "aliases": [
+        "rubbing",
+        "bump",
+        "bumped",
+        "rubbing is racing",
+        "trading paint",
+        "love tap",
+        "divebomb",
+        "dive bomb",
+        "bump draft"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blown-engine",
+      "display": "Blown engine",
+      "aliases": [
+        "mechanical failure",
+        "engine failure",
+        "mechanical",
+        "blew up",
+        "breakdown",
+        "smoke",
+        "broke down"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blown-tire",
+      "display": "Blown tire",
+      "aliases": ["flat tire", "puncture", "blowout", "tire failure"],
+      "pop": 3
+    },
+    {
+      "id": "brakes",
+      "display": "Brakes",
+      "aliases": [
+        "braking",
+        "brake",
+        "brake fade",
+        "late braking",
+        "lockup",
+        "lock up",
+        "brake zone"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "grip",
+      "display": "Grip",
+      "aliases": [
+        "no grip",
+        "traction",
+        "track temperature",
+        "track temp",
+        "sticky"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": [
+        "radio check",
+        "copy",
+        "copy that",
+        "scanner",
+        "headset",
+        "earplugs",
+        "ear plugs",
+        "ear protection"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spotter",
+      "display": "Spotter",
+      "aliases": [
+        "clear",
+        "inside",
+        "outside",
+        "clear high",
+        "car high",
+        "car low",
+        "three wide"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drivers-meeting",
+      "display": "Drivers' meeting",
+      "aliases": ["driver meeting", "briefing", "drivers briefing"],
+      "pop": 3
+    },
+    {
+      "id": "national-anthem",
+      "display": "National anthem",
+      "aliases": [
+        "anthem",
+        "flyover",
+        "invocation",
+        "grand marshal",
+        "opening ceremony"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "autograph",
+      "display": "Autograph",
+      "aliases": [
+        "autographs",
+        "autograph session",
+        "meet and greet",
+        "fan zone",
+        "signing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pit-walk",
+      "display": "Pit walk",
+      "aliases": [
+        "grid walk",
+        "garage tour",
+        "pit pass",
+        "paddock pass",
+        "hot pass"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "interview",
+      "display": "Interview",
+      "aliases": [
+        "announcer",
+        "commentator",
+        "commentary",
+        "press conference",
+        "PA announcer",
+        "broadcast",
+        "TV"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sponsor",
+      "display": "Sponsor",
+      "aliases": [
+        "sponsors",
+        "hero card",
+        "livery",
+        "sponsorship",
+        "paint scheme"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trailer",
+      "display": "Trailer",
+      "aliases": [
+        "hauler",
+        "transporter",
+        "race trailer",
+        "haulers",
+        "toter home"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "camping",
+      "display": "Camping",
+      "aliases": [
+        "RV",
+        "campground",
+        "tent",
+        "camper",
+        "infield party",
+        "infield",
+        "tailgate",
+        "tailgating"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "food",
+      "display": "Food",
+      "aliases": [
+        "hot dog",
+        "burgers",
+        "hot dogs",
+        "food truck",
+        "concessions",
+        "concession stand",
+        "funnel cake",
+        "barbecue",
+        "BBQ",
+        "lunch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "merch",
+      "display": "Merch",
+      "aliases": [
+        "t-shirt",
+        "souvenirs",
+        "merchandise",
+        "hat",
+        "souvenir stand",
+        "shirt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "parking",
+      "display": "Parking",
+      "aliases": ["parking lot", "parking pass", "shuttle"],
+      "pop": 3
+    },
+    {
+      "id": "sprint-race",
+      "display": "Sprint race",
+      "aliases": ["sprint", "sprint qualifying", "race one", "race two"],
+      "pop": 3
+    },
+    {
+      "id": "endurance-race",
+      "display": "Endurance race",
+      "aliases": [
+        "endurance",
+        "enduro",
+        "24 hours",
+        "night race",
+        "night stint"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "feature",
+      "display": "Feature",
+      "aliases": ["main event", "main", "headline race"],
+      "pop": 3
+    },
+    {
+      "id": "support-race",
+      "display": "Support race",
+      "aliases": [
+        "undercard",
+        "support series",
+        "Miata race",
+        "Spec Miata",
+        "MX-5 Cup"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sunday",
+      "display": "Sunday",
+      "aliases": [
+        "Saturday",
+        "Friday",
+        "Sunday race",
+        "race weekend",
+        "weekend",
+        "race week"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fuel",
+      "display": "Fuel",
+      "aliases": [
+        "low on fuel",
+        "fuel mileage",
+        "fuel saving",
+        "saving fuel",
+        "out of fuel",
+        "lift and coast"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-to-wheel",
+      "display": "Wheel to wheel",
+      "aliases": [
+        "side by side",
+        "battle",
+        "dogfight",
+        "door to door",
+        "close racing",
+        "battling",
+        "fight",
+        "neck and neck"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "photo-finish",
+      "display": "Photo finish",
+      "aliases": ["close finish", "by a nose", "margin of victory"],
+      "pop": 3
+    },
+    {
+      "id": "chicane",
+      "display": "Chicane",
+      "aliases": ["esses", "hairpin", "S curves"],
+      "pop": 3
+    },
+    {
+      "id": "straightaway",
+      "display": "Straightaway",
+      "aliases": [
+        "straight",
+        "front stretch",
+        "back straight",
+        "main straight",
+        "backstretch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pace",
+      "display": "Pace",
+      "aliases": [
+        "race pace",
+        "pace lap time",
+        "on pace",
+        "off the pace",
+        "quick pace",
+        "mph",
+        "miles per hour",
+        "200 mph"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rookie",
+      "display": "Rookie",
+      "aliases": ["rookie of the year", "debut", "rookie stripes"],
+      "pop": 3
+    },
+    {
+      "id": "send-it",
+      "display": "Send it",
+      "aliases": [
+        "full send",
+        "sending it",
+        "for the win",
+        "push push push",
+        "push now",
+        "hammer time",
+        "hammer down",
+        "boogity boogity boogity",
+        "boogity",
+        "go go go",
+        "let's go"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "firesuit",
+      "display": "Firesuit",
+      "aliases": [
+        "fire suit",
+        "race suit",
+        "suit",
+        "gloves",
+        "balaclava",
+        "HANS device",
+        "HANS",
+        "harness",
+        "racing gloves"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lug-nut",
+      "display": "Lug nut",
+      "aliases": [
+        "lug nuts",
+        "wheel nut",
+        "wheel gun",
+        "impact gun",
+        "air gun",
+        "cross-threaded"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jack-man",
+      "display": "Jack man",
+      "aliases": [
+        "jackman",
+        "front jack",
+        "tire changer",
+        "air jack",
+        "jack",
+        "gas man",
+        "tire carrier"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "unsafe-release",
+      "display": "Unsafe release",
+      "aliases": [
+        "pit lane speeding",
+        "speeding on pit road",
+        "pit limiter",
+        "pit lane speed limit",
+        "pit speed limiter"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jump-start",
+      "display": "Jump start",
+      "aliases": ["false start", "jumped the start", "early start"],
+      "pop": 4
+    },
+    {
+      "id": "lucky-dog",
+      "display": "Lucky dog",
+      "aliases": ["free pass", "wave around", "wave by", "waved around"],
+      "pop": 4
+    },
+    {
+      "id": "green-white-checkered",
+      "display": "Green-white-checkered",
+      "aliases": ["overtime", "green white checker", "NASCAR overtime"],
+      "pop": 4
+    },
+    {
+      "id": "stage-win",
+      "display": "Stage win",
+      "aliases": [
+        "stage",
+        "stages",
+        "stage points",
+        "stage racing",
+        "stage one"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "double-file-restart",
+      "display": "Double file restart",
+      "aliases": ["double file", "choose cone", "choose rule", "single file"],
+      "pop": 4
+    },
+    {
+      "id": "tire-warmers",
+      "display": "Tire warmers",
+      "aliases": ["tire blankets", "warmers", "tire warmer"],
+      "pop": 4
+    },
+    {
+      "id": "tire-degradation",
+      "display": "Tire degradation",
+      "aliases": [
+        "tire deg",
+        "deg",
+        "tire wear",
+        "graining",
+        "blistering",
+        "worn tires",
+        "falloff"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "marbles",
+      "display": "Marbles",
+      "aliases": ["rubbered in", "rubber", "rubber on track", "green track"],
+      "pop": 4
+    },
+    {
+      "id": "gravel-trap",
+      "display": "Gravel trap",
+      "aliases": ["gravel", "beached", "kitty litter", "runoff", "sand trap"],
+      "pop": 4
+    },
+    {
+      "id": "tire-wall",
+      "display": "Tire wall",
+      "aliases": [
+        "wall",
+        "barrier",
+        "into the wall",
+        "tire barrier",
+        "barriers",
+        "SAFER barrier",
+        "guardrail"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tow-truck",
+      "display": "Tow truck",
+      "aliases": ["tow", "wrecker", "recovery vehicle", "flatbed", "towed"],
+      "pop": 4
+    },
+    {
+      "id": "medical-car",
+      "display": "Medical car",
+      "aliases": [
+        "ambulance",
+        "medical center",
+        "infield care center",
+        "care center"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "track-walk",
+      "display": "Track walk",
+      "aliases": ["walk the track", "course walk"],
+      "pop": 4
+    },
+    {
+      "id": "shakedown",
+      "display": "Shakedown",
+      "aliases": [
+        "test day",
+        "testing",
+        "test session",
+        "private test",
+        "installation lap",
+        "warm up",
+        "warmup",
+        "morning warm up"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "out-lap",
+      "display": "Out lap",
+      "aliases": ["outlap", "tire warm up"],
+      "pop": 4
+    },
+    {
+      "id": "transponder",
+      "display": "Transponder",
+      "aliases": [
+        "timing transponder",
+        "timing loop",
+        "live timing",
+        "timing screen",
+        "leaderboard",
+        "results",
+        "provisional results"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "entry-list",
+      "display": "Entry list",
+      "aliases": [
+        "entry",
+        "entries",
+        "entry fee",
+        "car count",
+        "field",
+        "starting lineup",
+        "lineup",
+        "number",
+        "car number",
+        "car numbers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "registration",
+      "display": "Registration",
+      "aliases": ["check in", "credentials", "credential", "lanyard"],
+      "pop": 4
+    },
+    {
+      "id": "license",
+      "display": "License",
+      "aliases": [
+        "racing license",
+        "competition license",
+        "novice permit",
+        "logbook",
+        "log book"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "impound",
+      "display": "Impound",
+      "aliases": [
+        "weigh in",
+        "scales",
+        "minimum weight",
+        "ballast",
+        "weight",
+        "post race inspection",
+        "weigh station"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "balance-of-performance",
+      "display": "Balance of performance",
+      "aliases": ["BoP", "success ballast", "restrictor plate", "restrictor"],
+      "pop": 4
+    },
+    {
+      "id": "class",
+      "display": "Class",
+      "aliases": [
+        "split start",
+        "split field",
+        "run group",
+        "group",
+        "classes",
+        "multi-class"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "reverse-grid",
+      "display": "Reverse grid",
+      "aliases": ["inverted grid", "inversion", "invert"],
+      "pop": 4
+    },
+    {
+      "id": "last-to-first",
+      "display": "Last to first",
+      "aliases": [
+        "from last to first",
+        "charging through the field",
+        "comeback",
+        "through the field",
+        "last row"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hard-charger",
+      "display": "Hard charger",
+      "aliases": [
+        "hard charger award",
+        "driver of the day",
+        "positions gained"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spare-car",
+      "display": "Spare car",
+      "aliases": [
+        "backup car",
+        "spare parts",
+        "spares",
+        "spare",
+        "spare engine",
+        "backup"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rebuild",
+      "display": "Rebuild",
+      "aliases": [
+        "all-nighter",
+        "wrenching",
+        "repairs",
+        "fix the car",
+        "damage",
+        "thrash",
+        "garage",
+        "repair",
+        "duct tape",
+        "race tape"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "driver-coach",
+      "display": "Driver coach",
+      "aliases": ["coach", "race engineer", "engineer", "crew chief"],
+      "pop": 4
+    },
+    {
+      "id": "hot-pit",
+      "display": "Hot pit",
+      "aliases": ["cold pit", "pre-grid", "false grid", "staging", "grid up"],
+      "pop": 4
+    },
+    {
+      "id": "holeshot",
+      "display": "Holeshot",
+      "aliases": [
+        "hole shot",
+        "launch",
+        "launch control",
+        "good start",
+        "great start",
+        "getaway"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aero-damage",
+      "display": "Aero damage",
+      "aliases": ["front wing damage", "splitter"],
+      "pop": 4
+    },
+    {
+      "id": "manufacturer",
+      "display": "Manufacturer",
+      "aliases": [
+        "constructors",
+        "constructor",
+        "constructors championship",
+        "factory team",
+        "privateer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "traffic-jam",
+      "display": "Traffic jam",
+      "aliases": ["traffic getting in", "gridlock"],
+      "pop": 4
+    },
+    {
+      "id": "hospitality",
+      "display": "Hospitality",
+      "aliases": [
+        "VIP",
+        "suite",
+        "hospitality tent",
+        "pit suite",
+        "corporate tent"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "program",
+      "display": "Program",
+      "aliases": [
+        "race program",
+        "schedule",
+        "schedule of events",
+        "event schedule"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": ["sunburn", "sun", "hot", "sunglasses"],
+      "pop": 4
+    },
+    {
+      "id": "generator",
+      "display": "Generator",
+      "aliases": [
+        "air compressor",
+        "canopy",
+        "easy up",
+        "EZ up",
+        "tent canopy",
+        "golf cart",
+        "pit bike",
+        "scooter",
+        "pit cart"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ride-along",
+      "display": "Ride-along",
+      "aliases": ["pace car ride", "ride along", "two seater ride", "parade"],
+      "pop": 4
+    },
+    {
+      "id": "red-mist",
+      "display": "Red mist",
+      "aliases": ["red mist descends", "road rage", "road course rage"],
+      "pop": 4
+    },
+    {
+      "id": "racing-incident",
+      "display": "Racing incident",
+      "aliases": ["no further action", "noted", "incident noted"],
+      "pop": 4
+    },
+    {
+      "id": "good-race",
+      "display": "Good race",
+      "aliases": [
+        "have a good race",
+        "good luck",
+        "good job",
+        "well done",
+        "keep it clean",
+        "bring it home",
+        "P1 baby"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bent-axle",
+      "display": "Bent axle",
+      "aliases": [
+        "axle",
+        "broken axle",
+        "suspension damage",
+        "suspension failure",
+        "damaged suspension"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "gearbox",
+      "display": "Gearbox",
+      "aliases": [
+        "transmission",
+        "gears",
+        "gearbox failure",
+        "missed shift",
+        "money shift"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "parade-of-drivers",
+      "display": "Parade of drivers",
+      "aliases": ["drivers parade", "driver introductions", "driver intros"],
+      "pop": 5
+    },
+    {
+      "id": "rolling-chicane",
+      "display": "Rolling chicane",
+      "aliases": ["moving chicane", "slow car"],
+      "pop": 5
+    },
+    {
+      "id": "push-to-pass",
+      "display": "Push to pass",
+      "aliases": ["P2P", "attack mode", "overtake button", "boost"],
+      "pop": 4
+    },
+    {
+      "id": "burnout",
+      "display": "Burnout",
+      "aliases": ["donuts", "celebratory donuts", "victory burnout"],
+      "pop": 5
+    },
+    {
+      "id": "car",
+      "display": "Car",
+      "aliases": ["cars", "stock car", "sports car"],
+      "pop": 3
+    },
+    {
+      "id": "exciting",
+      "display": "Exciting",
+      "aliases": ["excitement", "fun", "intense", "adrenaline", "amazing"],
+      "pop": 4
+    },
+    {
+      "id": "drift",
+      "display": "Drift",
+      "aliases": ["drifting", "slide", "sliding"],
+      "pop": 3
+    },
+    {
+      "id": "indy-500",
+      "display": "Indy 500",
+      "aliases": [
+        "500",
+        "Daytona 500",
+        "Indianapolis 500",
+        "24 Hours of Le Mans",
+        "Indy",
+        "Daytona"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "heat-cycle",
+      "display": "Heat cycle",
+      "aliases": ["heat cycles", "heat cycled tires"],
+      "pop": 5
     }
   ]
 }

@@ -6,123 +6,214 @@
     {
       "id": "battery",
       "display": "Battery",
-      "aliases": [],
+      "aliases": [
+        "car battery",
+        "batt",
+        "12v battery",
+        "trunk battery",
+        "agm battery"
+      ],
       "pop": 1,
       "note": "In the trunk on NA and NB"
     },
     {
       "id": "alternator",
       "display": "Alternator",
-      "aliases": [],
+      "aliases": ["alt", "generator", "charging system"],
       "pop": 1
     },
     {
       "id": "starter",
       "display": "Starter",
-      "aliases": ["starter motor"],
+      "aliases": ["starter motor", "engine starter"],
       "pop": 1
     },
     {
       "id": "ecu",
       "display": "ECU",
-      "aliases": ["pcm", "ecm", "engine computer", "computer"],
+      "aliases": [
+        "pcm",
+        "ecm",
+        "engine computer",
+        "computer",
+        "ecus",
+        "brain",
+        "car computer",
+        "engine control unit",
+        "powertrain control module",
+        "chip"
+      ],
       "pop": 2
     },
     {
       "id": "fuse-box",
       "display": "Fuse box",
-      "aliases": ["fuses", "fuse", "fuse panel"],
-      "pop": 1
+      "aliases": ["fuse panel", "fusebox", "fuse block", "under dash fuse box"],
+      "pop": 2
     },
     {
       "id": "relays",
       "display": "Relays",
-      "aliases": ["relay"],
+      "aliases": ["relay", "relay box"],
       "pop": 2
     },
     {
       "id": "wiring-harness",
       "display": "Wiring harness",
-      "aliases": ["wiring", "wires", "harness"],
+      "aliases": [
+        "wiring",
+        "wires",
+        "harness",
+        "wire",
+        "loom",
+        "wiring loom",
+        "electrical wires",
+        "cables",
+        "cable"
+      ],
       "pop": 2
     },
     {
       "id": "ignition-coils",
       "display": "Ignition coils",
-      "aliases": ["coil packs", "coils", "coil pack"],
+      "aliases": [
+        "coil packs",
+        "coils",
+        "coil pack",
+        "ignition coil",
+        "coil on plug",
+        "coil",
+        "spark coil"
+      ],
       "pop": 2
     },
     {
       "id": "spark-plugs",
       "display": "Spark plugs",
-      "aliases": ["plugs"],
-      "pop": 1
+      "aliases": ["plugs", "sparkplug", "ngk plugs"],
+      "pop": 2
     },
     {
       "id": "spark-plug-wires",
       "display": "Spark plug wires",
-      "aliases": ["plug wires"],
+      "aliases": [
+        "plug wires",
+        "ht leads",
+        "ignition wires",
+        "ignition leads",
+        "spark wires"
+      ],
       "pop": 3
     },
     {
       "id": "headlight-motors",
       "display": "Headlight motors",
-      "aliases": ["pop-up motors", "headlight motor"],
+      "aliases": [
+        "pop-up motors",
+        "headlight motor",
+        "pop up headlight motor",
+        "popup motor",
+        "headlight retractor motor",
+        "flip up motor",
+        "retractor motor",
+        "light motor"
+      ],
       "pop": 2,
       "note": "NA"
     },
     {
       "id": "window-motors",
       "display": "Window motors",
-      "aliases": ["window regulator motor"],
+      "aliases": [
+        "window regulator motor",
+        "power windows",
+        "electric windows",
+        "window motor",
+        "window regulator",
+        "windows"
+      ],
       "pop": 3
     },
     {
       "id": "window-switches",
       "display": "Window switches",
-      "aliases": ["window switch"],
+      "aliases": [
+        "window switch",
+        "window button",
+        "power window switch",
+        "window controls",
+        "switches",
+        "switch"
+      ],
       "pop": 3
     },
     {
       "id": "wiper-motor",
       "display": "Wiper motor",
-      "aliases": [],
+      "aliases": ["windshield wiper motor", "wipers", "windshield wipers"],
       "pop": 3
     },
     {
       "id": "horn",
       "display": "Horn",
-      "aliases": [],
+      "aliases": ["car horn", "beeper", "hooter"],
       "pop": 2
     },
     {
       "id": "radio",
       "display": "Radio",
-      "aliases": ["stereo", "head unit"],
-      "pop": 2
+      "aliases": [
+        "stereo",
+        "head unit",
+        "radio head unit",
+        "car stereo",
+        "sound system",
+        "deck",
+        "cd player",
+        "tape deck",
+        "cassette player",
+        "am fm radio",
+        "audio system"
+      ],
+      "pop": 1
     },
     {
       "id": "speakers",
       "display": "Speakers",
-      "aliases": [],
+      "aliases": ["door speakers", "speaker"],
       "pop": 2
     },
     {
       "id": "blower-motor",
       "display": "Blower motor",
-      "aliases": ["heater fan"],
+      "aliases": [
+        "heater fan",
+        "heater blower",
+        "blower",
+        "ac fan motor",
+        "cabin fan",
+        "heater motor",
+        "hvac fan"
+      ],
       "pop": 3
     },
     {
       "id": "radiator-fan",
       "display": "Radiator fan",
-      "aliases": ["cooling fan", "electric fan"],
-      "pop": 2
+      "aliases": [
+        "cooling fan",
+        "electric fan",
+        "fan",
+        "radiator fan motor",
+        "engine fan",
+        "fans"
+      ],
+      "pop": 3
     },
     {
       "id": "fuel-pump",
       "display": "Fuel pump",
-      "aliases": [],
+      "aliases": ["gas pump", "electric fuel pump"],
       "pop": 2
     },
     {
@@ -134,101 +225,1036 @@
     {
       "id": "ignition-switch",
       "display": "Ignition switch",
-      "aliases": [],
+      "aliases": ["ignition", "ignition barrel", "key switch"],
       "pop": 3
     },
     {
       "id": "immobilizer",
       "display": "Immobilizer",
-      "aliases": ["anti-theft system"],
+      "aliases": ["anti-theft system", "immobiliser"],
       "pop": 4
     },
     {
       "id": "key-fob",
       "display": "Key fob",
-      "aliases": ["remote", "smart key"],
+      "aliases": [
+        "remote",
+        "smart key",
+        "fob",
+        "keyless remote",
+        "keyless entry",
+        "remote key",
+        "key"
+      ],
       "pop": 3
     },
     {
       "id": "airbag-module",
       "display": "Airbag module",
-      "aliases": ["srs module"],
+      "aliases": [
+        "srs module",
+        "airbag computer",
+        "airbag control unit",
+        "sdm"
+      ],
       "pop": 4
     },
     {
       "id": "abs-module",
       "display": "ABS module",
-      "aliases": ["abs unit"],
+      "aliases": ["abs unit", "abs", "abs computer", "abs pump"],
       "pop": 4
     },
     {
       "id": "instrument-cluster",
       "display": "Instrument cluster",
-      "aliases": ["gauge cluster", "cluster", "gauges"],
+      "aliases": [
+        "gauge cluster",
+        "cluster",
+        "gauges",
+        "gauge",
+        "dash cluster",
+        "dash",
+        "dashboard",
+        "speedo cluster"
+      ],
       "pop": 2
     },
     {
       "id": "obd-ii-port",
       "display": "OBD-II port",
-      "aliases": ["obd2", "obd port", "diagnostic port", "obd2 port"],
+      "aliases": [
+        "obd2",
+        "obd port",
+        "diagnostic port",
+        "obd2 port",
+        "obd",
+        "obdii",
+        "diagnostic plug",
+        "scanner port"
+      ],
       "pop": 3
     },
     {
       "id": "oxygen-sensor",
       "display": "Oxygen sensor",
-      "aliases": ["o2 sensor"],
+      "aliases": [
+        "o2 sensor",
+        "o2",
+        "lambda sensor",
+        "sensors",
+        "sensor",
+        "wideband"
+      ],
       "pop": 3
     },
     {
       "id": "ground-straps",
       "display": "Ground straps",
-      "aliases": ["grounds", "ground wire"],
+      "aliases": [
+        "grounds",
+        "ground wire",
+        "ground",
+        "ground cable",
+        "ground strap",
+        "chassis ground",
+        "earth strap",
+        "grounding wire",
+        "grounding strap"
+      ],
       "pop": 4
     },
     {
       "id": "light-bulbs",
       "display": "Light bulbs",
-      "aliases": ["bulbs", "headlight bulbs"],
+      "aliases": ["bulbs", "lights", "lamps", "lighting"],
       "pop": 2
     },
     {
       "id": "power-antenna-motor",
       "display": "Power antenna motor",
-      "aliases": ["antenna motor", "power antenna"],
+      "aliases": ["antenna motor", "power antenna", "electric antenna"],
       "pop": 4,
       "note": "NA"
     },
     {
       "id": "ac-compressor-clutch",
       "display": "AC compressor clutch",
-      "aliases": ["ac clutch"],
+      "aliases": ["ac clutch", "ac compressor", "compressor"],
       "pop": 4
     },
     {
       "id": "cam-angle-sensor",
       "display": "Cam angle sensor",
-      "aliases": ["cas"],
+      "aliases": [
+        "cas",
+        "cam sensor",
+        "camshaft position sensor",
+        "cam position sensor"
+      ],
       "pop": 4,
       "note": "NA and NB"
     },
     {
       "id": "crank-position-sensor",
       "display": "Crank position sensor",
-      "aliases": ["crank sensor", "ckp"],
+      "aliases": [
+        "crank sensor",
+        "ckp",
+        "crankshaft sensor",
+        "crankshaft position sensor",
+        "crank angle sensor",
+        "cks"
+      ],
       "pop": 4
     },
     {
       "id": "headlight-switch",
       "display": "Headlight switch",
-      "aliases": [],
+      "aliases": ["light switch", "headlight stalk"],
       "pop": 3
     },
     {
       "id": "diagnostic-box",
       "display": "Diagnostic box",
-      "aliases": ["diag box", "test connector"],
+      "aliases": ["diag box", "test connector", "diagnostic connector"],
       "pop": 4,
       "note": "NA and NB under-hood connector"
+    },
+    {
+      "id": "headlights",
+      "display": "Headlights",
+      "aliases": [
+        "head lamps",
+        "headlamps",
+        "pop up headlights",
+        "popups",
+        "pop ups",
+        "front lights"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "fuses",
+      "display": "Fuses",
+      "aliases": ["fuse", "blown fuse", "blade fuse"],
+      "pop": 2
+    },
+    {
+      "id": "tail-lights",
+      "display": "Tail lights",
+      "aliases": ["taillights", "rear lights", "tail lamps", "back lights"],
+      "pop": 2
+    },
+    {
+      "id": "brake-lights",
+      "display": "Brake lights",
+      "aliases": ["stop lights", "brake light"],
+      "pop": 3
+    },
+    {
+      "id": "third-brake-light",
+      "display": "Third brake light",
+      "aliases": ["high mount stop light", "chmsl", "center brake light"],
+      "pop": 4
+    },
+    {
+      "id": "turn-signals",
+      "display": "Turn signals",
+      "aliases": [
+        "indicators",
+        "blinkers",
+        "blinker",
+        "turn signal light",
+        "indicator lights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hazard-lights",
+      "display": "Hazard lights",
+      "aliases": ["hazards", "emergency flashers", "four ways"],
+      "pop": 4
+    },
+    {
+      "id": "reverse-lights",
+      "display": "Reverse lights",
+      "aliases": ["backup lights", "reversing lights"],
+      "pop": 4
+    },
+    {
+      "id": "fog-lights",
+      "display": "Fog lights",
+      "aliases": ["fogs", "fog lamps"],
+      "pop": 3
+    },
+    {
+      "id": "daytime-running-lights",
+      "display": "Daytime running lights",
+      "aliases": ["drl", "drls"],
+      "pop": 4
+    },
+    {
+      "id": "dome-light",
+      "display": "Dome light",
+      "aliases": [
+        "interior light",
+        "cabin light",
+        "map light",
+        "courtesy light",
+        "overhead light"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trunk-light",
+      "display": "Trunk light",
+      "aliases": ["boot light"],
+      "pop": 4
+    },
+    {
+      "id": "license-plate-lights",
+      "display": "License plate lights",
+      "aliases": ["number plate light", "plate lights", "tag light"],
+      "pop": 4
+    },
+    {
+      "id": "side-marker-lights",
+      "display": "Side marker lights",
+      "aliases": ["side markers", "marker lights", "parking lights"],
+      "pop": 4
+    },
+    {
+      "id": "dash-lights",
+      "display": "Dash lights",
+      "aliases": [
+        "gauge lights",
+        "dashboard lights",
+        "cluster bulbs",
+        "instrument lights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "led-headlights",
+      "display": "LED headlights",
+      "aliases": ["led", "leds", "led lights"],
+      "pop": 4
+    },
+    {
+      "id": "hid-ballast",
+      "display": "HID ballast",
+      "aliases": ["xenon ballast", "ballast", "hid headlights", "xenons"],
+      "pop": 5
+    },
+    {
+      "id": "cigarette-lighter",
+      "display": "Cigarette lighter",
+      "aliases": [
+        "12v outlet",
+        "12v socket",
+        "power outlet",
+        "lighter",
+        "lighter socket",
+        "cigarette socket",
+        "power socket"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "usb-port",
+      "display": "USB port",
+      "aliases": ["usb", "usb socket", "usb hub", "aux port", "aux input"],
+      "pop": 4
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["dash clock", "digital clock"],
+      "pop": 4
+    },
+    {
+      "id": "windshield-washer-pump",
+      "display": "Windshield washer pump",
+      "aliases": ["washer pump", "washer fluid pump", "washer motor"],
+      "pop": 4
+    },
+    {
+      "id": "power-mirrors",
+      "display": "Power mirrors",
+      "aliases": [
+        "electric mirrors",
+        "mirror motor",
+        "side mirrors",
+        "mirrors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mirror-switch",
+      "display": "Mirror switch",
+      "aliases": ["mirror control", "mirror adjuster"],
+      "pop": 5
+    },
+    {
+      "id": "door-lock-actuator",
+      "display": "Door lock actuator",
+      "aliases": [
+        "power locks",
+        "power door locks",
+        "central locking",
+        "door locks",
+        "lock actuator"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "door-ajar-switch",
+      "display": "Door ajar switch",
+      "aliases": [
+        "door switch",
+        "door jamb switch",
+        "door pin switch",
+        "door sensor"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "brake-light-switch",
+      "display": "Brake light switch",
+      "aliases": ["brake switch", "brake pedal switch"],
+      "pop": 4
+    },
+    {
+      "id": "clutch-switch",
+      "display": "Clutch switch",
+      "aliases": [
+        "clutch interlock switch",
+        "clutch safety switch",
+        "clutch pedal switch",
+        "starter interlock"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "neutral-switch",
+      "display": "Neutral switch",
+      "aliases": ["neutral safety switch", "gear position switch"],
+      "pop": 5
+    },
+    {
+      "id": "reverse-light-switch",
+      "display": "Reverse light switch",
+      "aliases": ["backup light switch", "reverse switch"],
+      "pop": 5
+    },
+    {
+      "id": "hazard-switch",
+      "display": "Hazard switch",
+      "aliases": ["hazard button", "hazard light switch"],
+      "pop": 4
+    },
+    {
+      "id": "turn-signal-switch",
+      "display": "Turn signal switch",
+      "aliases": [
+        "combination switch",
+        "turn signal stalk",
+        "combo switch",
+        "column switch",
+        "indicator stalk"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "flasher-relay",
+      "display": "Flasher relay",
+      "aliases": [
+        "turn signal relay",
+        "flasher unit",
+        "blinker relay",
+        "flasher"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "wiper-switch",
+      "display": "Wiper switch",
+      "aliases": ["wiper stalk"],
+      "pop": 5
+    },
+    {
+      "id": "headlight-retractor-button",
+      "display": "Headlight retractor button",
+      "aliases": [
+        "pop up button",
+        "retractor switch",
+        "headlight button",
+        "pop up switch",
+        "pop up headlight switch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": [
+        "cruise control switch",
+        "cruise control module",
+        "cruise control buttons"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "blower-motor-resistor",
+      "display": "Blower motor resistor",
+      "aliases": [
+        "resistor",
+        "heater resistor",
+        "fan resistor",
+        "blower resistor"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "fan-speed-switch",
+      "display": "Fan speed switch",
+      "aliases": ["blower switch", "heater fan switch", "fan switch"],
+      "pop": 5
+    },
+    {
+      "id": "rear-window-defroster",
+      "display": "Rear window defroster",
+      "aliases": [
+        "defroster",
+        "rear defrost",
+        "rear defogger",
+        "heated rear window",
+        "defogger"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "antenna",
+      "display": "Antenna",
+      "aliases": ["aerial", "radio antenna", "mast"],
+      "pop": 3
+    },
+    {
+      "id": "amplifier",
+      "display": "Amplifier",
+      "aliases": ["amp", "stereo amp", "bose amp"],
+      "pop": 4
+    },
+    {
+      "id": "subwoofer",
+      "display": "Subwoofer",
+      "aliases": ["sub", "subs"],
+      "pop": 5
+    },
+    {
+      "id": "tweeters",
+      "display": "Tweeters",
+      "aliases": ["tweeter"],
+      "pop": 5
+    },
+    {
+      "id": "headrest-speakers",
+      "display": "Headrest speakers",
+      "aliases": ["seat speakers", "headrest speaker"],
+      "pop": 4
+    },
+    {
+      "id": "infotainment-screen",
+      "display": "Infotainment screen",
+      "aliases": [
+        "touchscreen",
+        "screen",
+        "mazda connect",
+        "display",
+        "navigation",
+        "nav",
+        "infotainment"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["rear camera", "reverse camera", "camera", "rearview camera"],
+      "pop": 4
+    },
+    {
+      "id": "bluetooth-module",
+      "display": "Bluetooth module",
+      "aliases": ["bluetooth", "microphone", "bluetooth mic"],
+      "pop": 5
+    },
+    {
+      "id": "clock-spring",
+      "display": "Clock spring",
+      "aliases": ["clockspring", "airbag clock spring", "spiral cable"],
+      "pop": 4
+    },
+    {
+      "id": "airbags",
+      "display": "Airbags",
+      "aliases": ["airbag", "srs", "air bag", "steering wheel airbag"],
+      "pop": 3
+    },
+    {
+      "id": "crash-sensor",
+      "display": "Crash sensor",
+      "aliases": ["airbag sensor", "impact sensor"],
+      "pop": 5
+    },
+    {
+      "id": "seat-belt-sensor",
+      "display": "Seat belt sensor",
+      "aliases": [
+        "seatbelt switch",
+        "seat belt buckle switch",
+        "seat belt pretensioner"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "passenger-seat-sensor",
+      "display": "Passenger seat sensor",
+      "aliases": ["occupancy sensor", "seat sensor", "weight sensor"],
+      "pop": 5
+    },
+    {
+      "id": "abs-sensor",
+      "display": "ABS sensor",
+      "aliases": ["wheel speed sensor", "abs wheel sensor"],
+      "pop": 4
+    },
+    {
+      "id": "tpms-sensor",
+      "display": "TPMS sensor",
+      "aliases": ["tpms", "tire pressure sensor", "tyre pressure sensor"],
+      "pop": 4
+    },
+    {
+      "id": "mass-airflow-sensor",
+      "display": "Mass airflow sensor",
+      "aliases": ["maf", "maf sensor", "airflow sensor", "mass air flow"],
+      "pop": 3
+    },
+    {
+      "id": "air-flow-meter",
+      "display": "Air flow meter",
+      "aliases": ["afm", "vane air flow meter"],
+      "pop": 4
+    },
+    {
+      "id": "map-sensor",
+      "display": "MAP sensor",
+      "aliases": ["map", "manifold pressure sensor", "boost sensor"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-position-sensor",
+      "display": "Throttle position sensor",
+      "aliases": ["tps", "throttle sensor", "variable tps", "adjustable tps"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-temperature-sensor",
+      "display": "Coolant temperature sensor",
+      "aliases": [
+        "coolant temp sensor",
+        "temp sensor",
+        "temperature sensor",
+        "coolant sensor",
+        "ect",
+        "water temp sensor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-pressure-sensor",
+      "display": "Oil pressure sensor",
+      "aliases": [
+        "oil pressure sender",
+        "oil pressure switch",
+        "oil sensor",
+        "oil sender"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "knock-sensor",
+      "display": "Knock sensor",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "intake-air-temperature-sensor",
+      "display": "Intake air temperature sensor",
+      "aliases": ["iat", "iat sensor", "air temp sensor"],
+      "pop": 5
+    },
+    {
+      "id": "idle-air-control-valve",
+      "display": "Idle air control valve",
+      "aliases": ["iac", "idle control valve", "isc valve", "idle valve"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-injectors",
+      "display": "Fuel injectors",
+      "aliases": ["injectors", "injector"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-level-sensor",
+      "display": "Fuel level sensor",
+      "aliases": [
+        "fuel sender",
+        "fuel sending unit",
+        "gas gauge sender",
+        "fuel float"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vehicle-speed-sensor",
+      "display": "Vehicle speed sensor",
+      "aliases": ["speed sensor", "vss", "speedometer sensor"],
+      "pop": 5
+    },
+    {
+      "id": "ignition-module",
+      "display": "Ignition module",
+      "aliases": ["igniter", "ignitor", "spark module", "cdi"],
+      "pop": 4,
+      "note": "NA ignition amplifier"
+    },
+    {
+      "id": "voltage-regulator",
+      "display": "Voltage regulator",
+      "aliases": ["regulator"],
+      "pop": 4
+    },
+    {
+      "id": "battery-cables",
+      "display": "Battery cables",
+      "aliases": [
+        "battery cable",
+        "battery leads",
+        "jumper cables",
+        "positive cable"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "battery-terminals",
+      "display": "Battery terminals",
+      "aliases": [
+        "terminals",
+        "battery clamps",
+        "battery posts",
+        "battery connector"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "main-fuse",
+      "display": "Main fuse",
+      "aliases": ["80 amp fuse", "fusible link", "80a fuse"],
+      "pop": 5
+    },
+    {
+      "id": "electrical-connectors",
+      "display": "Electrical connectors",
+      "aliases": [
+        "connectors",
+        "plug connectors",
+        "connector",
+        "wiring plug",
+        "clips"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "circuit-opening-relay",
+      "display": "Circuit opening relay",
+      "aliases": ["fuel pump relay"],
+      "pop": 5
+    },
+    {
+      "id": "horn-relay",
+      "display": "Horn relay",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "headlight-relay",
+      "display": "Headlight relay",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "radiator-fan-relay",
+      "display": "Radiator fan relay",
+      "aliases": ["fan relay", "cooling fan relay"],
+      "pop": 4
+    },
+    {
+      "id": "starter-solenoid",
+      "display": "Starter solenoid",
+      "aliases": ["solenoid"],
+      "pop": 3
+    },
+    {
+      "id": "ac-relay",
+      "display": "AC relay",
+      "aliases": ["air con relay"],
+      "pop": 5
+    },
+    {
+      "id": "condenser-fan",
+      "display": "Condenser fan",
+      "aliases": ["ac fan", "ac condenser fan"],
+      "pop": 5
+    },
+    {
+      "id": "fan-temperature-switch",
+      "display": "Fan temperature switch",
+      "aliases": [
+        "thermoswitch",
+        "thermo switch",
+        "radiator fan switch",
+        "coolant fan switch"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "ac-pressure-switch",
+      "display": "AC pressure switch",
+      "aliases": ["pressure switch", "ac switch"],
+      "pop": 5
+    },
+    {
+      "id": "purge-solenoid",
+      "display": "Purge solenoid",
+      "aliases": ["purge valve", "evap solenoid", "vacuum solenoid"],
+      "pop": 5
+    },
+    {
+      "id": "vvt-solenoid",
+      "display": "VVT solenoid",
+      "aliases": [
+        "vvt",
+        "oil control valve",
+        "ocv",
+        "variable valve timing solenoid"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "egr-valve",
+      "display": "EGR valve",
+      "aliases": ["egr"],
+      "pop": 5
+    },
+    {
+      "id": "electric-power-steering-motor",
+      "display": "Electric power steering motor",
+      "aliases": [
+        "electric power steering",
+        "eps",
+        "epas",
+        "power steering motor",
+        "steering motor"
+      ],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "push-start-button",
+      "display": "Push start button",
+      "aliases": [
+        "start button",
+        "push button start",
+        "engine start button",
+        "starter button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "transmission-control-module",
+      "display": "Transmission control module",
+      "aliases": ["tcm", "transmission computer"],
+      "pop": 5
+    },
+    {
+      "id": "body-control-module",
+      "display": "Body control module",
+      "aliases": ["bcm", "body computer"],
+      "pop": 5
+    },
+    {
+      "id": "yaw-rate-sensor",
+      "display": "Yaw rate sensor",
+      "aliases": ["yaw sensor", "g sensor"],
+      "pop": 5
+    },
+    {
+      "id": "steering-angle-sensor",
+      "display": "Steering angle sensor",
+      "aliases": ["steering sensor"],
+      "pop": 5
+    },
+    {
+      "id": "retractable-roof-motor",
+      "display": "Retractable roof motor",
+      "aliases": [
+        "roof motor",
+        "top motor",
+        "prht motor",
+        "convertible top motor",
+        "hardtop motor",
+        "power roof"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roof-switch",
+      "display": "Roof switch",
+      "aliases": ["top switch", "roof button"],
+      "pop": 5
+    },
+    {
+      "id": "rain-sensor",
+      "display": "Rain sensor",
+      "aliases": ["auto wipers"],
+      "pop": 5
+    },
+    {
+      "id": "parking-sensors",
+      "display": "Parking sensors",
+      "aliases": ["reverse sensors", "park assist"],
+      "pop": 5
+    },
+    {
+      "id": "blind-spot-sensors",
+      "display": "Blind spot sensors",
+      "aliases": ["blind spot monitor", "radar sensor", "bsm"],
+      "pop": 5
+    },
+    {
+      "id": "heated-seats",
+      "display": "Heated seats",
+      "aliases": ["seat heaters", "heated seat", "seat warmers"],
+      "pop": 4
+    },
+    {
+      "id": "heated-mirrors",
+      "display": "Heated mirrors",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "trunk-release-switch",
+      "display": "Trunk release switch",
+      "aliases": ["trunk button", "boot release", "trunk release"],
+      "pop": 5
+    },
+    {
+      "id": "tachometer",
+      "display": "Tachometer",
+      "aliases": ["tach", "rev counter"],
+      "pop": 4
+    },
+    {
+      "id": "speedometer",
+      "display": "Speedometer",
+      "aliases": ["speedo"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-gauge",
+      "display": "Fuel gauge",
+      "aliases": ["gas gauge"],
+      "pop": 4
+    },
+    {
+      "id": "temperature-gauge",
+      "display": "Temperature gauge",
+      "aliases": ["temp gauge"],
+      "pop": 4
+    },
+    {
+      "id": "oil-pressure-gauge",
+      "display": "Oil pressure gauge",
+      "aliases": ["oil gauge"],
+      "pop": 5
+    },
+    {
+      "id": "odometer",
+      "display": "Odometer",
+      "aliases": ["trip computer"],
+      "pop": 5
+    },
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": ["cel", "warning lights", "engine light", "mil"],
+      "pop": 4
+    },
+    {
+      "id": "electronic-throttle-body",
+      "display": "Electronic throttle body",
+      "aliases": ["throttle body", "drive by wire throttle", "drive by wire"],
+      "pop": 4
+    },
+    {
+      "id": "accelerator-pedal-sensor",
+      "display": "Accelerator pedal sensor",
+      "aliases": ["pedal sensor", "gas pedal sensor"],
+      "pop": 5
+    },
+    {
+      "id": "auto-dimming-mirror",
+      "display": "Auto-dimming mirror",
+      "aliases": ["rear view mirror", "homelink", "homelink mirror"],
+      "pop": 4
+    },
+    {
+      "id": "car-alarm",
+      "display": "Car alarm",
+      "aliases": ["alarm", "alarm system", "siren"],
+      "pop": 4
+    },
+    {
+      "id": "diode",
+      "display": "Diode",
+      "aliases": ["diodes"],
+      "pop": 5
+    },
+    {
+      "id": "i-eloop-capacitor",
+      "display": "i-ELOOP capacitor",
+      "aliases": ["capacitor", "ieloop", "i eloop"],
+      "pop": 5,
+      "note": "ND, energy recovery system in some markets"
+    },
+    {
+      "id": "electric-motors",
+      "display": "Electric motors",
+      "aliases": ["motor", "motors", "electric motor"],
+      "pop": 4
+    },
+    {
+      "id": "dimmer-switch",
+      "display": "Dimmer switch",
+      "aliases": ["dimmer", "dash dimmer"],
+      "pop": 5
+    },
+    {
+      "id": "steering-wheel-buttons",
+      "display": "Steering wheel buttons",
+      "aliases": ["steering wheel controls", "radio buttons"],
+      "pop": 5
+    },
+    {
+      "id": "headlight-bulbs",
+      "display": "Headlight bulbs",
+      "aliases": ["h4 bulb", "h4 bulbs", "headlamp bulb"],
+      "pop": 4
+    },
+    {
+      "id": "ac-system",
+      "display": "AC system",
+      "aliases": [
+        "ac",
+        "air conditioning",
+        "air con",
+        "ac button",
+        "ac clutch relay"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coolant-fan-motor",
+      "display": "Coolant fan motor",
+      "aliases": ["fan motor"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-retractor-relay",
+      "display": "Headlight retractor relay",
+      "aliases": [
+        "retractor relay",
+        "pop-up relay",
+        "pop-up headlight relay",
+        "headlight motor relay"
+      ],
+      "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

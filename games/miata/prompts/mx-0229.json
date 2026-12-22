@@ -1,0 +1,1752 @@
+{
+  "id": "mx-0229",
+  "text": "Name a snack or drink for a Miata road trip",
+  "tags": ["snacks", "everyday"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "chips",
+      "display": "Chips",
+      "aliases": [
+        "potato chips",
+        "crisps",
+        "lays",
+        "bag of chips",
+        "ruffles",
+        "kettle chips",
+        "salt and vinegar chips",
+        "bbq chips",
+        "sour cream and onion chips",
+        "wavy lays",
+        "spicy chips",
+        "hot chips",
+        "cheesy chips"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "beef-jerky",
+      "display": "Beef jerky",
+      "aliases": [
+        "jerky",
+        "turkey jerky",
+        "biltong",
+        "jack links",
+        "meat sticks",
+        "turkey sticks",
+        "venison jerky"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": [
+        "bottled water",
+        "water bottle",
+        "bottle of water",
+        "ice water",
+        "cold water",
+        "smart water",
+        "fiji water",
+        "dasani"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "coffee",
+      "display": "Coffee",
+      "aliases": [
+        "latte",
+        "iced coffee",
+        "cold brew",
+        "starbucks",
+        "dunkin",
+        "espresso",
+        "cappuccino",
+        "mocha",
+        "gas station coffee",
+        "americano",
+        "frappuccino",
+        "iced latte"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "trail-mix",
+      "display": "Trail mix",
+      "aliases": ["gorp", "nut mix", "trailmix"],
+      "pop": 1
+    },
+    {
+      "id": "candy",
+      "display": "Candy",
+      "aliases": ["sweets", "candies", "candy bar", "candy bars"],
+      "pop": 2
+    },
+    {
+      "id": "coke",
+      "display": "Coke",
+      "aliases": [
+        "coca cola",
+        "coca-cola",
+        "diet coke",
+        "coke zero",
+        "cherry coke",
+        "cola",
+        "coke in a glass bottle",
+        "ice cold coke",
+        "cold coke",
+        "can of coke",
+        "mexican coke"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "soda",
+      "display": "Soda",
+      "aliases": [
+        "pop",
+        "soda pop",
+        "soft drink",
+        "fountain drink",
+        "fizzy drink",
+        "big gulp",
+        "slurpee drink"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "gummy-bears",
+      "display": "Gummy bears",
+      "aliases": [
+        "gummies",
+        "gummy worms",
+        "haribo",
+        "gummy candy",
+        "gummi bears",
+        "black forest gummies"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "pretzels",
+      "display": "Pretzels",
+      "aliases": ["pretzel", "pretzel sticks", "pretzel rods", "soft pretzel"],
+      "pop": 2
+    },
+    {
+      "id": "sunflower-seeds",
+      "display": "Sunflower seeds",
+      "aliases": [
+        "seeds",
+        "sunflower seed",
+        "david seeds",
+        "spitz",
+        "pumpkin seeds",
+        "pepitas"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "red-bull",
+      "display": "Red Bull",
+      "aliases": ["redbull"],
+      "pop": 2
+    },
+    {
+      "id": "doritos",
+      "display": "Doritos",
+      "aliases": [
+        "dorito",
+        "cool ranch",
+        "cool ranch doritos",
+        "nacho cheese doritos",
+        "tortilla chips"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cheetos",
+      "display": "Cheetos",
+      "aliases": [
+        "cheeto",
+        "cheese puffs",
+        "cheesy puffs",
+        "cheese curls",
+        "crunchy cheetos"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "nuts",
+      "display": "Nuts",
+      "aliases": ["mixed nuts", "walnuts", "pecans", "corn nuts"],
+      "pop": 2
+    },
+    {
+      "id": "granola-bar",
+      "display": "Granola bar",
+      "aliases": [
+        "granola bars",
+        "granola",
+        "nature valley",
+        "cereal bar",
+        "kind bar",
+        "clif bar",
+        "chewy bar",
+        "nutri grain bar",
+        "snack bar"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "mandms",
+      "display": "M&Ms",
+      "aliases": ["m&m", "peanut m&ms", "mms"],
+      "pop": 2
+    },
+    {
+      "id": "skittles",
+      "display": "Skittles",
+      "aliases": ["skittle"],
+      "pop": 2
+    },
+    {
+      "id": "fruit",
+      "display": "Fruit",
+      "aliases": ["fresh fruit", "fruit cup", "cut fruit"],
+      "pop": 2
+    },
+    {
+      "id": "gum",
+      "display": "Gum",
+      "aliases": ["chewing gum", "bubble gum", "bubblegum", "mint gum"],
+      "pop": 2
+    },
+    {
+      "id": "french-fries",
+      "display": "French fries",
+      "aliases": [
+        "fries",
+        "fry",
+        "mcdonald's fries",
+        "chips and gravy",
+        "tater tots",
+        "curly fries"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "ice-cream",
+      "display": "Ice cream",
+      "aliases": [
+        "ice cream cone",
+        "ice cream sandwich",
+        "soft serve",
+        "gelato",
+        "sundae",
+        "frozen yogurt",
+        "dairy queen"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cookies",
+      "display": "Cookies",
+      "aliases": [
+        "cookie",
+        "chocolate chip cookies",
+        "chips ahoy",
+        "biscuits",
+        "shortbread"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "gatorade",
+      "display": "Gatorade",
+      "aliases": [
+        "sports drink",
+        "powerade",
+        "electrolytes",
+        "electrolyte drink",
+        "liquid iv",
+        "body armor",
+        "prime"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "sandwich",
+      "display": "Sandwich",
+      "aliases": [
+        "sandwiches",
+        "sub",
+        "hoagie",
+        "ham sandwich",
+        "turkey sandwich",
+        "blt",
+        "wrap"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "burger",
+      "display": "Burger",
+      "aliases": [
+        "cheeseburger",
+        "hamburger",
+        "burgers",
+        "mcdonald's",
+        "in n out",
+        "whopper",
+        "big mac",
+        "fast food",
+        "drive thru",
+        "drive through"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "twizzlers",
+      "display": "Twizzlers",
+      "aliases": [
+        "licorice",
+        "red vines",
+        "twizzler",
+        "black licorice",
+        "liquorice"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "slim-jim",
+      "display": "Slim Jim",
+      "aliases": ["slim jims", "meat stick", "beef stick", "pepperoni stick"],
+      "pop": 2
+    },
+    {
+      "id": "popcorn",
+      "display": "Popcorn",
+      "aliases": [
+        "pop corn",
+        "smartfood",
+        "kettle corn",
+        "caramel corn",
+        "white cheddar popcorn",
+        "skinny pop",
+        "skinnypop",
+        "pirates booty",
+        "boom chicka pop"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "goldfish",
+      "display": "Goldfish",
+      "aliases": ["goldfish crackers", "goldfish cracker", "cheddar goldfish"],
+      "pop": 2
+    },
+    {
+      "id": "snickers",
+      "display": "Snickers",
+      "aliases": ["snickers bar"],
+      "pop": 2
+    },
+    {
+      "id": "lemonade",
+      "display": "Lemonade",
+      "aliases": ["pink lemonade", "arnold palmer", "limeade"],
+      "pop": 2
+    },
+    {
+      "id": "iced-tea",
+      "display": "Iced tea",
+      "aliases": [
+        "sweet tea",
+        "tea",
+        "ice tea",
+        "hot tea",
+        "green tea",
+        "snapple",
+        "peace tea"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "chocolate",
+      "display": "Chocolate",
+      "aliases": [
+        "chocolate bar",
+        "hershey bar",
+        "hersheys",
+        "dark chocolate",
+        "cadbury",
+        "dairy milk",
+        "chocolates",
+        "melted chocolate"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "reeses",
+      "display": "Reese's",
+      "aliases": [
+        "reese's peanut butter cups",
+        "peanut butter cups",
+        "reeses pieces"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "kit-kat",
+      "display": "Kit Kat",
+      "aliases": ["kitkat", "kit kats"],
+      "pop": 3
+    },
+    {
+      "id": "twix",
+      "display": "Twix",
+      "aliases": ["twix bar"],
+      "pop": 3
+    },
+    {
+      "id": "milky-way",
+      "display": "Milky Way",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sour-patch-kids",
+      "display": "Sour Patch Kids",
+      "aliases": [
+        "sour patch",
+        "sour candy",
+        "sour gummies",
+        "sour gummy worms",
+        "sour skittles",
+        "warheads"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "swedish-fish",
+      "display": "Swedish Fish",
+      "aliases": ["swedish fishes"],
+      "pop": 3
+    },
+    {
+      "id": "starburst",
+      "display": "Starburst",
+      "aliases": ["starbursts"],
+      "pop": 3
+    },
+    {
+      "id": "jolly-ranchers",
+      "display": "Jolly Ranchers",
+      "aliases": [
+        "jolly rancher",
+        "hard candy",
+        "lifesavers",
+        "life savers",
+        "werther's",
+        "butterscotch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mints",
+      "display": "Mints",
+      "aliases": [
+        "mint",
+        "peppermint",
+        "breath mints",
+        "junior mints",
+        "peppermint patty"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lollipop",
+      "display": "Lollipop",
+      "aliases": [
+        "lollipops",
+        "sucker",
+        "suckers",
+        "tootsie pop",
+        "dum dums",
+        "blow pop",
+        "chupa chups"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "jelly-beans",
+      "display": "Jelly beans",
+      "aliases": ["jelly belly", "jellybeans"],
+      "pop": 3
+    },
+    {
+      "id": "nerds",
+      "display": "Nerds",
+      "aliases": [
+        "nerds gummy clusters",
+        "nerds clusters",
+        "hi chew",
+        "now and later",
+        "runts"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hot-dog",
+      "display": "Hot dog",
+      "aliases": [
+        "hotdog",
+        "hot dogs",
+        "gas station hot dog",
+        "roller dog",
+        "sausage roll",
+        "kielbasa",
+        "brats"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pizza",
+      "display": "Pizza",
+      "aliases": [
+        "slice of pizza",
+        "pizza slice",
+        "pizza rolls",
+        "cold pizza",
+        "casey's pizza"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tacos",
+      "display": "Tacos",
+      "aliases": [
+        "taco",
+        "taco bell",
+        "quesadilla",
+        "breakfast taco",
+        "crunchwrap"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nachos",
+      "display": "Nachos",
+      "aliases": [
+        "nacho",
+        "chips and salsa",
+        "salsa",
+        "chips and guac",
+        "guacamole",
+        "chips and queso",
+        "queso"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chicken-nuggets",
+      "display": "Chicken nuggets",
+      "aliases": [
+        "nuggets",
+        "chicken tenders",
+        "chick fil a",
+        "chicken strips",
+        "chicken sandwich",
+        "mcnuggets",
+        "popcorn chicken"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "donuts",
+      "display": "Donuts",
+      "aliases": [
+        "donut",
+        "doughnut",
+        "doughnuts",
+        "donut holes",
+        "krispy kreme",
+        "hostess donuts",
+        "powdered donuts",
+        "mini donuts",
+        "timbits"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "muffin",
+      "display": "Muffin",
+      "aliases": [
+        "muffins",
+        "blueberry muffin",
+        "banana bread",
+        "scone",
+        "mini muffins"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bagel",
+      "display": "Bagel",
+      "aliases": [
+        "bagels",
+        "cinnamon roll",
+        "honey bun",
+        "danish",
+        "pastry",
+        "toaster strudel",
+        "egg mcmuffin",
+        "breakfast sandwich"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "apple",
+      "display": "Apple",
+      "aliases": ["apples", "apple slices", "caramel apple"],
+      "pop": 3
+    },
+    {
+      "id": "banana",
+      "display": "Banana",
+      "aliases": ["bananas", "plantain chips", "banana chips"],
+      "pop": 3
+    },
+    {
+      "id": "grapes",
+      "display": "Grapes",
+      "aliases": ["grape", "frozen grapes"],
+      "pop": 3
+    },
+    {
+      "id": "orange",
+      "display": "Orange",
+      "aliases": [
+        "oranges",
+        "clementine",
+        "clementines",
+        "mandarin",
+        "tangerine",
+        "cuties",
+        "halos"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "berries",
+      "display": "Berries",
+      "aliases": ["blueberries", "raspberries", "blackberries"],
+      "pop": 3
+    },
+    {
+      "id": "watermelon",
+      "display": "Watermelon",
+      "aliases": ["melon", "cantaloupe"],
+      "pop": 3
+    },
+    {
+      "id": "peach",
+      "display": "Peach",
+      "aliases": ["peaches", "pear", "plum", "nectarine"],
+      "pop": 3
+    },
+    {
+      "id": "dried-fruit",
+      "display": "Dried fruit",
+      "aliases": [
+        "dried apricots",
+        "craisins",
+        "prunes",
+        "dates",
+        "fruit leather"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fruit-snacks",
+      "display": "Fruit snacks",
+      "aliases": [
+        "fruit snack",
+        "fruit roll up",
+        "fruit roll ups",
+        "fruit by the foot",
+        "gushers",
+        "welch's fruit snacks",
+        "scooby snacks",
+        "mott's"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "carrots",
+      "display": "Carrots",
+      "aliases": [
+        "baby carrots",
+        "carrot sticks",
+        "carrot",
+        "carrots and hummus",
+        "veggies",
+        "vegetables",
+        "cucumber",
+        "snap peas",
+        "veggie sticks",
+        "veggie tray"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hummus",
+      "display": "Hummus",
+      "aliases": [
+        "pita chips",
+        "pita",
+        "pita and hummus",
+        "ranch",
+        "dip",
+        "spinach dip"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cheese",
+      "display": "Cheese",
+      "aliases": [
+        "cheese stick",
+        "string cheese",
+        "cheese sticks",
+        "babybel",
+        "cheese cubes",
+        "cheese curds",
+        "cheese and crackers",
+        "charcuterie",
+        "charcuterie board",
+        "moon cheese"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "crackers",
+      "display": "Crackers",
+      "aliases": [
+        "ritz",
+        "ritz crackers",
+        "triscuits",
+        "wheat thins",
+        "saltines",
+        "peanut butter crackers",
+        "cracker",
+        "ritz bits"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chex-mix",
+      "display": "Chex Mix",
+      "aliases": [
+        "chex",
+        "puppy chow",
+        "muddy buddies",
+        "snack mix",
+        "gardettos"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pringles",
+      "display": "Pringles",
+      "aliases": ["pringle", "can of pringles"],
+      "pop": 3
+    },
+    {
+      "id": "fritos",
+      "display": "Fritos",
+      "aliases": [
+        "corn chips",
+        "frito",
+        "fritos and bean dip",
+        "sun chips",
+        "sunchips",
+        "tostitos",
+        "veggie straws",
+        "veggie chips"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pork-rinds",
+      "display": "Pork rinds",
+      "aliases": ["pork rind", "chicharrones", "pork scratchings"],
+      "pop": 3
+    },
+    {
+      "id": "protein-bar",
+      "display": "Protein bar",
+      "aliases": [
+        "protein bars",
+        "quest bar",
+        "rx bar",
+        "rxbar",
+        "energy bar",
+        "power bar",
+        "luna bar",
+        "larabar"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "protein-shake",
+      "display": "Protein shake",
+      "aliases": [
+        "protein drink",
+        "muscle milk",
+        "fairlife",
+        "core power",
+        "premier protein"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smoothie",
+      "display": "Smoothie",
+      "aliases": ["smoothies", "naked juice", "acai bowl"],
+      "pop": 3
+    },
+    {
+      "id": "milkshake",
+      "display": "Milkshake",
+      "aliases": [
+        "shake",
+        "milk shake",
+        "frosty",
+        "mcflurry",
+        "blizzard",
+        "malt",
+        "chocolate shake",
+        "root beer float",
+        "oreo shake"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slushie",
+      "display": "Slushie",
+      "aliases": [
+        "slushy",
+        "slurpee",
+        "icee",
+        "slush",
+        "sonic slush",
+        "snow cone",
+        "shaved ice",
+        "cherry limeade",
+        "sonic drink"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "juice",
+      "display": "Juice",
+      "aliases": [
+        "orange juice",
+        "oj",
+        "apple juice",
+        "cranberry juice",
+        "grape juice",
+        "fruit punch",
+        "kool aid",
+        "hi-c",
+        "sunny d",
+        "v8",
+        "tomato juice"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dr-pepper",
+      "display": "Dr Pepper",
+      "aliases": ["mr pibb"],
+      "pop": 3
+    },
+    {
+      "id": "pepsi",
+      "display": "Pepsi",
+      "aliases": ["diet pepsi", "pepsi max"],
+      "pop": 3
+    },
+    {
+      "id": "mountain-dew",
+      "display": "Mountain Dew",
+      "aliases": ["mtn dew", "mt dew", "baja blast", "code red", "mello yello"],
+      "pop": 3
+    },
+    {
+      "id": "sprite",
+      "display": "Sprite",
+      "aliases": ["7up", "7 up", "sierra mist", "starry", "lemon lime soda"],
+      "pop": 3
+    },
+    {
+      "id": "root-beer",
+      "display": "Root beer",
+      "aliases": ["a&w", "barq's", "cream soda", "mug root beer"],
+      "pop": 3
+    },
+    {
+      "id": "fanta",
+      "display": "Fanta",
+      "aliases": [
+        "orange soda",
+        "orange crush",
+        "sunkist",
+        "grape soda",
+        "jarritos",
+        "big red"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sparkling-water",
+      "display": "Sparkling water",
+      "aliases": [
+        "la croix",
+        "lacroix",
+        "bubly",
+        "seltzer",
+        "club soda",
+        "topo chico",
+        "perrier",
+        "san pellegrino",
+        "mineral water",
+        "liquid death",
+        "waterloo"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coconut-water",
+      "display": "Coconut water",
+      "aliases": ["vitamin water", "flavored water", "vita coco"],
+      "pop": 3
+    },
+    {
+      "id": "milk",
+      "display": "Milk",
+      "aliases": ["strawberry milk", "almond milk"],
+      "pop": 3
+    },
+    {
+      "id": "kombucha",
+      "display": "Kombucha",
+      "aliases": ["poppi", "olipop", "kefir"],
+      "pop": 3
+    },
+    {
+      "id": "boba",
+      "display": "Boba",
+      "aliases": ["bubble tea", "boba tea", "thai tea"],
+      "pop": 3
+    },
+    {
+      "id": "rice-krispies-treat",
+      "display": "Rice Krispies treat",
+      "aliases": ["rice krispie treat", "rice krispies", "rice crispy treat"],
+      "pop": 3
+    },
+    {
+      "id": "twinkies",
+      "display": "Twinkies",
+      "aliases": [
+        "twinkie",
+        "ho hos",
+        "ding dongs",
+        "zebra cakes",
+        "little debbie",
+        "oatmeal cream pie",
+        "swiss roll",
+        "hostess",
+        "cupcake",
+        "cupcakes",
+        "snack cakes",
+        "nutty buddy",
+        "cosmic brownie",
+        "snowball"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "brownies",
+      "display": "Brownies",
+      "aliases": ["brownie", "cake", "lemon bars", "cheesecake"],
+      "pop": 3
+    },
+    {
+      "id": "pie",
+      "display": "Pie",
+      "aliases": [
+        "apple pie",
+        "slice of pie",
+        "hand pie",
+        "mcdonalds apple pie",
+        "key lime pie",
+        "pecan pie"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fudge",
+      "display": "Fudge",
+      "aliases": [
+        "caramels",
+        "caramel",
+        "peanut brittle",
+        "praline",
+        "pralines"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cotton-candy",
+      "display": "Cotton candy",
+      "aliases": ["funnel cake", "churro", "churros", "kettle corn bag"],
+      "pop": 3
+    },
+    {
+      "id": "animal-crackers",
+      "display": "Animal crackers",
+      "aliases": [
+        "graham crackers",
+        "teddy grahams",
+        "nilla wafers",
+        "fig newtons",
+        "fig bar",
+        "animal cookies",
+        "circus animal cookies"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "peanut-butter",
+      "display": "Peanut butter",
+      "aliases": [
+        "peanut butter pretzels",
+        "nutella",
+        "pb pretzels",
+        "apple and peanut butter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cereal",
+      "display": "Cereal",
+      "aliases": ["dry cereal", "cheerios", "oatmeal", "overnight oats"],
+      "pop": 3
+    },
+    {
+      "id": "yogurt",
+      "display": "Yogurt",
+      "aliases": [
+        "gogurt",
+        "parfait",
+        "applesauce",
+        "apple sauce",
+        "pudding cup",
+        "jello"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hard-boiled-egg",
+      "display": "Hard boiled egg",
+      "aliases": [
+        "hard boiled eggs",
+        "boiled eggs",
+        "eggs",
+        "deviled eggs",
+        "scotch egg",
+        "boiled egg"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lunchables",
+      "display": "Lunchables",
+      "aliases": ["lunchable", "lunch meat", "ham", "deli meat", "cold cuts"],
+      "pop": 3
+    },
+    {
+      "id": "pickles",
+      "display": "Pickles",
+      "aliases": ["pickle", "pickle in a bag", "olives", "pickled eggs"],
+      "pop": 3
+    },
+    {
+      "id": "sushi",
+      "display": "Sushi",
+      "aliases": [
+        "gas station sushi",
+        "california roll",
+        "onigiri",
+        "rice ball",
+        "musubi",
+        "spam musubi"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pocky",
+      "display": "Pocky",
+      "aliases": [
+        "rice crackers",
+        "hello panda",
+        "shrimp chips",
+        "wasabi peas",
+        "ramune",
+        "japanese snacks",
+        "mochi",
+        "calpico",
+        "pocari sweat",
+        "melon pan",
+        "yan yan"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "boiled-peanuts",
+      "display": "Boiled peanuts",
+      "aliases": ["cajun peanuts", "hot boiled peanuts"],
+      "pop": 3
+    },
+    {
+      "id": "fish-and-chips",
+      "display": "Fish and chips",
+      "aliases": [
+        "fish sandwich",
+        "shrimp",
+        "lobster roll",
+        "clam chowder",
+        "mozzarella sticks",
+        "fried pickles"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "salad",
+      "display": "Salad",
+      "aliases": ["pasta salad", "potato salad", "snack wrap", "coleslaw"],
+      "pop": 3
+    },
+    {
+      "id": "beaver-nuggets",
+      "display": "Beaver Nuggets",
+      "aliases": [
+        "buc-ee's",
+        "buc ees",
+        "buc-ees beaver nuggets",
+        "brisket sandwich",
+        "brisket"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "non-alcoholic-beer",
+      "display": "Non-alcoholic beer",
+      "aliases": [
+        "na beer",
+        "near beer",
+        "root beer in a bottle",
+        "mocktail",
+        "non alcoholic beer",
+        "heineken zero"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "popsicle",
+      "display": "Popsicle",
+      "aliases": [
+        "popsicles",
+        "ice pop",
+        "freeze pop",
+        "otter pops",
+        "fudgesicle",
+        "creamsicle",
+        "drumstick"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": ["cold beer", "a beer at the end", "white claw"],
+      "pop": 4
+    },
+    {
+      "id": "ice",
+      "display": "Ice",
+      "aliases": ["cup of ice", "ice cubes", "crushed ice"],
+      "pop": 4
+    },
+    {
+      "id": "edamame",
+      "display": "Edamame",
+      "aliases": [
+        "roasted chickpeas",
+        "chickpeas",
+        "kale chips",
+        "rice cakes",
+        "rice cake",
+        "popcorners"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "samosa",
+      "display": "Samosa",
+      "aliases": [
+        "empanada",
+        "empanadas",
+        "spring roll",
+        "egg roll",
+        "dumplings",
+        "pierogi",
+        "kolache",
+        "pasty",
+        "meat pie",
+        "sausage kolache"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plain-bread",
+      "display": "Plain bread",
+      "aliases": [
+        "toast",
+        "bread",
+        "baguette",
+        "garlic bread",
+        "breadsticks",
+        "tortilla",
+        "dinner roll",
+        "avocado toast"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "honey-sticks",
+      "display": "Honey sticks",
+      "aliases": ["honey straws", "rock candy", "pixy stix", "honey"],
+      "pop": 4
+    },
+    {
+      "id": "gas-station-snacks",
+      "display": "Gas station snacks",
+      "aliases": [
+        "snacks",
+        "snack",
+        "gas station food",
+        "junk food",
+        "road snacks",
+        "whatever the gas station has"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dog-treats",
+      "display": "Dog treats",
+      "aliases": ["pup cup", "puppuccino", "dog biscuit"],
+      "pop": 4
+    },
+    {
+      "id": "tamales",
+      "display": "Tamales",
+      "aliases": [
+        "elote",
+        "street corn",
+        "corn on the cob",
+        "corn",
+        "hot tamales"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pasta",
+      "display": "Pasta",
+      "aliases": [
+        "mac and cheese",
+        "ramen",
+        "cup noodles",
+        "noodles",
+        "soup",
+        "chili"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vegemite-sandwich",
+      "display": "Vegemite sandwich",
+      "aliases": [
+        "anzac biscuit",
+        "digestives",
+        "hobnobs",
+        "irn bru",
+        "lucozade",
+        "ribena",
+        "penguin bar",
+        "maltesers",
+        "quavers",
+        "hula hoops",
+        "monster munch",
+        "walkers crisps"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hi-chew",
+      "display": "Hi-Chew",
+      "aliases": ["hi chews"],
+      "pop": 4
+    },
+    {
+      "id": "irn-bru",
+      "display": "Irn-Bru",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pop-tarts",
+      "display": "Pop-Tarts",
+      "aliases": ["pop tarts", "pop tart"],
+      "pop": 4
+    },
+    {
+      "id": "energy-drink",
+      "display": "Energy drink",
+      "aliases": [
+        "energy drinks",
+        "monster",
+        "monster energy",
+        "celsius",
+        "rockstar",
+        "5 hour energy",
+        "bang",
+        "alani",
+        "ghost energy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "takis",
+      "display": "Takis",
+      "aliases": ["taki", "takis fuego"],
+      "pop": 3
+    },
+    {
+      "id": "oreos",
+      "display": "Oreos",
+      "aliases": ["oreo", "double stuf"],
+      "pop": 2
+    },
+    {
+      "id": "3-musketeers",
+      "display": "3 Musketeers",
+      "aliases": ["three musketeers"],
+      "pop": 4
+    },
+    {
+      "id": "butterfinger",
+      "display": "Butterfinger",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "almond-joy",
+      "display": "Almond Joy",
+      "aliases": ["mounds"],
+      "pop": 4
+    },
+    {
+      "id": "payday",
+      "display": "PayDay",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "heath-bar",
+      "display": "Heath bar",
+      "aliases": ["100 grand"],
+      "pop": 4
+    },
+    {
+      "id": "baby-ruth",
+      "display": "Baby Ruth",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "crunch-bar",
+      "display": "Crunch bar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mars-bar",
+      "display": "Mars bar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "matcha",
+      "display": "Matcha",
+      "aliases": ["matcha latte"],
+      "pop": 4
+    },
+    {
+      "id": "chai",
+      "display": "Chai",
+      "aliases": ["chai latte"],
+      "pop": 4
+    },
+    {
+      "id": "burrito",
+      "display": "Burrito",
+      "aliases": ["breakfast burrito", "gas station burrito"],
+      "pop": 3
+    },
+    {
+      "id": "corn-dog",
+      "display": "Corn dog",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "taquitos",
+      "display": "Taquitos",
+      "aliases": ["taquito"],
+      "pop": 4
+    },
+    {
+      "id": "raisins",
+      "display": "Raisins",
+      "aliases": ["raisinets", "yogurt raisins"],
+      "pop": 4
+    },
+    {
+      "id": "celery",
+      "display": "Celery",
+      "aliases": ["celery sticks", "ants on a log"],
+      "pop": 4
+    },
+    {
+      "id": "smarties",
+      "display": "Smarties",
+      "aliases": ["sweet tarts", "sweetarts"],
+      "pop": 4
+    },
+    {
+      "id": "laffy-taffy",
+      "display": "Laffy Taffy",
+      "aliases": ["taffy", "saltwater taffy", "salt water taffy"],
+      "pop": 4
+    },
+    {
+      "id": "airheads",
+      "display": "Airheads",
+      "aliases": ["airhead"],
+      "pop": 4
+    },
+    {
+      "id": "tootsie-roll",
+      "display": "Tootsie Roll",
+      "aliases": ["tootsie rolls"],
+      "pop": 4
+    },
+    {
+      "id": "tim-tams",
+      "display": "Tim Tams",
+      "aliases": ["tim tam"],
+      "pop": 5
+    },
+    {
+      "id": "wine-gums",
+      "display": "Wine gums",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "jelly-babies",
+      "display": "Jelly babies",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "jaffa-cakes",
+      "display": "Jaffa Cakes",
+      "aliases": ["jaffa cake"],
+      "pop": 5
+    },
+    {
+      "id": "percy-pigs",
+      "display": "Percy Pigs",
+      "aliases": ["percy pig"],
+      "pop": 5
+    },
+    {
+      "id": "combos",
+      "display": "Combos",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cheez-its",
+      "display": "Cheez-Its",
+      "aliases": ["cheez its", "cheez it"],
+      "pop": 3
+    },
+    {
+      "id": "funyuns",
+      "display": "Funyuns",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bugles",
+      "display": "Bugles",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "smores",
+      "display": "S'mores",
+      "aliases": ["marshmallows", "marshmallow"],
+      "pop": 4
+    },
+    {
+      "id": "mango",
+      "display": "Mango",
+      "aliases": ["dried mango"],
+      "pop": 4
+    },
+    {
+      "id": "pineapple",
+      "display": "Pineapple",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cherries",
+      "display": "Cherries",
+      "aliases": ["cherry"],
+      "pop": 4
+    },
+    {
+      "id": "strawberries",
+      "display": "Strawberries",
+      "aliases": ["strawberry", "strawberries and cream"],
+      "pop": 3
+    },
+    {
+      "id": "almonds",
+      "display": "Almonds",
+      "aliases": ["smoked almonds"],
+      "pop": 3
+    },
+    {
+      "id": "peanuts",
+      "display": "Peanuts",
+      "aliases": ["honey roasted peanuts", "salted peanuts"],
+      "pop": 3
+    },
+    {
+      "id": "cashews",
+      "display": "Cashews",
+      "aliases": ["cashew"],
+      "pop": 3
+    },
+    {
+      "id": "pistachios",
+      "display": "Pistachios",
+      "aliases": ["pistachio"],
+      "pop": 3
+    },
+    {
+      "id": "hot-cheetos",
+      "display": "Hot Cheetos",
+      "aliases": ["flamin hot cheetos", "hot fries"],
+      "pop": 3
+    },
+    {
+      "id": "mentos",
+      "display": "Mentos",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "altoids",
+      "display": "Altoids",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tic-tacs",
+      "display": "Tic Tacs",
+      "aliases": ["tic tac"],
+      "pop": 4
+    },
+    {
+      "id": "croissant",
+      "display": "Croissant",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fried-chicken",
+      "display": "Fried chicken",
+      "aliases": ["wings"],
+      "pop": 4
+    },
+    {
+      "id": "onion-rings",
+      "display": "Onion rings",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "salami",
+      "display": "Salami",
+      "aliases": ["pepperoni"],
+      "pop": 4
+    },
+    {
+      "id": "seaweed-snacks",
+      "display": "Seaweed snacks",
+      "aliases": ["seaweed", "roasted seaweed"],
+      "pop": 4
+    },
+    {
+      "id": "ginger-ale",
+      "display": "Ginger ale",
+      "aliases": ["ginger beer"],
+      "pop": 4
+    },
+    {
+      "id": "capri-sun",
+      "display": "Capri Sun",
+      "aliases": ["juice box"],
+      "pop": 4
+    },
+    {
+      "id": "wine",
+      "display": "Wine",
+      "aliases": ["champagne"],
+      "pop": 4
+    },
+    {
+      "id": "hot-chocolate",
+      "display": "Hot chocolate",
+      "aliases": ["hot cocoa"],
+      "pop": 4
+    },
+    {
+      "id": "chocolate-milk",
+      "display": "Chocolate milk",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "arizona-iced-tea",
+      "display": "Arizona iced tea",
+      "aliases": ["arizona"],
+      "pop": 4
+    },
+    {
+      "id": "uncrustables",
+      "display": "Uncrustables",
+      "aliases": ["uncrustable"],
+      "pop": 4
+    },
+    {
+      "id": "pbandj",
+      "display": "PB&J",
+      "aliases": [
+        "pbj",
+        "peanut butter and jelly",
+        "peanut butter and jelly sandwich"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dippin-dots",
+      "display": "Dippin' Dots",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bacon",
+      "display": "Bacon",
+      "aliases": ["bacon jerky"],
+      "pop": 4
+    },
+    {
+      "id": "meatballs",
+      "display": "Meatballs",
+      "aliases": ["meatball sub"],
+      "pop": 5
+    },
+    {
+      "id": "yerba-mate",
+      "display": "Yerba mate",
+      "aliases": ["yerba", "guayaki"],
+      "pop": 4
+    },
+    {
+      "id": "yoo-hoo",
+      "display": "Yoo-hoo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cough-drops",
+      "display": "Cough drops",
+      "aliases": ["halls", "ricola"],
+      "pop": 5
+    },
+    {
+      "id": "peeps",
+      "display": "Peeps",
+      "aliases": [
+        "easter candy",
+        "candy corn",
+        "candy cane",
+        "cadbury egg",
+        "cadbury eggs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "squirt",
+      "display": "Squirt",
+      "aliases": ["fresca", "surge"],
+      "pop": 4
+    },
+    {
+      "id": "cheerwine",
+      "display": "Cheerwine",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "moon-pie",
+      "display": "Moon Pie",
+      "aliases": ["moonpie"],
+      "pop": 5
+    }
+  ]
+}

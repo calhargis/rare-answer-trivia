@@ -2,218 +2,1872 @@
   "id": "mx-0108",
   "text": "Name a well-known Miata weak spot or common issue",
   "tags": ["problems", "known-issues"],
+  "loose": true,
   "answers": [
     {
       "id": "crank-pulley-wobble",
       "display": "Crank pulley wobble",
-      "aliases": ["short nose crank", "crank keyway"],
+      "aliases": [
+        "short nose crank",
+        "crank keyway",
+        "crank pulley",
+        "crankshaft",
+        "crank",
+        "short nose crankshaft",
+        "crankshaft keyway",
+        "SNC",
+        "crank failure",
+        "crank nose",
+        "woodruff key"
+      ],
       "pop": 2,
       "note": "Early 1990–91 1.6 engines"
     },
     {
       "id": "sill-rust",
       "display": "Sill rust",
-      "aliases": ["rocker rust", "rust in the sills", "rust"],
-      "pop": 1
+      "aliases": [
+        "rocker rust",
+        "rust in the sills",
+        "rusty sills",
+        "rocker panels",
+        "rockers",
+        "rocker panel rust",
+        "sills",
+        "rusted rockers"
+      ],
+      "pop": 2
     },
     {
       "id": "rear-wheel-arch-rust",
       "display": "Rear wheel arch rust",
-      "aliases": ["wheel arch rust", "rear quarter rust"],
+      "aliases": [
+        "wheel arch rust",
+        "rear quarter rust",
+        "wheel arches",
+        "fender rust",
+        "wheel well rust",
+        "rear quarter panel",
+        "quarter panels",
+        "rear fender rust",
+        "rear arches",
+        "rear fenders rusting",
+        "rusted fenders",
+        "rusty fenders",
+        "fenders",
+        "wheel wells"
+      ],
       "pop": 2
     },
     {
       "id": "clogged-drain-tubes",
       "display": "Clogged drain tubes",
-      "aliases": ["drain tubes"],
+      "aliases": [
+        "drain tubes",
+        "clogged drains",
+        "drains",
+        "blocked drains",
+        "drain holes",
+        "soft top drains",
+        "rain rails",
+        "rain rail",
+        "drain plugs"
+      ],
       "pop": 2
     },
     {
       "id": "torn-rear-window",
       "display": "Torn rear window",
-      "aliases": ["rear window", "cracked rear window"],
+      "aliases": [
+        "rear window",
+        "cracked rear window",
+        "plastic rear window",
+        "plastic window",
+        "foggy rear window",
+        "yellowed rear window",
+        "vinyl window",
+        "cloudy rear window",
+        "back window"
+      ],
       "pop": 1
     },
     {
       "id": "leaking-soft-top",
       "display": "Leaking soft top",
-      "aliases": ["soft top leaks", "leaky top"],
+      "aliases": [
+        "soft top leaks",
+        "leaky top",
+        "leaks when it rains",
+        "roof leaks",
+        "leaky roof",
+        "water leaks",
+        "leaking roof",
+        "rain leaks",
+        "convertible top leaks"
+      ],
       "pop": 1
     },
     {
       "id": "pop-up-headlight-motor-failure",
       "display": "Pop-up headlight motor failure",
-      "aliases": ["headlight motors"],
+      "aliases": [
+        "headlight motors",
+        "pop up headlights",
+        "pop ups",
+        "headlights",
+        "headlight motor",
+        "headlights don't pop up",
+        "one headlight stuck",
+        "lazy headlight",
+        "sleepy eye",
+        "wink",
+        "headlight stuck",
+        "pop up motor",
+        "pop up motors",
+        "popup lights",
+        "popups stuck",
+        "stuck pop ups",
+        "popup stuck",
+        "pop ups don't work",
+        "one headlight up"
+      ],
       "pop": 2
     },
     {
       "id": "lifter-tick",
       "display": "Lifter tick",
-      "aliases": ["lifter noise", "ticking lifters"],
+      "aliases": [
+        "lifter noise",
+        "ticking lifters",
+        "lifters",
+        "HLA tick",
+        "HLA",
+        "HLAs",
+        "engine tick",
+        "ticking",
+        "hydraulic lifters",
+        "tapping noise",
+        "valve tick",
+        "noisy lifters"
+      ],
       "pop": 2
     },
     {
       "id": "valve-cover-gasket-leak",
       "display": "Valve cover gasket leak",
-      "aliases": ["valve cover leak"],
+      "aliases": [
+        "valve cover leak",
+        "valve cover",
+        "valve cover gasket",
+        "cam cover gasket",
+        "rocker cover gasket"
+      ],
       "pop": 2
     },
     {
       "id": "cam-angle-sensor-o-ring-leak",
       "display": "Cam angle sensor O-ring leak",
-      "aliases": ["CAS o-ring"],
+      "aliases": [
+        "CAS o-ring",
+        "CAS",
+        "cam angle sensor",
+        "CAS leak",
+        "CAS seal",
+        "cam angle sensor leak"
+      ],
       "pop": 4
     },
     {
       "id": "sloppy-shifter",
       "display": "Sloppy shifter",
-      "aliases": ["shifter bushings"],
+      "aliases": [
+        "shifter bushings",
+        "shifter",
+        "shifter boot",
+        "loose shifter",
+        "torn shifter boot",
+        "turret",
+        "shifter turret",
+        "turret oil",
+        "notchy shifter",
+        "shifter slop"
+      ],
       "pop": 3
     },
     {
       "id": "front-frame-rail-rust",
       "display": "Front frame rail rust",
-      "aliases": ["frame rail rust"],
+      "aliases": [
+        "frame rail rust",
+        "frame rails",
+        "frame rail",
+        "frame rust",
+        "rusty frame",
+        "chassis rails",
+        "front chassis legs",
+        "bent frame rails",
+        "crushed frame rails",
+        "frame"
+      ],
       "pop": 3,
       "note": "Mostly NB"
     },
     {
       "id": "fake-oil-pressure-gauge",
       "display": "Fake oil pressure gauge",
-      "aliases": ["oil gauge", "dummy oil gauge"],
+      "aliases": [
+        "oil gauge",
+        "dummy oil gauge",
+        "oil pressure gauge",
+        "fake gauge",
+        "fake oil gauge",
+        "oil pressure"
+      ],
       "pop": 4,
       "note": "NB gauge runs off a pressure switch, so it barely moves"
     },
     {
       "id": "cracked-radiator-end-tank",
       "display": "Cracked radiator end tank",
-      "aliases": ["plastic radiator", "radiator crack"],
+      "aliases": [
+        "plastic radiator",
+        "radiator crack",
+        "radiator",
+        "cracked radiator",
+        "bad radiator",
+        "leaking radiator",
+        "weak radiator"
+      ],
       "pop": 3
     },
     {
       "id": "cracked-coolant-expansion-tank",
       "display": "Cracked coolant expansion tank",
-      "aliases": ["expansion tank", "coolant tank"],
+      "aliases": [
+        "expansion tank",
+        "coolant tank",
+        "coolant expansion tank",
+        "overflow tank",
+        "coolant reservoir",
+        "coolant bottle",
+        "header tank"
+      ],
       "pop": 3,
       "note": "NC"
     },
     {
       "id": "nd1-transmission-failure",
       "display": "ND1 transmission failure",
-      "aliases": ["nd transmission", "nd gearbox"],
+      "aliases": [
+        "nd transmission",
+        "nd gearbox",
+        "transmission",
+        "gearbox",
+        "broken transmission",
+        "transmission failure",
+        "weak transmission",
+        "bad transmission",
+        "glass transmission",
+        "ND1 gearbox",
+        "5 speed transmission",
+        "five speed",
+        "6 speed transmission"
+      ],
       "pop": 3,
       "note": "Early ND cars"
     },
     {
       "id": "slow-power-windows",
       "display": "Slow power windows",
-      "aliases": ["window regulator"],
+      "aliases": [
+        "window regulator",
+        "power windows",
+        "slow windows",
+        "windows",
+        "window motor",
+        "window cables",
+        "window cable",
+        "broken window regulator",
+        "window crank"
+      ],
       "pop": 3
     },
     {
       "id": "power-antenna-failure",
       "display": "Power antenna failure",
-      "aliases": ["antenna"],
+      "aliases": [
+        "antenna",
+        "power antenna",
+        "broken antenna",
+        "antenna motor",
+        "antenna mast"
+      ],
       "pop": 4,
       "note": "NA"
     },
     {
       "id": "battery-box-rust",
       "display": "Battery box rust",
-      "aliases": ["trunk rust"],
+      "aliases": [
+        "trunk rust",
+        "battery tray rust",
+        "rust in the trunk",
+        "rusty trunk",
+        "boot rust",
+        "trunk floor rust"
+      ],
       "pop": 4,
       "note": "NA and NB keep the battery in the trunk"
     },
     {
       "id": "broken-interior-door-handle",
       "display": "Broken interior door handle",
-      "aliases": ["door handle"],
+      "aliases": [
+        "door handle",
+        "door handles",
+        "interior door handle",
+        "broken door handle",
+        "door pull"
+      ],
       "pop": 4
     },
     {
       "id": "heat-shield-rattle",
       "display": "Heat shield rattle",
-      "aliases": ["rattles"],
+      "aliases": ["rattles", "heat shield", "heat shields", "exhaust rattle"],
       "pop": 3
     },
     {
       "id": "thermostat-housing-leak",
       "display": "Thermostat housing leak",
-      "aliases": [],
+      "aliases": [
+        "thermostat",
+        "thermostat housing",
+        "stuck thermostat",
+        "thermostat gasket"
+      ],
       "pop": 4
     },
     {
       "id": "worn-seat-bolsters",
       "display": "Worn seat bolsters",
-      "aliases": ["seat bolsters"],
+      "aliases": [
+        "seat bolsters",
+        "seats",
+        "worn seats",
+        "torn seats",
+        "ripped seats",
+        "seat wear",
+        "leather seats",
+        "seat foam"
+      ],
       "pop": 3
     },
     {
       "id": "oil-starvation-on-track",
       "display": "Oil starvation on track",
-      "aliases": ["oil starvation"],
+      "aliases": [
+        "oil starvation",
+        "oil pickup",
+        "oil pan",
+        "low oil in corners"
+      ],
       "pop": 3
     },
     {
       "id": "grinding-second-or-third-gear",
       "display": "Grinding second or third gear",
-      "aliases": ["synchro wear", "synchros", "gear grind"],
+      "aliases": [
+        "synchro wear",
+        "synchros",
+        "gear grind",
+        "second gear",
+        "third gear",
+        "grinding gears",
+        "2nd gear grind",
+        "3rd gear",
+        "worn synchros",
+        "2nd gear",
+        "second gear grind"
+      ],
       "pop": 3
     },
     {
       "id": "clutch-slave-leak",
       "display": "Clutch slave leak",
-      "aliases": ["slave cylinder"],
+      "aliases": [
+        "slave cylinder",
+        "slave",
+        "clutch slave",
+        "clutch slave cylinder",
+        "clutch hydraulics",
+        "clutch master cylinder",
+        "clutch master",
+        "leaking slave cylinder"
+      ],
       "pop": 3
     },
     {
       "id": "seized-brake-calipers",
       "display": "Seized brake calipers",
-      "aliases": ["sticking calipers"],
+      "aliases": [
+        "sticking calipers",
+        "brake calipers",
+        "calipers",
+        "stuck calipers",
+        "sticky calipers",
+        "brakes",
+        "sticking brakes",
+        "rear calipers",
+        "caliper slide pins"
+      ],
       "pop": 3
     },
     {
       "id": "weak-ac",
       "display": "Weak AC",
-      "aliases": ["ac failure"],
+      "aliases": [
+        "ac failure",
+        "AC",
+        "air conditioning",
+        "AC compressor",
+        "no AC",
+        "AC doesn't work",
+        "AC leak",
+        "broken AC"
+      ],
       "pop": 3
     },
     {
       "id": "wet-carpets",
       "display": "Wet carpets",
-      "aliases": ["water in the footwells", "wet floor"],
+      "aliases": [
+        "water in the footwells",
+        "wet floor",
+        "wet carpet",
+        "wet floors",
+        "puddle in the footwell",
+        "wet interior",
+        "soaked carpet"
+      ],
       "pop": 2
     },
     {
       "id": "wind-noise",
       "display": "Wind noise",
-      "aliases": [],
+      "aliases": [
+        "noisy",
+        "loud",
+        "road noise",
+        "noise",
+        "loud at highway speed",
+        "cabin noise",
+        "too loud"
+      ],
       "pop": 2
     },
     {
       "id": "squeaks-and-rattles",
       "display": "Squeaks and rattles",
-      "aliases": ["squeaks"],
+      "aliases": [
+        "squeaks",
+        "interior rattles",
+        "squeaky interior",
+        "dash rattle",
+        "creaks",
+        "squeaky"
+      ],
       "pop": 2
     },
     {
       "id": "cowl-shake",
       "display": "Cowl shake",
-      "aliases": ["scuttle shake", "body flex"],
+      "aliases": [
+        "scuttle shake",
+        "body flex",
+        "chassis flex",
+        "chassis flexing",
+        "flexible chassis",
+        "cowl flex",
+        "cowl",
+        "floppy chassis",
+        "body roll"
+      ],
       "pop": 3
     },
     {
       "id": "power-steering-rack-leak",
       "display": "Power steering rack leak",
-      "aliases": ["steering rack leak"],
+      "aliases": [
+        "steering rack leak",
+        "power steering",
+        "power steering leak",
+        "steering rack",
+        "power steering pump",
+        "power steering fluid leak"
+      ],
       "pop": 3
     },
     {
       "id": "rear-window-zipper-failure",
       "display": "Rear window zipper failure",
-      "aliases": ["zipper"],
+      "aliases": [
+        "zipper",
+        "broken zipper",
+        "rear window zipper",
+        "window zipper"
+      ],
       "pop": 4,
       "note": "NA zip-out vinyl rear window"
+    },
+    {
+      "id": "rust",
+      "display": "Rust",
+      "aliases": [
+        "rusts",
+        "rusting",
+        "body rust",
+        "corrosion",
+        "rusty",
+        "rust everywhere",
+        "rusty body"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "not-enough-power",
+      "display": "Not enough power",
+      "aliases": [
+        "slow",
+        "underpowered",
+        "no power",
+        "lack of power",
+        "power",
+        "low horsepower",
+        "horsepower",
+        "no torque",
+        "weak engine",
+        "not fast",
+        "too slow",
+        "very slow",
+        "slow car",
+        "acceleration"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "small-cabin",
+      "display": "Small cabin",
+      "aliases": [
+        "cramped",
+        "no legroom",
+        "too small",
+        "tall people don't fit",
+        "leg room",
+        "no space",
+        "headroom",
+        "small interior",
+        "tight interior",
+        "tiny",
+        "tiny interior",
+        "cramped interior",
+        "cramped cabin",
+        "not enough room",
+        "comfort",
+        "uncomfortable"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "oil-leaks",
+      "display": "Oil leaks",
+      "aliases": [
+        "oil leak",
+        "leaking oil",
+        "leaks oil",
+        "leaks",
+        "engine leaks",
+        "engine leak",
+        "engine"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "overheating",
+      "display": "Overheating",
+      "aliases": [
+        "cooling system",
+        "overheats",
+        "runs hot",
+        "cooling",
+        "engine overheating"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "small-trunk",
+      "display": "Small trunk",
+      "aliases": [
+        "trunk space",
+        "no storage",
+        "tiny trunk",
+        "storage",
+        "no trunk space",
+        "cargo space",
+        "trunk",
+        "boot space"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "convertible top",
+        "ragtop",
+        "the roof",
+        "soft top tears",
+        "torn soft top",
+        "ripped top",
+        "torn top",
+        "top"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "head-gasket",
+      "display": "Head gasket",
+      "aliases": ["blown head gasket", "head gasket failure"],
+      "pop": 2
+    },
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": [
+        "clutch wear",
+        "worn clutch",
+        "weak clutch",
+        "slipping clutch",
+        "clutch failure",
+        "burnt clutch"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coil-packs",
+      "display": "Coil packs",
+      "aliases": [
+        "coil pack",
+        "coils",
+        "ignition coils",
+        "ignition coil",
+        "coil pack failure",
+        "bad coils",
+        "misfire",
+        "misfires"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "timing-belt",
+      "display": "Timing belt",
+      "aliases": [
+        "timing belt failure",
+        "timing belt snaps",
+        "timing belt change",
+        "old timing belt"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "suspension-bushings",
+      "display": "Suspension bushings",
+      "aliases": [
+        "bushings",
+        "worn bushings",
+        "old bushings",
+        "bushes",
+        "control arm bushings",
+        "suspension",
+        "worn suspension",
+        "shocks"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "differential",
+      "display": "Differential",
+      "aliases": [
+        "diff",
+        "viscous LSD",
+        "1.6 diff",
+        "weak diff",
+        "rear end",
+        "rear diff",
+        "6 inch diff",
+        "blown diff",
+        "weak 1.6 diff"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": [
+        "dead battery",
+        "battery dies",
+        "weak battery",
+        "trunk battery",
+        "AGM battery",
+        "parasitic drain",
+        "battery drain"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coolant-leaks",
+      "display": "Coolant leaks",
+      "aliases": [
+        "coolant leak",
+        "leaking coolant",
+        "coolant",
+        "coolant crossover pipe",
+        "crossover pipe",
+        "coolant pipe"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": ["leaking water pump", "water pump failure"],
+      "pop": 2
+    },
+    {
+      "id": "safety",
+      "display": "Safety",
+      "aliases": [
+        "no airbags",
+        "unsafe",
+        "crash safety",
+        "poor crash protection",
+        "no roll bar",
+        "no rollover protection",
+        "not safe",
+        "crumple zone",
+        "dangerous"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coolant-reroute",
+      "display": "Coolant reroute",
+      "aliases": [
+        "number 4 cylinder runs hot",
+        "cylinder 4",
+        "rear cylinder cooling",
+        "cooling flow",
+        "cylinder 4 cooling"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "heater-hoses",
+      "display": "Heater hoses",
+      "aliases": [
+        "heater hose",
+        "coolant hoses",
+        "hoses",
+        "radiator hoses",
+        "radiator hose",
+        "rear heater hose"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "heater-core",
+      "display": "Heater core",
+      "aliases": ["leaking heater core"],
+      "pop": 3
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": [
+        "rear main",
+        "RMS leak",
+        "rear main seal leak",
+        "rear crankshaft seal"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "front-main-seal",
+      "display": "Front main seal",
+      "aliases": [
+        "front crank seal",
+        "crank seal",
+        "camshaft seals",
+        "cam seals",
+        "cam seal"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "oil-pump",
+      "display": "Oil pump",
+      "aliases": [
+        "oil pump gears",
+        "oil pump failure",
+        "weak oil pump",
+        "oil pump gear"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "connecting-rods",
+      "display": "Connecting rods",
+      "aliases": [
+        "weak rods",
+        "rods",
+        "bent rods",
+        "bent rod",
+        "stock rods",
+        "thrown rod",
+        "rod bearings",
+        "spun bearing"
+      ],
+      "pop": 3,
+      "note": "Weak link on turbo builds"
+    },
+    {
+      "id": "exhaust-manifold-crack",
+      "display": "Exhaust manifold crack",
+      "aliases": [
+        "cracked exhaust manifold",
+        "exhaust manifold",
+        "cracked manifold",
+        "cracked header",
+        "manifold crack"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ball-joints",
+      "display": "Ball joints",
+      "aliases": [
+        "lower ball joints",
+        "upper ball joints",
+        "ball joint",
+        "worn ball joints"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": [
+        "wheel bearing",
+        "hub bearings",
+        "front hubs",
+        "wheel hub",
+        "hubs",
+        "wheel hubs",
+        "bad wheel bearing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coil-spring-failure",
+      "display": "Coil spring failure",
+      "aliases": [
+        "broken springs",
+        "broken spring",
+        "rusted springs",
+        "coil springs",
+        "snapped spring",
+        "springs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bump-stops",
+      "display": "Bump stops",
+      "aliases": ["bump stop", "bottoming out", "riding on the bump stops"],
+      "pop": 3
+    },
+    {
+      "id": "too-much-wheel-gap",
+      "display": "Too much wheel gap",
+      "aliases": [
+        "ride height",
+        "wheel gap",
+        "fender gap",
+        "sagging suspension",
+        "monster truck ride height"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seized-alignment-bolts",
+      "display": "Seized alignment bolts",
+      "aliases": [
+        "alignment bolts",
+        "seized bolts",
+        "eccentric bolts",
+        "seized suspension bolts",
+        "rusted bolts",
+        "stuck bolts",
+        "alignment"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sway-bar-end-links",
+      "display": "Sway bar end links",
+      "aliases": [
+        "end links",
+        "sway bar links",
+        "sway bar",
+        "drop links",
+        "sway bar mounts",
+        "anti roll bar links"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "front-suspension-clunk",
+      "display": "Front suspension clunk",
+      "aliases": [
+        "clunks",
+        "clunking",
+        "clunk",
+        "suspension noise",
+        "suspension clunk"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stuck-convertible-latch",
+      "display": "Stuck convertible latch",
+      "aliases": [
+        "top latch",
+        "soft top latch",
+        "latches",
+        "latch",
+        "header latch",
+        "roof latch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "weatherstripping",
+      "display": "Weatherstripping",
+      "aliases": [
+        "weather stripping",
+        "door seals",
+        "seals",
+        "window seals",
+        "weather strip",
+        "rubber seals",
+        "leaking door seals",
+        "leaking windows"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "faded-paint",
+      "display": "Faded paint",
+      "aliases": [
+        "paint",
+        "clear coat",
+        "peeling clear coat",
+        "soft paint",
+        "thin paint",
+        "paint fade",
+        "clearcoat failure",
+        "paint chips",
+        "stone chips",
+        "paint peeling",
+        "peeling paint",
+        "chipped paint"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tonneau-cover-clips",
+      "display": "Tonneau cover clips",
+      "aliases": ["tonneau cover", "tonneau clips", "boot cover clips"],
+      "pop": 3
+    },
+    {
+      "id": "cracked-dashboard",
+      "display": "Cracked dashboard",
+      "aliases": [
+        "dash",
+        "cracked dash",
+        "dashboard",
+        "dash cracks",
+        "sticky dash",
+        "warped dash"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "eyeball-vents",
+      "display": "Eyeball vents",
+      "aliases": [
+        "vents",
+        "air vents",
+        "loose vents",
+        "vent rings",
+        "broken vents"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cup-holders",
+      "display": "Cup holders",
+      "aliases": ["cupholder", "no cup holders", "bad cup holders"],
+      "pop": 3
+    },
+    {
+      "id": "infotainment-glitches",
+      "display": "Infotainment glitches",
+      "aliases": [
+        "infotainment",
+        "ghost touch",
+        "touchscreen",
+        "screen",
+        "Mazda Connect",
+        "infotainment screen",
+        "touch screen ghosting",
+        "screen ghosting",
+        "infotainment system"
+      ],
+      "pop": 3,
+      "note": "ND"
+    },
+    {
+      "id": "bad-stereo",
+      "display": "Bad stereo",
+      "aliases": [
+        "radio",
+        "stereo",
+        "speakers",
+        "bad speakers",
+        "sound system",
+        "weak speakers",
+        "headrest speakers"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "power-retractable-hardtop-failure",
+      "display": "Power retractable hardtop failure",
+      "aliases": [
+        "PRHT",
+        "power hardtop",
+        "retractable hardtop",
+        "hardtop motor",
+        "folding hardtop",
+        "PRHT motor",
+        "RF roof",
+        "roof motor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seat-belt-guide",
+      "display": "Seat belt guide",
+      "aliases": [
+        "seat belts",
+        "seatbelt",
+        "seatbelts",
+        "seat belt noise",
+        "slow seat belt",
+        "seat belt retractor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "idle-surge",
+      "display": "Idle surge",
+      "aliases": [
+        "rough idle",
+        "bad idle",
+        "idle",
+        "high idle",
+        "hunting idle",
+        "stalling",
+        "idle problems",
+        "surging idle"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "idle-air-control-valve",
+      "display": "Idle air control valve",
+      "aliases": ["IACV", "ISC valve", "idle valve"],
+      "pop": 3
+    },
+    {
+      "id": "mass-airflow-sensor",
+      "display": "Mass airflow sensor",
+      "aliases": ["MAF", "MAF sensor", "air flow meter", "AFM"],
+      "pop": 3
+    },
+    {
+      "id": "crank-position-sensor",
+      "display": "Crank position sensor",
+      "aliases": ["crank sensor", "crank angle sensor", "crank trigger"],
+      "pop": 3
+    },
+    {
+      "id": "oxygen-sensor",
+      "display": "Oxygen sensor",
+      "aliases": ["O2 sensor", "O2 sensors", "check engine light", "CEL"],
+      "pop": 3
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat", "clogged cat", "catalytic converter theft"],
+      "pop": 3
+    },
+    {
+      "id": "fender-liner-mud-traps",
+      "display": "Fender liner mud traps",
+      "aliases": [
+        "leaves in the fenders",
+        "dirt in the wheel wells",
+        "mud in the arches",
+        "debris behind fender liner",
+        "blocked sill drains"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "snap-oversteer",
+      "display": "Snap oversteer",
+      "aliases": [
+        "oversteer",
+        "tail happy",
+        "easy to spin",
+        "spins",
+        "slippery in the rain",
+        "bad in the rain",
+        "spin out",
+        "spinning out"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "terrible-in-snow",
+      "display": "Terrible in snow",
+      "aliases": [
+        "bad in snow",
+        "winter driving",
+        "snow",
+        "winter",
+        "rear wheel drive in snow",
+        "no traction"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hard-to-see-in-traffic",
+      "display": "Hard to see in traffic",
+      "aliases": [
+        "hard to see",
+        "nobody sees you",
+        "trucks can't see you",
+        "other drivers don't see you",
+        "blind spots",
+        "blind spot",
+        "too low",
+        "visibility"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "easy-to-steal-or-break-into",
+      "display": "Easy to steal or break into",
+      "aliases": [
+        "theft",
+        "break-ins",
+        "slashed top",
+        "slashed soft top",
+        "cut soft top",
+        "security",
+        "easy to break into"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "weak-brakes",
+      "display": "Weak brakes",
+      "aliases": [
+        "small brakes",
+        "tiny brakes",
+        "weak stock brakes",
+        "brake fade",
+        "1.6 brakes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stiff-clutch-pedal",
+      "display": "Stiff clutch pedal",
+      "aliases": [
+        "sticky clutch pedal",
+        "clutch pedal",
+        "clutch pedal squeak",
+        "squeaky clutch",
+        "clutch pedal bracket"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "worn-shocks",
+      "display": "Worn shocks",
+      "aliases": [
+        "shock absorbers",
+        "blown shocks",
+        "dampers",
+        "leaking shocks",
+        "bad shocks",
+        "struts",
+        "shock mounts",
+        "top hats"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pilot-bearing",
+      "display": "Pilot bearing",
+      "aliases": [
+        "input shaft bearing",
+        "throwout bearing",
+        "release bearing",
+        "transmission bearing",
+        "throw out bearing",
+        "transmission noise"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "transmission-leak",
+      "display": "Transmission leak",
+      "aliases": [
+        "gearbox leak",
+        "transmission fluid leak",
+        "leaking transmission",
+        "shift rail seal",
+        "tailshaft seal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "diff-leak",
+      "display": "Diff leak",
+      "aliases": [
+        "leaking diff",
+        "differential leak",
+        "axle seals",
+        "axle seal",
+        "diff seals",
+        "diff fluid leak"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cv-boots",
+      "display": "CV boots",
+      "aliases": [
+        "CV axle",
+        "axles",
+        "axle",
+        "CV joint",
+        "torn CV boot",
+        "half shafts",
+        "driveshaft",
+        "axle clunk"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ppf-bushings",
+      "display": "PPF bushings",
+      "aliases": [
+        "PPF",
+        "power plant frame",
+        "diff bushings",
+        "diff mounts",
+        "subframe bushings"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "motor-mounts",
+      "display": "Motor mounts",
+      "aliases": [
+        "engine mounts",
+        "engine mount",
+        "motor mount",
+        "worn engine mounts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-proportioning-valve",
+      "display": "Brake proportioning valve",
+      "aliases": ["proportioning valve", "prop valve", "rear brake bias"],
+      "pop": 4
+    },
+    {
+      "id": "brake-master-cylinder",
+      "display": "Brake master cylinder",
+      "aliases": ["master cylinder", "brake booster", "spongy brake pedal"],
+      "pop": 4
+    },
+    {
+      "id": "parking-brake",
+      "display": "Parking brake",
+      "aliases": [
+        "handbrake",
+        "e-brake",
+        "emergency brake",
+        "hand brake cable",
+        "weak handbrake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rusty-brake-lines",
+      "display": "Rusty brake lines",
+      "aliases": [
+        "brake lines",
+        "brake line",
+        "brake line rust",
+        "hard lines",
+        "fuel line rust"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "door-hinge-squeak",
+      "display": "Door hinge squeak",
+      "aliases": [
+        "door hinges",
+        "sagging doors",
+        "door alignment",
+        "door creak",
+        "door check",
+        "doors"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "door-window-rattle",
+      "display": "Door window rattle",
+      "aliases": [
+        "loose windows",
+        "window rattle",
+        "rattling windows",
+        "window bushings",
+        "windows rattle",
+        "window alignment"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-deck-rust",
+      "display": "Rear deck rust",
+      "aliases": ["deck rust", "parcel shelf rust", "rust under the carpet"],
+      "pop": 4
+    },
+    {
+      "id": "windshield-frame-rust",
+      "display": "Windshield frame rust",
+      "aliases": [
+        "windshield rust",
+        "windscreen frame rust",
+        "windshield surround",
+        "cracked windshield",
+        "windshield"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "floor-pan-rust",
+      "display": "Floor pan rust",
+      "aliases": [
+        "floor rust",
+        "floorpan",
+        "rusty floors",
+        "rusted floor",
+        "holes in the floor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-subframe-rust",
+      "display": "Rear subframe rust",
+      "aliases": [
+        "subframe",
+        "subframe rust",
+        "rusty subframe",
+        "control arm rust",
+        "rusty control arms"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-filler-neck-rust",
+      "display": "Fuel filler neck rust",
+      "aliases": [
+        "filler neck",
+        "fuel filler neck",
+        "gas door",
+        "fuel door",
+        "fuel tank rust",
+        "fuel lid",
+        "fuel door cable"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tail-light-moisture",
+      "display": "Tail light moisture",
+      "aliases": [
+        "condensation in tail lights",
+        "tail lights",
+        "tail light gasket",
+        "tail light seals",
+        "taillight leak"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hazy-headlight-lenses",
+      "display": "Hazy headlight lenses",
+      "aliases": [
+        "foggy headlights",
+        "cloudy headlights",
+        "yellow headlights",
+        "hazy headlights",
+        "headlight lenses"
+      ],
+      "pop": 4,
+      "note": "NB and later"
+    },
+    {
+      "id": "third-brake-light-leak",
+      "display": "Third brake light leak",
+      "aliases": [
+        "third brake light",
+        "brake light leak",
+        "high mount brake light",
+        "brake light gasket"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "led-daytime-running-lights",
+      "display": "LED daytime running lights",
+      "aliases": [
+        "LED DRL",
+        "daytime running lights",
+        "DRL",
+        "daytime running light",
+        "burnt out DRL"
+      ],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "headlight-retractor-boots",
+      "display": "Headlight retractor boots",
+      "aliases": [
+        "retractor bushing",
+        "headlight bushings",
+        "headlight motor bushing",
+        "headlight linkage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sun-visors",
+      "display": "Sun visors",
+      "aliases": ["sun visor", "floppy visor", "broken sun visor"],
+      "pop": 4
+    },
+    {
+      "id": "glovebox-latch",
+      "display": "Glovebox latch",
+      "aliases": [
+        "glove box",
+        "glovebox",
+        "glove box latch",
+        "center console lid",
+        "console latch",
+        "center console"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel-wear",
+      "display": "Steering wheel wear",
+      "aliases": [
+        "worn steering wheel",
+        "steering wheel",
+        "peeling steering wheel",
+        "shift knob wear",
+        "shift knob",
+        "sticky steering wheel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "airbag-light",
+      "display": "Airbag light",
+      "aliases": [
+        "airbag",
+        "airbag warning light",
+        "SRS light",
+        "airbag clock spring",
+        "Takata airbag recall",
+        "airbag recall",
+        "clock spring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["fuel pump recall", "weak fuel pump", "fuel filter"],
+      "pop": 4
+    },
+    {
+      "id": "rev-hang",
+      "display": "Rev hang",
+      "aliases": ["throttle lag", "throttle response", "jerky throttle"],
+      "pop": 4
+    },
+    {
+      "id": "vvt-failure",
+      "display": "VVT failure",
+      "aliases": [
+        "VVT",
+        "VVT actuator",
+        "VVT solenoid",
+        "variable valve timing",
+        "OCV",
+        "S-VT"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "swirl-flaps",
+      "display": "Swirl flaps",
+      "aliases": [
+        "VTCS",
+        "VICS",
+        "intake flaps",
+        "tumble valves",
+        "intake butterfly screws",
+        "VTCS butterflies"
+      ],
+      "pop": 4,
+      "note": "Plates in some NB and NC intakes"
+    },
+    {
+      "id": "timing-chain-tensioner",
+      "display": "Timing chain tensioner",
+      "aliases": ["timing chain", "chain tensioner"],
+      "pop": 4
+    },
+    {
+      "id": "oil-consumption",
+      "display": "Oil consumption",
+      "aliases": [
+        "burns oil",
+        "burning oil",
+        "uses oil",
+        "piston rings",
+        "blue smoke",
+        "smoke"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "carbon-buildup",
+      "display": "Carbon buildup",
+      "aliases": ["carbon", "carbon deposits", "dirty intake valves"],
+      "pop": 4
+    },
+    {
+      "id": "mazdaspeed-turbo-failure",
+      "display": "Mazdaspeed turbo failure",
+      "aliases": ["turbo", "turbo seals", "Mazdaspeed turbo", "stock turbo"],
+      "pop": 4
+    },
+    {
+      "id": "accessory-belt-squeal",
+      "display": "Accessory belt squeal",
+      "aliases": [
+        "belt squeal",
+        "squealing belt",
+        "belts",
+        "alternator belt",
+        "squeaky belt",
+        "alternator"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nd2-steering-clunk",
+      "display": "ND2 steering clunk",
+      "aliases": [
+        "steering clunk",
+        "steering",
+        "steering column",
+        "electric steering",
+        "vague steering"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stripped-plastic-undertray-clips",
+      "display": "Stripped plastic undertray clips",
+      "aliases": [
+        "undertray",
+        "plastic clips",
+        "broken clips",
+        "splash shield",
+        "trim clips",
+        "under tray",
+        "missing undertray",
+        "brittle plastic"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jacking-point-damage",
+      "display": "Jacking point damage",
+      "aliases": [
+        "jack points",
+        "pinch welds",
+        "crushed pinch weld",
+        "pinch weld",
+        "jacking points"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "poor-highway-gearing",
+      "display": "Poor highway gearing",
+      "aliases": [
+        "high rpm on the highway",
+        "no sixth gear",
+        "5 speed",
+        "gearing",
+        "high revs on highway",
+        "short gearing",
+        "gas mileage",
+        "fuel economy",
+        "mpg"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "no-spare-tire",
+      "display": "No spare tire",
+      "aliases": [
+        "spare tire",
+        "flat tire",
+        "tires",
+        "tire wear",
+        "uneven tire wear"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "low-ground-clearance",
+      "display": "Low ground clearance",
+      "aliases": [
+        "ground clearance",
+        "scrapes",
+        "scraping",
+        "speed bumps",
+        "front lip scrapes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brittle-wiring",
+      "display": "Brittle wiring",
+      "aliases": [
+        "wiring",
+        "electrical",
+        "electrical issues",
+        "wiring harness",
+        "bad ground",
+        "bad grounds",
+        "electronics"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "previous-owner-mods",
+      "display": "Previous owner mods",
+      "aliases": [
+        "previous owners",
+        "bad mods",
+        "previous owner",
+        "abused cars",
+        "bad modifications"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-prices",
+      "display": "Hardtop prices",
+      "aliases": [
+        "expensive hardtop",
+        "hardtop",
+        "overpriced hardtops",
+        "parts prices",
+        "parts availability",
+        "discontinued parts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "water-in-the-trunk",
+      "display": "Water in the trunk",
+      "aliases": ["trunk leak", "wet trunk", "trunk seal"],
+      "pop": 4
+    },
+    {
+      "id": "baggy-headliner",
+      "display": "Baggy headliner",
+      "aliases": ["headliner", "hardtop headliner", "sagging headliner"],
+      "pop": 5
+    },
+    {
+      "id": "clutch-line",
+      "display": "Clutch line",
+      "aliases": ["clutch hose", "clutch hydraulic line"],
+      "pop": 5
+    },
+    {
+      "id": "coolant-temp-gauge-deadband",
+      "display": "Coolant temp gauge deadband",
+      "aliases": [
+        "temp gauge",
+        "temperature gauge",
+        "coolant gauge",
+        "inaccurate temp gauge"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "cruise-control-vacuum-actuator",
+      "display": "Cruise control vacuum actuator",
+      "aliases": ["cruise control"],
+      "pop": 5
+    },
+    {
+      "id": "horn-failure",
+      "display": "Horn failure",
+      "aliases": ["horn", "weak horn"],
+      "pop": 5
+    },
+    {
+      "id": "speedometer-cable",
+      "display": "Speedometer cable",
+      "aliases": [
+        "speedometer",
+        "speedo cable",
+        "broken speedometer",
+        "odometer",
+        "broken odometer"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "wiper-linkage",
+      "display": "Wiper linkage",
+      "aliases": ["wipers", "windshield wipers", "wiper motor"],
+      "pop": 5
+    },
+    {
+      "id": "heater-control-panel-lights",
+      "display": "Heater control panel lights",
+      "aliases": [
+        "climate control lights",
+        "dash lights",
+        "clock",
+        "HVAC controls",
+        "burnt out dash bulbs"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "backup-light-switch",
+      "display": "Backup light switch",
+      "aliases": [
+        "reverse light switch",
+        "reverse lights",
+        "neutral switch",
+        "reverse switch leak"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "loose-harmonic-balancer",
+      "display": "Loose harmonic balancer",
+      "aliases": ["harmonic balancer", "crank bolt", "damper pulley"],
+      "pop": 5
+    },
+    {
+      "id": "exhaust-rust",
+      "display": "Exhaust rust",
+      "aliases": [
+        "exhaust",
+        "exhaust leak",
+        "muffler",
+        "rusted exhaust",
+        "rusty muffler"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stiff-ride",
+      "display": "Stiff ride",
+      "aliases": ["bumpy ride", "rough ride", "harsh ride"],
+      "pop": 4
+    },
+    {
+      "id": "hard-to-get-in-and-out-of",
+      "display": "Hard to get in and out of",
+      "aliases": [
+        "hard to get into",
+        "hard to get out of",
+        "getting in and out",
+        "low to the ground",
+        "seat height",
+        "low seats"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pcv-valve",
+      "display": "PCV valve",
+      "aliases": ["pcv", "pcv hose", "clogged pcv valve"],
+      "pop": 4
     }
   ]
 }

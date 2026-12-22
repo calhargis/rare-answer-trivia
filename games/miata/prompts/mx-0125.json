@@ -2,119 +2,241 @@
   "id": "mx-0125",
   "text": "Name a cost of owning a Miata",
   "tags": ["ownership", "costs"],
+  "loose": true,
   "answers": [
     {
       "id": "insurance",
       "display": "Insurance",
-      "aliases": [],
+      "aliases": ["car insurance", "insurance premium", "full coverage"],
       "pop": 1
     },
     {
       "id": "gas",
       "display": "Gas",
-      "aliases": ["fuel", "petrol", "gasoline"],
+      "aliases": [
+        "fuel",
+        "petrol",
+        "gasoline",
+        "gas money",
+        "fill ups",
+        "filling up",
+        "gas bill",
+        "fuel costs",
+        "gas prices",
+        "fuel prices",
+        "mpg",
+        "gas mileage",
+        "range"
+      ],
       "pop": 1
     },
     {
       "id": "registration",
       "display": "Registration",
-      "aliases": ["tags", "license plates"],
+      "aliases": [
+        "tags",
+        "license plates",
+        "DMV",
+        "DMV fees",
+        "tabs",
+        "plates",
+        "license fees",
+        "registration renewal",
+        "rego"
+      ],
       "pop": 1
     },
     {
       "id": "tires",
       "display": "Tires",
-      "aliases": [],
+      "aliases": [
+        "new tires",
+        "summer tires",
+        "tyres",
+        "rubber",
+        "set of tires",
+        "tire replacement",
+        "tires every year",
+        "all season tires",
+        "performance tires"
+      ],
       "pop": 1
     },
     {
       "id": "oil-changes",
       "display": "Oil changes",
-      "aliases": ["oil"],
+      "aliases": [
+        "oil",
+        "oil change",
+        "motor oil",
+        "oil and filter",
+        "synthetic oil"
+      ],
       "pop": 1
     },
     {
       "id": "maintenance",
       "display": "Maintenance",
-      "aliases": ["service"],
+      "aliases": [
+        "service",
+        "servicing",
+        "upkeep",
+        "tune ups",
+        "tune up",
+        "dealer service",
+        "routine maintenance",
+        "regular maintenance",
+        "yearly service",
+        "wear and tear",
+        "dealership visits",
+        "dealership",
+        "dealer"
+      ],
       "pop": 1
     },
     {
       "id": "repairs",
       "display": "Repairs",
-      "aliases": [],
+      "aliases": [
+        "repair bills",
+        "fixing it",
+        "fixing stuff",
+        "broken stuff",
+        "mechanic bills",
+        "breakdowns",
+        "fixing the pop ups",
+        "unexpected repairs"
+      ],
       "pop": 1
     },
     {
       "id": "parts",
       "display": "Parts",
-      "aliases": [],
+      "aliases": [
+        "replacement parts",
+        "spare parts",
+        "OEM parts",
+        "aftermarket parts"
+      ],
       "pop": 2
     },
     {
       "id": "mods",
       "display": "Mods",
-      "aliases": ["modifications", "upgrades"],
+      "aliases": [
+        "modifications",
+        "upgrades",
+        "modding",
+        "customizing",
+        "aftermarket mods",
+        "bolt ons",
+        "performance parts"
+      ],
       "pop": 2
     },
     {
       "id": "track-day-fees",
       "display": "Track day fees",
-      "aliases": ["track days"],
+      "aliases": [
+        "track days",
+        "track time",
+        "HPDE",
+        "HPDE fees",
+        "track fees"
+      ],
       "pop": 2
     },
     {
       "id": "autocross-entry-fees",
       "display": "Autocross entry fees",
-      "aliases": ["autocross", "entry fees"],
+      "aliases": [
+        "autocross",
+        "entry fees",
+        "autox",
+        "autocrossing",
+        "race entry fees"
+      ],
       "pop": 3
     },
     {
       "id": "emissions-test",
       "display": "Emissions test",
-      "aliases": ["smog check", "inspection", "MOT"],
+      "aliases": [
+        "smog check",
+        "inspection",
+        "MOT",
+        "smog",
+        "emissions",
+        "state inspection",
+        "safety inspection",
+        "smog test",
+        "WOF"
+      ],
       "pop": 3
     },
     {
       "id": "parking",
       "display": "Parking",
-      "aliases": [],
+      "aliases": ["parking fees", "parking permit", "parking garage"],
       "pop": 3
     },
     {
       "id": "tolls",
       "display": "Tolls",
-      "aliases": [],
+      "aliases": ["toll roads", "toll road fees", "ferry", "ferry fare"],
       "pop": 3
     },
     {
       "id": "car-washes",
       "display": "Car washes",
-      "aliases": ["car wash"],
+      "aliases": ["car wash", "washing it", "wash", "car wash membership"],
       "pop": 2
     },
     {
       "id": "storage",
       "display": "Storage",
-      "aliases": ["garage rent"],
+      "aliases": [
+        "garage rent",
+        "storage unit",
+        "winter storage",
+        "garage",
+        "garage space",
+        "renting a garage",
+        "lost storage space",
+        "storage fees",
+        "rent",
+        "hoa fees"
+      ],
       "pop": 3
     },
     {
       "id": "depreciation",
       "display": "Depreciation",
-      "aliases": [],
+      "aliases": ["losing value", "resale value", "loss of value"],
       "pop": 3
     },
     {
       "id": "car-payment",
       "display": "Car payment",
-      "aliases": ["loan", "monthly payment", "financing"],
+      "aliases": [
+        "loan",
+        "monthly payment",
+        "financing",
+        "payments",
+        "lease",
+        "lease payment",
+        "car note",
+        "car loan",
+        "finance payments",
+        "monthly payments",
+        "financing it"
+      ],
       "pop": 2
     },
     {
       "id": "sales-tax",
       "display": "Sales tax",
-      "aliases": ["taxes"],
+      "aliases": ["taxes", "tax"],
       "pop": 3
     },
     {
@@ -126,92 +248,1262 @@
     {
       "id": "road-tax",
       "display": "Road tax",
-      "aliases": ["VED"],
+      "aliases": ["VED", "car tax", "vehicle tax"],
       "pop": 3
     },
     {
       "id": "club-dues",
       "display": "Club dues",
-      "aliases": ["membership"],
+      "aliases": ["membership", "car club", "club membership", "Miata club"],
       "pop": 3
     },
     {
       "id": "brakes",
       "display": "Brakes",
-      "aliases": ["brake pads"],
+      "aliases": [
+        "brake pads",
+        "brake job",
+        "pads and rotors",
+        "new brakes",
+        "pads",
+        "brake rotors"
+      ],
       "pop": 2
     },
     {
       "id": "new-soft-top",
       "display": "New soft top",
-      "aliases": ["soft top", "top replacement"],
+      "aliases": [
+        "soft top",
+        "top replacement",
+        "new top",
+        "convertible top",
+        "replacement top",
+        "new roof",
+        "new hood",
+        "roof replacement",
+        "ragtop",
+        "replacing the top",
+        "replace the roof",
+        "top repair",
+        "soft top repair",
+        "rain rail",
+        "rain rails",
+        "top rain rail"
+      ],
       "pop": 2
     },
     {
       "id": "roadside-assistance",
       "display": "Roadside assistance",
-      "aliases": ["AAA"],
+      "aliases": ["AAA", "triple A", "AAA membership", "breakdown cover"],
       "pop": 3
     },
     {
       "id": "title-fees",
       "display": "Title fees",
-      "aliases": ["title"],
+      "aliases": ["title", "title transfer", "transfer fee"],
       "pop": 4
     },
     {
       "id": "detailing",
       "display": "Detailing",
-      "aliases": [],
+      "aliases": ["detail", "car detailing", "interior cleaning"],
       "pop": 3
     },
     {
       "id": "helmet",
       "display": "Helmet",
-      "aliases": [],
+      "aliases": ["track helmet"],
       "pop": 4
     },
     {
       "id": "safety-gear",
       "display": "Safety gear",
-      "aliases": [],
+      "aliases": ["race suit", "racing gear", "race gear", "HANS device"],
       "pop": 4
     },
     {
       "id": "travel-to-events",
       "display": "Travel to events",
-      "aliases": ["hotels"],
+      "aliases": [
+        "hotels",
+        "road trips",
+        "gas to meets",
+        "hotel rooms",
+        "travel",
+        "vacations",
+        "day trips"
+      ],
       "pop": 4
     },
     {
       "id": "alignment",
       "display": "Alignment",
-      "aliases": [],
+      "aliases": ["wheel alignment"],
       "pop": 3
     },
     {
       "id": "towing",
       "display": "Towing",
-      "aliases": ["tow"],
+      "aliases": ["tow", "tow truck", "trailer", "flatbed"],
       "pop": 3
     },
     {
       "id": "speeding-tickets",
       "display": "Speeding tickets",
-      "aliases": ["tickets"],
+      "aliases": [
+        "tickets",
+        "speeding ticket",
+        "fines",
+        "traffic tickets",
+        "tickets from cops",
+        "red light tickets",
+        "court fees",
+        "lawyer",
+        "traffic lawyer",
+        "street racing ticket",
+        "reckless driving ticket"
+      ],
       "pop": 2
     },
     {
       "id": "timing-belt",
       "display": "Timing belt",
-      "aliases": [],
+      "aliases": ["timing belt job", "timing belt and water pump", "cam belt"],
       "pop": 3
     },
     {
       "id": "clutch",
       "display": "Clutch",
-      "aliases": [],
+      "aliases": [
+        "new clutch",
+        "clutch job",
+        "clutch kit",
+        "clutch replacement"
+      ],
       "pop": 3
+    },
+    {
+      "id": "the-car-itself",
+      "display": "The car itself",
+      "aliases": [
+        "buying it",
+        "purchase price",
+        "the car",
+        "buying the car",
+        "price",
+        "down payment",
+        "sticker price",
+        "MSRP"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "wheels",
+      "display": "Wheels",
+      "aliases": [
+        "rims",
+        "new wheels",
+        "new rims",
+        "wheel set",
+        "bent rims",
+        "potholes",
+        "pothole damage",
+        "curbed wheels"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": ["new battery", "car battery", "battery replacement"],
+      "pop": 2
+    },
+    {
+      "id": "premium-gas",
+      "display": "Premium gas",
+      "aliases": [
+        "premium fuel",
+        "91 octane",
+        "93 octane",
+        "high octane",
+        "premium"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": [
+        "suspension",
+        "lowering springs",
+        "suspension upgrade",
+        "shocks",
+        "struts",
+        "springs",
+        "lowering it",
+        "lift kit",
+        "sway bars"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "labor",
+      "display": "Labor",
+      "aliases": [
+        "labour",
+        "shop labor",
+        "shop rate",
+        "mechanic",
+        "mechanic labor",
+        "hourly rate"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "paint",
+      "display": "Paint",
+      "aliases": [
+        "paint job",
+        "respray",
+        "repaint",
+        "new paint",
+        "painting it",
+        "clear coat",
+        "touch up paint"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rust-repair",
+      "display": "Rust repair",
+      "aliases": [
+        "rust",
+        "rocker panels",
+        "fixing rust",
+        "rocker repair",
+        "welding"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "turbo-kit",
+      "display": "Turbo kit",
+      "aliases": ["turbo", "turbocharger", "turbo upgrade"],
+      "pop": 2
+    },
+    {
+      "id": "supercharger",
+      "display": "Supercharger",
+      "aliases": ["supercharger kit", "boost"],
+      "pop": 3
+    },
+    {
+      "id": "time",
+      "display": "Time",
+      "aliases": [
+        "your time",
+        "free time",
+        "weekends",
+        "my weekends",
+        "hours in the garage"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["hard top", "removable hardtop", "detachable hardtop"],
+      "pop": 2
+    },
+    {
+      "id": "windshield",
+      "display": "Windshield",
+      "aliases": [
+        "windshield replacement",
+        "cracked windshield",
+        "new windshield",
+        "windscreen",
+        "glass",
+        "rock chips",
+        "rock chip"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tools",
+      "display": "Tools",
+      "aliases": ["new tools", "jack and stands", "garage tools", "jack"],
+      "pop": 3
+    },
+    {
+      "id": "interest",
+      "display": "Interest",
+      "aliases": ["loan interest", "APR", "interest rate", "finance charges"],
+      "pop": 3
+    },
+    {
+      "id": "extended-warranty",
+      "display": "Extended warranty",
+      "aliases": ["warranty", "service contract"],
+      "pop": 3
+    },
+    {
+      "id": "deductible",
+      "display": "Deductible",
+      "aliases": ["insurance deductible", "excess"],
+      "pop": 3
+    },
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": ["new radiator", "cooling system"],
+      "pop": 3
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": [
+        "plugs",
+        "plugs and wires",
+        "spark plug wires",
+        "ignition wires",
+        "coils",
+        "coil",
+        "coil packs",
+        "ignition coils",
+        "coil pack"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wiper-blades",
+      "display": "Wiper blades",
+      "aliases": ["wipers", "windshield wipers"],
+      "pop": 3
+    },
+    {
+      "id": "filters",
+      "display": "Filters",
+      "aliases": ["air filter", "oil filter", "cabin filter"],
+      "pop": 3
+    },
+    {
+      "id": "fluids",
+      "display": "Fluids",
+      "aliases": ["fluid changes", "fluid flush"],
+      "pop": 3
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["coolant flush", "antifreeze"],
+      "pop": 3
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": ["brake fluid flush", "brake flush"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-fluid",
+      "display": "Transmission fluid",
+      "aliases": ["gear oil", "transmission oil"],
+      "pop": 4
+    },
+    {
+      "id": "differential-fluid",
+      "display": "Differential fluid",
+      "aliases": ["diff fluid", "diff oil"],
+      "pop": 4
+    },
+    {
+      "id": "shipping",
+      "display": "Shipping",
+      "aliases": [
+        "shipping costs",
+        "shipping on parts",
+        "import fees",
+        "shipping fees",
+        "transport"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": [
+        "muffler",
+        "exhaust system",
+        "cat back",
+        "headers",
+        "new exhaust"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat", "new cat"],
+      "pop": 4
+    },
+    {
+      "id": "slave-cylinder",
+      "display": "Slave cylinder",
+      "aliases": [
+        "clutch slave cylinder",
+        "clutch slave",
+        "clutch hydraulics",
+        "master cylinder",
+        "slave"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "water-pump",
+      "display": "Water pump",
+      "aliases": ["water pump replacement"],
+      "pop": 4
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["new bushings", "suspension bushings"],
+      "pop": 3
+    },
+    {
+      "id": "ball-joints",
+      "display": "Ball joints",
+      "aliases": ["ball joint"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["wheel bearing", "hub bearings", "hubs"],
+      "pop": 4
+    },
+    {
+      "id": "shifter-boot-and-bushings",
+      "display": "Shifter boot and bushings",
+      "aliases": ["shift boot", "shifter rebuild", "shifter bushings"],
+      "pop": 4
+    },
+    {
+      "id": "valve-cover-gasket",
+      "display": "Valve cover gasket",
+      "aliases": ["valve cover", "gaskets", "oil leaks", "oil leak"],
+      "pop": 4
+    },
+    {
+      "id": "cam-angle-sensor-o-ring",
+      "display": "Cam angle sensor O-ring",
+      "aliases": [
+        "CAS O-ring",
+        "O-rings",
+        "seals",
+        "crank angle sensor o ring",
+        "cas",
+        "cas o ring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oxygen-sensor",
+      "display": "Oxygen sensor",
+      "aliases": ["O2 sensor"],
+      "pop": 4
+    },
+    {
+      "id": "accessory-belts",
+      "display": "Accessory belts",
+      "aliases": ["belts", "drive belt", "serpentine belt"],
+      "pop": 4
+    },
+    {
+      "id": "hoses",
+      "display": "Hoses",
+      "aliases": ["coolant hoses", "radiator hoses"],
+      "pop": 4
+    },
+    {
+      "id": "alternator",
+      "display": "Alternator",
+      "aliases": ["new alternator"],
+      "pop": 4
+    },
+    {
+      "id": "starter",
+      "display": "Starter",
+      "aliases": ["starter motor"],
+      "pop": 4
+    },
+    {
+      "id": "ac-recharge",
+      "display": "AC recharge",
+      "aliases": ["AC repair", "air conditioning", "AC", "freon", "air con"],
+      "pop": 3
+    },
+    {
+      "id": "engine-rebuild",
+      "display": "Engine rebuild",
+      "aliases": [
+        "rebuild",
+        "new engine",
+        "engine replacement",
+        "engine",
+        "motor",
+        "new motor",
+        "valve job",
+        "head job"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "transmission-rebuild",
+      "display": "Transmission rebuild",
+      "aliases": ["new transmission", "transmission", "gearbox"],
+      "pop": 4
+    },
+    {
+      "id": "engine-swap",
+      "display": "Engine swap",
+      "aliases": ["LS swap", "K swap", "V8 swap", "motor swap"],
+      "pop": 3
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": ["rollbar", "roll cage", "cage"],
+      "pop": 3
+    },
+    {
+      "id": "seats",
+      "display": "Seats",
+      "aliases": ["new seats", "bucket seats", "racing seats", "car seats"],
+      "pop": 3
+    },
+    {
+      "id": "seat-repair",
+      "display": "Seat repair",
+      "aliases": [
+        "reupholstery",
+        "upholstery",
+        "seat covers",
+        "leather repair"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stereo",
+      "display": "Stereo",
+      "aliases": [
+        "new stereo",
+        "radio",
+        "speakers",
+        "head unit",
+        "sound system"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wax",
+      "display": "Wax",
+      "aliases": [
+        "waxing",
+        "polish",
+        "car wax",
+        "wash supplies",
+        "cleaning supplies",
+        "car care products",
+        "soap"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ceramic-coating",
+      "display": "Ceramic coating",
+      "aliases": ["ceramic coat"],
+      "pop": 4
+    },
+    {
+      "id": "paint-protection-film",
+      "display": "Paint protection film",
+      "aliases": ["PPF", "clear bra"],
+      "pop": 4
+    },
+    {
+      "id": "vinyl-wrap",
+      "display": "Vinyl wrap",
+      "aliases": ["wrap", "wrapping it"],
+      "pop": 4
+    },
+    {
+      "id": "window-tint",
+      "display": "Window tint",
+      "aliases": ["tint", "tinting"],
+      "pop": 4
+    },
+    {
+      "id": "dent-repair",
+      "display": "Dent repair",
+      "aliases": ["dents", "paintless dent repair", "PDR", "door dings"],
+      "pop": 3
+    },
+    {
+      "id": "body-work",
+      "display": "Body work",
+      "aliases": [
+        "bodywork",
+        "body shop",
+        "collision repair",
+        "crash repair",
+        "bumper repair",
+        "body damage",
+        "fender bender",
+        "scratches",
+        "curb rash"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "headlights",
+      "display": "Headlights",
+      "aliases": [
+        "headlight bulbs",
+        "bulbs",
+        "light bulbs",
+        "new headlights",
+        "lights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "headlight-motor",
+      "display": "Headlight motor",
+      "aliases": ["pop up motors", "popup headlight motor", "headlight motors"],
+      "pop": 4
+    },
+    {
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": [
+        "plastic rear window",
+        "rear window replacement",
+        "new back window"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "top-conditioner",
+      "display": "Top conditioner",
+      "aliases": [
+        "soft top cleaner",
+        "top cleaner",
+        "vinyl cleaner",
+        "fabric protectant"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "car-cover",
+      "display": "Car cover",
+      "aliases": ["cover"],
+      "pop": 3
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["mats"],
+      "pop": 4
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": ["new shift knob"],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": ["new steering wheel"],
+      "pop": 4
+    },
+    {
+      "id": "body-kit",
+      "display": "Body kit",
+      "aliases": [
+        "front lip",
+        "hard dog",
+        "spoiler",
+        "wing",
+        "splitter",
+        "aero"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tuning",
+      "display": "Tuning",
+      "aliases": [
+        "dyno tune",
+        "ECU tune",
+        "tune",
+        "standalone ECU",
+        "dyno time"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "second-car",
+      "display": "Second car",
+      "aliases": [
+        "another car",
+        "a winter car",
+        "winter beater",
+        "daily driver",
+        "a truck"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "winter-tires",
+      "display": "Winter tires",
+      "aliases": ["snow tires"],
+      "pop": 4
+    },
+    {
+      "id": "tire-rotation-and-balancing",
+      "display": "Tire rotation and balancing",
+      "aliases": [
+        "balancing",
+        "tire mounting",
+        "mounting and balancing",
+        "rotation"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roof-drain-cleaning",
+      "display": "Roof drain cleaning",
+      "aliases": ["clogged drains"],
+      "pop": 4
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": ["sunblock", "sunburn", "aloe"],
+      "pop": 3
+    },
+    {
+      "id": "hats-and-sunglasses",
+      "display": "Hats and sunglasses",
+      "aliases": ["hat", "sunglasses", "hair ties", "hairbrush", "gloves"],
+      "pop": 4
+    },
+    {
+      "id": "chiropractor",
+      "display": "Chiropractor",
+      "aliases": [
+        "back pain",
+        "my back",
+        "your back",
+        "knees",
+        "back problems",
+        "sore back",
+        "physical therapy",
+        "doctor visits"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "your-sanity",
+      "display": "Your sanity",
+      "aliases": [
+        "sanity",
+        "my sanity",
+        "stress",
+        "headaches",
+        "frustration",
+        "mental health",
+        "tears",
+        "therapy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "practicality",
+      "display": "Practicality",
+      "aliases": [
+        "trunk space",
+        "no space",
+        "cargo space",
+        "no back seat",
+        "lack of space",
+        "no storage",
+        "no room for stuff",
+        "no room"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "your-dignity",
+      "display": "Your dignity",
+      "aliases": [
+        "dignity",
+        "pride",
+        "hairdresser jokes",
+        "jokes",
+        "being made fun of",
+        "manhood",
+        "masculinity",
+        "respect",
+        "being teased",
+        "teasing",
+        "getting made fun of",
+        "man card",
+        "being called names"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "your-savings",
+      "display": "Your savings",
+      "aliases": [
+        "savings",
+        "all my money",
+        "money",
+        "everything",
+        "your wallet",
+        "bank account",
+        "life savings",
+        "broke",
+        "going broke",
+        "being broke",
+        "poverty",
+        "arm and a leg"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "uber-or-a-moving-truck",
+      "display": "Uber or a moving truck",
+      "aliases": [
+        "renting a truck",
+        "U-Haul",
+        "truck rental",
+        "delivery fees",
+        "rental car",
+        "rent a truck",
+        "renting a van"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "theft-and-break-ins",
+      "display": "Theft and break-ins",
+      "aliases": [
+        "theft",
+        "slashed top",
+        "break ins",
+        "stolen stuff",
+        "cut top",
+        "slashed roof"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "diagnostic-fee",
+      "display": "Diagnostic fee",
+      "aliases": [
+        "diagnostics",
+        "diagnosis",
+        "dealer fees",
+        "dealer markup",
+        "markup"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pre-purchase-inspection",
+      "display": "Pre-purchase inspection",
+      "aliases": ["PPI"],
+      "pop": 4
+    },
+    {
+      "id": "appraisal",
+      "display": "Appraisal",
+      "aliases": [
+        "classic car insurance",
+        "agreed value policy",
+        "collector insurance"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "congestion-charge",
+      "display": "Congestion charge",
+      "aliases": ["ULEZ", "ULEZ charge", "low emission zone fee"],
+      "pop": 5
+    },
+    {
+      "id": "vanity-plate",
+      "display": "Vanity plate",
+      "aliases": ["personalized plate", "custom plate", "vanity plates"],
+      "pop": 4
+    },
+    {
+      "id": "lug-nuts",
+      "display": "Lug nuts",
+      "aliases": ["lug nut", "wheel locks"],
+      "pop": 4
+    },
+    {
+      "id": "track-brake-pads",
+      "display": "Track brake pads",
+      "aliases": ["race pads", "track pads", "race brakes"],
+      "pop": 4
+    },
+    {
+      "id": "track-insurance",
+      "display": "Track insurance",
+      "aliases": ["track day insurance"],
+      "pop": 5
+    },
+    {
+      "id": "car-shows",
+      "display": "Car shows",
+      "aliases": ["car show fees", "car meets", "cars and coffee"],
+      "pop": 4
+    },
+    {
+      "id": "coffee",
+      "display": "Coffee",
+      "aliases": ["coffee runs", "donuts"],
+      "pop": 4
+    },
+    {
+      "id": "merch",
+      "display": "Merch",
+      "aliases": ["miata shirts", "t-shirts", "stickers"],
+      "pop": 4
+    },
+    {
+      "id": "electricity-for-the-garage",
+      "display": "Electricity for the garage",
+      "aliases": ["electric bill", "trickle charger", "battery tender"],
+      "pop": 4
+    },
+    {
+      "id": "carbon-footprint",
+      "display": "Carbon footprint",
+      "aliases": [
+        "emissions impact",
+        "pollution",
+        "environment",
+        "carbon",
+        "emissions to the planet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lost-key",
+      "display": "Lost key",
+      "aliases": ["new key", "replacement key", "key fob"],
+      "pop": 4
+    },
+    {
+      "id": "motor-mounts",
+      "display": "Motor mounts",
+      "aliases": ["engine mounts"],
+      "pop": 5
+    },
+    {
+      "id": "thermostat",
+      "display": "Thermostat",
+      "aliases": ["new thermostat"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["fuel filter"],
+      "pop": 5
+    },
+    {
+      "id": "tail-light",
+      "display": "Tail light",
+      "aliases": ["third brake light", "taillights"],
+      "pop": 5
+    },
+    {
+      "id": "crash-damage",
+      "display": "Crash damage",
+      "aliases": [
+        "crashing",
+        "wrecking it",
+        "accident",
+        "totaling it",
+        "crash",
+        "wreck"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "intake",
+      "display": "Intake",
+      "aliases": ["cold air intake", "intake manifold"],
+      "pop": 4
+    },
+    {
+      "id": "headliner",
+      "display": "Headliner",
+      "aliases": [
+        "interior parts",
+        "interior repair",
+        "interior",
+        "trim pieces",
+        "cracked dash",
+        "carpet",
+        "dash",
+        "carpets",
+        "door panels"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "relationships-and-social-life",
+      "display": "Relationships and social life",
+      "aliases": [
+        "marriage",
+        "divorce",
+        "wife",
+        "friends",
+        "your girlfriend",
+        "no friends",
+        "social life",
+        "dating life",
+        "love life"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "losing-weight-to-fit",
+      "display": "Losing weight to fit",
+      "aliases": ["gym membership", "gym", "diet", "going to the gym"],
+      "pop": 4
+    },
+    {
+      "id": "garage-lift",
+      "display": "Garage lift",
+      "aliases": ["lift", "jack stands", "floor jack"],
+      "pop": 4
+    },
+    {
+      "id": "lights-and-accessories",
+      "display": "Lights and accessories",
+      "aliases": ["accessories", "gauges", "gauge cluster", "phone mount"],
+      "pop": 4
+    },
+    {
+      "id": "dash-cam",
+      "display": "Dash cam",
+      "aliases": ["dashcam", "radar detector"],
+      "pop": 4
+    },
+    {
+      "id": "oil-pan",
+      "display": "Oil pan",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cv-axles",
+      "display": "CV axles",
+      "aliases": ["axles", "axle", "driveshaft", "cv joints", "cv boots"],
+      "pop": 4
+    },
+    {
+      "id": "bumper",
+      "display": "Bumper",
+      "aliases": ["new bumper", "front bumper", "fenders", "fender"],
+      "pop": 4
+    },
+    {
+      "id": "mirrors",
+      "display": "Mirrors",
+      "aliases": ["side mirror", "mirror"],
+      "pop": 4
+    },
+    {
+      "id": "safety",
+      "display": "Safety",
+      "aliases": ["risk", "danger", "your life", "getting hit", "injury"],
+      "pop": 4
+    },
+    {
+      "id": "sleep",
+      "display": "Sleep",
+      "aliases": ["lost sleep", "late nights"],
+      "pop": 4
+    },
+    {
+      "id": "hearing",
+      "display": "Hearing",
+      "aliases": ["hearing loss", "ear plugs", "wind noise"],
+      "pop": 4
+    },
+    {
+      "id": "rain-damage",
+      "display": "Rain damage",
+      "aliases": ["water damage", "leaks", "wet seats"],
+      "pop": 4
+    },
+    {
+      "id": "another-miata",
+      "display": "Another Miata",
+      "aliases": [
+        "more miatas",
+        "second miata",
+        "buying another one",
+        "buying more miatas"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "photos-and-videos",
+      "display": "Photos and videos",
+      "aliases": ["camera", "gopro"],
+      "pop": 4
+    },
+    {
+      "id": "racing-license",
+      "display": "Racing license",
+      "aliases": [
+        "race license",
+        "SCCA membership",
+        "NASA membership",
+        "competition license"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "window-regulator",
+      "display": "Window regulator",
+      "aliases": ["windows", "window motor"],
+      "pop": 4
+    },
+    {
+      "id": "heater-core",
+      "display": "Heater core",
+      "aliases": ["heater", "heat"],
+      "pop": 4
+    },
+    {
+      "id": "sensors",
+      "display": "Sensors",
+      "aliases": ["sensor", "MAF sensor", "mass air flow sensor", "TPS"],
+      "pop": 4
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": ["rear main", "crank seal", "front main seal"],
+      "pop": 4
+    },
+    {
+      "id": "weatherstripping",
+      "display": "Weatherstripping",
+      "aliases": ["weather stripping", "seals and weatherstrip", "door seals"],
+      "pop": 4
+    },
+    {
+      "id": "steering-rack",
+      "display": "Steering rack",
+      "aliases": [
+        "power steering",
+        "power steering pump",
+        "tie rods",
+        "tie rod ends",
+        "steering"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "control-arms",
+      "display": "Control arms",
+      "aliases": ["control arm", "subframe"],
+      "pop": 4
+    },
+    {
+      "id": "calipers",
+      "display": "Calipers",
+      "aliases": ["brake calipers", "caliper", "brake lines", "rotors"],
+      "pop": 4
+    },
+    {
+      "id": "washer-fluid",
+      "display": "Washer fluid",
+      "aliases": ["wiper fluid", "windshield washer fluid"],
+      "pop": 4
+    },
+    {
+      "id": "driving-lessons",
+      "display": "Driving lessons",
+      "aliases": [
+        "lessons",
+        "learning stick",
+        "racing school",
+        "track instruction"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "comfort",
+      "display": "Comfort",
+      "aliases": ["ride comfort"],
+      "pop": 4
+    },
+    {
+      "id": "air-freshener",
+      "display": "Air freshener",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "satellite-radio",
+      "display": "Satellite radio",
+      "aliases": ["sirius", "siriusxm", "subscriptions", "sirius xm"],
+      "pop": 5
+    },
+    {
+      "id": "medical-bills",
+      "display": "Medical bills",
+      "aliases": ["hospital bills", "hospital", "doctor bills"],
+      "pop": 4
+    },
+    {
+      "id": "messy-hair",
+      "display": "Messy hair",
+      "aliases": ["bad hair", "hair", "helmet hair", "windblown hair"],
+      "pop": 4
+    },
+    {
+      "id": "road-trip-food",
+      "display": "Road trip food",
+      "aliases": [
+        "food",
+        "ice cream",
+        "lunch",
+        "drinks",
+        "snacks",
+        "gas station snacks",
+        "dinner out",
+        "road snacks"
+      ],
+      "pop": 4
     }
   ]
 }

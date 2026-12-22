@@ -6,73 +6,120 @@
     {
       "id": "soft-top",
       "display": "Soft top",
-      "aliases": ["convertible top", "roof", "top"],
+      "aliases": [
+        "convertible top",
+        "roof",
+        "top",
+        "convertible roof",
+        "ragtop",
+        "soft top seams",
+        "ripped top",
+        "cloth top",
+        "canvas top",
+        "vinyl top"
+      ],
       "pop": 1
     },
     {
       "id": "valve-cover-gasket",
       "display": "Valve cover gasket",
-      "aliases": ["valve cover"],
+      "aliases": [
+        "valve cover",
+        "valve cover seal",
+        "rocker cover",
+        "cam cover gasket",
+        "cam cover"
+      ],
       "pop": 1
     },
     {
       "id": "drain-tubes",
       "display": "Drain tubes",
-      "aliases": ["clogged drain tubes"],
+      "aliases": [
+        "clogged drain tubes",
+        "drains",
+        "drain holes",
+        "soft top drains",
+        "roof drains"
+      ],
       "pop": 2
     },
     {
       "id": "rear-main-seal",
       "display": "Rear main seal",
-      "aliases": [],
+      "aliases": ["rear main", "rms", "main seal", "rear crank seal"],
       "pop": 2
     },
     {
       "id": "oil-pan-gasket",
       "display": "Oil pan gasket",
-      "aliases": ["oil pan"],
+      "aliases": [
+        "oil pan",
+        "sump",
+        "oil sump",
+        "sump gasket",
+        "pan gasket",
+        "oil pan seal"
+      ],
       "pop": 2
     },
     {
       "id": "cam-seals",
       "display": "Cam seals",
-      "aliases": ["camshaft seals"],
+      "aliases": ["camshaft seals", "front cam seals"],
       "pop": 3
     },
     {
       "id": "front-crank-seal",
       "display": "Front crank seal",
-      "aliases": ["crank seal"],
+      "aliases": ["crank seal", "crankshaft seal", "front main seal"],
       "pop": 3
     },
     {
       "id": "water-pump",
       "display": "Water pump",
-      "aliases": [],
+      "aliases": ["water pump gasket", "coolant pump", "pump"],
       "pop": 2
     },
     {
       "id": "radiator",
       "display": "Radiator",
-      "aliases": [],
+      "aliases": [
+        "rad",
+        "radiator tank",
+        "radiator end tank",
+        "cracked radiator",
+        "radiator seam"
+      ],
       "pop": 2
     },
     {
       "id": "radiator-hoses",
       "display": "Radiator hoses",
-      "aliases": ["coolant hoses"],
+      "aliases": [
+        "coolant hoses",
+        "hoses",
+        "upper radiator hose",
+        "lower radiator hose",
+        "coolant line",
+        "lines"
+      ],
       "pop": 2
     },
     {
       "id": "heater-core",
       "display": "Heater core",
-      "aliases": [],
+      "aliases": ["heater", "heater matrix"],
       "pop": 3
     },
     {
       "id": "thermostat-housing",
       "display": "Thermostat housing",
-      "aliases": [],
+      "aliases": [
+        "thermostat",
+        "thermostat gasket",
+        "thermostat housing gasket"
+      ],
       "pop": 3
     },
     {
@@ -84,7 +131,7 @@
     {
       "id": "cam-angle-sensor-o-ring",
       "display": "Cam angle sensor O-ring",
-      "aliases": ["CAS o-ring"],
+      "aliases": ["CAS o-ring", "cas", "cam angle sensor", "cas seal"],
       "pop": 4
     },
     {
@@ -96,7 +143,7 @@
     {
       "id": "oil-drain-plug",
       "display": "Oil drain plug",
-      "aliases": ["drain plug", "crush washer"],
+      "aliases": ["drain plug", "crush washer", "drain bolt", "sump plug"],
       "pop": 3
     },
     {
@@ -108,7 +155,12 @@
     {
       "id": "clutch-slave-cylinder",
       "display": "Clutch slave cylinder",
-      "aliases": ["clutch slave"],
+      "aliases": [
+        "clutch slave",
+        "slave cylinder",
+        "clutch slave cylinder seal",
+        "slave"
+      ],
       "pop": 3
     },
     {
@@ -120,19 +172,32 @@
     {
       "id": "brake-calipers",
       "display": "Brake calipers",
-      "aliases": ["calipers"],
+      "aliases": [
+        "calipers",
+        "caliper seals",
+        "rear calipers",
+        "front calipers"
+      ],
       "pop": 3
     },
     {
       "id": "brake-lines",
       "display": "Brake lines",
-      "aliases": ["brake hoses"],
+      "aliases": ["brake hoses", "rusty brake lines"],
       "pop": 3
     },
     {
       "id": "differential-seals",
       "display": "Differential seals",
-      "aliases": ["diff seals", "axle seals"],
+      "aliases": [
+        "diff seals",
+        "axle seals",
+        "differential",
+        "diff",
+        "rear end",
+        "rear diff",
+        "side seals"
+      ],
       "pop": 4
     },
     {
@@ -144,67 +209,104 @@
     {
       "id": "transmission-tail-seal",
       "display": "Transmission tail seal",
-      "aliases": ["tailshaft seal", "rear output seal"],
+      "aliases": [
+        "tailshaft seal",
+        "rear output seal",
+        "transmission rear seal",
+        "output shaft seal",
+        "tail seal"
+      ],
       "pop": 4
     },
     {
       "id": "steering-rack",
       "display": "Steering rack",
-      "aliases": ["power steering rack"],
+      "aliases": [
+        "power steering rack",
+        "rack and pinion",
+        "steering rack boots",
+        "steering"
+      ],
       "pop": 3
     },
     {
       "id": "power-steering-pump",
       "display": "Power steering pump",
-      "aliases": [],
+      "aliases": ["power steering", "power steering reservoir"],
       "pop": 4
     },
     {
       "id": "power-steering-hoses",
       "display": "Power steering hoses",
-      "aliases": [],
+      "aliases": ["power steering line"],
       "pop": 3
     },
     {
       "id": "ac-system",
       "display": "AC system",
-      "aliases": ["refrigerant", "ac"],
+      "aliases": [
+        "refrigerant",
+        "ac",
+        "air conditioner",
+        "air conditioning",
+        "freon",
+        "r134a",
+        "ac refrigerant",
+        "a/c gas",
+        "aircon"
+      ],
       "pop": 3
     },
     {
       "id": "windshield-seal",
       "display": "Windshield seal",
-      "aliases": [],
+      "aliases": [
+        "windshield",
+        "windscreen",
+        "windshield frame",
+        "windshield gasket"
+      ],
       "pop": 4
     },
     {
       "id": "door-seals",
       "display": "Door seals",
-      "aliases": ["door weatherstrip"],
+      "aliases": [
+        "door weatherstrip",
+        "door",
+        "weatherstripping",
+        "weatherstrip",
+        "seals"
+      ],
       "pop": 3
     },
     {
       "id": "window-seals",
       "display": "Window seals",
-      "aliases": [],
+      "aliases": ["windows", "side windows"],
       "pop": 3
     },
     {
       "id": "shocks",
       "display": "Shocks",
-      "aliases": ["shock absorbers"],
+      "aliases": ["shock absorbers", "struts", "bilsteins"],
       "pop": 3
     },
     {
       "id": "fuel-injector-o-rings",
       "display": "Fuel injector O-rings",
-      "aliases": ["injector o-rings"],
+      "aliases": [
+        "injector o-rings",
+        "fuel injectors",
+        "injectors",
+        "injector seals"
+      ],
       "pop": 4
     },
     {
       "id": "fuel-lines",
       "display": "Fuel lines",
-      "aliases": [],
+      "aliases": ["gas line", "fuel hose"],
       "pop": 4
     },
     {
@@ -216,14 +318,713 @@
     {
       "id": "coolant-expansion-tank",
       "display": "Coolant expansion tank",
-      "aliases": ["expansion tank", "coolant reservoir"],
+      "aliases": [
+        "expansion tank",
+        "coolant reservoir",
+        "overflow tank",
+        "coolant tank",
+        "overflow bottle",
+        "coolant bottle",
+        "reservoir"
+      ],
       "pop": 4
     },
     {
       "id": "head-gasket",
       "display": "Head gasket",
-      "aliases": [],
+      "aliases": ["cylinder head gasket", "blown head gasket", "head"],
       "pop": 3
+    },
+    {
+      "id": "oil",
+      "display": "Oil",
+      "aliases": [
+        "motor oil",
+        "engine oil",
+        "oil leak",
+        "engine",
+        "motor",
+        "fluids"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze", "coolant leak"],
+      "pop": 2
+    },
+    {
+      "id": "transmission",
+      "display": "Transmission",
+      "aliases": [
+        "gearbox",
+        "transmission fluid",
+        "transmission oil",
+        "trans fluid",
+        "gear oil",
+        "tranny",
+        "trans"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "brake-fluid",
+      "display": "Brake fluid",
+      "aliases": ["brakes"],
+      "pop": 2
+    },
+    {
+      "id": "gas-tank",
+      "display": "Gas tank",
+      "aliases": ["fuel tank", "petrol tank", "tank"],
+      "pop": 2
+    },
+    {
+      "id": "gas",
+      "display": "Gas",
+      "aliases": ["gasoline", "fuel", "petrol", "gas leak"],
+      "pop": 2
+    },
+    {
+      "id": "trunk",
+      "display": "Trunk",
+      "aliases": [
+        "boot",
+        "trunk seal",
+        "trunk gasket",
+        "trunk weatherstrip",
+        "trunk lid seal"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["hardtop seal"],
+      "pop": 2
+    },
+    {
+      "id": "power-steering-fluid",
+      "display": "Power steering fluid",
+      "aliases": ["ps fluid", "steering fluid"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-fluid",
+      "display": "Clutch fluid",
+      "aliases": ["clutch hydraulics", "clutch", "clutch hydraulic fluid"],
+      "pop": 3
+    },
+    {
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": [
+        "back window",
+        "plastic window",
+        "rear plastic window",
+        "glass rear window",
+        "rear window zipper"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rain-rail",
+      "display": "Rain rail",
+      "aliases": ["rain gutter"],
+      "pop": 3
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": ["tyres", "tire valve", "valve stem", "wheels", "air"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": [
+        "exhaust leak",
+        "muffler",
+        "exhaust pipe",
+        "exhaust system",
+        "exhaust fumes",
+        "pipes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-manifold",
+      "display": "Exhaust manifold",
+      "aliases": [
+        "exhaust manifold gasket",
+        "header gasket",
+        "header",
+        "manifold"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "intake-manifold",
+      "display": "Intake manifold",
+      "aliases": [
+        "intake manifold gasket",
+        "inlet manifold gasket",
+        "intake",
+        "intake gasket"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vacuum-lines",
+      "display": "Vacuum lines",
+      "aliases": ["vacuum hose", "vacuum leak", "vacuum"],
+      "pop": 3
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": ["battery acid", "acid", "car battery"],
+      "pop": 3
+    },
+    {
+      "id": "windshield-washer-fluid",
+      "display": "Windshield washer fluid",
+      "aliases": [
+        "washer fluid",
+        "wiper fluid",
+        "screenwash",
+        "washer reservoir",
+        "washer bottle",
+        "windshield washer tank",
+        "washer pump"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": ["rain", "rain water"],
+      "pop": 3
+    },
+    {
+      "id": "differential-fluid",
+      "display": "Differential fluid",
+      "aliases": [
+        "diff fluid",
+        "diff oil",
+        "differential oil",
+        "rear end fluid"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tail-lights",
+      "display": "Tail lights",
+      "aliases": [
+        "taillight gaskets",
+        "tail light seal",
+        "rear lights",
+        "lights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "o-rings",
+      "display": "O-rings",
+      "aliases": ["gaskets", "seals and gaskets", "rubber seals"],
+      "pop": 3
+    },
+    {
+      "id": "master-cylinder",
+      "display": "Master cylinder",
+      "aliases": ["reservoir seal"],
+      "pop": 3
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": [
+        "oil cooler lines",
+        "oil cooler o-ring",
+        "oil cooler hose",
+        "oil lines"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slave-cylinder-hose",
+      "display": "Slave cylinder hose",
+      "aliases": ["clutch line", "clutch hose", "clutch hydraulic line"],
+      "pop": 4
+    },
+    {
+      "id": "radiator-cap",
+      "display": "Radiator cap",
+      "aliases": ["rad cap"],
+      "pop": 4
+    },
+    {
+      "id": "radiator-drain-plug",
+      "display": "Radiator drain plug",
+      "aliases": ["petcock", "radiator petcock", "radiator plug"],
+      "pop": 4
+    },
+    {
+      "id": "heater-hoses",
+      "display": "Heater hoses",
+      "aliases": ["heater core hose", "heater hose clamp"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-plug",
+      "display": "Coolant plug",
+      "aliases": [
+        "rear coolant plug",
+        "back of the head plug",
+        "rear head plug",
+        "freeze plug",
+        "core plug"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "mixing-manifold",
+      "display": "Mixing manifold",
+      "aliases": [
+        "water neck",
+        "coolant neck",
+        "coolant outlet",
+        "water outlet",
+        "thermostat neck"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "water-inlet-o-ring",
+      "display": "Water inlet O-ring",
+      "aliases": [
+        "water inlet",
+        "water pump inlet",
+        "coolant pipe",
+        "water pipe",
+        "dipstick o-ring"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "hose-clamps",
+      "display": "Hose clamps",
+      "aliases": ["clamps"],
+      "pop": 4
+    },
+    {
+      "id": "oil-pump",
+      "display": "Oil pump",
+      "aliases": ["oil pump seal", "oil pump gasket", "oil pump o-ring"],
+      "pop": 4
+    },
+    {
+      "id": "oil-filler-cap",
+      "display": "Oil filler cap",
+      "aliases": ["oil cap", "filler cap", "oil fill cap"],
+      "pop": 4
+    },
+    {
+      "id": "oil-dipstick",
+      "display": "Oil dipstick",
+      "aliases": ["dipstick", "dipstick tube"],
+      "pop": 4
+    },
+    {
+      "id": "half-moon-seals",
+      "display": "Half-moon seals",
+      "aliases": ["half moon", "valve cover corners"],
+      "pop": 5
+    },
+    {
+      "id": "valve-stem-seals",
+      "display": "Valve stem seals",
+      "aliases": ["valve seals", "valve guides"],
+      "pop": 4
+    },
+    {
+      "id": "piston-rings",
+      "display": "Piston rings",
+      "aliases": ["rings", "piston seals"],
+      "pop": 4
+    },
+    {
+      "id": "pcv-valve",
+      "display": "PCV valve",
+      "aliases": ["pcv", "pcv grommet", "pcv hose", "breather hose"],
+      "pop": 4
+    },
+    {
+      "id": "hlas",
+      "display": "HLAs",
+      "aliases": ["lifters", "hydraulic lifters"],
+      "pop": 5
+    },
+    {
+      "id": "vvt-actuator",
+      "display": "VVT actuator",
+      "aliases": [
+        "vvt seal",
+        "vvt solenoid",
+        "vvt oil line",
+        "oil control valve"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "turbo-oil-line",
+      "display": "Turbo oil line",
+      "aliases": ["turbo", "turbo oil feed line", "turbo oil return line"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-body-gasket",
+      "display": "Throttle body gasket",
+      "aliases": ["throttle body"],
+      "pop": 4
+    },
+    {
+      "id": "intake-hose",
+      "display": "Intake hose",
+      "aliases": ["intake boot", "crossover tube", "intake tube"],
+      "pop": 4
+    },
+    {
+      "id": "shifter-boot",
+      "display": "Shifter boot",
+      "aliases": [
+        "shift boot",
+        "shifter",
+        "shifter seal",
+        "turret",
+        "shift turret",
+        "shifter turret"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "transmission-front-seal",
+      "display": "Transmission front seal",
+      "aliases": [
+        "front transmission seal",
+        "input shaft seal",
+        "front cover seal",
+        "transmission input seal"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "transmission-drain-plug",
+      "display": "Transmission drain plug",
+      "aliases": ["transmission plug", "gearbox drain plug"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-gasket",
+      "display": "Transmission gasket",
+      "aliases": ["transmission case", "transmission seal"],
+      "pop": 4
+    },
+    {
+      "id": "reverse-light-switch",
+      "display": "Reverse light switch",
+      "aliases": ["reverse switch", "neutral switch", "reverse sensor"],
+      "pop": 5
+    },
+    {
+      "id": "speedometer-sensor-o-ring",
+      "display": "Speedometer sensor O-ring",
+      "aliases": [
+        "speedo cable",
+        "speed sensor",
+        "speedo gear",
+        "speedo drive o-ring"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "diff-cover-gasket",
+      "display": "Diff cover gasket",
+      "aliases": ["differential cover", "diff cover", "diff gasket"],
+      "pop": 4
+    },
+    {
+      "id": "diff-drain-plug",
+      "display": "Diff drain plug",
+      "aliases": ["diff plug", "differential drain plug", "diff fill plug"],
+      "pop": 4
+    },
+    {
+      "id": "cv-boots",
+      "display": "CV boots",
+      "aliases": ["axle boot", "cv axle", "cv grease", "axle"],
+      "pop": 4
+    },
+    {
+      "id": "ball-joint-boots",
+      "display": "Ball joint boots",
+      "aliases": ["ball joints", "tie rod boots", "grease boots"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["hub seal", "bearings", "bearing grease"],
+      "pop": 4
+    },
+    {
+      "id": "brake-reservoir",
+      "display": "Brake reservoir",
+      "aliases": ["brake fluid reservoir", "brake reservoir cap"],
+      "pop": 4
+    },
+    {
+      "id": "brake-bleeder-screws",
+      "display": "Brake bleeder screws",
+      "aliases": [
+        "bleeder screw",
+        "bleeder valve",
+        "brake bleeder",
+        "bleed nipple"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "proportioning-valve",
+      "display": "Proportioning valve",
+      "aliases": ["brake proportioning valve", "abs pump", "abs unit"],
+      "pop": 5
+    },
+    {
+      "id": "brake-booster",
+      "display": "Brake booster",
+      "aliases": ["brake booster hose", "booster"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-filter",
+      "display": "Fuel filter",
+      "aliases": ["gas filter"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["fuel pump seal", "fuel pump gasket"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-rail",
+      "display": "Fuel rail",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pressure-regulator",
+      "display": "Fuel pressure regulator",
+      "aliases": ["fpr"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-filler-neck",
+      "display": "Fuel filler neck",
+      "aliases": ["gas cap", "fuel cap", "filler neck", "gas filler neck"],
+      "pop": 4
+    },
+    {
+      "id": "charcoal-canister",
+      "display": "Charcoal canister",
+      "aliases": ["evap system", "fuel vapor", "evap canister", "evap hose"],
+      "pop": 5
+    },
+    {
+      "id": "ac-compressor",
+      "display": "AC compressor",
+      "aliases": ["compressor", "compressor seal"],
+      "pop": 4
+    },
+    {
+      "id": "ac-condenser",
+      "display": "AC condenser",
+      "aliases": ["condenser"],
+      "pop": 4
+    },
+    {
+      "id": "ac-lines",
+      "display": "AC lines",
+      "aliases": ["ac hose", "ac o-rings", "schrader valve"],
+      "pop": 4
+    },
+    {
+      "id": "ac-evaporator",
+      "display": "AC evaporator",
+      "aliases": [
+        "evaporator",
+        "evaporator drain",
+        "ac drain",
+        "ac condensation",
+        "ac water"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "third-brake-light",
+      "display": "Third brake light",
+      "aliases": [
+        "brake light gasket",
+        "third brake light gasket",
+        "high mount brake light",
+        "brake light"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "antenna-gasket",
+      "display": "Antenna gasket",
+      "aliases": ["antenna", "antenna base", "antenna seal"],
+      "pop": 5
+    },
+    {
+      "id": "side-markers",
+      "display": "Side markers",
+      "aliases": ["turn signals", "side marker lights"],
+      "pop": 4
+    },
+    {
+      "id": "headlights",
+      "display": "Headlights",
+      "aliases": ["headlight seal", "popup headlights", "fog lights"],
+      "pop": 4
+    },
+    {
+      "id": "cowl",
+      "display": "Cowl",
+      "aliases": ["cowl drain", "wiper cowl"],
+      "pop": 4
+    },
+    {
+      "id": "firewall-grommet",
+      "display": "Firewall grommet",
+      "aliases": ["grommets", "firewall", "firewall seal"],
+      "pop": 5
+    },
+    {
+      "id": "body-seams",
+      "display": "Body seams",
+      "aliases": [
+        "seams",
+        "rust holes",
+        "body plugs",
+        "floor plugs",
+        "seam sealer",
+        "floor",
+        "floor pan"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rocker-panels",
+      "display": "Rocker panels",
+      "aliases": ["sills", "rockers"],
+      "pop": 4
+    },
+    {
+      "id": "header-seal",
+      "display": "Header seal",
+      "aliases": [
+        "windshield header seal",
+        "top latch",
+        "front header seal",
+        "header weatherstrip",
+        "roof seal",
+        "top seal",
+        "soft top seal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "a-pillar-seal",
+      "display": "A-pillar seal",
+      "aliases": ["a pillar", "a-pillar weatherstrip", "pillar seal"],
+      "pop": 4
+    },
+    {
+      "id": "vent-windows",
+      "display": "Vent windows",
+      "aliases": ["quarter window", "quarter glass"],
+      "pop": 5
+    },
+    {
+      "id": "door-vapor-barrier",
+      "display": "Door vapor barrier",
+      "aliases": [
+        "vapor barrier",
+        "door membrane",
+        "door panel",
+        "door plastic"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tonneau-studs",
+      "display": "Tonneau studs",
+      "aliases": ["tonneau snaps", "soft top bolts"],
+      "pop": 5
+    },
+    {
+      "id": "exhaust-gaskets",
+      "display": "Exhaust gaskets",
+      "aliases": ["donut gasket", "cat gasket", "exhaust flange"],
+      "pop": 4
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat"],
+      "pop": 4
+    },
+    {
+      "id": "o2-sensor-bung",
+      "display": "O2 sensor bung",
+      "aliases": ["oxygen sensor", "o2 sensor"],
+      "pop": 4
+    },
+    {
+      "id": "egr-valve",
+      "display": "EGR valve",
+      "aliases": ["egr"],
+      "pop": 5
+    },
+    {
+      "id": "grease",
+      "display": "Grease",
+      "aliases": ["wheel grease"],
+      "pop": 4
+    },
+    {
+      "id": "oil-return-line",
+      "display": "Oil return line",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hood-seal",
+      "display": "Hood seal",
+      "aliases": ["hood", "bonnet"],
+      "pop": 4
+    },
+    {
+      "id": "front-cam-cap",
+      "display": "Front cam cap",
+      "aliases": ["cam cap"],
+      "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

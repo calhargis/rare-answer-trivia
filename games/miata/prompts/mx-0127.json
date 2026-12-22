@@ -1,138 +1,237 @@
 {
   "id": "mx-0127",
-  "text": "Name a tire type or tire term",
+  "text": "Name a word or term about tires",
   "tags": ["tires", "maintenance"],
+  "loose": true,
   "answers": [
     {
       "id": "tread",
       "display": "Tread",
-      "aliases": [],
+      "aliases": ["treads", "tread pattern", "tread blocks"],
       "pop": 1
     },
     {
       "id": "sidewall",
       "display": "Sidewall",
-      "aliases": [],
+      "aliases": ["side wall"],
       "pop": 1
     },
     {
       "id": "tire-pressure",
       "display": "Tire pressure",
-      "aliases": ["psi", "air pressure"],
+      "aliases": ["psi", "air pressure", "pressure", "bar"],
       "pop": 1
     },
     {
       "id": "summer-tires",
       "display": "Summer tires",
-      "aliases": [],
+      "aliases": ["summer", "summer tyres", "summers", "dry", "dry tires"],
       "pop": 2
     },
     {
       "id": "all-season-tires",
       "display": "All-season tires",
-      "aliases": ["all seasons"],
+      "aliases": ["all seasons", "all season", "A/S", "all weather"],
       "pop": 2
     },
     {
       "id": "winter-tires",
       "display": "Winter tires",
-      "aliases": ["snow tires"],
+      "aliases": [
+        "snow tires",
+        "winter",
+        "snow",
+        "snows",
+        "winters",
+        "ice tires"
+      ],
       "pop": 2
     },
     {
       "id": "slicks",
       "display": "Slicks",
-      "aliases": ["racing slicks"],
+      "aliases": [
+        "racing slicks",
+        "racing tires",
+        "race tires",
+        "slick",
+        "full slicks",
+        "tire slick"
+      ],
       "pop": 2
     },
     {
       "id": "r-compound",
       "display": "R-compound",
-      "aliases": ["r comp"],
-      "pop": 3
+      "aliases": ["r comp", "r comps", "competition tires"],
+      "pop": 4
     },
     {
       "id": "200-treadwear",
       "display": "200 treadwear",
-      "aliases": ["200TW"],
-      "pop": 3
+      "aliases": ["200TW", "200", "200tw tires", "200 tread wear"],
+      "pop": 4
     },
     {
       "id": "rain-tires",
       "display": "Rain tires",
-      "aliases": ["wets"],
+      "aliases": [
+        "wets",
+        "wet tires",
+        "rains",
+        "wet weather tires",
+        "full wets"
+      ],
       "pop": 3
     },
     {
       "id": "spare-tire",
       "display": "Spare tire",
-      "aliases": ["donut", "space saver"],
+      "aliases": [
+        "donut",
+        "space saver",
+        "spare",
+        "doughnut",
+        "temporary spare"
+      ],
       "pop": 2
     },
     {
       "id": "run-flat",
       "display": "Run-flat",
-      "aliases": ["run flats"],
-      "pop": 2
+      "aliases": ["run flats", "runflats"],
+      "pop": 3
     },
     {
       "id": "drag-radials",
       "display": "Drag radials",
-      "aliases": [],
+      "aliases": [
+        "drag radial",
+        "drag slicks",
+        "drag tires",
+        "DRs",
+        "gumball",
+        "wrinkle wall",
+        "drag slick"
+      ],
       "pop": 3
     },
     {
       "id": "studded-tires",
       "display": "Studded tires",
-      "aliases": ["studs"],
+      "aliases": ["studs", "studded", "spikes"],
       "pop": 2
     },
     {
       "id": "radial",
       "display": "Radial",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["radials", "radial ply"],
+      "pop": 3
     },
     {
       "id": "bias-ply",
       "display": "Bias-ply",
-      "aliases": ["bias"],
+      "aliases": ["bias", "cross ply", "crossply"],
       "pop": 3
     },
     {
       "id": "treadwear-rating",
       "display": "Treadwear rating",
-      "aliases": ["UTQG"],
+      "aliases": [
+        "UTQG",
+        "treadwear",
+        "tread wear",
+        "tread life",
+        "mileage warranty",
+        "100tw",
+        "100 treadwear",
+        "140tw",
+        "140 treadwear",
+        "300 treadwear",
+        "300tw",
+        "400 treadwear",
+        "180 treadwear",
+        "60 treadwear"
+      ],
       "pop": 3
     },
     {
       "id": "speed-rating",
       "display": "Speed rating",
-      "aliases": [],
+      "aliases": ["speed index", "z rated", "v rated", "H rated", "W rated"],
       "pop": 3
     },
     {
       "id": "load-index",
       "display": "Load index",
-      "aliases": [],
+      "aliases": ["load range", "load rating", "xl", "extra load"],
       "pop": 4
     },
     {
       "id": "dot-date-code",
       "display": "DOT date code",
-      "aliases": ["date code", "DOT code"],
-      "pop": 3
+      "aliases": [
+        "date code",
+        "DOT code",
+        "DOT",
+        "tire age",
+        "DOT number",
+        "manufacture date"
+      ],
+      "pop": 4
     },
     {
       "id": "tire-size",
       "display": "Tire size",
-      "aliases": [],
+      "aliases": [
+        "size",
+        "205 50 15",
+        "185 60 14",
+        "195 50 15",
+        "205 45 17",
+        "205/50R16",
+        "205/50R15",
+        "195/50R15",
+        "185/60R14",
+        "205/45R17",
+        "195/50R16",
+        "225/45R15",
+        "15 inch",
+        "15s",
+        "15x8",
+        "16 inch",
+        "14 inch",
+        "17 inch",
+        "17s",
+        "16s",
+        "205",
+        "225",
+        "195",
+        "225s",
+        "225 45 15",
+        "205 45 16",
+        "195 50 16",
+        "205/45r16",
+        "225 45 17",
+        "215 45 17",
+        "245 40 15",
+        "185 60 r14",
+        "205 50 r15",
+        "225 45 r15",
+        "205/50/15",
+        "225/45/15",
+        "195/50/15",
+        "185/60/14",
+        "205/45/17",
+        "18 inch",
+        "18s"
+      ],
       "pop": 2
     },
     {
       "id": "contact-patch",
       "display": "Contact patch",
-      "aliases": [],
+      "aliases": ["contact area", "footprint"],
       "pop": 3
     },
     {
@@ -156,20 +255,24 @@
     {
       "id": "tread-depth",
       "display": "Tread depth",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["depth", "tread left"],
+      "pop": 3
     },
     {
       "id": "valve-stem",
       "display": "Valve stem",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["stem", "air valve"],
+      "pop": 3
     },
     {
       "id": "tpms",
       "display": "TPMS",
-      "aliases": ["tire pressure monitoring"],
-      "pop": 2
+      "aliases": [
+        "tire pressure monitoring",
+        "pressure sensor",
+        "pressure monitor"
+      ],
+      "pop": 3
     },
     {
       "id": "bead",
@@ -180,49 +283,63 @@
     {
       "id": "tire-rotation",
       "display": "Tire rotation",
-      "aliases": ["rotation"],
+      "aliases": ["rotation", "rotate", "rotating tires", "rotate tires"],
       "pop": 2
     },
     {
       "id": "balancing",
       "display": "Balancing",
-      "aliases": ["balance", "wheel weights"],
+      "aliases": [
+        "balance",
+        "wheel weights",
+        "balanced",
+        "wheel balance",
+        "tire balancing",
+        "balancing beads"
+      ],
       "pop": 2
     },
     {
       "id": "alignment",
       "display": "Alignment",
-      "aliases": [],
+      "aliases": ["wheel alignment"],
       "pop": 2
     },
     {
       "id": "camber-wear",
       "display": "Camber wear",
-      "aliases": [],
+      "aliases": ["uneven wear", "inside wear", "edge wear"],
       "pop": 4
     },
     {
       "id": "hydroplaning",
       "display": "Hydroplaning",
-      "aliases": ["aquaplaning"],
+      "aliases": [
+        "aquaplaning",
+        "hydroplane",
+        "aqua planing",
+        "hydro planing",
+        "aquaplane",
+        "hydroplaned"
+      ],
       "pop": 2
     },
     {
       "id": "flat-tire",
       "display": "Flat tire",
-      "aliases": ["flat", "puncture"],
+      "aliases": ["flat", "puncture", "flats", "popped tire"],
       "pop": 1
     },
     {
       "id": "blowout",
       "display": "Blowout",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["blow out", "blown tire", "pop", "popped"],
+      "pop": 3
     },
     {
       "id": "tire-plug",
       "display": "Tire plug",
-      "aliases": ["plug", "patch"],
+      "aliases": ["plug", "patch", "patch kit", "plug kit", "tire repair"],
       "pop": 2
     },
     {
@@ -246,49 +363,63 @@
     {
       "id": "tire-temps",
       "display": "Tire temps",
-      "aliases": ["pyrometer"],
+      "aliases": ["pyrometer", "tire temperature", "tire heat", "heat"],
       "pop": 3
     },
     {
       "id": "grip",
       "display": "Grip",
-      "aliases": ["traction"],
+      "aliases": ["traction", "sticky", "grippy", "sticky tires", "stick"],
       "pop": 1
     },
     {
       "id": "bald-tires",
       "display": "Bald tires",
-      "aliases": ["bald", "worn tires"],
+      "aliases": ["bald", "worn tires", "worn out", "worn", "bald tire"],
       "pop": 1
     },
     {
       "id": "whitewall-tires",
       "display": "Whitewall tires",
-      "aliases": ["whitewalls"],
-      "pop": 2
+      "aliases": ["whitewalls", "white wall", "white walls"],
+      "pop": 3
     },
     {
       "id": "all-terrain-tires",
       "display": "All-terrain tires",
-      "aliases": ["all terrain"],
+      "aliases": ["all terrain", "AT tires", "A/T", "all terrains"],
       "pop": 2
     },
     {
       "id": "mud-tires",
       "display": "Mud tires",
-      "aliases": ["mud terrain"],
+      "aliases": [
+        "mud terrain",
+        "mud",
+        "mudders",
+        "MT tires",
+        "mud terrains",
+        "mudding",
+        "mudding tires"
+      ],
       "pop": 3
     },
     {
       "id": "performance-tires",
       "display": "Performance tires",
-      "aliases": [],
+      "aliases": [
+        "high performance",
+        "ultra high performance",
+        "UHP",
+        "max performance",
+        "sport tires"
+      ],
       "pop": 2
     },
     {
       "id": "low-profile-tires",
       "display": "Low-profile tires",
-      "aliases": ["low profile"],
+      "aliases": ["low profile", "thin tires", "low pro", "rubber band tires"],
       "pop": 2
     },
     {
@@ -300,8 +431,1230 @@
     {
       "id": "retread",
       "display": "Retread",
-      "aliases": ["retreads"],
+      "aliases": [
+        "retreads",
+        "recap",
+        "recapped tires",
+        "remold",
+        "retreaded tires"
+      ],
       "pop": 3
+    },
+    {
+      "id": "rubber",
+      "display": "Rubber",
+      "aliases": [
+        "natural rubber",
+        "burning rubber",
+        "rubber band",
+        "meats",
+        "hoops",
+        "rubbers"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "off-road-tires",
+      "display": "Off-road tires",
+      "aliases": ["off road", "offroad", "4x4 tires"],
+      "pop": 2
+    },
+    {
+      "id": "treadwear-indicator",
+      "display": "Treadwear indicator",
+      "aliases": [
+        "wear bars",
+        "wear bar",
+        "penny test",
+        "tread wear bars",
+        "wear indicators"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "michelin",
+      "display": "Michelin",
+      "aliases": [
+        "michelins",
+        "michelin man",
+        "crossclimate",
+        "cross climate",
+        "bibendum",
+        "x ice",
+        "x-ice",
+        "michelin x ice"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "goodyear",
+      "display": "Goodyear",
+      "aliases": [
+        "good year",
+        "eagle",
+        "eagle f1",
+        "goodyear eagle",
+        "wrangler",
+        "goodyear wrangler",
+        "duratrac",
+        "blimp",
+        "goodyear blimp"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "compound",
+      "display": "Compound",
+      "aliases": [
+        "rubber compound",
+        "soft compound",
+        "hard compound",
+        "mediums",
+        "softs",
+        "hards"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "aspect-ratio",
+      "display": "Aspect ratio",
+      "aliases": ["profile", "sidewall height", "sidewall ratio"],
+      "pop": 3
+    },
+    {
+      "id": "width",
+      "display": "Width",
+      "aliases": [
+        "tire width",
+        "section width",
+        "wide tires",
+        "wide",
+        "fat tires",
+        "wides"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "diameter",
+      "display": "Diameter",
+      "aliases": ["wheel diameter", "rolling diameter", "overall diameter"],
+      "pop": 3
+    },
+    {
+      "id": "rim",
+      "display": "Rim",
+      "aliases": ["wheel", "wheels", "rims"],
+      "pop": 3
+    },
+    {
+      "id": "burnout",
+      "display": "Burnout",
+      "aliases": [
+        "burnouts",
+        "smoking tires",
+        "burn out",
+        "smoke",
+        "tire smoke"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "semi-slicks",
+      "display": "Semi-slicks",
+      "aliases": ["semi slick", "cheater slicks", "street legal slicks"],
+      "pop": 3
+    },
+    {
+      "id": "tubeless",
+      "display": "Tubeless",
+      "aliases": ["tubeless tire"],
+      "pop": 3
+    },
+    {
+      "id": "inner-tube",
+      "display": "Inner tube",
+      "aliases": ["tube", "tubes", "tube type"],
+      "pop": 3
+    },
+    {
+      "id": "air",
+      "display": "Air",
+      "aliases": ["air up", "inflation", "inflate", "inflated"],
+      "pop": 3
+    },
+    {
+      "id": "nitrogen",
+      "display": "Nitrogen",
+      "aliases": ["nitrogen filled"],
+      "pop": 3
+    },
+    {
+      "id": "dry-rot",
+      "display": "Dry rot",
+      "aliases": ["dryrot", "cracking", "cracks", "weather cracking", "rotted"],
+      "pop": 3
+    },
+    {
+      "id": "offset",
+      "display": "Offset",
+      "aliases": ["wheel offset", "poke", "backspacing"],
+      "pop": 3
+    },
+    {
+      "id": "lug-nuts",
+      "display": "Lug nuts",
+      "aliases": ["lugs", "lug", "lug nut"],
+      "pop": 3
+    },
+    {
+      "id": "spinning-tires",
+      "display": "Spinning tires",
+      "aliases": [
+        "peel out",
+        "spinning",
+        "squealing tires",
+        "squeal",
+        "screeching",
+        "chirp"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "skid-marks",
+      "display": "Skid marks",
+      "aliases": ["skid", "skidding", "tire marks"],
+      "pop": 3
+    },
+    {
+      "id": "inflated-wrong",
+      "display": "Inflated wrong",
+      "aliases": [
+        "underinflated",
+        "under inflated",
+        "overinflated",
+        "low pressure",
+        "low tire"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tire-pressure-gauge",
+      "display": "Tire pressure gauge",
+      "aliases": ["tire gauge", "pressure gauge"],
+      "pop": 3
+    },
+    {
+      "id": "tire-iron",
+      "display": "Tire iron",
+      "aliases": ["lug wrench"],
+      "pop": 3
+    },
+    {
+      "id": "jack",
+      "display": "Jack",
+      "aliases": ["changing a tire", "change"],
+      "pop": 3
+    },
+    {
+      "id": "bridgestone",
+      "display": "Bridgestone",
+      "aliases": ["potenza", "re960", "potenza re960", "turanza", "dueler"],
+      "pop": 3
+    },
+    {
+      "id": "pirelli",
+      "display": "Pirelli",
+      "aliases": [
+        "p zero",
+        "pirellis",
+        "trofeo",
+        "trofeo r",
+        "p zero trofeo",
+        "corsa",
+        "pzero corsa",
+        "pirelli p zero"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hoosier",
+      "display": "Hoosier",
+      "aliases": [
+        "hoosiers",
+        "A7",
+        "R7",
+        "hoosier a7",
+        "hoosier r7",
+        "hoosier a8",
+        "hoosier tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "yokohama",
+      "display": "Yokohama",
+      "aliases": ["advan", "yoko", "yokos", "yokohamas"],
+      "pop": 3
+    },
+    {
+      "id": "toyo",
+      "display": "Toyo",
+      "aliases": [
+        "proxes",
+        "RA1",
+        "toyos",
+        "R888",
+        "R888R",
+        "proxes sport",
+        "toyo r888r",
+        "toyo r888",
+        "proxes r1r",
+        "r1r"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "falken",
+      "display": "Falken",
+      "aliases": [
+        "azenis",
+        "rt660",
+        "falken rt660",
+        "azenis rt660",
+        "rt615k",
+        "falken rt615k",
+        "ziex",
+        "falken azenis",
+        "rt660+"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "continental",
+      "display": "Continental",
+      "aliases": [
+        "conti",
+        "contis",
+        "continentals",
+        "extremecontact",
+        "dws06",
+        "dws 06",
+        "dws",
+        "sport 02",
+        "extreme contact",
+        "dw",
+        "continental dws06",
+        "extremecontact sport"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "firestone",
+      "display": "Firestone",
+      "aliases": [
+        "firehawk",
+        "firehawk indy 500",
+        "indy 500",
+        "firestone indy 500"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dunlop",
+      "display": "Dunlop",
+      "aliases": ["direzza"],
+      "pop": 4
+    },
+    {
+      "id": "bfgoodrich",
+      "display": "BFGoodrich",
+      "aliases": [
+        "BFG",
+        "rival",
+        "bf goodrich",
+        "evo2",
+        "g force",
+        "gforce",
+        "comp ta",
+        "rival s",
+        "g-force comp",
+        "bfg rival"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cooper",
+      "display": "Cooper",
+      "aliases": ["coopers"],
+      "pop": 4
+    },
+    {
+      "id": "hankook",
+      "display": "Hankook",
+      "aliases": [
+        "rs4",
+        "hankook rs4",
+        "ventus",
+        "hankook ventus",
+        "v12 evo",
+        "hankook v12"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nitto",
+      "display": "Nitto",
+      "aliases": [
+        "nittos",
+        "nt01",
+        "nitto nt01",
+        "nt05",
+        "nitto nt05",
+        "nt555"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kumho",
+      "display": "Kumho",
+      "aliases": [
+        "kumhos",
+        "v730",
+        "kumho v730",
+        "ecsta",
+        "kumho ecsta",
+        "kuhmo"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "maxxis",
+      "display": "Maxxis",
+      "aliases": [
+        "vr1",
+        "maxxis vr1",
+        "vr2",
+        "rc1",
+        "maxxis rc1",
+        "maxxis vr2"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "federal",
+      "display": "Federal",
+      "aliases": ["595", "federal 595", "rsr", "595 rsr", "rs-rr"],
+      "pop": 4
+    },
+    {
+      "id": "general",
+      "display": "General",
+      "aliases": ["general tire", "gmax", "general gmax", "altimax"],
+      "pop": 4
+    },
+    {
+      "id": "nexen",
+      "display": "Nexen",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "uniroyal",
+      "display": "Uniroyal",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "re-71r",
+      "display": "RE-71R",
+      "aliases": [
+        "RE71",
+        "RE71RS",
+        "bridgestone re71",
+        "bridgestone re71rs",
+        "bridgestone re71r"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pilot-sport",
+      "display": "Pilot Sport",
+      "aliases": [
+        "PS4S",
+        "pilot sport 4s",
+        "PS4",
+        "michelin ps4s",
+        "ps5",
+        "pilot sport 5",
+        "michelin pilot sport",
+        "michelin pilot sport 4s",
+        "pilot super sport",
+        "pss"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "touring-tires",
+      "display": "Touring tires",
+      "aliases": ["touring", "grand touring"],
+      "pop": 4
+    },
+    {
+      "id": "highway-tires",
+      "display": "Highway tires",
+      "aliases": [
+        "street tires",
+        "road tires",
+        "highway terrain",
+        "regular tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "truck-tires",
+      "display": "Truck tires",
+      "aliases": [
+        "LT",
+        "light truck",
+        "big rig tires",
+        "semi tires",
+        "monster truck tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "motorcycle-tires",
+      "display": "Motorcycle tires",
+      "aliases": ["moto tires"],
+      "pop": 3
+    },
+    {
+      "id": "tractor-tires",
+      "display": "Tractor tires",
+      "aliases": ["ag tires", "farm tires"],
+      "pop": 4
+    },
+    {
+      "id": "used-tires",
+      "display": "Used tires",
+      "aliases": ["second hand tires", "used"],
+      "pop": 3
+    },
+    {
+      "id": "new-tires",
+      "display": "New tires",
+      "aliases": ["new", "fresh tires", "brand new"],
+      "pop": 3
+    },
+    {
+      "id": "eco-tires",
+      "display": "Eco tires",
+      "aliases": [
+        "low rolling resistance",
+        "fuel efficient tires",
+        "LRR",
+        "green tires",
+        "EV tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rolling-resistance",
+      "display": "Rolling resistance",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "knobby-tires",
+      "display": "Knobby tires",
+      "aliases": ["knobbies", "knobby", "nobbies"],
+      "pop": 3
+    },
+    {
+      "id": "gravel-tires",
+      "display": "Gravel tires",
+      "aliases": ["rally tires", "rally"],
+      "pop": 4
+    },
+    {
+      "id": "sand-tires",
+      "display": "Sand tires",
+      "aliases": ["paddle tires", "paddles"],
+      "pop": 4
+    },
+    {
+      "id": "drift-tires",
+      "display": "Drift tires",
+      "aliases": ["drifting tires"],
+      "pop": 4
+    },
+    {
+      "id": "hard-compound-tires",
+      "display": "Hard-compound tires",
+      "aliases": ["hard", "hard tires", "long lasting tires"],
+      "pop": 4
+    },
+    {
+      "id": "soft-compound-tires",
+      "display": "Soft-compound tires",
+      "aliases": ["soft", "soft tires", "super soft"],
+      "pop": 4
+    },
+    {
+      "id": "intermediate-tires",
+      "display": "Intermediate tires",
+      "aliases": ["inters", "intermediates"],
+      "pop": 3
+    },
+    {
+      "id": "autocross-tires",
+      "display": "Autocross tires",
+      "aliases": [
+        "autox tires",
+        "extreme performance summer tires",
+        "extreme performance"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "asymmetric-tires",
+      "display": "Asymmetric tires",
+      "aliases": ["asymmetrical", "asymmetric tread"],
+      "pop": 4
+    },
+    {
+      "id": "symmetric-tires",
+      "display": "Symmetric tires",
+      "aliases": ["symmetrical"],
+      "pop": 4
+    },
+    {
+      "id": "studless-tires",
+      "display": "Studless tires",
+      "aliases": ["studless", "blizzaks", "blizzak"],
+      "pop": 4
+    },
+    {
+      "id": "tire-chains",
+      "display": "Tire chains",
+      "aliases": ["chains", "snow chains"],
+      "pop": 3
+    },
+    {
+      "id": "siping",
+      "display": "Siping",
+      "aliases": ["sipes", "sipe"],
+      "pop": 4
+    },
+    {
+      "id": "grooves",
+      "display": "Grooves",
+      "aliases": ["groove", "rain grooves", "channels"],
+      "pop": 3
+    },
+    {
+      "id": "shoulder",
+      "display": "Shoulder",
+      "aliases": ["tire shoulder", "shoulder blocks"],
+      "pop": 4
+    },
+    {
+      "id": "carcass",
+      "display": "Carcass",
+      "aliases": ["casing"],
+      "pop": 4
+    },
+    {
+      "id": "steel-belts",
+      "display": "Steel belts",
+      "aliases": ["belts", "belt", "steel belted", "steel belt"],
+      "pop": 4
+    },
+    {
+      "id": "ply",
+      "display": "Ply",
+      "aliases": ["plies", "cords", "cord", "ply rating"],
+      "pop": 4
+    },
+    {
+      "id": "carbon-black",
+      "display": "Carbon black",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "silica",
+      "display": "Silica",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vulcanization",
+      "display": "Vulcanization",
+      "aliases": ["vulcanized", "vulcanized rubber"],
+      "pop": 4
+    },
+    {
+      "id": "max-load",
+      "display": "Max load",
+      "aliases": ["weight limit", "load capacity"],
+      "pop": 4
+    },
+    {
+      "id": "utqg-temperature-grade",
+      "display": "UTQG temperature grade",
+      "aliases": ["temperature rating", "temperature grade"],
+      "pop": 4
+    },
+    {
+      "id": "bead-blaster",
+      "display": "Bead blaster",
+      "aliases": ["bead breaker", "seating the bead"],
+      "pop": 4
+    },
+    {
+      "id": "tire-machine",
+      "display": "Tire machine",
+      "aliases": ["tire changer", "mounting", "mount", "tire mounting"],
+      "pop": 4
+    },
+    {
+      "id": "valve-cap",
+      "display": "Valve cap",
+      "aliases": ["valve caps", "stem cap", "air cap"],
+      "pop": 4
+    },
+    {
+      "id": "valve-core",
+      "display": "Valve core",
+      "aliases": ["schrader valve", "valve"],
+      "pop": 4
+    },
+    {
+      "id": "slip-angle",
+      "display": "Slip angle",
+      "aliases": ["slip"],
+      "pop": 3
+    },
+    {
+      "id": "sidewall-flex",
+      "display": "Sidewall flex",
+      "aliases": ["rollover", "tire roll", "flex"],
+      "pop": 4
+    },
+    {
+      "id": "sidewall-bubble",
+      "display": "Sidewall bubble",
+      "aliases": ["bubble", "bulge", "sidewall damage"],
+      "pop": 3
+    },
+    {
+      "id": "road-noise",
+      "display": "Road noise",
+      "aliases": ["tire noise", "noise", "humming", "loud tires"],
+      "pop": 3
+    },
+    {
+      "id": "nail-in-tire",
+      "display": "Nail in tire",
+      "aliases": ["nail", "screw", "screw in tire"],
+      "pop": 3
+    },
+    {
+      "id": "slow-leak",
+      "display": "Slow leak",
+      "aliases": ["leak", "leaking", "deflated", "hiss"],
+      "pop": 3
+    },
+    {
+      "id": "fix-a-flat",
+      "display": "Fix-a-Flat",
+      "aliases": ["sealant", "tire sealant", "slime"],
+      "pop": 4
+    },
+    {
+      "id": "air-compressor",
+      "display": "Air compressor",
+      "aliases": ["air pump", "tire inflator", "pump"],
+      "pop": 3
+    },
+    {
+      "id": "marbles",
+      "display": "Marbles",
+      "aliases": ["rubber marbles", "pick up"],
+      "pop": 4
+    },
+    {
+      "id": "graining",
+      "display": "Graining",
+      "aliases": ["blistering"],
+      "pop": 4
+    },
+    {
+      "id": "flat-spot",
+      "display": "Flat spot",
+      "aliases": ["flat spots", "flat spotting", "flatspot"],
+      "pop": 4
+    },
+    {
+      "id": "feathering",
+      "display": "Feathering",
+      "aliases": ["cupping", "scalloping"],
+      "pop": 4
+    },
+    {
+      "id": "tire-warmers",
+      "display": "Tire warmers",
+      "aliases": ["tire blankets", "warmers"],
+      "pop": 4
+    },
+    {
+      "id": "tire-deformation",
+      "display": "Tire deformation",
+      "aliases": ["tire squirm", "squirm", "tread squirm"],
+      "pop": 4
+    },
+    {
+      "id": "camber",
+      "display": "Camber",
+      "aliases": ["negative camber", "toe", "caster"],
+      "pop": 3
+    },
+    {
+      "id": "staggered-setup",
+      "display": "Staggered setup",
+      "aliases": ["staggered", "staggered tires", "stagger"],
+      "pop": 4
+    },
+    {
+      "id": "square-setup",
+      "display": "Square setup",
+      "aliases": ["square"],
+      "pop": 4
+    },
+    {
+      "id": "plus-sizing",
+      "display": "Plus sizing",
+      "aliases": ["plus one", "upsizing"],
+      "pop": 4
+    },
+    {
+      "id": "raised-white-letters",
+      "display": "Raised white letters",
+      "aliases": [
+        "white letter",
+        "white lettering",
+        "tire lettering",
+        "RWL",
+        "tire stickers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "redline-tires",
+      "display": "Redline tires",
+      "aliases": ["redlines", "red line"],
+      "pop": 4
+    },
+    {
+      "id": "tire-shine",
+      "display": "Tire shine",
+      "aliases": ["tire dressing", "tire black", "armor all"],
+      "pop": 3
+    },
+    {
+      "id": "tire-stack",
+      "display": "Tire stack",
+      "aliases": ["tire wall", "tire barrier"],
+      "pop": 4
+    },
+    {
+      "id": "tire-swing",
+      "display": "Tire swing",
+      "aliases": ["swing"],
+      "pop": 3
+    },
+    {
+      "id": "tire-fire",
+      "display": "Tire fire",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hub",
+      "display": "Hub",
+      "aliases": ["hubcap", "wheel hub", "hubcaps"],
+      "pop": 4
+    },
+    {
+      "id": "spare-tire-well",
+      "display": "Spare tire well",
+      "aliases": ["full size spare", "full-size spare"],
+      "pop": 4
+    },
+    {
+      "id": "donut-spin",
+      "display": "Donut spin",
+      "aliases": ["doughnuts", "doing donuts"],
+      "pop": 4
+    },
+    {
+      "id": "airless-tire",
+      "display": "Airless tire",
+      "aliases": ["airless", "tweel", "non pneumatic", "solid tires"],
+      "pop": 4
+    },
+    {
+      "id": "pneumatic",
+      "display": "Pneumatic",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "3pmsf-symbol",
+      "display": "3PMSF symbol",
+      "aliases": [
+        "snowflake",
+        "three peak mountain snowflake",
+        "mountain snowflake",
+        "M+S",
+        "mud and snow"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tire-warranty",
+      "display": "Tire warranty",
+      "aliases": ["road hazard warranty"],
+      "pop": 5
+    },
+    {
+      "id": "tire-recall",
+      "display": "Tire recall",
+      "aliases": ["recall"],
+      "pop": 5
+    },
+    {
+      "id": "tire-rack",
+      "display": "Tire Rack",
+      "aliases": ["discount tire"],
+      "pop": 4
+    },
+    {
+      "id": "black",
+      "display": "Black",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wear",
+      "display": "Wear",
+      "aliases": ["wear out", "wear and tear", "old", "age", "cracked"],
+      "pop": 4
+    },
+    {
+      "id": "break-in",
+      "display": "Break-in",
+      "aliases": ["breaking in", "mold release"],
+      "pop": 4
+    },
+    {
+      "id": "revs-per-mile",
+      "display": "Revs per mile",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hysteresis",
+      "display": "Hysteresis",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "understeer",
+      "display": "Understeer",
+      "aliases": ["oversteer"],
+      "pop": 4
+    },
+    {
+      "id": "braking-distance",
+      "display": "Braking distance",
+      "aliases": ["stopping distance", "lock up", "lockup"],
+      "pop": 4
+    },
+    {
+      "id": "wheelspin",
+      "display": "Wheelspin",
+      "aliases": ["spinning out", "wheel spin", "friction"],
+      "pop": 3
+    },
+    {
+      "id": "beadlock",
+      "display": "Beadlock",
+      "aliases": ["bead lock", "beadlock wheels", "bead locks"],
+      "pop": 4
+    },
+    {
+      "id": "center-wear",
+      "display": "Center wear",
+      "aliases": ["cupped tires", "over inflated wear"],
+      "pop": 4
+    },
+    {
+      "id": "directional-arrow",
+      "display": "Directional arrow",
+      "aliases": ["rotation arrow", "outside", "inside", "this side out"],
+      "pop": 4
+    },
+    {
+      "id": "tire-balance-weights",
+      "display": "Tire balance weights",
+      "aliases": ["balance weight", "weights"],
+      "pop": 4
+    },
+    {
+      "id": "matched-tires",
+      "display": "Matched tires",
+      "aliases": ["matching tires", "set of four", "pair", "four", "set"],
+      "pop": 4
+    },
+    {
+      "id": "tire-dealer",
+      "display": "Tire dealer",
+      "aliases": [
+        "tire shop",
+        "tire store",
+        "costco",
+        "tires plus",
+        "les schwab"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "treadless",
+      "display": "Treadless",
+      "aliases": ["smooth", "no tread"],
+      "pop": 4
+    },
+    {
+      "id": "racing",
+      "display": "Racing",
+      "aliases": [
+        "race",
+        "racing tire",
+        "formula 1 tires",
+        "F1 tires",
+        "track",
+        "endurance",
+        "track tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "curb-rash",
+      "display": "Curb rash",
+      "aliases": ["curbed", "curb"],
+      "pop": 4
+    },
+    {
+      "id": "torque",
+      "display": "Torque",
+      "aliases": ["lug torque"],
+      "pop": 4
+    },
+    {
+      "id": "tire-cover",
+      "display": "Tire cover",
+      "aliases": ["spare tire cover"],
+      "pop": 4
+    },
+    {
+      "id": "tire-planter",
+      "display": "Tire planter",
+      "aliases": [
+        "tire planters",
+        "recycled tires",
+        "recycle",
+        "tire recycling",
+        "crumb rubber"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dually",
+      "display": "Dually",
+      "aliases": ["dual tires", "duals", "dually tires"],
+      "pop": 4
+    },
+    {
+      "id": "kevlar",
+      "display": "Kevlar",
+      "aliases": ["aramid", "nylon", "polyester"],
+      "pop": 4
+    },
+    {
+      "id": "bicycle-tires",
+      "display": "Bicycle tires",
+      "aliases": ["bicycle", "bike tires", "bike"],
+      "pop": 4
+    },
+    {
+      "id": "kart-tires",
+      "display": "Kart tires",
+      "aliases": ["go kart tires", "kart"],
+      "pop": 4
+    },
+    {
+      "id": "trailer-tires",
+      "display": "Trailer tires",
+      "aliases": ["trailer", "ST tires"],
+      "pop": 4
+    },
+    {
+      "id": "vredestein",
+      "display": "Vredestein",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "budget-tires",
+      "display": "Budget tires",
+      "aliases": [
+        "cheap tires",
+        "ling long",
+        "chinese tires",
+        "westlake",
+        "sailun",
+        "triangle",
+        "goodride",
+        "achilles",
+        "accelera",
+        "zestino",
+        "linglong"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kenda",
+      "display": "Kenda",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sumitomo",
+      "display": "Sumitomo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mickey-thompson",
+      "display": "Mickey Thompson",
+      "aliases": ["mickey t", "mickeys"],
+      "pop": 4
+    },
+    {
+      "id": "avon",
+      "display": "Avon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "round",
+      "display": "Round",
+      "aliases": ["circle", "donut shaped", "circular"],
+      "pop": 3
+    },
+    {
+      "id": "pothole",
+      "display": "Pothole",
+      "aliases": ["potholes", "pothole damage", "bent rim"],
+      "pop": 4
+    },
+    {
+      "id": "pilot-sport-cup-2",
+      "display": "Pilot Sport Cup 2",
+      "aliases": [
+        "cup 2",
+        "sport cup 2",
+        "ps cup 2",
+        "michelin cup 2",
+        "cup 2s",
+        "cup tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "yokohama-a052",
+      "display": "Yokohama A052",
+      "aliases": ["a052"],
+      "pop": 4
+    },
+    {
+      "id": "yokohama-ad08",
+      "display": "Yokohama AD08",
+      "aliases": ["ad08", "ad08r", "ad09"],
+      "pop": 4
+    },
+    {
+      "id": "nankang",
+      "display": "Nankang",
+      "aliases": [
+        "nankang ar1",
+        "ar1",
+        "cr1",
+        "nankang cr1",
+        "cr-s",
+        "nankang cr-s"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ko2",
+      "display": "KO2",
+      "aliases": ["bfg ko2", "bfgoodrich ko2", "all terrain ko2", "ko3"],
+      "pop": 4
+    },
+    {
+      "id": "nokian",
+      "display": "Nokian",
+      "aliases": ["hakkapeliitta", "hakka", "nokian hakkapeliitta"],
+      "pop": 4
+    },
+    {
+      "id": "kicking-the-tires",
+      "display": "Kicking the tires",
+      "aliases": [
+        "tire kicking",
+        "tire kicker",
+        "kick the tires",
+        "tire kickers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chalking-the-tires",
+      "display": "Chalking the tires",
+      "aliases": [
+        "chalk",
+        "chalking",
+        "tire chalk",
+        "shoe polish",
+        "white shoe polish"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "atv-tires",
+      "display": "ATV tires",
+      "aliases": ["atv", "quad tires"],
+      "pop": 4
+    },
+    {
+      "id": "foam",
+      "display": "Foam",
+      "aliases": ["foam filled", "acoustic foam"],
+      "pop": 5,
+      "note": "some tires have foam inside to cut noise"
     }
   ]
 }

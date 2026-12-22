@@ -1,0 +1,1552 @@
+{
+  "id": "mx-0171",
+  "text": "Name something you'd read in a used Miata for-sale ad",
+  "tags": ["buying", "words"],
+  "answers": [
+    {
+      "id": "low-miles",
+      "display": "Low miles",
+      "aliases": ["low mileage", "miles", "mileage", "low mile", "odometer"],
+      "pop": 1
+    },
+    {
+      "id": "clean-title",
+      "display": "Clean title",
+      "aliases": ["title", "clear title", "title in hand", "clean"],
+      "pop": 1
+    },
+    {
+      "id": "no-rust",
+      "display": "No rust",
+      "aliases": ["rust free", "rustfree", "zero rust", "rust"],
+      "pop": 1
+    },
+    {
+      "id": "price",
+      "display": "Price",
+      "aliases": ["asking price", "cost", "cheap", "price drop", "dollars"],
+      "pop": 1
+    },
+    {
+      "id": "one-owner",
+      "display": "One owner",
+      "aliases": ["single owner", "1 owner", "original owner", "owner"],
+      "pop": 2
+    },
+    {
+      "id": "runs-great",
+      "display": "Runs great",
+      "aliases": [
+        "runs good",
+        "runs and drives",
+        "runs well",
+        "runs",
+        "drives great",
+        "runs perfect",
+        "runs like new",
+        "drives"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "manual-transmission",
+      "display": "Manual transmission",
+      "aliases": [
+        "manual",
+        "stick shift",
+        "5 speed",
+        "five speed",
+        "5-speed manual",
+        "stick",
+        "transmission"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "no-accidents",
+      "display": "No accidents",
+      "aliases": [
+        "accident free",
+        "never wrecked",
+        "accidents",
+        "never crashed",
+        "no wrecks"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": [
+        "hardtop included",
+        "comes with hardtop",
+        "oem hardtop",
+        "hard top",
+        "removable hardtop",
+        "hardtop sold separately",
+        "hardtop not included",
+        "no hardtop",
+        "hardtop available"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "new-tires",
+      "display": "New tires",
+      "aliases": ["tires", "good tires", "new tyres", "fresh tires", "tire"],
+      "pop": 2
+    },
+    {
+      "id": "new-top",
+      "display": "New top",
+      "aliases": [
+        "new soft top",
+        "soft top",
+        "top",
+        "convertible top",
+        "new convertible top",
+        "new roof"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "convertible",
+      "display": "Convertible",
+      "aliases": [
+        "drop top",
+        "roadster",
+        "ragtop",
+        "cabriolet",
+        "top down",
+        "top down fun"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "garage-kept",
+      "display": "Garage kept",
+      "aliases": ["garaged", "always garaged", "stored inside", "garage"],
+      "pop": 2
+    },
+    {
+      "id": "no-lowballs",
+      "display": "No lowballs",
+      "aliases": [
+        "no low ballers",
+        "no lowballers",
+        "no low ball offers",
+        "i know what i have",
+        "i know what i got",
+        "lowball"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "obo",
+      "display": "OBO",
+      "aliases": [
+        "reasonable offers",
+        "open to offers",
+        "or best offer",
+        "best offer",
+        "make offer",
+        "offers",
+        "make an offer"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "good-condition",
+      "display": "Good condition",
+      "aliases": [
+        "great condition",
+        "condition",
+        "excellent condition",
+        "mint condition",
+        "mint",
+        "pristine",
+        "like new",
+        "great shape",
+        "good shape",
+        "excellent shape"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "needs-work",
+      "display": "Needs work",
+      "aliases": [
+        "project car",
+        "project",
+        "fixer upper",
+        "needs tlc",
+        "tlc",
+        "mechanics special",
+        "mechanic special"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fun-car",
+      "display": "Fun car",
+      "aliases": [
+        "fun",
+        "fun to drive",
+        "so much fun",
+        "super fun",
+        "smiles per gallon",
+        "smiles"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "timing-belt-done",
+      "display": "Timing belt done",
+      "aliases": [
+        "new timing belt",
+        "timing belt",
+        "timing belt replaced",
+        "timing belt and water pump"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "firm-price",
+      "display": "Firm price",
+      "aliases": [
+        "firm",
+        "price firm",
+        "price is firm",
+        "non negotiable",
+        "no negotiation"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "negotiable",
+      "display": "Negotiable",
+      "aliases": ["price negotiable", "willing to negotiate", "flexible price"],
+      "pop": 3
+    },
+    {
+      "id": "salvage-title",
+      "display": "Salvage title",
+      "aliases": [
+        "rebuilt title",
+        "branded title",
+        "salvage",
+        "rebuilt",
+        "reconstructed title"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "year",
+      "display": "Year",
+      "aliases": ["model year", "1990", "1994", "1999"],
+      "pop": 3
+    },
+    {
+      "id": "color",
+      "display": "Color",
+      "aliases": [
+        "paint color",
+        "red",
+        "classic red",
+        "british racing green",
+        "paint"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "location",
+      "display": "Location",
+      "aliases": ["zip code", "city", "address", "located in"],
+      "pop": 3
+    },
+    {
+      "id": "phone-number",
+      "display": "Phone number",
+      "aliases": ["phone", "contact info", "call me", "contact number"],
+      "pop": 3
+    },
+    {
+      "id": "photos",
+      "display": "Photos",
+      "aliases": ["pictures", "pics", "photo", "more pics available"],
+      "pop": 3
+    },
+    {
+      "id": "cold-ac",
+      "display": "Cold AC",
+      "aliases": [
+        "ac works",
+        "ac blows cold",
+        "ice cold ac",
+        "ac",
+        "air conditioning",
+        "working ac",
+        "cold air",
+        "blows cold"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "new-clutch",
+      "display": "New clutch",
+      "aliases": ["clutch", "fresh clutch"],
+      "pop": 3
+    },
+    {
+      "id": "new-brakes",
+      "display": "New brakes",
+      "aliases": ["brakes", "brake pads"],
+      "pop": 3
+    },
+    {
+      "id": "new-battery",
+      "display": "New battery",
+      "aliases": ["battery", "new alternator"],
+      "pop": 3
+    },
+    {
+      "id": "leather-seats",
+      "display": "Leather seats",
+      "aliases": ["leather", "leather interior", "tan leather", "tan interior"],
+      "pop": 3
+    },
+    {
+      "id": "clean-interior",
+      "display": "Clean interior",
+      "aliases": ["interior", "no tears", "nice interior", "no rips"],
+      "pop": 3
+    },
+    {
+      "id": "automatic",
+      "display": "Automatic",
+      "aliases": ["auto", "automatic transmission"],
+      "pop": 3
+    },
+    {
+      "id": "cash-only",
+      "display": "Cash only",
+      "aliases": ["cash", "cash in hand", "cash is king"],
+      "pop": 3
+    },
+    {
+      "id": "no-trades",
+      "display": "No trades",
+      "aliases": ["no trade", "not interested in trades"],
+      "pop": 3
+    },
+    {
+      "id": "trades-welcome",
+      "display": "Trades welcome",
+      "aliases": [
+        "trade",
+        "trades",
+        "will trade",
+        "open to trades",
+        "trade for truck"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "maintenance-records",
+      "display": "Maintenance records",
+      "aliases": [
+        "service records",
+        "service history",
+        "maintenance history",
+        "records",
+        "receipts",
+        "full service history",
+        "paperwork"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ran-when-parked",
+      "display": "Ran when parked",
+      "aliases": [
+        "ran when parked last",
+        "been sitting",
+        "sitting for years",
+        "sat for years"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "all-stock",
+      "display": "All stock",
+      "aliases": [
+        "stock",
+        "bone stock",
+        "unmodified",
+        "completely stock",
+        "original",
+        "all original",
+        "unmolested"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "modified",
+      "display": "Modified",
+      "aliases": [
+        "mods",
+        "modifications",
+        "aftermarket parts",
+        "upgrades",
+        "lots of mods",
+        "tuned"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": [
+        "lowered",
+        "lowered on coilovers",
+        "suspension",
+        "lowering springs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "aftermarket-wheels",
+      "display": "Aftermarket wheels",
+      "aliases": [
+        "wheels",
+        "rims",
+        "new wheels",
+        "custom wheels",
+        "alloy wheels"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["turbocharged", "turbo kit", "boosted", "supercharged"],
+      "pop": 3
+    },
+    {
+      "id": "roll-bar",
+      "display": "Roll bar",
+      "aliases": ["rollbar", "roll cage", "hard dog roll bar"],
+      "pop": 3
+    },
+    {
+      "id": "weekend-car",
+      "display": "Weekend car",
+      "aliases": [
+        "weekend toy",
+        "sunday driver",
+        "weekend driver",
+        "fair weather car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "daily-driver",
+      "display": "Daily driver",
+      "aliases": ["daily", "daily driven", "commuter", "great commuter"],
+      "pop": 3
+    },
+    {
+      "id": "must-sell",
+      "display": "Must sell",
+      "aliases": [
+        "must go",
+        "needs gone",
+        "need gone asap",
+        "need it gone",
+        "quick sale",
+        "priced to sell"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "limited-edition",
+      "display": "Limited edition",
+      "aliases": [
+        "special edition",
+        "m edition",
+        "rare",
+        "rare color",
+        "anniversary edition",
+        "collector"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pop-up-headlights",
+      "display": "Pop-up headlights",
+      "aliases": [
+        "popups",
+        "pop ups",
+        "pop up lights",
+        "flip up headlights",
+        "headlights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "adult-owned",
+      "display": "Adult owned",
+      "aliases": [
+        "adult driven",
+        "lady driven",
+        "elderly owner",
+        "older owner"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "summer-car",
+      "display": "Summer car",
+      "aliases": [
+        "perfect summer car",
+        "summer",
+        "perfect for summer",
+        "just in time for summer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "never-seen-snow",
+      "display": "Never seen snow",
+      "aliases": [
+        "never seen winter",
+        "no winters",
+        "never winter driven",
+        "no snow",
+        "summer driven only"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "small-oil-leak",
+      "display": "Small oil leak",
+      "aliases": [
+        "oil leak",
+        "minor leak",
+        "leaks oil",
+        "leaks",
+        "minor oil leak",
+        "no leaks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smog-certified",
+      "display": "Smog certified",
+      "aliases": [
+        "smogged",
+        "passed smog",
+        "smog",
+        "passes emissions",
+        "emissions"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "fresh-inspection",
+      "display": "Fresh inspection",
+      "aliases": [
+        "inspected",
+        "inspection",
+        "new inspection",
+        "state inspection"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "current-tags",
+      "display": "Current tags",
+      "aliases": [
+        "registration",
+        "registered",
+        "tags",
+        "current registration",
+        "plates"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lien-free",
+      "display": "Lien free",
+      "aliases": ["no liens", "lien", "paid off"],
+      "pop": 5
+    },
+    {
+      "id": "vin",
+      "display": "VIN",
+      "aliases": [
+        "vin number",
+        "carfax",
+        "clean carfax",
+        "vehicle history report"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "serious-inquiries-only",
+      "display": "Serious inquiries only",
+      "aliases": ["serious buyers only", "serious buyers", "serious inquiries"],
+      "pop": 4
+    },
+    {
+      "id": "no-test-drives",
+      "display": "No test drives",
+      "aliases": ["no joyrides", "no joy rides", "test drive", "test drives"],
+      "pop": 4
+    },
+    {
+      "id": "is-this-available",
+      "display": "Is this available?",
+      "aliases": ["still available", "is it still available", "available"],
+      "pop": 4
+    },
+    {
+      "id": "if-the-ad-is-up-its-available",
+      "display": "If the ad is up it's available",
+      "aliases": ["if ad is up its available", "if its up its available"],
+      "pop": 4
+    },
+    {
+      "id": "no-tire-kickers",
+      "display": "No tire kickers",
+      "aliases": ["no time wasters", "tire kickers", "time wasters"],
+      "pop": 4
+    },
+    {
+      "id": "text-only",
+      "display": "Text only",
+      "aliases": ["text me", "no calls", "texts only", "message me", "text"],
+      "pop": 4
+    },
+    {
+      "id": "no-emails",
+      "display": "No emails",
+      "aliases": ["email", "email me"],
+      "pop": 5
+    },
+    {
+      "id": "selling-for-a-friend",
+      "display": "Selling for a friend",
+      "aliases": ["listing for a friend", "posting for a friend"],
+      "pop": 5
+    },
+    {
+      "id": "reason-for-selling",
+      "display": "Reason for selling",
+      "aliases": [
+        "selling because",
+        "why im selling",
+        "moving",
+        "moving sale",
+        "military",
+        "deployed",
+        "moving must sell"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "growing-family",
+      "display": "Growing family",
+      "aliases": [
+        "baby on the way",
+        "having kids",
+        "need more space",
+        "need more seats",
+        "no room for kids",
+        "need a bigger car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "too-many-cars",
+      "display": "Too many cars",
+      "aliases": ["too many projects", "need garage space", "making room"],
+      "pop": 4
+    },
+    {
+      "id": "i-dont-fit",
+      "display": "I don't fit",
+      "aliases": ["too tall", "too tall for it", "dont fit in it"],
+      "pop": 5
+    },
+    {
+      "id": "lost-interest",
+      "display": "Lost interest",
+      "aliases": [
+        "dont drive it enough",
+        "never drive it",
+        "no time for it",
+        "rarely driven",
+        "barely driven"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hate-to-see-it-go",
+      "display": "Hate to see it go",
+      "aliases": ["sad to see it go", "dont want to sell", "regret selling"],
+      "pop": 5
+    },
+    {
+      "id": "regular-oil-changes",
+      "display": "Regular oil changes",
+      "aliases": [
+        "oil changes",
+        "fresh oil change",
+        "oil change",
+        "recent oil change",
+        "synthetic oil",
+        "oil changed regularly",
+        "oil changed"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "well-maintained",
+      "display": "Well maintained",
+      "aliases": [
+        "maintained",
+        "meticulously maintained",
+        "babied",
+        "taken care of",
+        "well taken care of",
+        "well kept",
+        "loved"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fresh-paint",
+      "display": "Fresh paint",
+      "aliases": ["new paint", "repainted", "original paint", "recent paint"],
+      "pop": 4
+    },
+    {
+      "id": "clear-coat-peeling",
+      "display": "Clear coat peeling",
+      "aliases": [
+        "faded paint",
+        "peeling clear coat",
+        "sun faded",
+        "clear coat",
+        "paint fade"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "small-dents",
+      "display": "Small dents",
+      "aliases": [
+        "dents",
+        "dings",
+        "door dings",
+        "scratches",
+        "minor scratches",
+        "dent",
+        "dents and scratches",
+        "minor dents"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rips-in-the-top",
+      "display": "Rips in the top",
+      "aliases": [
+        "ripped top",
+        "torn top",
+        "top has a tear",
+        "tear in top",
+        "needs a new top",
+        "torn soft top"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "plastic-rear-window",
+      "display": "Plastic rear window",
+      "aliases": [
+        "glass rear window",
+        "rear window",
+        "glass window",
+        "cloudy rear window"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rusty-rocker-panels",
+      "display": "Rusty rocker panels",
+      "aliases": [
+        "rockers",
+        "rust on rockers",
+        "some rust",
+        "surface rust",
+        "rocker rust"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": [
+        "cel on",
+        "no check engine light",
+        "check engine light on",
+        "warning light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "no-mechanical-issues",
+      "display": "No mechanical issues",
+      "aliases": [
+        "no issues",
+        "mechanically sound",
+        "no problems",
+        "mechanically perfect",
+        "no known issues"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "easy-fix",
+      "display": "Easy fix",
+      "aliases": ["simple fix", "cheap fix", "just needs"],
+      "pop": 5
+    },
+    {
+      "id": "ac-doesnt-work",
+      "display": "AC doesn't work",
+      "aliases": [
+        "ac needs recharge",
+        "just needs a recharge",
+        "no ac",
+        "needs freon"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "not-running",
+      "display": "Not running",
+      "aliases": ["doesn't run", "does not run", "wont start", "non running"],
+      "pop": 4
+    },
+    {
+      "id": "blown-engine",
+      "display": "Blown engine",
+      "aliases": [
+        "bad engine",
+        "blown head gasket",
+        "needs engine",
+        "blown motor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "new-engine",
+      "display": "New engine",
+      "aliases": [
+        "rebuilt engine",
+        "engine swap",
+        "ls swap",
+        "v8 swap",
+        "swapped",
+        "low mile engine",
+        "k swap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "engine-size",
+      "display": "Engine size",
+      "aliases": [
+        "1.6",
+        "1.8",
+        "2.0",
+        "1.6l",
+        "1.8l",
+        "2.0l",
+        "engine",
+        "4 cylinder",
+        "four cylinder"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "horsepower",
+      "display": "Horsepower",
+      "aliases": ["hp", "power", "116 hp"],
+      "pop": 4
+    },
+    {
+      "id": "6-speed",
+      "display": "6-speed",
+      "aliases": ["six speed", "6 speed manual", "6spd"],
+      "pop": 4
+    },
+    {
+      "id": "limited-slip-differential",
+      "display": "Limited-slip differential",
+      "aliases": [
+        "lsd",
+        "limited slip",
+        "torsen",
+        "torsen diff",
+        "factory lsd",
+        "factory limited slip",
+        "has lsd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-wheel-drive",
+      "display": "Rear-wheel drive",
+      "aliases": ["rwd", "rear wheel drive"],
+      "pop": 4
+    },
+    {
+      "id": "lightweight",
+      "display": "Lightweight",
+      "aliases": ["light", "light weight"],
+      "pop": 4
+    },
+    {
+      "id": "trim-level",
+      "display": "Trim level",
+      "aliases": [
+        "grand touring",
+        "club",
+        "sport",
+        "touring",
+        "base model",
+        "trim"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "na",
+      "display": "NA",
+      "aliases": ["mk1", "first gen", "1st gen", "first generation"],
+      "pop": 4
+    },
+    {
+      "id": "nb",
+      "display": "NB",
+      "aliases": ["mk2", "second gen", "2nd gen"],
+      "pop": 4
+    },
+    {
+      "id": "nc",
+      "display": "NC",
+      "aliases": ["mk3", "third gen", "power hard top", "prht"],
+      "pop": 4
+    },
+    {
+      "id": "nd",
+      "display": "ND",
+      "aliases": ["mk4", "fourth gen"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering",
+      "display": "Power steering",
+      "aliases": ["no power steering", "manual steering"],
+      "pop": 5
+    },
+    {
+      "id": "power-windows",
+      "display": "Power windows",
+      "aliases": ["manual windows", "crank windows", "windows work"],
+      "pop": 4
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bluetooth",
+      "display": "Bluetooth",
+      "aliases": ["bluetooth stereo", "apple carplay", "carplay"],
+      "pop": 4
+    },
+    {
+      "id": "new-stereo",
+      "display": "New stereo",
+      "aliases": [
+        "aftermarket stereo",
+        "radio",
+        "stereo",
+        "new radio",
+        "bose",
+        "speakers",
+        "cd player"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "heated-seats",
+      "display": "Heated seats",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bucket-seats",
+      "display": "Bucket seats",
+      "aliases": ["racing seats", "recaro seats", "race seats"],
+      "pop": 4
+    },
+    {
+      "id": "aftermarket-exhaust",
+      "display": "Aftermarket exhaust",
+      "aliases": ["exhaust", "new exhaust", "loud exhaust"],
+      "pop": 4
+    },
+    {
+      "id": "cold-air-intake",
+      "display": "Cold air intake",
+      "aliases": ["intake"],
+      "pop": 4
+    },
+    {
+      "id": "new-radiator",
+      "display": "New radiator",
+      "aliases": ["radiator", "aluminum radiator", "cooling system"],
+      "pop": 5
+    },
+    {
+      "id": "new-shocks",
+      "display": "New shocks",
+      "aliases": ["shocks", "new suspension", "new struts"],
+      "pop": 5
+    },
+    {
+      "id": "new-spark-plugs",
+      "display": "New spark plugs",
+      "aliases": ["tune up", "recent tune up", "fresh tune up", "spark plugs"],
+      "pop": 5
+    },
+    {
+      "id": "new-slave-cylinder",
+      "display": "New slave cylinder",
+      "aliases": ["slave cylinder", "clutch slave", "master cylinder"],
+      "pop": 5
+    },
+    {
+      "id": "tonneau-cover",
+      "display": "Tonneau cover",
+      "aliases": ["boot cover", "car cover", "cover included", "tonneau"],
+      "pop": 4
+    },
+    {
+      "id": "spare-parts-included",
+      "display": "Spare parts included",
+      "aliases": [
+        "extra parts",
+        "comes with parts",
+        "spare parts",
+        "parts included",
+        "box of parts",
+        "lots of extras",
+        "extras"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "original-window-sticker",
+      "display": "Original window sticker",
+      "aliases": [
+        "window sticker",
+        "original manual",
+        "owners manual",
+        "manuals",
+        "books"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "two-keys",
+      "display": "Two keys",
+      "aliases": ["keys", "spare key", "both keys", "two sets of keys"],
+      "pop": 5
+    },
+    {
+      "id": "spare-tire",
+      "display": "Spare tire",
+      "aliases": ["spare tire and jack", "jack", "full size spare"],
+      "pop": 5
+    },
+    {
+      "id": "track-car",
+      "display": "Track car",
+      "aliases": [
+        "track ready",
+        "track day car",
+        "race car",
+        "spec miata",
+        "autocross",
+        "autocross car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "never-tracked",
+      "display": "Never tracked",
+      "aliases": [
+        "never raced",
+        "never abused",
+        "not abused",
+        "never tracked or raced"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "drift-car",
+      "display": "Drift car",
+      "aliases": ["drift", "drift ready", "welded diff"],
+      "pop": 5
+    },
+    {
+      "id": "head-turner",
+      "display": "Head turner",
+      "aliases": [
+        "turns heads",
+        "gets compliments",
+        "lots of looks",
+        "always gets compliments"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "future-classic",
+      "display": "Future classic",
+      "aliases": [
+        "classic",
+        "appreciating classic",
+        "going up in value",
+        "investment",
+        "collectible",
+        "value going up"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "great-gas-mileage",
+      "display": "Great gas mileage",
+      "aliases": [
+        "good on gas",
+        "mpg",
+        "gas mileage",
+        "good mpg",
+        "fuel economy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "reliable",
+      "display": "Reliable",
+      "aliases": [
+        "super reliable",
+        "dependable",
+        "very reliable",
+        "bulletproof"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "two-seater",
+      "display": "Two seater",
+      "aliases": ["2 seater", "two seats", "2 door", "seats two"],
+      "pop": 4
+    },
+    {
+      "id": "perfect-first-car",
+      "display": "Perfect first car",
+      "aliases": [
+        "first car",
+        "great first car",
+        "good starter car",
+        "starter car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tons-of-potential",
+      "display": "Tons of potential",
+      "aliases": ["potential", "great potential"],
+      "pop": 4
+    },
+    {
+      "id": "turn-key",
+      "display": "Turn key",
+      "aliases": [
+        "turnkey",
+        "ready to drive",
+        "drive it home",
+        "ready to go",
+        "drive anywhere"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drives-like-a-go-kart",
+      "display": "Drives like a go-kart",
+      "aliases": [
+        "go kart",
+        "handles like a go kart",
+        "corners like its on rails",
+        "handles great",
+        "handling"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "zoom-zoom",
+      "display": "Zoom zoom",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "miata-is-always-the-answer",
+      "display": "Miata Is Always The Answer",
+      "aliases": ["miata is the answer", "the answer"],
+      "pop": 4
+    },
+    {
+      "id": "mazda-mx-5",
+      "display": "Mazda MX-5",
+      "aliases": [
+        "mazda miata",
+        "miata",
+        "mx5",
+        "mazda",
+        "eunos roadster",
+        "eunos"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jdm",
+      "display": "JDM",
+      "aliases": ["right hand drive", "rhd", "imported from japan", "import"],
+      "pop": 5
+    },
+    {
+      "id": "dealer-maintained",
+      "display": "Dealer maintained",
+      "aliases": ["dealer serviced", "serviced at mazda", "dealer service"],
+      "pop": 5
+    },
+    {
+      "id": "certified-pre-owned",
+      "display": "Certified pre-owned",
+      "aliases": ["cpo", "certified", "warranty", "extended warranty"],
+      "pop": 4
+    },
+    {
+      "id": "financing-available",
+      "display": "Financing available",
+      "aliases": [
+        "financing",
+        "we finance",
+        "low monthly payments",
+        "monthly payment",
+        "no credit check"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "for-sale-by-owner",
+      "display": "For sale by owner",
+      "aliases": ["fsbo", "private seller", "private sale", "by owner"],
+      "pop": 4
+    },
+    {
+      "id": "as-is",
+      "display": "As is",
+      "aliases": ["sold as is", "as-is", "no warranty", "as is where is"],
+      "pop": 4
+    },
+    {
+      "id": "buyer-pays-shipping",
+      "display": "Buyer pays shipping",
+      "aliases": [
+        "shipping",
+        "shipping available",
+        "delivery",
+        "delivery available",
+        "can deliver"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "bring-a-trailer",
+      "display": "Bring a trailer",
+      "aliases": ["must be towed", "needs a tow", "tow", "trailer"],
+      "pop": 4
+    },
+    {
+      "id": "first-come-first-served",
+      "display": "First come first served",
+      "aliases": [
+        "first come",
+        "first come first serve",
+        "first to show up",
+        "first with cash"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "no-holds",
+      "display": "No holds",
+      "aliases": ["deposit", "deposit holds it", "will not hold"],
+      "pop": 5
+    },
+    {
+      "id": "pre-purchase-inspection-welcome",
+      "display": "Pre-purchase inspection welcome",
+      "aliases": [
+        "ppi",
+        "ppi welcome",
+        "inspection welcome",
+        "bring your mechanic"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "compression-test-results",
+      "display": "Compression test results",
+      "aliases": [
+        "compression test",
+        "good compression",
+        "compression",
+        "leak down test"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "highway-miles",
+      "display": "Highway miles",
+      "aliases": ["mostly highway miles", "all highway miles"],
+      "pop": 4
+    },
+    {
+      "id": "high-miles",
+      "display": "High miles",
+      "aliases": ["high mileage", "200k miles", "lots of miles"],
+      "pop": 4
+    },
+    {
+      "id": "non-smoker",
+      "display": "Non-smoker",
+      "aliases": [
+        "smoke free",
+        "never smoked in",
+        "no smoking",
+        "non smoking",
+        "pet free"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "part-out",
+      "display": "Part out",
+      "aliases": ["parting out", "parts car", "for parts", "parts only"],
+      "pop": 4
+    },
+    {
+      "id": "new-windshield",
+      "display": "New windshield",
+      "aliases": ["cracked windshield", "windshield", "windshield crack"],
+      "pop": 5
+    },
+    {
+      "id": "tinted-windows",
+      "display": "Tinted windows",
+      "aliases": ["tint", "window tint"],
+      "pop": 5
+    },
+    {
+      "id": "detailed",
+      "display": "Detailed",
+      "aliases": [
+        "freshly detailed",
+        "just detailed",
+        "waxed",
+        "ceramic coated",
+        "ceramic coating"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "second-owner",
+      "display": "Second owner",
+      "aliases": ["2nd owner", "two owner", "2 owner", "third owner"],
+      "pop": 5
+    },
+    {
+      "id": "florida-car",
+      "display": "Florida car",
+      "aliases": [
+        "california car",
+        "southern car",
+        "texas car",
+        "arizona car",
+        "west coast car",
+        "dry state car"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "barn-find",
+      "display": "Barn find",
+      "aliases": ["survivor", "time capsule"],
+      "pop": 5
+    },
+    {
+      "id": "vinyl-wrap",
+      "display": "Vinyl wrap",
+      "aliases": ["wrapped", "wrap"],
+      "pop": 5
+    },
+    {
+      "id": "body-kit",
+      "display": "Body kit",
+      "aliases": ["widebody", "spoiler", "front lip", "fender flares"],
+      "pop": 5
+    },
+    {
+      "id": "good-bones",
+      "display": "Good bones",
+      "aliases": [
+        "solid car",
+        "solid",
+        "straight body",
+        "solid frame",
+        "body is straight"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "frame-rails",
+      "display": "Frame rails",
+      "aliases": [
+        "crushed frame rails",
+        "frame rails straight",
+        "frame damage",
+        "no frame damage"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "too-good-to-pass-up",
+      "display": "Too good to pass up",
+      "aliases": [
+        "wont last",
+        "wont last long",
+        "great deal",
+        "good deal",
+        "deal",
+        "steal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "priced-below-kbb",
+      "display": "Priced below KBB",
+      "aliases": [
+        "kbb",
+        "blue book",
+        "kelley blue book",
+        "below book value",
+        "book value"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "led-headlights",
+      "display": "LED headlights",
+      "aliases": ["leds", "hid headlights"],
+      "pop": 5
+    },
+    {
+      "id": "lifter-tick",
+      "display": "Lifter tick",
+      "aliases": ["ticking noise", "hla tick", "tick"],
+      "pop": 5
+    },
+    {
+      "id": "short-nose-crank",
+      "display": "Short-nose crank",
+      "aliases": ["short nose crank", "long nose crank", "crank"],
+      "pop": 5
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["new bushings", "ball joints"],
+      "pop": 5
+    },
+    {
+      "id": "drains-cleaned",
+      "display": "Drains cleaned",
+      "aliases": ["drains clear", "no leaks inside", "top doesn't leak"],
+      "pop": 5
+    },
+    {
+      "id": "wifes-car",
+      "display": "Wife's car",
+      "aliases": ["my wifes car", "husbands car"],
+      "pop": 5
+    },
+    {
+      "id": "grandpas-car",
+      "display": "Grandpa's car",
+      "aliases": ["grandmas car", "estate sale", "inherited"],
+      "pop": 5
+    },
+    {
+      "id": "selling-my-baby",
+      "display": "Selling my baby",
+      "aliases": ["my baby", "baby", "pride and joy"],
+      "pop": 4
+    },
+    {
+      "id": "fast",
+      "display": "Fast",
+      "aliases": ["quick", "zippy", "peppy"],
+      "pop": 3
+    },
+    {
+      "id": "beautiful",
+      "display": "Beautiful",
+      "aliases": [
+        "gorgeous",
+        "pretty",
+        "looks great",
+        "looks good",
+        "sexy",
+        "cute",
+        "nice"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "great-car",
+      "display": "Great car",
+      "aliases": ["good car", "awesome car", "amazing car"],
+      "pop": 4
+    }
+  ],
+  "loose": true
+}

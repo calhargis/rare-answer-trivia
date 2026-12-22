@@ -2,119 +2,256 @@
   "id": "mx-0054",
   "text": "Name a gauge, warning light or readout in a Miata instrument cluster",
   "tags": ["interior", "gauges"],
+  "loose": true,
+  "rejects": ["boost gauge", "boost", "voltmeter"],
   "answers": [
     {
       "id": "tachometer",
       "display": "Tachometer",
-      "aliases": ["tach", "rev counter"],
+      "aliases": [
+        "tach",
+        "rev counter",
+        "rpm",
+        "rpms",
+        "rpm gauge",
+        "revs",
+        "rev gauge",
+        "rev meter",
+        "tac",
+        "engine rpm",
+        "tack",
+        "taco",
+        "tacometer"
+      ],
       "pop": 1
     },
     {
       "id": "speedometer",
       "display": "Speedometer",
-      "aliases": ["speedo"],
+      "aliases": ["speedo", "speed", "mph", "speed gauge", "kph", "how fast"],
       "pop": 1
     },
     {
       "id": "odometer",
       "display": "Odometer",
-      "aliases": [],
+      "aliases": ["mileage", "miles", "total miles", "odo"],
       "pop": 1
     },
     {
       "id": "fuel-gauge",
       "display": "Fuel gauge",
-      "aliases": ["gas gauge"],
+      "aliases": [
+        "gas gauge",
+        "fuel",
+        "gas",
+        "fuel level",
+        "gas level",
+        "gas meter",
+        "petrol gauge"
+      ],
       "pop": 1
     },
     {
       "id": "coolant-temperature-gauge",
       "display": "Coolant temperature gauge",
-      "aliases": ["temp gauge", "temperature gauge", "water temp gauge"],
-      "pop": 1
+      "aliases": [
+        "temp gauge",
+        "temperature gauge",
+        "water temp gauge",
+        "temperature",
+        "temp",
+        "engine temp",
+        "engine temperature",
+        "coolant temp",
+        "coolant gauge",
+        "coolant",
+        "heat gauge",
+        "thermometer",
+        "water temperature",
+        "overheating gauge"
+      ],
+      "pop": 2
     },
     {
       "id": "oil-pressure-gauge",
       "display": "Oil pressure gauge",
-      "aliases": ["oil gauge"],
+      "aliases": ["oil gauge", "oil pressure", "oil", "fake oil gauge"],
       "pop": 2
     },
     {
       "id": "trip-meter",
       "display": "Trip meter",
-      "aliases": ["trip odometer", "trip"],
+      "aliases": [
+        "trip odometer",
+        "trip",
+        "trip a",
+        "trip b",
+        "trip miles",
+        "trip counter"
+      ],
       "pop": 2
     },
     {
       "id": "check-engine-light",
       "display": "Check engine light",
-      "aliases": ["cel", "engine light", "malfunction indicator lamp"],
+      "aliases": [
+        "cel",
+        "engine light",
+        "malfunction indicator lamp",
+        "check engine",
+        "cel light",
+        "mil",
+        "service engine soon",
+        "malfunction light"
+      ],
       "pop": 1
     },
     {
       "id": "oil-pressure-warning-light",
       "display": "Oil pressure warning light",
-      "aliases": ["oil light", "low oil pressure light"],
+      "aliases": [
+        "oil light",
+        "low oil pressure light",
+        "low oil",
+        "low oil light",
+        "oil warning",
+        "oil can light"
+      ],
       "pop": 2
     },
     {
       "id": "battery-light",
       "display": "Battery light",
-      "aliases": ["charging light", "charge warning light"],
+      "aliases": [
+        "charging light",
+        "charge warning light",
+        "battery",
+        "alternator light",
+        "battery warning light",
+        "volt light"
+      ],
       "pop": 2
     },
     {
       "id": "brake-warning-light",
       "display": "Brake warning light",
-      "aliases": ["brake light", "parking brake light"],
+      "aliases": [
+        "brake light",
+        "parking brake light",
+        "parking brake",
+        "e brake light",
+        "handbrake light",
+        "brake",
+        "brakes",
+        "emergency brake light",
+        "brake fluid light"
+      ],
       "pop": 2
     },
     {
       "id": "abs-light",
       "display": "ABS light",
-      "aliases": ["abs warning"],
+      "aliases": ["abs warning", "abs", "anti lock brake light"],
       "pop": 2
     },
     {
       "id": "airbag-light",
       "display": "Airbag light",
-      "aliases": ["srs light", "airbag warning light"],
+      "aliases": [
+        "srs light",
+        "airbag warning light",
+        "airbag",
+        "srs",
+        "air bag"
+      ],
       "pop": 2
     },
     {
       "id": "seatbelt-warning-light",
       "display": "Seatbelt warning light",
-      "aliases": ["seatbelt light", "seat belt reminder"],
+      "aliases": [
+        "seatbelt light",
+        "seat belt reminder",
+        "seatbelt",
+        "seat belt",
+        "buckle up light"
+      ],
       "pop": 2
     },
     {
       "id": "turn-signal-indicators",
       "display": "Turn signal indicators",
-      "aliases": ["turn signal arrows", "blinker lights", "turn signals"],
-      "pop": 1
+      "aliases": [
+        "turn signal arrows",
+        "blinker lights",
+        "turn signals",
+        "blinker",
+        "blinkers",
+        "turn signal",
+        "indicators",
+        "arrows",
+        "indicator lights",
+        "green arrows",
+        "hazard lights",
+        "hazards",
+        "hazard"
+      ],
+      "pop": 2
     },
     {
       "id": "high-beam-indicator",
       "display": "High beam indicator",
-      "aliases": ["high beam light", "brights indicator"],
+      "aliases": [
+        "high beam light",
+        "brights indicator",
+        "high beams",
+        "brights",
+        "high beam",
+        "blue light",
+        "brights light",
+        "main beam",
+        "hi beams",
+        "hi beam"
+      ],
       "pop": 2
     },
     {
       "id": "low-fuel-light",
       "display": "Low fuel light",
-      "aliases": ["low fuel warning", "fuel light"],
+      "aliases": [
+        "low fuel warning",
+        "fuel light",
+        "low fuel",
+        "low gas",
+        "low gas light",
+        "empty light",
+        "gas light",
+        "fuel warning light"
+      ],
       "pop": 2
     },
     {
       "id": "door-ajar-light",
       "display": "Door ajar light",
-      "aliases": ["door open light"],
-      "pop": 3
+      "aliases": [
+        "door open light",
+        "door ajar",
+        "door open",
+        "door light",
+        "open door"
+      ],
+      "pop": 2
     },
     {
       "id": "trunk-open-light",
       "display": "Trunk open light",
-      "aliases": ["trunk ajar light"],
+      "aliases": [
+        "trunk ajar light",
+        "trunk ajar",
+        "trunk open",
+        "trunk light",
+        "boot open"
+      ],
       "pop": 3
     },
     {
@@ -123,88 +260,531 @@
       "aliases": [
         "traction control light",
         "tcs light",
-        "stability control light"
+        "stability control light",
+        "traction control",
+        "tcs",
+        "dsc",
+        "skid light",
+        "traction light",
+        "stability control",
+        "slip light"
       ],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "cruise-control-indicator",
       "display": "Cruise control indicator",
-      "aliases": ["cruise light"],
-      "pop": 3
+      "aliases": [
+        "cruise light",
+        "cruise",
+        "cruise control",
+        "cruise control light"
+      ],
+      "pop": 2
     },
     {
       "id": "tpms-light",
       "display": "TPMS light",
-      "aliases": ["tire pressure light", "low tire pressure warning"],
-      "pop": 3
+      "aliases": [
+        "tire pressure light",
+        "low tire pressure warning",
+        "tpms",
+        "low tire",
+        "tire pressure",
+        "low tire pressure",
+        "tire light",
+        "flat tire light"
+      ],
+      "pop": 2
     },
     {
       "id": "gear-position-indicator",
       "display": "Gear position indicator",
-      "aliases": ["prnd", "gear indicator"],
+      "aliases": [
+        "prnd",
+        "gear indicator",
+        "gear",
+        "gear display",
+        "current gear",
+        "shift position indicator",
+        "gear number"
+      ],
       "pop": 3
     },
     {
       "id": "shift-indicator",
       "display": "Shift indicator",
-      "aliases": ["upshift indicator", "shift light"],
+      "aliases": [
+        "upshift indicator",
+        "shift light",
+        "gearshift indicator",
+        "shift up light",
+        "gsi"
+      ],
       "pop": 4,
       "note": "ND"
     },
     {
       "id": "outside-temperature",
       "display": "Outside temperature",
-      "aliases": ["outside temp", "ambient temperature"],
+      "aliases": [
+        "outside temp",
+        "ambient temperature",
+        "outside temperature display",
+        "ambient temp",
+        "air temperature"
+      ],
       "pop": 3
     },
     {
       "id": "clock",
       "display": "Clock",
-      "aliases": [],
+      "aliases": ["time"],
       "pop": 3
     },
     {
       "id": "fuel-economy-readout",
       "display": "Fuel economy readout",
-      "aliases": ["mpg", "fuel economy", "average fuel economy"],
+      "aliases": [
+        "mpg",
+        "fuel economy",
+        "average fuel economy",
+        "average mpg",
+        "gas mileage",
+        "average economy",
+        "miles per gallon"
+      ],
       "pop": 3
     },
     {
       "id": "distance-to-empty",
       "display": "Distance to empty",
-      "aliases": ["range", "miles to empty"],
+      "aliases": [
+        "range",
+        "miles to empty",
+        "dte",
+        "fuel range",
+        "range to empty",
+        "miles left"
+      ],
       "pop": 3
     },
     {
       "id": "security-light",
       "display": "Security light",
-      "aliases": ["immobilizer light", "key light"],
+      "aliases": [
+        "immobilizer light",
+        "key light",
+        "security",
+        "theft light",
+        "immobilizer",
+        "anti theft light"
+      ],
       "pop": 4
     },
     {
       "id": "headlights-on-indicator",
       "display": "Headlights on indicator",
-      "aliases": ["headlight indicator", "lights on indicator"],
-      "pop": 3
+      "aliases": [
+        "headlight indicator",
+        "lights on indicator",
+        "headlights",
+        "headlight light",
+        "lights on",
+        "pop up headlight light",
+        "light indicator",
+        "headlight on light",
+        "retractor light",
+        "pop up light",
+        "retractable headlight light",
+        "lights up indicator"
+      ],
+      "pop": 2
     },
     {
       "id": "fog-light-indicator",
       "display": "Fog light indicator",
-      "aliases": ["fog light light"],
+      "aliases": [
+        "fog light light",
+        "fog lights",
+        "front fog light",
+        "fog lamp light"
+      ],
       "pop": 4
     },
     {
       "id": "low-coolant-temperature-light",
       "display": "Low coolant temperature light",
-      "aliases": ["blue temp light", "cold engine light"],
+      "aliases": [
+        "blue temp light",
+        "cold engine light",
+        "cold coolant light",
+        "blue temperature light",
+        "blue coolant light"
+      ],
       "pop": 4,
       "note": "ND"
     },
     {
       "id": "master-warning-light",
       "display": "Master warning light",
-      "aliases": ["master warning"],
+      "aliases": [
+        "master warning",
+        "triangle light",
+        "warning triangle",
+        "exclamation light",
+        "caution light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "high-coolant-temperature-light",
+      "display": "High coolant temperature light",
+      "aliases": [
+        "overheat light",
+        "overheating light",
+        "red temp light",
+        "engine hot light",
+        "temperature warning light",
+        "temp light",
+        "temperature light",
+        "coolant light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dsc-off-light",
+      "display": "DSC OFF light",
+      "aliases": ["dsc off", "traction off light", "tcs off", "tcs off light"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-warning-light",
+      "display": "Power steering warning light",
+      "aliases": [
+        "power steering light",
+        "eps light",
+        "power steering",
+        "steering wheel light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "automatic-transmission-warning-light",
+      "display": "Automatic transmission warning light",
+      "aliases": [
+        "transmission light",
+        "at light",
+        "transmission warning",
+        "gear warning light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "key-warning-light",
+      "display": "KEY warning light",
+      "aliases": ["key warning", "no key light", "key not detected"],
+      "pop": 4
+    },
+    {
+      "id": "key-indicator-light",
+      "display": "KEY indicator light",
+      "aliases": ["green key light", "key battery light"],
+      "pop": 4
+    },
+    {
+      "id": "maintenance-light",
+      "display": "Maintenance light",
+      "aliases": [
+        "wrench light",
+        "wrench",
+        "service light",
+        "maintenance required",
+        "oil change light",
+        "wrench indicator",
+        "oil change reminder"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "low-washer-fluid-light",
+      "display": "Low washer fluid light",
+      "aliases": ["washer fluid light", "washer fluid", "low washer fluid"],
+      "pop": 4
+    },
+    {
+      "id": "check-fuel-cap-light",
+      "display": "Check fuel cap light",
+      "aliases": [
+        "gas cap light",
+        "fuel cap light",
+        "loose gas cap",
+        "check gas cap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exterior-lights-warning-light",
+      "display": "Exterior lights warning light",
+      "aliases": [
+        "bulb out light",
+        "headlight out light",
+        "bulb warning",
+        "headlight warning light",
+        "led headlight warning light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "retractable-hardtop-warning-light",
+      "display": "Retractable hardtop warning light",
+      "aliases": [
+        "roof light",
+        "roof warning light",
+        "top warning light",
+        "roof open light",
+        "convertible top light",
+        "hardtop light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "blind-spot-monitoring-indicator",
+      "display": "Blind spot monitoring indicator",
+      "aliases": [
+        "blind spot light",
+        "bsm light",
+        "bsm off light",
+        "blind spot monitor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lane-departure-indicator",
+      "display": "Lane departure indicator",
+      "aliases": [
+        "ldws light",
+        "lane departure warning",
+        "lane assist light",
+        "lane departure"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "high-beam-control-indicator",
+      "display": "High beam control indicator",
+      "aliases": ["hbc light", "auto high beam light", "auto high beams"],
+      "pop": 4
+    },
+    {
+      "id": "smart-city-brake-support-light",
+      "display": "Smart City Brake Support light",
+      "aliases": [
+        "scbs light",
+        "scbs off light",
+        "collision warning light",
+        "brake support light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "i-activsense-warning-light",
+      "display": "i-ACTIVSENSE warning light",
+      "aliases": ["iactivsense light", "driver assist light"],
+      "pop": 4
+    },
+    {
+      "id": "dsc-track-indicator",
+      "display": "DSC-TRACK indicator",
+      "aliases": ["track mode light", "dsc track light"],
+      "pop": 4
+    },
+    {
+      "id": "adaptive-front-lighting-light",
+      "display": "Adaptive front lighting light",
+      "aliases": ["afs off light", "afs light"],
+      "pop": 4
+    },
+    {
+      "id": "i-stop-light",
+      "display": "i-Stop light",
+      "aliases": ["auto stop light", "start stop light"],
+      "pop": 4
+    },
+    {
+      "id": "i-eloop-indicator",
+      "display": "i-ELOOP indicator",
+      "aliases": ["eloop light", "ieloop"],
+      "pop": 4
+    },
+    {
+      "id": "sport-mode-indicator",
+      "display": "Sport mode indicator",
+      "aliases": [
+        "sport mode light",
+        "sport light",
+        "sport mode",
+        "drive mode indicator",
+        "select mode light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-fog-light-indicator",
+      "display": "Rear fog light indicator",
+      "aliases": ["rear fog light"],
+      "pop": 4
+    },
+    {
+      "id": "electric-vacuum-pump-light",
+      "display": "Electric vacuum pump light",
+      "aliases": ["vacuum pump light"],
+      "pop": 4
+    },
+    {
+      "id": "cruise-set-indicator",
+      "display": "Cruise set indicator",
+      "aliases": [
+        "set light",
+        "cruise set light",
+        "cruise set speed",
+        "set speed"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hold-indicator",
+      "display": "Hold indicator",
+      "aliases": ["hold light", "at hold"],
+      "pop": 4
+    },
+    {
+      "id": "current-fuel-consumption",
+      "display": "Current fuel consumption",
+      "aliases": [
+        "instant mpg",
+        "current mpg",
+        "instant fuel economy",
+        "real time mpg",
+        "current fuel economy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "average-speed",
+      "display": "Average speed",
+      "aliases": ["average speed readout", "avg speed"],
+      "pop": 4
+    },
+    {
+      "id": "speed-limit-sign-display",
+      "display": "Speed limit sign display",
+      "aliases": [
+        "speed limit",
+        "traffic sign display",
+        "traffic sign recognition"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "speed-limiter-indicator",
+      "display": "Speed limiter indicator",
+      "aliases": ["speed alarm", "speed warning", "limiter"],
+      "pop": 4
+    },
+    {
+      "id": "maintenance-interval-readout",
+      "display": "Maintenance interval readout",
+      "aliases": ["next service", "service interval", "next oil change"],
+      "pop": 4
+    },
+    {
+      "id": "multi-information-display",
+      "display": "Multi-information display",
+      "aliases": [
+        "info screen",
+        "digital display",
+        "info display",
+        "screen",
+        "tft display",
+        "multi info display"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tire-pressure-readout",
+      "display": "Tire pressure readout",
+      "aliases": ["tire psi", "psi readout", "tire pressures"],
+      "pop": 4
+    },
+    {
+      "id": "warning-message",
+      "display": "Warning message",
+      "aliases": ["message display", "error message", "warning indication"],
+      "pop": 4
+    },
+    {
+      "id": "redline",
+      "display": "Redline",
+      "aliases": ["red line", "redline marking", "rev limit"],
+      "pop": 3
+    },
+    {
+      "id": "gauge-needles",
+      "display": "Gauge needles",
+      "aliases": ["needle", "needles"],
+      "pop": 4
+    },
+    {
+      "id": "gauge-illumination",
+      "display": "Gauge illumination",
+      "aliases": [
+        "backlight",
+        "gauge lights",
+        "dash lights",
+        "gauge backlight"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hot-and-cold-marks",
+      "display": "Hot and cold marks",
+      "aliases": ["hot mark", "h mark", "cold mark", "c and h"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-door-arrow",
+      "display": "Fuel door arrow",
+      "aliases": [
+        "gas cap arrow",
+        "fuel side arrow",
+        "gas arrow",
+        "fuel pump arrow"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "electronic-brake-force-distribution-warning",
+      "display": "Electronic brake force distribution warning",
+      "aliases": ["ebd light", "ebd"],
+      "pop": 4
+    },
+    {
+      "id": "hill-launch-assist-light",
+      "display": "Hill launch assist light",
+      "aliases": ["hla light", "hill assist light"],
+      "pop": 4
+    },
+    {
+      "id": "driver-attention-alert-indicator",
+      "display": "Driver attention alert indicator",
+      "aliases": ["daa light", "coffee cup light", "driver attention alert"],
+      "pop": 4
+    },
+    {
+      "id": "passenger-airbag-off-light",
+      "display": "Passenger airbag off light",
+      "aliases": ["passenger airbag light", "passenger air bag off"],
       "pop": 4
     }
   ]

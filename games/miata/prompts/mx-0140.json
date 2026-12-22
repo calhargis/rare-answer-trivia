@@ -1,273 +1,471 @@
 {
   "id": "mx-0140",
   "text": "Name a car brand, other than Mazda, that has built a roadster",
-  "tags": ["rivals", "brands", "roadsters"],
-  "rejects": ["Mazda", "Eunos"],
+  "tags": ["cars", "rivals", "brands", "roadsters"],
+  "rejects": ["Mazda", "Eunos", "Miata", "MX-5", "Mazda Miata", "Mazda MX-5"],
   "answers": [
     {
       "id": "bmw",
       "display": "BMW",
-      "aliases": [],
+      "aliases": [
+        "beemer",
+        "bimmer",
+        "BMW M",
+        "BMW Z3",
+        "Z3",
+        "BMW Z4",
+        "Z4",
+        "BMW Z8",
+        "Z8",
+        "BMW Z1",
+        "Z1",
+        "BMW 507",
+        "BMW i8"
+      ],
       "pop": 1
     },
     {
       "id": "porsche",
       "display": "Porsche",
-      "aliases": [],
+      "aliases": [
+        "Porche",
+        "Porsche Boxster",
+        "Boxster",
+        "Porsche 718",
+        "718",
+        "Porsche 550",
+        "Porsche Spyder",
+        "Porsche Speedster",
+        "Porsche 356",
+        "Porche Boxster",
+        "Porsche 911"
+      ],
       "pop": 1
     },
     {
       "id": "mercedes-benz",
       "display": "Mercedes-Benz",
-      "aliases": ["Mercedes"],
+      "aliases": [
+        "Mercedes",
+        "benz",
+        "merc",
+        "AMG",
+        "mercedes AMG",
+        "Mercedes SLK",
+        "SLK",
+        "Mercedes SL",
+        "SL",
+        "SLC",
+        "Mercedes SLC",
+        "Mercedes Benz SLK",
+        "Mercedes 300SL",
+        "300SL",
+        "Mercedes 190SL"
+      ],
       "pop": 1
     },
     {
       "id": "honda",
       "display": "Honda",
-      "aliases": [],
+      "aliases": [
+        "Honda S2000",
+        "S2000",
+        "S2k",
+        "Honda S2k",
+        "Honda Beat",
+        "Beat",
+        "Honda S660",
+        "S660",
+        "Honda Del Sol",
+        "Del Sol",
+        "Honda S600",
+        "Honda S800"
+      ],
       "pop": 1
     },
     {
       "id": "fiat",
       "display": "Fiat",
-      "aliases": [],
+      "aliases": [
+        "Fait",
+        "Fiat 124",
+        "Fiat Spider",
+        "Fiat 124 Spider",
+        "124 Spider",
+        "Fiat Barchetta",
+        "Barchetta",
+        "Fiat X1/9",
+        "Fiat 850 Spider",
+        "Fiat roadster"
+      ],
       "pop": 1
     },
     {
       "id": "alfa-romeo",
       "display": "Alfa Romeo",
-      "aliases": ["Alfa"],
+      "aliases": [
+        "Alfa",
+        "Alfa Romeo Spider",
+        "Alfa Spider",
+        "Alfa Romeo 4C",
+        "Alfa 4C",
+        "Alfa Romeo Duetto",
+        "Duetto"
+      ],
       "pop": 1
     },
     {
       "id": "mg",
       "display": "MG",
-      "aliases": [],
+      "aliases": [
+        "Morris Garages",
+        "MG Motor",
+        "MGB",
+        "MG Midget",
+        "MGA",
+        "MGF",
+        "MG Cyberster",
+        "Cyberster",
+        "Midget",
+        "MG TF",
+        "MG TD",
+        "MG roadster"
+      ],
       "pop": 1
     },
     {
       "id": "triumph",
       "display": "Triumph",
-      "aliases": [],
+      "aliases": [
+        "Triumph Spitfire",
+        "Spitfire",
+        "Triumph TR6",
+        "TR6",
+        "TR3",
+        "TR4",
+        "Triumph TR3",
+        "Triumph TR4",
+        "Triumph TR7",
+        "TR7"
+      ],
       "pop": 1
     },
     {
       "id": "lotus",
       "display": "Lotus",
-      "aliases": [],
+      "aliases": [
+        "Lotus Cars",
+        "Lotus Elise",
+        "Elise",
+        "Lotus Elan",
+        "Elan",
+        "Lotus 7",
+        "Lotus Seven",
+        "Lotus Exige"
+      ],
       "pop": 1
     },
     {
       "id": "chevrolet",
       "display": "Chevrolet",
-      "aliases": ["Chevy"],
+      "aliases": [
+        "Chevy",
+        "Corvette",
+        "Chevy Corvette",
+        "Vette",
+        "Chevrolet Corvette",
+        "Chevy SSR"
+      ],
       "pop": 1
     },
     {
       "id": "audi",
       "display": "Audi",
-      "aliases": [],
+      "aliases": [
+        "Audi TT",
+        "TT",
+        "TT roadster",
+        "Audi TT roadster",
+        "Audi R8 Spyder",
+        "Audi R8",
+        "R8"
+      ],
       "pop": 2
     },
     {
       "id": "toyota",
       "display": "Toyota",
-      "aliases": [],
+      "aliases": [
+        "Toyota MR2",
+        "MR2",
+        "MR2 Spyder",
+        "Toyota MR2 Spyder",
+        "MR-S",
+        "Toyota 2000GT"
+      ],
       "pop": 2
     },
     {
       "id": "nissan",
       "display": "Nissan",
-      "aliases": [],
+      "aliases": [
+        "Nissan 350Z",
+        "350Z",
+        "Nissan 370Z",
+        "370Z",
+        "Nissan 300ZX",
+        "Nissan Z"
+      ],
       "pop": 2
     },
     {
       "id": "jaguar",
       "display": "Jaguar",
-      "aliases": [],
+      "aliases": [
+        "Jag",
+        "Jaguar F-Type",
+        "F-Type",
+        "Jaguar E-Type",
+        "E-Type",
+        "Jaguar XK",
+        "Jaguar XKE",
+        "Jaguar XK120"
+      ],
       "pop": 2
     },
     {
       "id": "pontiac",
       "display": "Pontiac",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Pontiac Solstice", "Solstice"],
+      "pop": 3
     },
     {
       "id": "saturn",
       "display": "Saturn",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Saturn Sky", "Sky"],
+      "pop": 3
     },
     {
       "id": "dodge",
       "display": "Dodge",
-      "aliases": [],
+      "aliases": ["Dodge Viper", "Viper", "Dodge Demon", "Dodge Viper RT/10"],
       "pop": 2
     },
     {
       "id": "ferrari",
       "display": "Ferrari",
-      "aliases": [],
+      "aliases": [
+        "Ferrari California",
+        "Ferrari Portofino",
+        "Ferrari 458 Spider",
+        "Ferrari Spider",
+        "Ferrari 488"
+      ],
       "pop": 2
     },
     {
       "id": "austin-healey",
       "display": "Austin-Healey",
-      "aliases": [],
+      "aliases": [
+        "Healey",
+        "Austin Healy",
+        "Healey 3000",
+        "Austin Healey 3000",
+        "Austin Healey Sprite",
+        "Bugeye Sprite",
+        "Bugeye",
+        "Sprite"
+      ],
       "pop": 2
     },
     {
       "id": "plymouth",
       "display": "Plymouth",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Plymouth Prowler", "Prowler"],
+      "pop": 3
     },
     {
       "id": "tesla",
       "display": "Tesla",
-      "aliases": [],
+      "aliases": ["Tesla Motors", "Tesla Roadster"],
       "pop": 2,
       "note": "the 2008 Roadster"
     },
     {
       "id": "lamborghini",
       "display": "Lamborghini",
-      "aliases": [],
+      "aliases": [
+        "lambo",
+        "Lamborghini Huracan",
+        "Lambo Huracan",
+        "Aventador",
+        "Lamborghini Aventador"
+      ],
       "pop": 2
     },
     {
       "id": "aston-martin",
       "display": "Aston Martin",
-      "aliases": [],
+      "aliases": [
+        "Aston",
+        "Aston Martin Vantage",
+        "Aston Martin DB11",
+        "Aston Martin DB9",
+        "Aston Vantage"
+      ],
       "pop": 3
     },
     {
       "id": "maserati",
       "display": "Maserati",
-      "aliases": [],
+      "aliases": ["Maserati Spyder", "Maserati Spider", "Maserati MC20"],
       "pop": 3
     },
     {
       "id": "morgan",
       "display": "Morgan",
-      "aliases": [],
+      "aliases": [
+        "Morgan 3 Wheeler",
+        "Morgan Plus 4",
+        "Morgan Plus 8",
+        "Morgan 3-Wheeler"
+      ],
       "pop": 3
     },
     {
       "id": "caterham",
       "display": "Caterham",
-      "aliases": [],
+      "aliases": ["Caterham 7", "Caterham Seven"],
       "pop": 3
     },
     {
       "id": "tvr",
       "display": "TVR",
-      "aliases": [],
+      "aliases": ["TVR Griffith", "TVR Chimaera", "TVR Tuscan"],
       "pop": 3
     },
     {
       "id": "ac",
       "display": "AC",
-      "aliases": ["AC Cars"],
+      "aliases": ["AC Cars", "AC Ace", "ac cobra", "cobra"],
       "pop": 3
     },
     {
       "id": "shelby",
       "display": "Shelby",
-      "aliases": [],
+      "aliases": [
+        "Shelby American",
+        "Carroll Shelby",
+        "Shelby Cobra",
+        "Shelby AC Cobra"
+      ],
       "pop": 3
     },
     {
       "id": "chrysler",
       "display": "Chrysler",
-      "aliases": [],
+      "aliases": ["Chrysler Crossfire", "Crossfire"],
       "pop": 3
     },
     {
       "id": "ford",
       "display": "Ford",
-      "aliases": [],
+      "aliases": [
+        "Ford Thunderbird",
+        "Thunderbird",
+        "T-Bird",
+        "Ford Mustang",
+        "Mustang",
+        "Ford Model T",
+        "Ford Model A",
+        "Ford hot rod"
+      ],
       "pop": 2
     },
     {
       "id": "suzuki",
       "display": "Suzuki",
-      "aliases": [],
+      "aliases": ["Suzuki Cappuccino", "Cappuccino"],
       "pop": 3
     },
     {
       "id": "daihatsu",
       "display": "Daihatsu",
-      "aliases": [],
+      "aliases": ["Daihatsu Copen", "Copen"],
       "pop": 4
     },
     {
       "id": "datsun",
       "display": "Datsun",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Datsun Roadster",
+        "Datsun Fairlady",
+        "Datsun 2000",
+        "Datsun 1600",
+        "Fairlady",
+        "Datsun 240Z"
+      ],
+      "pop": 2
     },
     {
       "id": "lancia",
       "display": "Lancia",
-      "aliases": [],
+      "aliases": ["Lancia Aurelia", "Lancia Aurelia B24"],
       "pop": 4
     },
     {
       "id": "sunbeam",
       "display": "Sunbeam",
-      "aliases": [],
+      "aliases": ["Sunbeam Tiger", "Sunbeam Alpine"],
       "pop": 3
     },
     {
       "id": "opel",
       "display": "Opel",
-      "aliases": [],
+      "aliases": ["Opel GT", "Opel Speedster"],
       "pop": 3
     },
     {
       "id": "smart",
       "display": "Smart",
-      "aliases": [],
+      "aliases": ["Smart Roadster", "Smart Car", "Smart Fortwo"],
       "pop": 4
     },
     {
       "id": "ariel",
       "display": "Ariel",
-      "aliases": [],
+      "aliases": ["Ariel Atom", "Atom"],
       "pop": 4
     },
     {
       "id": "bugatti",
       "display": "Bugatti",
-      "aliases": [],
+      "aliases": ["Bugatti Veyron", "Bugatti Mistral", "Bugatti Type 35"],
       "pop": 3
     },
     {
       "id": "pagani",
       "display": "Pagani",
-      "aliases": [],
+      "aliases": ["Pagani Zonda", "Pagani Huayra"],
       "pop": 4
     },
     {
       "id": "mclaren",
       "display": "McLaren",
-      "aliases": [],
+      "aliases": ["McLaren 720S", "McLaren Elva", "McLaren Spider"],
       "pop": 3
     },
     {
       "id": "kia",
       "display": "Kia",
-      "aliases": [],
+      "aliases": ["Kia Elan"],
       "pop": 5,
       "note": "the Kia Elan"
     },
     {
       "id": "renault",
       "display": "Renault",
-      "aliases": [],
+      "aliases": ["Renault Spider", "Renault Sport Spider", "Renault Wind"],
       "pop": 4,
       "note": "Renault Sport Spider"
     },
@@ -276,6 +474,842 @@
       "display": "Mitsuoka",
       "aliases": [],
       "pop": 5
+    },
+    {
+      "id": "abarth",
+      "display": "Abarth",
+      "aliases": ["Abarth 124", "Fiat Abarth", "Abarth 124 Spider"],
+      "pop": 3
+    },
+    {
+      "id": "austin",
+      "display": "Austin",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "volkswagen",
+      "display": "Volkswagen",
+      "aliases": ["VW", "Volkswagon", "VW Beetle", "Volkswagen Beetle"],
+      "pop": 3,
+      "note": "early Beetle roadsters by Hebmüller and others"
+    },
+    {
+      "id": "mini",
+      "display": "Mini",
+      "aliases": [
+        "Mini Cooper",
+        "Mini Roadster",
+        "Mini Cooper Roadster",
+        "Mini Cooper S"
+      ],
+      "pop": 3,
+      "note": "the 2012 Mini Roadster"
+    },
+    {
+      "id": "cadillac",
+      "display": "Cadillac",
+      "aliases": ["Caddy", "Cadillac XLR", "XLR"],
+      "pop": 3,
+      "note": "XLR"
+    },
+    {
+      "id": "buick",
+      "display": "Buick",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bentley",
+      "display": "Bentley",
+      "aliases": ["Bentley Continental", "Bentley Bacalar"],
+      "pop": 3
+    },
+    {
+      "id": "rolls-royce",
+      "display": "Rolls-Royce",
+      "aliases": [
+        "rolls",
+        "RR",
+        "Rolls Royce Dawn",
+        "Rolls Royce Silver Ghost"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "koenigsegg",
+      "display": "Koenigsegg",
+      "aliases": ["Koenigsegg Jesko"],
+      "pop": 4
+    },
+    {
+      "id": "spyker",
+      "display": "Spyker",
+      "aliases": ["Spyker C8"],
+      "pop": 4
+    },
+    {
+      "id": "wiesmann",
+      "display": "Wiesmann",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "donkervoort",
+      "display": "Donkervoort",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "westfield",
+      "display": "Westfield",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ginetta",
+      "display": "Ginetta",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "marcos",
+      "display": "Marcos",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jensen",
+      "display": "Jensen",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "jensen-healey",
+      "display": "Jensen-Healey",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nash-healey",
+      "display": "Nash-Healey",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nash",
+      "display": "Nash",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "kaiser",
+      "display": "Kaiser",
+      "aliases": ["Kaiser-Frazer", "Kaiser Darrin"],
+      "pop": 4
+    },
+    {
+      "id": "crosley",
+      "display": "Crosley",
+      "aliases": [],
+      "pop": 4,
+      "note": "the Hotshot"
+    },
+    {
+      "id": "cunningham",
+      "display": "Cunningham",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "daimler",
+      "display": "Daimler",
+      "aliases": [],
+      "pop": 4,
+      "note": "SP250 \"Dart\""
+    },
+    {
+      "id": "singer",
+      "display": "Singer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "riley",
+      "display": "Riley",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "swallow",
+      "display": "Swallow",
+      "aliases": ["Swallow Doretti"],
+      "pop": 5
+    },
+    {
+      "id": "berkeley",
+      "display": "Berkeley",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fairthorpe",
+      "display": "Fairthorpe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "elva",
+      "display": "Elva",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lagonda",
+      "display": "Lagonda",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "frazer-nash",
+      "display": "Frazer Nash",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hrg",
+      "display": "HRG",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "allard",
+      "display": "Allard",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "arnolt",
+      "display": "Arnolt",
+      "aliases": ["Arnolt-Bristol"],
+      "pop": 5
+    },
+    {
+      "id": "siata",
+      "display": "Siata",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cisitalia",
+      "display": "Cisitalia",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "osca",
+      "display": "OSCA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "moretti",
+      "display": "Moretti",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "autobianchi",
+      "display": "Autobianchi",
+      "aliases": [],
+      "pop": 5,
+      "note": "the Stellina"
+    },
+    {
+      "id": "intermeccanica",
+      "display": "Intermeccanica",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nsu",
+      "display": "NSU",
+      "aliases": [],
+      "pop": 4,
+      "note": "Wankel Spider"
+    },
+    {
+      "id": "wartburg",
+      "display": "Wartburg",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "skoda",
+      "display": "Skoda",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "peugeot",
+      "display": "Peugeot",
+      "aliases": ["Peugeot 206", "Peugeot RCZ", "Peugeot 402"],
+      "pop": 4
+    },
+    {
+      "id": "citroen",
+      "display": "Citroën",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "delage",
+      "display": "Delage",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "delahaye",
+      "display": "Delahaye",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "talbot",
+      "display": "Talbot",
+      "aliases": ["Talbot-Lago"],
+      "pop": 5
+    },
+    {
+      "id": "amilcar",
+      "display": "Amilcar",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "salmson",
+      "display": "Salmson",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hispano-suiza",
+      "display": "Hispano-Suiza",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mercury",
+      "display": "Mercury",
+      "aliases": ["Mercury Capri", "Capri"],
+      "pop": 4,
+      "note": "the 1990s Capri"
+    },
+    {
+      "id": "lincoln",
+      "display": "Lincoln",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "packard",
+      "display": "Packard",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "duesenberg",
+      "display": "Duesenberg",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "auburn",
+      "display": "Auburn",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stutz",
+      "display": "Stutz",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mercer",
+      "display": "Mercer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "marmon",
+      "display": "Marmon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pierce-arrow",
+      "display": "Pierce-Arrow",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "franklin",
+      "display": "Franklin",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "studebaker",
+      "display": "Studebaker",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hudson",
+      "display": "Hudson",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "essex",
+      "display": "Essex",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "desoto",
+      "display": "DeSoto",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "oldsmobile",
+      "display": "Oldsmobile",
+      "aliases": ["Olds"],
+      "pop": 4
+    },
+    {
+      "id": "hupmobile",
+      "display": "Hupmobile",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "reo",
+      "display": "REO",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "panoz",
+      "display": "Panoz",
+      "aliases": ["Panoz Roadster", "Panoz Esperante"],
+      "pop": 4
+    },
+    {
+      "id": "vauxhall",
+      "display": "Vauxhall",
+      "aliases": ["Vauxhall VX220", "VX220"],
+      "pop": 4,
+      "note": "the VX220"
+    },
+    {
+      "id": "volvo",
+      "display": "Volvo",
+      "aliases": ["Volvo P1900"],
+      "pop": 3,
+      "note": "the P1900 Sport"
+    },
+    {
+      "id": "saab",
+      "display": "Saab",
+      "aliases": [],
+      "pop": 4,
+      "note": "the Sonett I"
+    },
+    {
+      "id": "ktm",
+      "display": "KTM",
+      "aliases": ["KTM X-Bow", "X-Bow"],
+      "pop": 4,
+      "note": "the X-Bow"
+    },
+    {
+      "id": "hennessey",
+      "display": "Hennessey",
+      "aliases": [],
+      "pop": 4,
+      "note": "Venom GT Spyder and F5 Roadster"
+    },
+    {
+      "id": "morris",
+      "display": "Morris",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bristol",
+      "display": "Bristol",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "alvis",
+      "display": "Alvis",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lea-francis",
+      "display": "Lea-Francis",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "invicta",
+      "display": "Invicta",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "squire",
+      "display": "Squire",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "panther",
+      "display": "Panther",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "naylor",
+      "display": "Naylor",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dallara",
+      "display": "Dallara",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "radical",
+      "display": "Radical",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vuhl",
+      "display": "VUHL",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "zenos",
+      "display": "Zenos",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "elemental",
+      "display": "Elemental",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bac",
+      "display": "BAC",
+      "aliases": ["Briggs Automotive Company"],
+      "pop": 4
+    },
+    {
+      "id": "secma",
+      "display": "Secma",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bolwell",
+      "display": "Bolwell",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wanderer",
+      "display": "Wanderer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "horch",
+      "display": "Horch",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dkw",
+      "display": "DKW",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "adler",
+      "display": "Adler",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bsa",
+      "display": "BSA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "jowett",
+      "display": "Jowett",
+      "aliases": [],
+      "pop": 5,
+      "note": "the Jupiter"
+    },
+    {
+      "id": "isdera",
+      "display": "Isdera",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "exomotive",
+      "display": "Exomotive",
+      "aliases": ["Exocet", "Exomotive Exocet"],
+      "pop": 4,
+      "note": "the Exocet"
+    },
+    {
+      "id": "pininfarina",
+      "display": "Pininfarina",
+      "aliases": [],
+      "pop": 4,
+      "note": "the B95"
+    },
+    {
+      "id": "superformance",
+      "display": "Superformance",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "factory-five",
+      "display": "Factory Five",
+      "aliases": ["Factory Five Racing"],
+      "pop": 4
+    },
+    {
+      "id": "reliant",
+      "display": "Reliant",
+      "aliases": [],
+      "pop": 5,
+      "note": "Sabre and Scimitar SS1"
+    },
+    {
+      "id": "innocenti",
+      "display": "Innocenti",
+      "aliases": [],
+      "pop": 5,
+      "note": "the 950 Spider"
+    },
+    {
+      "id": "lister",
+      "display": "Lister",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "excalibur",
+      "display": "Excalibur",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "willys",
+      "display": "Willys",
+      "aliases": ["Willys-Overland"],
+      "pop": 5
+    },
+    {
+      "id": "panhard",
+      "display": "Panhard",
+      "aliases": [],
+      "pop": 5,
+      "note": "the Dyna Junior"
+    },
+    {
+      "id": "goggomobil",
+      "display": "Goggomobil",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "messerschmitt",
+      "display": "Messerschmitt",
+      "aliases": [],
+      "pop": 5,
+      "note": "the KR200 Roadster"
+    },
+    {
+      "id": "alpina",
+      "display": "Alpina",
+      "aliases": [],
+      "pop": 4,
+      "note": "the Roadster S"
+    },
+    {
+      "id": "eagle",
+      "display": "Eagle",
+      "aliases": [],
+      "pop": 4,
+      "note": "the Eagle Speedster"
+    },
+    {
+      "id": "jannarelly",
+      "display": "Jannarelly",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hurtan",
+      "display": "Hurtan",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tommykaira",
+      "display": "Tommykaira",
+      "aliases": ["Tommy Kaira"],
+      "pop": 5
+    },
+    {
+      "id": "vanderhall",
+      "display": "Vanderhall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rezvani",
+      "display": "Rezvani",
+      "aliases": [],
+      "pop": 4,
+      "note": "the Beast"
+    },
+    {
+      "id": "vemac",
+      "display": "Vemac",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mitsubishi",
+      "display": "Mitsubishi",
+      "aliases": [
+        "Mitsubishi Eclipse",
+        "Eclipse",
+        "Eclipse Spyder",
+        "Mitsubishi Eclipse Spyder",
+        "3000GT Spyder"
+      ],
+      "pop": 4,
+      "note": "the 3000GT Spyder"
+    },
+    {
+      "id": "lexus",
+      "display": "Lexus",
+      "aliases": [
+        "Lexus LC",
+        "LC500",
+        "Lexus LC500",
+        "Lexus SC430",
+        "SC430",
+        "LFA",
+        "Lexus LFA"
+      ],
+      "pop": 4,
+      "note": "the LF-A Roadster concept"
+    },
+    {
+      "id": "polaris",
+      "display": "Polaris",
+      "aliases": ["Slingshot", "Polaris Slingshot"],
+      "pop": 4,
+      "note": "the Slingshot"
+    },
+    {
+      "id": "can-am",
+      "display": "Can-Am",
+      "aliases": ["Can Am Spyder", "Can-Am Spyder"],
+      "pop": 5,
+      "note": "the three-wheeled Spyder"
+    },
+    {
+      "id": "polestar",
+      "display": "Polestar",
+      "aliases": ["Polestar 6"],
+      "pop": 5,
+      "note": "the 2022 roadster concept"
+    },
+    {
+      "id": "fisker",
+      "display": "Fisker",
+      "aliases": ["Fisker Tramonto"],
+      "pop": 5,
+      "note": "the Tramonto"
+    },
+    {
+      "id": "yes",
+      "display": "YES!",
+      "aliases": ["YES Roadster"],
+      "pop": 5,
+      "note": "Germany's YES! Roadster 3.2"
+    },
+    {
+      "id": "veritas",
+      "display": "Veritas",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "auto-union",
+      "display": "Auto Union",
+      "aliases": [],
+      "pop": 5,
+      "note": "the 1000 Sp Roadster"
+    },
+    {
+      "id": "clenet",
+      "display": "Clénet",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bandini",
+      "display": "Bandini",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stanguellini",
+      "display": "Stanguellini",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "seat",
+      "display": "SEAT",
+      "aliases": ["SEAT 850"],
+      "pop": 5,
+      "note": "the 850 Spider"
     }
   ]
 }

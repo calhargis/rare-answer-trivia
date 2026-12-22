@@ -1,12 +1,13 @@
 {
   "id": "mx-0135",
   "text": "Name a word people use to describe how a Miata handles",
-  "tags": ["handling", "driving"],
+  "tags": ["feelings-words", "handling", "driving"],
+  "loose": true,
   "answers": [
     {
       "id": "fun",
       "display": "Fun",
-      "aliases": ["fun to drive"],
+      "aliases": ["fun to drive", "a blast", "fun as hell", "so fun"],
       "pop": 1
     },
     {
@@ -18,97 +19,141 @@
     {
       "id": "go-kart",
       "display": "Go-kart",
-      "aliases": ["go kart", "like a go-kart", "kart-like", "go-kart handling"],
+      "aliases": [
+        "go kart",
+        "like a go-kart",
+        "kart-like",
+        "go-kart handling",
+        "kart",
+        "karting",
+        "street legal go kart"
+      ],
       "pop": 1
     },
     {
       "id": "balanced",
       "display": "Balanced",
-      "aliases": ["balance", "well balanced"],
+      "aliases": [
+        "balance",
+        "well balanced",
+        "perfectly balanced",
+        "50/50",
+        "fifty fifty",
+        "balance of weight",
+        "even"
+      ],
       "pop": 1
     },
     {
       "id": "light",
       "display": "Light",
-      "aliases": ["lightweight", "feels light"],
+      "aliases": [
+        "lightweight",
+        "feels light",
+        "light weight",
+        "featherweight",
+        "airy",
+        "feather light",
+        "weightless",
+        "light on its feet",
+        "light steering"
+      ],
       "pop": 1
     },
     {
       "id": "agile",
       "display": "Agile",
-      "aliases": [],
+      "aliases": ["agility", "acrobatic"],
       "pop": 2
     },
     {
       "id": "tossable",
       "display": "Tossable",
-      "aliases": [],
+      "aliases": ["throwable", "toss it around", "pointable"],
       "pop": 2
     },
     {
       "id": "playful",
       "display": "Playful",
-      "aliases": [],
+      "aliases": ["play", "toy", "like a toy", "toy-like"],
       "pop": 2
     },
     {
       "id": "zippy",
       "display": "Zippy",
-      "aliases": [],
+      "aliases": ["zip", "zips around"],
       "pop": 2
     },
     {
       "id": "sporty",
       "display": "Sporty",
-      "aliases": [],
+      "aliases": ["sports car", "sport", "sporting"],
       "pop": 2
     },
     {
       "id": "responsive",
       "display": "Responsive",
-      "aliases": [],
+      "aliases": [
+        "responsiveness",
+        "responds well",
+        "reactive",
+        "quick to respond"
+      ],
       "pop": 2
     },
     {
       "id": "slow",
       "display": "Slow",
-      "aliases": ["underpowered", "slow car fast"],
+      "aliases": [
+        "underpowered",
+        "slow car fast",
+        "under powered",
+        "slow in a straight line",
+        "gutless"
+      ],
       "pop": 2
     },
     {
       "id": "connected",
       "display": "Connected",
-      "aliases": ["connected to the road"],
+      "aliases": [
+        "connected to the road",
+        "connection",
+        "one with the road",
+        "intimate",
+        "extension of yourself",
+        "extension of you"
+      ],
       "pop": 2
     },
     {
       "id": "engaging",
       "display": "Engaging",
-      "aliases": [],
+      "aliases": ["engaged", "involving", "driver focused", "interactive"],
       "pop": 3
     },
     {
       "id": "precise",
       "display": "Precise",
-      "aliases": [],
+      "aliases": ["precision", "accurate", "pinpoint", "exact", "exacting"],
       "pop": 3
     },
     {
       "id": "sharp",
       "display": "Sharp",
-      "aliases": [],
+      "aliases": ["razor sharp", "sharp turn in"],
       "pop": 3
     },
     {
       "id": "communicative",
       "display": "Communicative",
-      "aliases": [],
+      "aliases": ["communicates", "talks to you", "talkative"],
       "pop": 3
     },
     {
       "id": "lively",
       "display": "Lively",
-      "aliases": [],
+      "aliases": ["alive", "full of life", "energetic", "spritely", "punchy"],
       "pop": 3
     },
     {
@@ -120,43 +165,57 @@
     {
       "id": "quick",
       "display": "Quick",
-      "aliases": [],
+      "aliases": ["quickness", "swift", "nippy", "brisk", "rapid"],
       "pop": 3
     },
     {
       "id": "pure",
       "display": "Pure",
-      "aliases": [],
+      "aliases": ["purity", "purist"],
       "pop": 3
     },
     {
       "id": "raw",
       "display": "Raw",
-      "aliases": [],
+      "aliases": ["visceral", "unfiltered"],
       "pop": 3
     },
     {
       "id": "analog",
       "display": "Analog",
-      "aliases": ["analogue"],
+      "aliases": ["analogue", "old school", "mechanical"],
       "pop": 3
     },
     {
       "id": "predictable",
       "display": "Predictable",
-      "aliases": [],
+      "aliases": ["predictability"],
       "pop": 3
     },
     {
       "id": "forgiving",
       "display": "Forgiving",
-      "aliases": [],
+      "aliases": ["friendly", "beginner friendly"],
       "pop": 3
     },
     {
       "id": "rolly",
       "display": "Rolly",
-      "aliases": ["body roll", "rolls a lot", "lean"],
+      "aliases": [
+        "body roll",
+        "rolls a lot",
+        "lean",
+        "leans",
+        "leany",
+        "boat",
+        "boat-like",
+        "tippy",
+        "roly poly",
+        "boaty",
+        "like a boat",
+        "floppy",
+        "wallowy"
+      ],
       "pop": 3
     },
     {
@@ -168,13 +227,28 @@
     {
       "id": "smooth",
       "display": "Smooth",
-      "aliases": [],
+      "aliases": [
+        "silky",
+        "smooth as butter",
+        "buttery",
+        "like butter",
+        "fluid"
+      ],
       "pop": 3
     },
     {
       "id": "jinba-ittai",
       "display": "Jinba Ittai",
-      "aliases": ["horse and rider as one", "rider and horse"],
+      "aliases": [
+        "horse and rider as one",
+        "rider and horse",
+        "one with the car",
+        "horse and rider",
+        "oneness",
+        "at one",
+        "extension of your body",
+        "extension of the driver"
+      ],
       "pop": 3
     },
     {
@@ -186,19 +260,27 @@
     {
       "id": "neutral",
       "display": "Neutral",
-      "aliases": [],
+      "aliases": ["neutral handling"],
       "pop": 4
     },
     {
       "id": "planted",
       "display": "Planted",
-      "aliases": [],
+      "aliases": [
+        "glued",
+        "glued to the road",
+        "sticks to the road",
+        "hugs the road",
+        "road hugging",
+        "hugs corners",
+        "stuck to the road"
+      ],
       "pop": 4
     },
     {
       "id": "twitchy",
       "display": "Twitchy",
-      "aliases": [],
+      "aliases": ["twitch", "nervous"],
       "pop": 4
     },
     {
@@ -210,7 +292,13 @@
     {
       "id": "telepathic",
       "display": "Telepathic",
-      "aliases": [],
+      "aliases": [
+        "psychic",
+        "reads your mind",
+        "mind reader",
+        "telekinetic",
+        "mind reading"
+      ],
       "pop": 4
     },
     {
@@ -222,7 +310,7 @@
     {
       "id": "chuckable",
       "display": "Chuckable",
-      "aliases": [],
+      "aliases": ["chuck it"],
       "pop": 4
     },
     {
@@ -230,6 +318,878 @@
       "display": "Eager",
       "aliases": [],
       "pop": 4
+    },
+    {
+      "id": "tight",
+      "display": "Tight",
+      "aliases": ["tight turns", "taut", "tight handling"],
+      "pop": 2
+    },
+    {
+      "id": "fast",
+      "display": "Fast",
+      "aliases": ["speedy", "fast in corners", "speed"],
+      "pop": 2
+    },
+    {
+      "id": "great",
+      "display": "Great",
+      "aliases": [
+        "very good",
+        "really good",
+        "beautiful",
+        "beautifully",
+        "lovely",
+        "gorgeous"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "good",
+      "display": "Good",
+      "aliases": [
+        "well",
+        "handles well",
+        "good handling",
+        "nice",
+        "pretty good"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "on-rails",
+      "display": "On rails",
+      "aliases": [
+        "rails",
+        "like it's on rails",
+        "rides on rails",
+        "cornering on rails",
+        "train on tracks",
+        "slot car"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "amazing",
+      "display": "Amazing",
+      "aliases": ["incredible", "wonderful", "phenomenal", "unbelievable"],
+      "pop": 2
+    },
+    {
+      "id": "awesome",
+      "display": "Awesome",
+      "aliases": [
+        "sick",
+        "dope",
+        "badass",
+        "rad",
+        "epic",
+        "cool",
+        "lit",
+        "fire",
+        "goated",
+        "nuts",
+        "bussin"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "perfect",
+      "display": "Perfect",
+      "aliases": ["perfection", "flawless", "perfectly"],
+      "pop": 3
+    },
+    {
+      "id": "excellent",
+      "display": "Excellent",
+      "aliases": ["superb", "outstanding", "exceptional"],
+      "pop": 3
+    },
+    {
+      "id": "fantastic",
+      "display": "Fantastic",
+      "aliases": [
+        "fabulous",
+        "brilliant",
+        "magnificent",
+        "terrific",
+        "marvelous"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "like-a-dream",
+      "display": "Like a dream",
+      "aliases": ["dream", "dreamy", "dream car"],
+      "pop": 2
+    },
+    {
+      "id": "snappy",
+      "display": "Snappy",
+      "aliases": ["snap", "snap oversteer"],
+      "pop": 2
+    },
+    {
+      "id": "grippy",
+      "display": "Grippy",
+      "aliases": [
+        "grips",
+        "grip",
+        "sticky",
+        "lots of grip",
+        "tractive",
+        "traction"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tail-happy",
+      "display": "Tail-happy",
+      "aliases": [
+        "tail happy",
+        "oversteer",
+        "oversteery",
+        "slides",
+        "slidey",
+        "drifty",
+        "drifts",
+        "drift",
+        "loose",
+        "rear happy",
+        "slide",
+        "driftable",
+        "drift car",
+        "sideways",
+        "slides around",
+        "drifting"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "slippery",
+      "display": "Slippery",
+      "aliases": ["slick", "skiddy"],
+      "pop": 3
+    },
+    {
+      "id": "squirrely",
+      "display": "Squirrely",
+      "aliases": ["squirmy", "squirrelly", "sketchy", "unstable", "skittish"],
+      "pop": 3
+    },
+    {
+      "id": "bouncy",
+      "display": "Bouncy",
+      "aliases": ["bounce", "bumpy", "jumpy", "bouncy ride"],
+      "pop": 3
+    },
+    {
+      "id": "stiff",
+      "display": "Stiff",
+      "aliases": ["firm", "harsh", "rigid", "rough"],
+      "pop": 3
+    },
+    {
+      "id": "soft",
+      "display": "Soft",
+      "aliases": ["cushy", "plush", "squishy", "compliant", "supple"],
+      "pop": 4
+    },
+    {
+      "id": "floaty",
+      "display": "Floaty",
+      "aliases": ["float", "floats"],
+      "pop": 4
+    },
+    {
+      "id": "darty",
+      "display": "Darty",
+      "aliases": ["dart", "darting", "darts"],
+      "pop": 3
+    },
+    {
+      "id": "exciting",
+      "display": "Exciting",
+      "aliases": [
+        "excitement",
+        "adrenaline",
+        "exhilarating",
+        "exhilarated",
+        "excited"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "thrilling",
+      "display": "Thrilling",
+      "aliases": ["thrill", "thrills", "electrifying"],
+      "pop": 3
+    },
+    {
+      "id": "easy",
+      "display": "Easy",
+      "aliases": [
+        "simple",
+        "easy to drive",
+        "effortless",
+        "easygoing",
+        "easy to handle"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "intuitive",
+      "display": "Intuitive",
+      "aliases": ["instinctive", "natural", "second nature", "organic"],
+      "pop": 3
+    },
+    {
+      "id": "confident",
+      "display": "Confident",
+      "aliases": ["confidence inspiring", "confidence", "inspires confidence"],
+      "pop": 3
+    },
+    {
+      "id": "controllable",
+      "display": "Controllable",
+      "aliases": [
+        "control",
+        "in control",
+        "controlled",
+        "easy to control",
+        "manageable"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "composed",
+      "display": "Composed",
+      "aliases": ["calm", "collected", "poised", "poise"],
+      "pop": 4
+    },
+    {
+      "id": "stable",
+      "display": "Stable",
+      "aliases": [
+        "stability",
+        "steady",
+        "sure footed",
+        "secure",
+        "safe",
+        "solid"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "surgical",
+      "display": "Surgical",
+      "aliases": [
+        "scalpel",
+        "surgical scalpel",
+        "like a scalpel",
+        "knife",
+        "surgeon"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dances-through-corners",
+      "display": "Dances through corners",
+      "aliases": [
+        "dancing",
+        "dance",
+        "ballerina",
+        "balletic",
+        "ballet",
+        "dancer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "graceful",
+      "display": "Graceful",
+      "aliases": ["elegant", "grace", "finesse"],
+      "pop": 4
+    },
+    {
+      "id": "spirited",
+      "display": "Spirited",
+      "aliases": ["spirit", "feisty", "spunky", "spicy"],
+      "pop": 3
+    },
+    {
+      "id": "frisky",
+      "display": "Frisky",
+      "aliases": ["sprightly", "spry", "peppery", "sassy"],
+      "pop": 4
+    },
+    {
+      "id": "bubbly",
+      "display": "Bubbly",
+      "aliases": [
+        "happy",
+        "joyful",
+        "cheerful",
+        "joyous",
+        "smiles",
+        "joy",
+        "happy puppy",
+        "giddy",
+        "gleeful"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "puppy-like",
+      "display": "Puppy-like",
+      "aliases": ["puppy", "puppy dog"],
+      "pop": 4
+    },
+    {
+      "id": "cat-like",
+      "display": "Cat-like",
+      "aliases": [
+        "cat",
+        "feline",
+        "like a cat",
+        "gazelle",
+        "cheetah",
+        "gazelle-like"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "turns-on-a-dime",
+      "display": "Turns on a dime",
+      "aliases": [
+        "turn on a dime",
+        "turns well",
+        "turny",
+        "turns in quick",
+        "pointy",
+        "turn-in",
+        "tight turning",
+        "tight turning circle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rotates",
+      "display": "Rotates",
+      "aliases": ["rotation", "pivots", "rotates easily"],
+      "pop": 4
+    },
+    {
+      "id": "corner-carver",
+      "display": "Corner carver",
+      "aliases": [
+        "carves",
+        "carving",
+        "corners well",
+        "cornering",
+        "corner",
+        "corner hugger",
+        "carves corners",
+        "twisty",
+        "curvy",
+        "corner killer",
+        "hugs the curves",
+        "curve hugger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "maneuverable",
+      "display": "Maneuverable",
+      "aliases": ["manoeuvrable", "manuverable", "handy", "easy to park"],
+      "pop": 3
+    },
+    {
+      "id": "compact",
+      "display": "Compact",
+      "aliases": ["small", "tiny", "little", "short", "small and light"],
+      "pop": 4
+    },
+    {
+      "id": "low",
+      "display": "Low",
+      "aliases": ["low to the ground", "low center of gravity", "low slung"],
+      "pop": 4
+    },
+    {
+      "id": "rear-wheel-drive",
+      "display": "Rear-wheel drive",
+      "aliases": ["RWD", "rear wheel"],
+      "pop": 3
+    },
+    {
+      "id": "touchy",
+      "display": "Touchy",
+      "aliases": ["sensitive", "touch sensitive"],
+      "pop": 4
+    },
+    {
+      "id": "direct-steering",
+      "display": "Direct steering",
+      "aliases": [
+        "great steering",
+        "good steering",
+        "steering feel",
+        "feedback",
+        "feel",
+        "road feel",
+        "tactile",
+        "feelsome",
+        "feels every bump"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "honest",
+      "display": "Honest",
+      "aliases": ["transparent", "sincere", "genuine"],
+      "pop": 4
+    },
+    {
+      "id": "basic",
+      "display": "Basic",
+      "aliases": ["no frills", "bare bones", "simplistic"],
+      "pop": 4
+    },
+    {
+      "id": "drivers-car",
+      "display": "Driver's car",
+      "aliases": ["driver's"],
+      "pop": 4
+    },
+    {
+      "id": "rewarding",
+      "display": "Rewarding",
+      "aliases": ["satisfying", "gratifying"],
+      "pop": 4
+    },
+    {
+      "id": "addictive",
+      "display": "Addictive",
+      "aliases": ["addicting", "intoxicating"],
+      "pop": 4
+    },
+    {
+      "id": "immersive",
+      "display": "Immersive",
+      "aliases": ["immersed"],
+      "pop": 4
+    },
+    {
+      "id": "linear",
+      "display": "Linear",
+      "aliases": ["progressive", "consistent"],
+      "pop": 4
+    },
+    {
+      "id": "flat",
+      "display": "Flat",
+      "aliases": ["level", "flat cornering"],
+      "pop": 4
+    },
+    {
+      "id": "dynamic",
+      "display": "Dynamic",
+      "aliases": ["dynamics", "athletic"],
+      "pop": 4
+    },
+    {
+      "id": "aggressive",
+      "display": "Aggressive",
+      "aliases": ["angry", "intense", "wild", "crazy", "insane"],
+      "pop": 4
+    },
+    {
+      "id": "scary",
+      "display": "Scary",
+      "aliases": ["terrifying", "dangerous", "spooky"],
+      "pop": 4
+    },
+    {
+      "id": "edgy",
+      "display": "Edgy",
+      "aliases": ["on edge", "edge", "lairy", "hairy"],
+      "pop": 4
+    },
+    {
+      "id": "mischievous",
+      "display": "Mischievous",
+      "aliases": ["naughty", "cheeky", "hooligan", "hoon"],
+      "pop": 4
+    },
+    {
+      "id": "hilarious",
+      "display": "Hilarious",
+      "aliases": ["funny", "giggly", "giggles", "laugh", "silly"],
+      "pop": 4
+    },
+    {
+      "id": "wobbly",
+      "display": "Wobbly",
+      "aliases": ["wiggly", "wobble", "shaky", "wiggle"],
+      "pop": 4
+    },
+    {
+      "id": "whippy",
+      "display": "Whippy",
+      "aliases": ["whip", "whips around", "whiplash"],
+      "pop": 4
+    },
+    {
+      "id": "bullet-like",
+      "display": "Bullet-like",
+      "aliases": ["bullet", "rocket", "like a rocket", "missile"],
+      "pop": 4
+    },
+    {
+      "id": "scrappy",
+      "display": "Scrappy",
+      "aliases": ["underdog", "tenacious", "vivacious"],
+      "pop": 4
+    },
+    {
+      "id": "capable",
+      "display": "Capable",
+      "aliases": ["competent", "able"],
+      "pop": 4
+    },
+    {
+      "id": "refined",
+      "display": "Refined",
+      "aliases": ["polished", "sophisticated", "cultured"],
+      "pop": 4
+    },
+    {
+      "id": "tame",
+      "display": "Tame",
+      "aliases": ["docile", "gentle", "mild"],
+      "pop": 4
+    },
+    {
+      "id": "underrated",
+      "display": "Underrated",
+      "aliases": ["underestimated", "surprising", "surprisingly good"],
+      "pop": 4
+    },
+    {
+      "id": "unmatched",
+      "display": "Unmatched",
+      "aliases": [
+        "best",
+        "unbeatable",
+        "unrivaled",
+        "world class",
+        "second to none"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "legendary",
+      "display": "Legendary",
+      "aliases": ["iconic", "timeless", "classic"],
+      "pop": 4
+    },
+    {
+      "id": "superior",
+      "display": "Superior",
+      "aliases": ["better than a porsche", "top notch"],
+      "pop": 4
+    },
+    {
+      "id": "bicycle-like",
+      "display": "Bicycle-like",
+      "aliases": [
+        "bike",
+        "motorcycle",
+        "like a motorcycle",
+        "skateboard",
+        "roller skate",
+        "roller skates"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roller-coaster",
+      "display": "Roller coaster",
+      "aliases": [
+        "rollercoaster",
+        "like a roller coaster",
+        "amusement park ride"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "glides",
+      "display": "Glides",
+      "aliases": ["gliding", "flowing", "flows"],
+      "pop": 5
+    },
+    {
+      "id": "lithe",
+      "display": "Lithe",
+      "aliases": ["limber"],
+      "pop": 5
+    },
+    {
+      "id": "lissome",
+      "display": "Lissome",
+      "aliases": ["nimble-footed"],
+      "pop": 5
+    },
+    {
+      "id": "deft",
+      "display": "Deft",
+      "aliases": ["adroit", "dexterous"],
+      "pop": 5
+    },
+    {
+      "id": "flingable",
+      "display": "Flingable",
+      "aliases": ["fling it", "throw it around"],
+      "pop": 4
+    },
+    {
+      "id": "hoonable",
+      "display": "Hoonable",
+      "aliases": ["hoonability", "flogable"],
+      "pop": 4
+    },
+    {
+      "id": "willing",
+      "display": "Willing",
+      "aliases": ["obedient"],
+      "pop": 5
+    },
+    {
+      "id": "keen",
+      "display": "Keen",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "delicate",
+      "display": "Delicate",
+      "aliases": ["dainty"],
+      "pop": 5
+    },
+    {
+      "id": "fluent",
+      "display": "Fluent",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "unflappable",
+      "display": "Unflappable",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "benign",
+      "display": "Benign",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "incisive",
+      "display": "Incisive",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bad",
+      "display": "Bad",
+      "aliases": ["terrible", "poor", "sucks", "awful"],
+      "pop": 4
+    },
+    {
+      "id": "understeer",
+      "display": "Understeer",
+      "aliases": ["pushes", "plows", "understeery"],
+      "pop": 4
+    },
+    {
+      "id": "free",
+      "display": "Free",
+      "aliases": ["freeing", "freedom", "liberating"],
+      "pop": 4
+    },
+    {
+      "id": "cheap-fun",
+      "display": "Cheap fun",
+      "aliases": ["cheap", "affordable"],
+      "pop": 4
+    },
+    {
+      "id": "clean",
+      "display": "Clean",
+      "aliases": ["tidy", "neat", "cleanly"],
+      "pop": 4
+    },
+    {
+      "id": "ergonomic",
+      "display": "Ergonomic",
+      "aliases": ["fits like a glove", "glove", "like a glove", "snug"],
+      "pop": 4
+    },
+    {
+      "id": "like-a-race-car",
+      "display": "Like a race car",
+      "aliases": [
+        "race car",
+        "racecar",
+        "racer",
+        "racy",
+        "race bred",
+        "race ready"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cute",
+      "display": "Cute",
+      "aliases": ["adorable", "sweet"],
+      "pop": 4
+    },
+    {
+      "id": "sexy",
+      "display": "Sexy",
+      "aliases": ["hot", "seductive"],
+      "pop": 4
+    },
+    {
+      "id": "comfortable",
+      "display": "Comfortable",
+      "aliases": ["comfy", "cozy", "relaxing"],
+      "pop": 4
+    },
+    {
+      "id": "loud",
+      "display": "Loud",
+      "aliases": ["noisy"],
+      "pop": 4
+    },
+    {
+      "id": "jerky",
+      "display": "Jerky",
+      "aliases": ["choppy", "jittery", "shaky ride"],
+      "pop": 4
+    },
+    {
+      "id": "relaxed",
+      "display": "Relaxed",
+      "aliases": ["chill", "laid back"],
+      "pop": 4
+    },
+    {
+      "id": "powerful",
+      "display": "Powerful",
+      "aliases": ["strong", "torquey"],
+      "pop": 4
+    },
+    {
+      "id": "magical",
+      "display": "Magical",
+      "aliases": ["magic", "heavenly", "godly", "divine"],
+      "pop": 4
+    },
+    {
+      "id": "unique",
+      "display": "Unique",
+      "aliases": ["special", "different", "one of a kind"],
+      "pop": 4
+    },
+    {
+      "id": "efficient",
+      "display": "Efficient",
+      "aliases": ["economical"],
+      "pop": 4
+    },
+    {
+      "id": "adventurous",
+      "display": "Adventurous",
+      "aliases": ["adventure"],
+      "pop": 4
+    },
+    {
+      "id": "youthful",
+      "display": "Youthful",
+      "aliases": ["young", "makes you feel young"],
+      "pop": 4
+    },
+    {
+      "id": "bold",
+      "display": "Bold",
+      "aliases": ["brave", "gutsy"],
+      "pop": 4
+    },
+    {
+      "id": "reliable",
+      "display": "Reliable",
+      "aliases": ["dependable", "trustworthy"],
+      "pop": 4
+    },
+    {
+      "id": "heavy",
+      "display": "Heavy",
+      "aliases": ["weighty", "heavy steering"],
+      "pop": 4
+    },
+    {
+      "id": "swervy",
+      "display": "Swervy",
+      "aliases": ["swerve", "swerving", "slalom", "weaves", "zigzag"],
+      "pop": 4
+    },
+    {
+      "id": "whee",
+      "display": "Whee",
+      "aliases": ["wee", "woohoo", "zoom", "zoomy", "vroom", "zoom zoom"],
+      "pop": 4
+    },
+    {
+      "id": "squeaky",
+      "display": "Squeaky",
+      "aliases": ["creaky", "rattly"],
+      "pop": 4
+    },
+    {
+      "id": "rowdy",
+      "display": "Rowdy",
+      "aliases": ["rambunctious"],
+      "pop": 4
+    },
+    {
+      "id": "delightful",
+      "display": "Delightful",
+      "aliases": ["sublime", "a delight"],
+      "pop": 4
+    },
+    {
+      "id": "decent",
+      "display": "Decent",
+      "aliases": [
+        "ok",
+        "okay",
+        "mediocre",
+        "average",
+        "fine",
+        "alright",
+        "meh",
+        "so so"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vague",
+      "display": "Vague",
+      "aliases": ["numb", "disconnected"],
+      "pop": 5
     }
   ]
 }

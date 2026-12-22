@@ -2,89 +2,194 @@
   "id": "mx-0078",
   "text": "Name an interior part people change in a Miata",
   "tags": ["interior-mods", "parts"],
+  "loose": true,
   "answers": [
     {
       "id": "seats",
       "display": "Seats",
-      "aliases": ["seat", "racing seats", "bucket seats"],
+      "aliases": [
+        "seat",
+        "stock seats",
+        "car seats",
+        "front seats",
+        "driver seat",
+        "passenger seat",
+        "chairs"
+      ],
       "pop": 1
     },
     {
       "id": "steering-wheel",
       "display": "Steering wheel",
-      "aliases": ["wheel"],
+      "aliases": [
+        "wheel",
+        "aftermarket steering wheel",
+        "Momo wheel",
+        "Nardi wheel",
+        "wood steering wheel"
+      ],
       "pop": 1
     },
     {
       "id": "shift-knob",
       "display": "Shift knob",
-      "aliases": ["shifter knob", "knob"],
+      "aliases": [
+        "shifter knob",
+        "knob",
+        "gear knob",
+        "gear shift knob",
+        "gearknob",
+        "shift nob",
+        "weighted shift knob",
+        "wood shift knob"
+      ],
       "pop": 1
     },
     {
       "id": "stereo",
       "display": "Stereo",
-      "aliases": ["head unit", "radio", "deck"],
+      "aliases": [
+        "head unit",
+        "radio",
+        "deck",
+        "CD changer",
+        "sound system",
+        "audio system",
+        "touchscreen",
+        "touch screen",
+        "double din",
+        "single din",
+        "infotainment",
+        "CD player",
+        "stereo head unit",
+        "car radio",
+        "screen",
+        "infotainment screen",
+        "tape deck"
+      ],
       "pop": 1
     },
     {
       "id": "shifter",
       "display": "Shifter",
-      "aliases": ["short shifter", "short throw shifter"],
+      "aliases": [
+        "short shifter",
+        "short throw shifter",
+        "gear stick",
+        "gearstick",
+        "gear lever",
+        "stick shift",
+        "gear shift",
+        "short throw",
+        "stick",
+        "shift lever"
+      ],
       "pop": 2
     },
     {
       "id": "shift-boot",
       "display": "Shift boot",
-      "aliases": ["shifter boot"],
+      "aliases": [
+        "shifter boot",
+        "gear gaiter",
+        "gaiter",
+        "shift gaiter",
+        "gear boot",
+        "leather shift boot",
+        "boot",
+        "shift boot and e-brake boot"
+      ],
       "pop": 2
     },
     {
       "id": "speakers",
       "display": "Speakers",
-      "aliases": ["speaker", "headrest speakers"],
+      "aliases": ["speaker", "door speakers", "sound speakers"],
       "pop": 2
     },
     {
       "id": "gauges",
       "display": "Gauges",
-      "aliases": ["gauge", "gauge pod", "boost gauge"],
+      "aliases": [
+        "gauge",
+        "dash gauges",
+        "oil pressure gauge",
+        "extra gauges",
+        "aftermarket gauges",
+        "dials",
+        "clocks",
+        "gages",
+        "oil temp gauge",
+        "AFR gauge",
+        "wideband gauge",
+        "vacuum gauge"
+      ],
       "pop": 2
     },
     {
       "id": "harness",
       "display": "Harness",
-      "aliases": ["harnesses", "racing harness"],
+      "aliases": [
+        "harnesses",
+        "racing harness",
+        "4 point harness",
+        "5 point harness",
+        "6 point harness",
+        "four point harness",
+        "five point harness",
+        "race harness"
+      ],
       "pop": 2
     },
     {
       "id": "floor-mats",
       "display": "Floor mats",
-      "aliases": ["mats", "carpet mats"],
+      "aliases": [
+        "mats",
+        "carpet mats",
+        "car mats",
+        "floormat",
+        "rubber mats",
+        "floor liners",
+        "all weather mats",
+        "WeatherTech mats"
+      ],
       "pop": 2
     },
     {
       "id": "cupholder",
       "display": "Cupholder",
-      "aliases": ["cup holder", "cup holders"],
+      "aliases": ["cup holder", "cup holders", "drink holder", "bottle holder"],
       "pop": 2
     },
     {
       "id": "phone-mount",
       "display": "Phone mount",
-      "aliases": ["phone holder"],
+      "aliases": [
+        "phone holder",
+        "phone",
+        "magnetic phone mount",
+        "iPhone mount",
+        "phone cradle"
+      ],
       "pop": 2
     },
     {
       "id": "carplay",
       "display": "CarPlay",
-      "aliases": ["Apple CarPlay", "Android Auto"],
+      "aliases": [
+        "Apple CarPlay",
+        "Android Auto",
+        "CarPlay unit",
+        "CarPlay screen",
+        "wireless CarPlay"
+      ],
       "pop": 2
     },
     {
       "id": "roll-bar",
       "display": "Roll bar",
-      "aliases": ["roll hoop", "rollbar"],
+      "aliases": ["roll hoop", "rollbar", "roll hoops", "rollover bar"],
       "pop": 2
     },
     {
@@ -93,124 +198,1362 @@
       "aliases": [
         "white-face gauges",
         "white gauges",
-        "gauge cluster",
-        "cluster"
+        "gauge face",
+        "white face gauge",
+        "custom gauge faces",
+        "dial faces"
       ],
       "pop": 3
     },
     {
       "id": "carpet",
       "display": "Carpet",
-      "aliases": [],
+      "aliases": [
+        "carpets",
+        "carpeting",
+        "rug",
+        "floor carpet",
+        "flooring",
+        "floor"
+      ],
       "pop": 2
     },
     {
       "id": "seat-covers",
       "display": "Seat covers",
-      "aliases": [],
+      "aliases": [
+        "seat cover",
+        "leather seat covers",
+        "covers",
+        "Clazzio seat covers",
+        "slipcovers"
+      ],
       "pop": 2
     },
     {
       "id": "door-cards",
       "display": "Door cards",
-      "aliases": ["door panels"],
+      "aliases": [
+        "door panels",
+        "door panel",
+        "door card",
+        "doors",
+        "door inserts",
+        "door trim",
+        "flat door cards",
+        "door skins",
+        "interior door panel"
+      ],
       "pop": 2
     },
     {
       "id": "pedals",
       "display": "Pedals",
-      "aliases": ["pedal covers", "pedal pads"],
+      "aliases": [
+        "pedal covers",
+        "pedal pads",
+        "pedal",
+        "aluminum pedals",
+        "gas pedal",
+        "clutch pedal",
+        "brake pedal",
+        "racing pedals",
+        "accelerator pedal",
+        "pedal set",
+        "foot pedals"
+      ],
       "pop": 2
     },
     {
       "id": "armrest",
       "display": "Armrest",
-      "aliases": ["center armrest", "console lid"],
+      "aliases": [
+        "center armrest",
+        "console lid",
+        "arm rest",
+        "padded armrest",
+        "arm pad",
+        "elbow rest",
+        "armrest lid",
+        "elbow pad"
+      ],
       "pop": 2
     },
     {
       "id": "e-brake-handle",
       "display": "E-brake handle",
-      "aliases": ["handbrake handle", "parking brake handle"],
+      "aliases": [
+        "handbrake handle",
+        "parking brake handle",
+        "e brake",
+        "ebrake",
+        "handbrake",
+        "hand brake",
+        "parking brake",
+        "emergency brake",
+        "hand brake lever",
+        "hand break",
+        "handbrake grip",
+        "e-brake lever"
+      ],
       "pop": 3
     },
     {
       "id": "wind-blocker",
       "display": "Wind blocker",
-      "aliases": ["wind deflector", "windblocker"],
+      "aliases": [
+        "wind deflector",
+        "windblocker",
+        "windstop",
+        "wind stop",
+        "wind screen",
+        "windbreak",
+        "wind break",
+        "draft stop",
+        "wind splitter",
+        "wind block"
+      ],
       "pop": 2
     },
     {
       "id": "rearview-mirror",
       "display": "Rearview mirror",
-      "aliases": ["mirror"],
+      "aliases": [
+        "mirror",
+        "rear view mirror",
+        "wide mirror",
+        "panoramic mirror",
+        "wink mirror",
+        "mirrors",
+        "interior mirror",
+        "Broadway mirror",
+        "auto dimming mirror"
+      ],
       "pop": 2
     },
     {
       "id": "quick-release",
       "display": "Quick release",
-      "aliases": ["quick release hub", "steering hub"],
+      "aliases": [
+        "quick release hub",
+        "quick release steering wheel",
+        "detachable steering wheel",
+        "removable steering wheel"
+      ],
       "pop": 3
     },
     {
       "id": "interior-lights",
       "display": "Interior lights",
-      "aliases": ["LED interior lights", "dome light"],
+      "aliases": [
+        "LED interior lights",
+        "dome light",
+        "dome lights",
+        "LEDs",
+        "LED lights",
+        "interior light",
+        "map light",
+        "interior bulbs",
+        "cabin lights",
+        "ambient lighting",
+        "ambient lights",
+        "map lights",
+        "lights",
+        "courtesy lights"
+      ],
       "pop": 2
     },
     {
       "id": "seat-brackets",
       "display": "Seat brackets",
-      "aliases": ["seat mounts", "low mounts", "seat rails"],
+      "aliases": [
+        "seat mounts",
+        "low mounts",
+        "seat rails",
+        "seat bracket",
+        "seat sliders",
+        "seat slider",
+        "seat mount",
+        "seat lowering",
+        "foamectomy",
+        "floor pan drop",
+        "seat risers"
+      ],
       "pop": 3
     },
     {
       "id": "dead-pedal",
       "display": "Dead pedal",
-      "aliases": ["footrest"],
+      "aliases": ["footrest", "foot rest", "heel plate", "foot plate"],
       "pop": 4
     },
     {
       "id": "shifter-bushings",
       "display": "Shifter bushings",
-      "aliases": ["shifter bushing"],
+      "aliases": [
+        "shifter bushing",
+        "shifter turret bushings",
+        "shift bushing"
+      ],
       "pop": 4
     },
     {
       "id": "sun-visors",
       "display": "Sun visors",
-      "aliases": ["visors"],
+      "aliases": [
+        "visors",
+        "visor",
+        "sun visor",
+        "sunvisor",
+        "visor delete",
+        "sun shade"
+      ],
       "pop": 4
     },
     {
       "id": "wood-trim",
       "display": "Wood trim",
-      "aliases": ["wood dash", "wood kit"],
+      "aliases": [
+        "wood dash",
+        "wood kit",
+        "wood grain trim",
+        "wood grain",
+        "wood"
+      ],
       "pop": 4
     },
     {
       "id": "backup-camera",
       "display": "Backup camera",
-      "aliases": ["rear camera", "reverse camera"],
+      "aliases": ["rear camera", "reverse camera", "reversing camera"],
       "pop": 3
     },
     {
       "id": "door-handles",
       "display": "Door handles",
-      "aliases": ["interior door handles"],
+      "aliases": [
+        "interior door handles",
+        "inner door handle",
+        "door handle",
+        "chrome door handles",
+        "door latch"
+      ],
       "pop": 4
     },
     {
       "id": "window-switches",
       "display": "Window switches",
-      "aliases": ["window switch"],
+      "aliases": [
+        "window switch",
+        "power window switch",
+        "window button",
+        "window controls",
+        "window switch cover"
+      ],
       "pop": 4
     },
     {
       "id": "climate-control-knobs",
       "display": "Climate control knobs",
-      "aliases": ["HVAC knobs", "AC knobs"],
+      "aliases": [
+        "HVAC knobs",
+        "AC knobs",
+        "HVAC panel",
+        "climate panel",
+        "heater knobs",
+        "heater knob",
+        "climate knobs",
+        "temperature knobs",
+        "fan knob",
+        "AC knob",
+        "climate control",
+        "heater controls",
+        "HVAC controls",
+        "AC controls",
+        "dash knobs"
+      ],
       "pop": 4
+    },
+    {
+      "id": "racing-seats",
+      "display": "Racing seats",
+      "aliases": [
+        "bucket seats",
+        "bucket seat",
+        "race seat",
+        "buckets",
+        "Recaro seats",
+        "Sparco seats",
+        "fixed back seat",
+        "sport seats"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "headrest-speakers",
+      "display": "Headrest speakers",
+      "aliases": ["seat speakers", "headrest speaker"],
+      "pop": 3
+    },
+    {
+      "id": "boost-gauge",
+      "display": "Boost gauge",
+      "aliases": ["turbo gauge"],
+      "pop": 3
+    },
+    {
+      "id": "gauge-pod",
+      "display": "Gauge pod",
+      "aliases": [
+        "pillar pod",
+        "A-pillar gauge pod",
+        "A-pillar pod",
+        "gauge pods",
+        "gauge pillar",
+        "gauge holder",
+        "gauge mount",
+        "pillar gauge",
+        "A-pillar gauge holder",
+        "A-pillar gauges",
+        "triple gauge pod",
+        "pod"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "a-pillar-trim",
+      "display": "A-pillar trim",
+      "aliases": [
+        "A-pillar",
+        "pillar",
+        "pillar trim",
+        "A-pillar cover",
+        "A-pillar panel",
+        "windshield pillar trim",
+        "windshield pillar",
+        "windscreen pillar",
+        "A-post",
+        "A-pillar plastic",
+        "A-pillar garnish",
+        "pillar covers"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gauge-cluster",
+      "display": "Gauge cluster",
+      "aliases": [
+        "cluster",
+        "instrument cluster",
+        "instrument panel",
+        "speedometer",
+        "speedo",
+        "tachometer",
+        "digital dash",
+        "dash cluster",
+        "tach",
+        "rev counter",
+        "digital gauge cluster"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gauge-rings",
+      "display": "Gauge rings",
+      "aliases": [
+        "gauge bezels",
+        "chrome gauge rings",
+        "dial rings",
+        "gauge trim rings",
+        "chrome rings"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cluster-surround",
+      "display": "Cluster surround",
+      "aliases": [
+        "gauge hood",
+        "cluster hood",
+        "cluster bezel",
+        "instrument hood",
+        "gauge surround",
+        "binnacle",
+        "cluster trim",
+        "cluster cover",
+        "gauge cluster cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gauge-needles",
+      "display": "Gauge needles",
+      "aliases": ["needles", "gauge needle"],
+      "pop": 4
+    },
+    {
+      "id": "seat-belts",
+      "display": "Seat belts",
+      "aliases": [
+        "seatbelt",
+        "belts",
+        "seat belt",
+        "colored seat belts",
+        "safety belt"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "harness-bar",
+      "display": "Harness bar",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "seat-belt-pads",
+      "display": "Seat belt pads",
+      "aliases": [
+        "shoulder pads",
+        "seat belt covers",
+        "belt pads",
+        "harness pads"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seat-belt-guides",
+      "display": "Seat belt guides",
+      "aliases": ["seat belt guide", "belt guides", "seat belt loop"],
+      "pop": 4
+    },
+    {
+      "id": "seat-belt-buckle",
+      "display": "Seat belt buckle",
+      "aliases": ["buckle", "seat belt receptacle"],
+      "pop": 4
+    },
+    {
+      "id": "roll-cage",
+      "display": "Roll cage",
+      "aliases": ["cage"],
+      "pop": 3
+    },
+    {
+      "id": "style-bar",
+      "display": "Style bar",
+      "aliases": ["show bar", "style bars", "brace bar", "hoops"],
+      "pop": 4
+    },
+    {
+      "id": "roll-bar-padding",
+      "display": "Roll bar padding",
+      "aliases": ["roll bar pad", "SFI padding", "cage padding"],
+      "pop": 4
+    },
+    {
+      "id": "upholstery",
+      "display": "Upholstery",
+      "aliases": [
+        "suede",
+        "suede interior",
+        "seat upholstery",
+        "leather",
+        "leather seats",
+        "seat leather",
+        "fabric",
+        "reupholstered seats",
+        "leather interior",
+        "seat fabric",
+        "seat skins",
+        "Alcantara"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seat-foam",
+      "display": "Seat foam",
+      "aliases": [
+        "foam",
+        "seat cushion",
+        "seat padding",
+        "cushion",
+        "cushions",
+        "seat bolster"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seat-heaters",
+      "display": "Seat heaters",
+      "aliases": ["heated seats", "seat warmer", "heated seat"],
+      "pop": 3
+    },
+    {
+      "id": "headrests",
+      "display": "Headrests",
+      "aliases": ["headrest", "head rest"],
+      "pop": 4
+    },
+    {
+      "id": "seat-back-pockets",
+      "display": "Seat back pockets",
+      "aliases": ["seat pocket", "seat back"],
+      "pop": 4
+    },
+    {
+      "id": "door-armrests",
+      "display": "Door armrests",
+      "aliases": ["door arm rest", "door armrest", "door pulls armrest"],
+      "pop": 4
+    },
+    {
+      "id": "e-brake-boot",
+      "display": "E-brake boot",
+      "aliases": [
+        "handbrake boot",
+        "handbrake gaiter",
+        "parking brake boot",
+        "e-brake cover",
+        "hand brake gaiter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drift-button",
+      "display": "Drift button",
+      "aliases": [
+        "handbrake button",
+        "spin turn knob",
+        "e-brake button",
+        "drift knob",
+        "fly off handbrake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vanity-mirror",
+      "display": "Vanity mirror",
+      "aliases": ["visor mirror"],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel-hub",
+      "display": "Steering wheel hub",
+      "aliases": [
+        "hub",
+        "hub adapter",
+        "boss kit",
+        "steering hub",
+        "wheel adapter",
+        "wheel hub",
+        "boss",
+        "steering wheel adapter",
+        "wheel spacer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "horn-button",
+      "display": "Horn button",
+      "aliases": ["horn", "horn pad", "horn cover"],
+      "pop": 3
+    },
+    {
+      "id": "airbag",
+      "display": "Airbag",
+      "aliases": [
+        "air bag",
+        "airbag delete",
+        "steering wheel airbag",
+        "passenger airbag",
+        "airbags"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "steering-wheel-cover",
+      "display": "Steering wheel cover",
+      "aliases": ["wheel cover", "steering wheel wrap", "steering cover"],
+      "pop": 3
+    },
+    {
+      "id": "footwell-lights",
+      "display": "Footwell lights",
+      "aliases": [
+        "footwell lighting",
+        "foot lights",
+        "underglow",
+        "footwell LEDs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dash-bulbs",
+      "display": "Dash bulbs",
+      "aliases": [
+        "gauge lights",
+        "dash lights",
+        "cluster bulbs",
+        "gauge bulbs",
+        "LED dash lights",
+        "instrument lights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shifter-surround",
+      "display": "Shifter surround",
+      "aliases": [
+        "shift plate",
+        "shifter plate",
+        "shift bezel",
+        "shifter bezel",
+        "shifter trim",
+        "gear surround",
+        "shift ring",
+        "shift boot ring",
+        "shift trim",
+        "shifter ring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "carbon-fiber-trim",
+      "display": "Carbon fiber trim",
+      "aliases": [
+        "carbon trim",
+        "carbon fibre trim",
+        "carbon fiber",
+        "carbon dash",
+        "carbon fiber interior",
+        "carbon fiber dash"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dash-trim",
+      "display": "Dash trim",
+      "aliases": [
+        "interior trim",
+        "trim",
+        "dash panels",
+        "trim pieces",
+        "trim panels",
+        "plastic trim",
+        "dash inserts",
+        "trim kit",
+        "dash kit",
+        "painted trim",
+        "interior panels",
+        "colored trim"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dash-cam",
+      "display": "Dash cam",
+      "aliases": ["dashcam", "camera", "GoPro mount", "camera mount"],
+      "pop": 3
+    },
+    {
+      "id": "door-handle-surrounds",
+      "display": "Door handle surrounds",
+      "aliases": [
+        "door handle trim",
+        "door handle bezel",
+        "door handle cup",
+        "door handle cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "door-pulls",
+      "display": "Door pulls",
+      "aliases": [
+        "door pull",
+        "door straps",
+        "door strap",
+        "pull handle",
+        "door grab handle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "window-cranks",
+      "display": "Window cranks",
+      "aliases": [
+        "window crank",
+        "window winder",
+        "crank handle",
+        "window handle",
+        "manual window crank",
+        "window winders",
+        "window roller"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "power-windows",
+      "display": "Power windows",
+      "aliases": ["electric windows", "window motor", "window regulator"],
+      "pop": 4
+    },
+    {
+      "id": "dash",
+      "display": "Dash",
+      "aliases": ["dashboard", "dash pad", "dashboard panel", "whole dash"],
+      "pop": 3
+    },
+    {
+      "id": "dash-cover",
+      "display": "Dash cover",
+      "aliases": [
+        "dash mat",
+        "dashmat",
+        "dashboard cover",
+        "dash cap",
+        "dash topper",
+        "suede dash"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dash-plaque",
+      "display": "Dash plaque",
+      "aliases": ["plaque", "badge", "dash badge", "build plate"],
+      "pop": 3
+    },
+    {
+      "id": "center-console",
+      "display": "Center console",
+      "aliases": [
+        "console",
+        "centre console",
+        "middle console",
+        "tunnel console",
+        "transmission tunnel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "center-console-trim",
+      "display": "Center console trim",
+      "aliases": [
+        "console trim",
+        "console panel",
+        "center stack",
+        "center trim",
+        "tombstone",
+        "radio surround",
+        "center panel",
+        "console cover",
+        "centre stack trim",
+        "tombstone trim",
+        "console wrap"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "radio-bezel",
+      "display": "Radio bezel",
+      "aliases": [
+        "radio surround trim",
+        "dash kit for radio",
+        "stereo bezel",
+        "radio trim",
+        "stereo surround",
+        "double din bezel",
+        "radio mount",
+        "din adapter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "radio-cover-panel",
+      "display": "Radio cover panel",
+      "aliases": [
+        "radio cover",
+        "radio door",
+        "stereo cover",
+        "radio delete",
+        "radio lid",
+        "stereo delete",
+        "radio blank",
+        "radio delete plate",
+        "stereo cover panel",
+        "radio block off",
+        "radio blanking plate",
+        "blanking plate",
+        "radio block off plate"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "air-vents",
+      "display": "Air vents",
+      "aliases": [
+        "vents",
+        "AC vents",
+        "eyeball vents",
+        "vent",
+        "dash vents",
+        "vent rings",
+        "air vent",
+        "vent trim",
+        "chrome vent rings",
+        "vent covers",
+        "vent gauge"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "defroster-vents",
+      "display": "Defroster vents",
+      "aliases": ["defrost vent", "defogger vent", "windshield vent"],
+      "pop": 4
+    },
+    {
+      "id": "glove-box",
+      "display": "Glove box",
+      "aliases": [
+        "glovebox",
+        "glove compartment",
+        "glove box lid",
+        "glove box latch",
+        "glove box door",
+        "locking glove box"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ignition-switch",
+      "display": "Ignition switch",
+      "aliases": [
+        "push button start",
+        "start button",
+        "push to start",
+        "starter button",
+        "ignition",
+        "key ignition",
+        "push start"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ignition-ring",
+      "display": "Ignition ring",
+      "aliases": [
+        "key ring trim",
+        "ignition surround",
+        "key surround",
+        "ignition cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "headliner",
+      "display": "Headliner",
+      "aliases": [
+        "hardtop headliner",
+        "roof liner",
+        "head liner",
+        "roof lining"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "subwoofer",
+      "display": "Subwoofer",
+      "aliases": ["sub", "bass box", "subs", "sub box"],
+      "pop": 3
+    },
+    {
+      "id": "amplifier",
+      "display": "Amplifier",
+      "aliases": ["amp"],
+      "pop": 3
+    },
+    {
+      "id": "tweeters",
+      "display": "Tweeters",
+      "aliases": ["tweeter"],
+      "pop": 4
+    },
+    {
+      "id": "usb-port",
+      "display": "USB port",
+      "aliases": [
+        "usb",
+        "usb charger",
+        "charger",
+        "usb plug",
+        "phone charger",
+        "wireless charger",
+        "charging port",
+        "12v socket",
+        "cigarette lighter",
+        "cig lighter",
+        "power outlet",
+        "lighter socket"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bluetooth-adapter",
+      "display": "Bluetooth adapter",
+      "aliases": [
+        "bluetooth",
+        "aux cord",
+        "aux",
+        "aux input",
+        "aux port",
+        "bluetooth module"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ashtray",
+      "display": "Ashtray",
+      "aliases": ["ash tray", "ashtray delete"],
+      "pop": 4
+    },
+    {
+      "id": "door-sills",
+      "display": "Door sills",
+      "aliases": [
+        "sill plates",
+        "door sill",
+        "scuff plates",
+        "kick plates",
+        "sill plate",
+        "door sill plates",
+        "threshold",
+        "sills",
+        "door scuff plate",
+        "sill covers",
+        "door sill trim"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "kick-panels",
+      "display": "Kick panels",
+      "aliases": [
+        "kick panel",
+        "footwell panel",
+        "footwell trim",
+        "kick panel trim"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "knee-pads",
+      "display": "Knee pads",
+      "aliases": [
+        "knee pad",
+        "knee bolster",
+        "knee rest",
+        "knee padding",
+        "driver knee panel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "under-dash-panel",
+      "display": "Under-dash panel",
+      "aliases": [
+        "lower dash panel",
+        "underdash cover",
+        "lower dash",
+        "steering column panel",
+        "dash underside"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "steering-column-cover",
+      "display": "Steering column cover",
+      "aliases": [
+        "column cover",
+        "steering column trim",
+        "column shroud",
+        "steering shroud"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "turn-signal-stalks",
+      "display": "Turn signal stalks",
+      "aliases": [
+        "turn signal stalk",
+        "blinker stalk",
+        "stalks",
+        "wiper stalk",
+        "indicator stalk",
+        "stalk",
+        "cruise control stalk",
+        "turn signal lever"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "paddle-shifters",
+      "display": "Paddle shifters",
+      "aliases": ["paddles", "paddle shifter", "shift paddles"],
+      "pop": 4
+    },
+    {
+      "id": "hazard-button",
+      "display": "Hazard button",
+      "aliases": [
+        "hazard switch",
+        "headlight switch",
+        "dash switches",
+        "switches",
+        "hazard light button",
+        "switch",
+        "buttons",
+        "retractor button",
+        "pop up button",
+        "dash buttons",
+        "headlight button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "switch-panel",
+      "display": "Switch panel",
+      "aliases": [
+        "toggle switches",
+        "toggle switch",
+        "switch plate",
+        "switch box",
+        "kill switch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-package-tray-carpet",
+      "display": "Rear package tray carpet",
+      "aliases": [
+        "package tray",
+        "rear deck carpet",
+        "parcel shelf",
+        "rear shelf",
+        "rear deck",
+        "shelf"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-bulkhead-panel",
+      "display": "Rear bulkhead panel",
+      "aliases": [
+        "rear trim panel",
+        "rear bulkhead",
+        "back panel",
+        "rear panel",
+        "rear trim",
+        "B-pillar trim",
+        "B-pillar",
+        "rear quarter trim",
+        "quarter panel trim"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "windshield-header-trim",
+      "display": "Windshield header trim",
+      "aliases": [
+        "windshield trim",
+        "header trim",
+        "windshield frame trim",
+        "windshield header cover",
+        "top latch trim",
+        "windscreen trim",
+        "windshield surround"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "soft-top-latches",
+      "display": "Soft top latches",
+      "aliases": [
+        "top latches",
+        "latches",
+        "roof latch",
+        "top latch",
+        "latch handles"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seat-belt-tower-trim",
+      "display": "Seat belt tower trim",
+      "aliases": [
+        "seat belt tower cover",
+        "belt tower",
+        "tower cover",
+        "seatbelt tower",
+        "seat belt trim",
+        "tower trim",
+        "seat belt cover panel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tonneau-trim",
+      "display": "Tonneau trim",
+      "aliases": ["tonneau", "tonneau cover"],
+      "pop": 4
+    },
+    {
+      "id": "sound-deadening",
+      "display": "Sound deadening",
+      "aliases": [
+        "dynamat",
+        "sound insulation",
+        "insulation",
+        "sound proofing",
+        "kilmat",
+        "heat shielding",
+        "soundproofing",
+        "heat shield",
+        "noise insulation"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "storage-bins",
+      "display": "Storage bins",
+      "aliases": [
+        "storage",
+        "storage box",
+        "net",
+        "cargo net",
+        "storage pocket",
+        "cubby",
+        "storage compartment",
+        "storage tray",
+        "console tray",
+        "organizer",
+        "center console organizer",
+        "door pockets",
+        "door pocket",
+        "map pocket"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fire-extinguisher-mount",
+      "display": "Fire extinguisher mount",
+      "aliases": ["fire extinguisher", "extinguisher bracket"],
+      "pop": 4
+    },
+    {
+      "id": "cruise-control",
+      "display": "Cruise control",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "alarm",
+      "display": "Alarm",
+      "aliases": ["car alarm", "security system"],
+      "pop": 4
+    },
+    {
+      "id": "door-lock-pins",
+      "display": "Door lock pins",
+      "aliases": [
+        "lock pins",
+        "door locks",
+        "door lock",
+        "lock knobs",
+        "door lock knobs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "speaker-grilles",
+      "display": "Speaker grilles",
+      "aliases": [
+        "speaker covers",
+        "speaker cover",
+        "speaker rings",
+        "speaker pods",
+        "tweeter pods",
+        "speaker grills"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["clock delete", "dash clock"],
+      "pop": 4
+    },
+    {
+      "id": "radio-antenna",
+      "display": "Radio antenna",
+      "aliases": ["antenna"],
+      "pop": 4
+    },
+    {
+      "id": "shift-light",
+      "display": "Shift light",
+      "aliases": ["shift lights", "RPM light"],
+      "pop": 4
+    },
+    {
+      "id": "interior-screws-and-bolts",
+      "display": "Interior screws and bolts",
+      "aliases": [
+        "screws",
+        "titanium bolts",
+        "dress up bolts",
+        "bolts",
+        "seat bolts",
+        "clips",
+        "interior clips",
+        "trim clips"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "top",
+        "convertible top",
+        "roof",
+        "hardtop",
+        "hard top",
+        "new top",
+        "soft top headliner"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": [
+        "window",
+        "glass rear window",
+        "glass window",
+        "plastic window",
+        "back window",
+        "windows"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rain-rail",
+      "display": "Rain rail",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": ["trunk battery", "lightweight battery"],
+      "pop": 5
+    },
+    {
+      "id": "air-conditioning",
+      "display": "Air conditioning",
+      "aliases": ["AC", "air con", "aircon", "AC delete"],
+      "pop": 4
+    },
+    {
+      "id": "wiring",
+      "display": "Wiring",
+      "aliases": ["wires", "wiring harness"],
+      "pop": 5
+    },
+    {
+      "id": "fuzzy-dice",
+      "display": "Fuzzy dice",
+      "aliases": ["dice"],
+      "pop": 4
+    },
+    {
+      "id": "air-freshener",
+      "display": "Air freshener",
+      "aliases": ["freshener", "tree air freshener"],
+      "pop": 4
+    },
+    {
+      "id": "trunk-carpet",
+      "display": "Trunk carpet",
+      "aliases": [
+        "trunk liner",
+        "trunk mat",
+        "trunk trim",
+        "boot liner",
+        "boot carpet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radar-detector",
+      "display": "Radar detector",
+      "aliases": ["radar"],
+      "pop": 4
+    },
+    {
+      "id": "heater-core",
+      "display": "Heater core",
+      "aliases": ["heater", "heater box"],
+      "pop": 5
+    },
+    {
+      "id": "heater-blower",
+      "display": "Heater blower",
+      "aliases": ["blower motor", "AC blower", "fan"],
+      "pop": 5
+    },
+    {
+      "id": "weatherstripping",
+      "display": "Weatherstripping",
+      "aliases": ["weather strip", "weather seals", "door seals", "seals"],
+      "pop": 5
+    },
+    {
+      "id": "data-logger",
+      "display": "Data logger",
+      "aliases": ["lap timer", "AiM Solo", "OBD gauge", "scangauge"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-door-release",
+      "display": "Fuel door release",
+      "aliases": [
+        "fuel door lever",
+        "trunk release",
+        "gas cap lever",
+        "trunk release lever",
+        "release levers"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "coin-tray",
+      "display": "Coin tray",
+      "aliases": ["coin holder", "change holder"],
+      "pop": 5
+    },
+    {
+      "id": "tablet-mount",
+      "display": "Tablet mount",
+      "aliases": ["tablet", "ipad", "iPad mount"],
+      "pop": 5
+    },
+    {
+      "id": "hood-release",
+      "display": "Hood release",
+      "aliases": ["hood release handle", "hood latch lever", "bonnet release"],
+      "pop": 5
     }
   ]
 }

@@ -2,203 +2,463 @@
   "id": "mx-0124",
   "text": "Name a product or step for detailing a Miata",
   "tags": ["detailing", "ownership"],
+  "loose": true,
   "answers": [
     {
       "id": "car-wash-soap",
       "display": "Car wash soap",
-      "aliases": ["soap", "car soap"],
+      "aliases": [
+        "soap",
+        "car soap",
+        "shampoo",
+        "car shampoo",
+        "car wash",
+        "suds",
+        "soap and water",
+        "dish soap",
+        "wash soap",
+        "pH neutral soap",
+        "Dawn",
+        "Dawn dish soap"
+      ],
       "pop": 1
     },
     {
       "id": "wax",
       "display": "Wax",
-      "aliases": ["carnauba"],
+      "aliases": [
+        "carnauba",
+        "waxing",
+        "car wax",
+        "paste wax",
+        "carnauba wax",
+        "liquid wax",
+        "wax on wax off"
+      ],
       "pop": 1
     },
     {
       "id": "ceramic-coating",
       "display": "Ceramic coating",
-      "aliases": ["ceramic"],
+      "aliases": [
+        "ceramic",
+        "ceramic coat",
+        "ceramic spray",
+        "spray ceramic",
+        "graphene coating",
+        "coating"
+      ],
       "pop": 2
     },
     {
       "id": "clay-bar",
       "display": "Clay bar",
-      "aliases": ["clay"],
+      "aliases": [
+        "clay",
+        "claying",
+        "clay mitt",
+        "clay the paint",
+        "clay towel",
+        "clay bar the paint",
+        "decontamination",
+        "decon"
+      ],
       "pop": 2
     },
     {
       "id": "microfiber-towels",
       "display": "Microfiber towels",
-      "aliases": ["microfiber"],
+      "aliases": [
+        "microfiber",
+        "microfiber towel",
+        "microfibre cloth",
+        "microfiber cloth",
+        "microfiber cloths",
+        "towel",
+        "towels",
+        "rag",
+        "cloth",
+        "rags"
+      ],
       "pop": 1
     },
     {
       "id": "quick-detailer",
       "display": "Quick detailer",
-      "aliases": ["detail spray"],
+      "aliases": [
+        "detail spray",
+        "QD",
+        "detailing spray",
+        "detailer spray",
+        "instant detailer",
+        "detailer",
+        "spray",
+        "spray cleaner"
+      ],
       "pop": 2
     },
     {
       "id": "tire-shine",
       "display": "Tire shine",
-      "aliases": ["tire dressing"],
+      "aliases": [
+        "tire dressing",
+        "tire gel",
+        "tire foam",
+        "tyre shine",
+        "tire black",
+        "tire wet"
+      ],
       "pop": 2
     },
     {
       "id": "wheel-cleaner",
       "display": "Wheel cleaner",
-      "aliases": [],
+      "aliases": [
+        "rim cleaner",
+        "wheels",
+        "clean the wheels",
+        "wheel wash",
+        "cleaning the wheels",
+        "rims",
+        "clean the rims",
+        "brake dust remover",
+        "brake dust"
+      ],
       "pop": 2
     },
     {
       "id": "glass-cleaner",
       "display": "Glass cleaner",
-      "aliases": ["windex"],
+      "aliases": [
+        "windex",
+        "window cleaner",
+        "invisible glass",
+        "windshield cleaner",
+        "clean the windows",
+        "clean windows",
+        "windows",
+        "glass",
+        "cleaning the glass",
+        "wipe windows",
+        "wipe the windows",
+        "clean windshield",
+        "clean the windshield",
+        "windshield",
+        "wash the windows"
+      ],
       "pop": 1
     },
     {
       "id": "vinyl-protectant",
       "display": "Vinyl protectant",
-      "aliases": ["303", "303 aerospace protectant"],
+      "aliases": [
+        "303",
+        "303 aerospace protectant",
+        "dash protectant",
+        "UV protectant",
+        "aerospace 303",
+        "dashboard protectant",
+        "protectant"
+      ],
       "pop": 3
     },
     {
       "id": "soft-top-cleaner",
       "display": "Soft top cleaner",
-      "aliases": ["top cleaner", "convertible top cleaner"],
+      "aliases": [
+        "top cleaner",
+        "convertible top cleaner",
+        "raggtopp cleaner",
+        "clean the soft top",
+        "soft top",
+        "clean the top",
+        "wash the soft top",
+        "roof cleaner",
+        "convertible top",
+        "cleaning the soft top"
+      ],
       "pop": 2
     },
     {
       "id": "fabric-protectant",
       "display": "Fabric protectant",
-      "aliases": ["fabric guard", "top protectant"],
+      "aliases": [
+        "fabric guard",
+        "top protectant",
+        "waterproofing",
+        "soft top waterproofing",
+        "raggtopp protectant",
+        "303 fabric guard",
+        "scotchgard",
+        "soft top protectant",
+        "waterproof spray",
+        "waterproofing spray",
+        "fabric waterproofing",
+        "soft top protection"
+      ],
       "pop": 3
     },
     {
       "id": "leather-conditioner",
       "display": "Leather conditioner",
-      "aliases": [],
+      "aliases": [
+        "leather",
+        "condition the leather",
+        "leather care",
+        "conditioner",
+        "leather treatment",
+        "conditioning the seats"
+      ],
       "pop": 2
     },
     {
       "id": "vacuum",
       "display": "Vacuum",
-      "aliases": ["vacuuming"],
+      "aliases": [
+        "vacuuming",
+        "shop vac",
+        "hoover",
+        "vacuum the carpet",
+        "vacuum the interior",
+        "vacuum cleaner",
+        "vac",
+        "vacuum the seats"
+      ],
       "pop": 1
     },
     {
       "id": "bug-remover",
       "display": "Bug remover",
-      "aliases": [],
+      "aliases": [
+        "bug and tar remover",
+        "bug spray",
+        "remove bugs",
+        "bugs",
+        "bug scrubber",
+        "bug sponge"
+      ],
       "pop": 2
     },
     {
       "id": "polish",
       "display": "Polish",
-      "aliases": [],
+      "aliases": [
+        "polishing",
+        "polish the paint",
+        "car polish",
+        "metal polish",
+        "polisher"
+      ],
       "pop": 2
     },
     {
       "id": "compound",
       "display": "Compound",
-      "aliases": ["rubbing compound"],
+      "aliases": [
+        "rubbing compound",
+        "cutting compound",
+        "compounding",
+        "cut and buff",
+        "cut and polish",
+        "T-cut"
+      ],
       "pop": 3
     },
     {
       "id": "da-polisher",
       "display": "DA polisher",
-      "aliases": ["buffer", "dual action polisher", "orbital polisher"],
+      "aliases": [
+        "buffer",
+        "dual action polisher",
+        "orbital polisher",
+        "buffing",
+        "buff",
+        "orbital buffer",
+        "random orbital",
+        "rotary polisher",
+        "polishing machine",
+        "machine polisher",
+        "buff the paint",
+        "machine polish"
+      ],
       "pop": 3
     },
     {
       "id": "chamois",
       "display": "Chamois",
-      "aliases": [],
+      "aliases": ["shammy", "shamwow", "chammy"],
       "pop": 3
     },
     {
       "id": "drying-towel",
       "display": "Drying towel",
-      "aliases": [],
+      "aliases": [
+        "dry",
+        "drying",
+        "dry the car",
+        "dry it",
+        "dry off",
+        "drying the car",
+        "towel dry"
+      ],
       "pop": 2
     },
     {
       "id": "foam-cannon",
       "display": "Foam cannon",
-      "aliases": [],
+      "aliases": [
+        "foam gun",
+        "snow foam",
+        "foam",
+        "foaming",
+        "foam bath",
+        "foam wash"
+      ],
       "pop": 2
     },
     {
       "id": "pressure-washer",
       "display": "Pressure washer",
-      "aliases": ["power washer"],
+      "aliases": [
+        "power washer",
+        "pressure wash",
+        "power wash",
+        "pressure washing",
+        "jet wash"
+      ],
       "pop": 2
     },
     {
       "id": "two-bucket-method",
       "display": "Two-bucket method",
-      "aliases": ["two buckets", "2 bucket method"],
+      "aliases": [
+        "two buckets",
+        "2 bucket method",
+        "two bucket wash",
+        "buckets",
+        "bucket",
+        "wash bucket",
+        "rinse bucket",
+        "bucket and sponge",
+        "bucket of water",
+        "soap bucket"
+      ],
       "pop": 3
     },
     {
       "id": "grit-guard",
       "display": "Grit guard",
-      "aliases": [],
+      "aliases": ["bucket insert"],
       "pop": 4
     },
     {
       "id": "iron-remover",
       "display": "Iron remover",
-      "aliases": ["fallout remover"],
+      "aliases": [
+        "fallout remover",
+        "iron x",
+        "iron decontamination",
+        "fallout",
+        "ferrous remover"
+      ],
       "pop": 4
     },
     {
       "id": "tar-remover",
       "display": "Tar remover",
-      "aliases": [],
+      "aliases": [
+        "goo gone",
+        "tar",
+        "sap remover",
+        "tree sap remover",
+        "adhesive remover"
+      ],
       "pop": 4
     },
     {
       "id": "plastic-polish",
       "display": "Plastic polish",
-      "aliases": ["plastx", "plastic window polish"],
+      "aliases": [
+        "plastx",
+        "plastic window polish",
+        "plexus",
+        "novus",
+        "rear window polish",
+        "plastic window cleaner",
+        "vinyl window cleaner",
+        "plastic cleaner",
+        "clean the plastic window",
+        "plastic window"
+      ],
       "pop": 3
     },
     {
       "id": "headlight-restoration",
       "display": "Headlight restoration",
-      "aliases": [],
+      "aliases": [
+        "headlight restoration kit",
+        "restore headlights",
+        "headlight polish",
+        "headlights",
+        "headlight cleaner",
+        "clean the headlights"
+      ],
       "pop": 3
     },
     {
       "id": "interior-detailer",
       "display": "Interior detailer",
-      "aliases": [],
+      "aliases": [
+        "interior cleaner",
+        "interior spray",
+        "interior wipes",
+        "wipe down the interior",
+        "clean the interior",
+        "interior",
+        "wipes",
+        "cleaning wipes",
+        "interior cleaning",
+        "clean interior"
+      ],
       "pop": 3
     },
     {
       "id": "air-freshener",
       "display": "Air freshener",
-      "aliases": [],
+      "aliases": [
+        "little trees",
+        "febreze",
+        "new car smell",
+        "smell",
+        "scent",
+        "freshener",
+        "little tree"
+      ],
       "pop": 2
     },
     {
       "id": "paint-sealant",
       "display": "Paint sealant",
-      "aliases": ["sealant"],
+      "aliases": [
+        "sealant",
+        "seal",
+        "sealing",
+        "seal the paint",
+        "paint protection",
+        "polymer sealant"
+      ],
       "pop": 3
     },
     {
       "id": "spray-wax",
       "display": "Spray wax",
-      "aliases": [],
+      "aliases": ["spray on wax", "quick wax", "detail wax"],
       "pop": 3
     },
     {
       "id": "rinseless-wash",
       "display": "Rinseless wash",
-      "aliases": [],
+      "aliases": ["no rinse wash", "ONR", "optimum no rinse", "no rinse"],
       "pop": 4
     },
     {
@@ -210,32 +470,1086 @@
     {
       "id": "wash-mitt",
       "display": "Wash mitt",
-      "aliases": ["mitt"],
+      "aliases": [
+        "mitt",
+        "sponge",
+        "wash glove",
+        "microfiber mitt",
+        "wash sponge",
+        "chenille mitt",
+        "car sponge",
+        "wash mit",
+        "mit",
+        "washing mitt"
+      ],
       "pop": 2
     },
     {
       "id": "detail-brushes",
       "display": "Detail brushes",
-      "aliases": ["brushes"],
+      "aliases": [
+        "brushes",
+        "detailing brush",
+        "brush",
+        "detailing brushes",
+        "soft brush",
+        "detail brush",
+        "boar hair brush",
+        "scrub brush"
+      ],
       "pop": 3
     },
     {
       "id": "touch-up-paint",
       "display": "Touch-up paint",
-      "aliases": ["touch up"],
+      "aliases": [
+        "touch up",
+        "paint pen",
+        "touch up pen",
+        "paint touch up",
+        "fix paint chips",
+        "rock chip repair",
+        "scratch repair"
+      ],
       "pop": 3
     },
     {
       "id": "trim-restorer",
       "display": "Trim restorer",
-      "aliases": [],
+      "aliases": [
+        "back to black",
+        "trim",
+        "black trim restorer",
+        "trim restore",
+        "plastic restorer",
+        "restore trim",
+        "plastic trim restorer"
+      ],
       "pop": 3
     },
     {
       "id": "paint-protection-film",
       "display": "Paint protection film",
-      "aliases": ["PPF", "clear bra"],
+      "aliases": [
+        "PPF",
+        "clear bra",
+        "xpel",
+        "paint film",
+        "protective film",
+        "clear film"
+      ],
       "pop": 3
+    },
+    {
+      "id": "wash",
+      "display": "Wash",
+      "aliases": [
+        "washing",
+        "wash it",
+        "wash the car",
+        "hand wash",
+        "washing the car",
+        "clean",
+        "cleaning",
+        "car washing"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "rinse",
+      "display": "Rinse",
+      "aliases": [
+        "hose",
+        "water",
+        "water hose",
+        "rinsing",
+        "garden hose",
+        "hose it down",
+        "hose down",
+        "rinse off",
+        "spray down",
+        "rinse the car",
+        "pre-rinse"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "scrub",
+      "display": "Scrub",
+      "aliases": ["scrubbing", "scrub the wheels", "scrub the car"],
+      "pop": 3
+    },
+    {
+      "id": "all-purpose-cleaner",
+      "display": "All-purpose cleaner",
+      "aliases": [
+        "APC",
+        "simple green",
+        "degreaser",
+        "all purpose",
+        "cleaner",
+        "purple power",
+        "multi-purpose cleaner"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wipe-down",
+      "display": "Wipe down",
+      "aliases": [
+        "wipe",
+        "wiping",
+        "wipe it down",
+        "wipe the dash",
+        "wipe down the dash",
+        "wipe off",
+        "dust the dash",
+        "dusting",
+        "dust",
+        "swiffer",
+        "duster",
+        "feather duster",
+        "california duster",
+        "pledge"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "carpet-cleaner",
+      "display": "Carpet cleaner",
+      "aliases": [
+        "carpet shampoo",
+        "shampoo the carpet",
+        "shampoo carpets",
+        "carpet extractor",
+        "extractor",
+        "carpets",
+        "clean the carpet",
+        "shampoo the seats",
+        "floor cleaner",
+        "carpet cleaning"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "upholstery-cleaner",
+      "display": "Upholstery cleaner",
+      "aliases": [
+        "seat cleaner",
+        "clean the seats",
+        "fabric cleaner",
+        "cloth seat cleaner",
+        "seats",
+        "upholstery",
+        "tuff stuff"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "leather-cleaner",
+      "display": "Leather cleaner",
+      "aliases": ["clean the leather", "saddle soap", "leather soap", "lexol"],
+      "pop": 3
+    },
+    {
+      "id": "scratch-remover",
+      "display": "Scratch remover",
+      "aliases": [
+        "scratch removal",
+        "remove scratches",
+        "scratch",
+        "buff out scratches",
+        "scratches",
+        "swirl remover",
+        "swirl removal"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "engine-bay-cleaning",
+      "display": "Engine bay cleaning",
+      "aliases": [
+        "engine cleaner",
+        "engine degreaser",
+        "clean the engine",
+        "clean the engine bay",
+        "engine bay",
+        "wash the engine",
+        "engine"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rain-repellent",
+      "display": "Rain repellent",
+      "aliases": [
+        "rain-x",
+        "rain x",
+        "water repellent",
+        "glass coating",
+        "windshield coating",
+        "hydrophobic coating",
+        "glass sealant"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tire-cleaner",
+      "display": "Tire cleaner",
+      "aliases": [
+        "clean the tires",
+        "tires",
+        "tire brush",
+        "tire scrub",
+        "scrub tires",
+        "scrub the tires",
+        "wash the tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-brush",
+      "display": "Wheel brush",
+      "aliases": [
+        "brush the wheels",
+        "wheel woolies",
+        "barrel brush",
+        "wheel brushes",
+        "lug nut brush"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-floor-mats",
+      "display": "Clean the floor mats",
+      "aliases": [
+        "floor mats",
+        "floor mat cleaner",
+        "wash the mats",
+        "floor mat",
+        "mats",
+        "mat cleaner"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "meguiars",
+      "display": "Meguiar's",
+      "aliases": [
+        "Meguiar",
+        "ultimate compound",
+        "meguires",
+        "mcguires",
+        "maguires"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "chemical-guys",
+      "display": "Chemical Guys",
+      "aliases": ["chem guys", "butter wet wax", "mr pink"],
+      "pop": 2
+    },
+    {
+      "id": "mothers",
+      "display": "Mothers",
+      "aliases": ["Mothers wax", "Mothers polish"],
+      "pop": 3
+    },
+    {
+      "id": "adams-polishes",
+      "display": "Adam's Polishes",
+      "aliases": ["Adams"],
+      "pop": 3
+    },
+    {
+      "id": "griots-garage",
+      "display": "Griot's Garage",
+      "aliases": ["Griots"],
+      "pop": 3
+    },
+    {
+      "id": "turtle-wax",
+      "display": "Turtle Wax",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "magic-eraser",
+      "display": "Magic Eraser",
+      "aliases": ["melamine sponge", "eraser"],
+      "pop": 3
+    },
+    {
+      "id": "paint-correction",
+      "display": "Paint correction",
+      "aliases": [
+        "swirl mark removal",
+        "correct the paint",
+        "one step correction",
+        "two stage correction",
+        "multi stage correction",
+        "one step polish",
+        "wet sanding",
+        "wet sand"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "buffing-pads",
+      "display": "Buffing pads",
+      "aliases": [
+        "polishing pad",
+        "foam pad",
+        "polishing pads",
+        "buffing pad",
+        "pads",
+        "applicator pad",
+        "applicator",
+        "applicator pads",
+        "wax applicator",
+        "microfiber applicator"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "leaf-blower",
+      "display": "Leaf blower",
+      "aliases": [
+        "blower",
+        "air dryer",
+        "blow dry",
+        "car dryer",
+        "air blower",
+        "compressed air",
+        "air compressor",
+        "canned air",
+        "air gun"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vinyl-wrap",
+      "display": "Vinyl wrap",
+      "aliases": ["wrap", "car wrap", "wrapped", "full wrap"],
+      "pop": 3
+    },
+    {
+      "id": "window-tint",
+      "display": "Window tint",
+      "aliases": ["tint", "tinting"],
+      "pop": 3
+    },
+    {
+      "id": "dash-cleaner",
+      "display": "Dash cleaner",
+      "aliases": [
+        "clean the dash",
+        "dashboard cleaner",
+        "clean the dashboard",
+        "dash wipes",
+        "dashboard",
+        "dash"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "steam-cleaner",
+      "display": "Steam cleaner",
+      "aliases": ["steam", "steam clean", "steam cleaning", "steamer"],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-vents",
+      "display": "Clean the vents",
+      "aliases": [
+        "vents",
+        "vent brush",
+        "air vents",
+        "clean air vents",
+        "cotton swabs",
+        "q-tips",
+        "q-tip",
+        "q tips"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "toothbrush",
+      "display": "Toothbrush",
+      "aliases": ["old toothbrush", "tooth brush"],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-door-jambs",
+      "display": "Clean the door jambs",
+      "aliases": [
+        "door jambs",
+        "wipe the door jambs",
+        "door jamb",
+        "wipe door jambs",
+        "door frames"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "raise-the-pop-up-headlights",
+      "display": "Raise the pop-up headlights",
+      "aliases": [
+        "pop-up headlights",
+        "raise the pop ups",
+        "clean under the headlights",
+        "pop ups",
+        "clean the headlight buckets",
+        "headlight doors",
+        "put the pop ups up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-drain-tubes",
+      "display": "Clean the drain tubes",
+      "aliases": [
+        "drain tubes",
+        "clean the drains",
+        "clear the drains",
+        "drains",
+        "drain holes",
+        "clean drain holes",
+        "unclog drains"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rubber-seal-conditioner",
+      "display": "Rubber seal conditioner",
+      "aliases": [
+        "gummi pflege",
+        "seal conditioner",
+        "silicone lubricant",
+        "silicone spray",
+        "rubber conditioner",
+        "weatherstrip conditioner",
+        "weatherstripping",
+        "door seals",
+        "seals",
+        "treat the seals",
+        "lube the seals"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "masking-tape",
+      "display": "Masking tape",
+      "aliases": [
+        "painter's tape",
+        "tape",
+        "tape off the trim",
+        "tape the trim"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "isopropyl-alcohol",
+      "display": "Isopropyl alcohol",
+      "aliases": [
+        "IPA wipe",
+        "IPA",
+        "rubbing alcohol",
+        "alcohol",
+        "panel wipe",
+        "prep spray",
+        "paint prep",
+        "alcohol wipe"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "work-in-the-shade",
+      "display": "Work in the shade",
+      "aliases": [
+        "shade",
+        "park in the shade",
+        "get out of the sun",
+        "out of direct sunlight"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "let-it-dry",
+      "display": "Let it dry",
+      "aliases": [
+        "dry the soft top",
+        "put the top down",
+        "put the top up",
+        "top up",
+        "close the top",
+        "close the roof",
+        "roll up the windows",
+        "air dry"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pre-soak",
+      "display": "Pre-soak",
+      "aliases": ["soak", "prewash", "pre wash"],
+      "pop": 3
+    },
+    {
+      "id": "lint-roller",
+      "display": "Lint roller",
+      "aliases": [
+        "lint brush",
+        "pet hair remover",
+        "pet hair brush",
+        "lint remover"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "water-spot-remover",
+      "display": "Water spot remover",
+      "aliases": [
+        "hard water remover",
+        "water spots",
+        "vinegar",
+        "water spot removal",
+        "hard water spot remover"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-exhaust-tips",
+      "display": "Clean the exhaust tips",
+      "aliases": [
+        "exhaust tip polish",
+        "exhaust tips",
+        "polish the exhaust",
+        "exhaust tip",
+        "metal polish for exhaust",
+        "chrome polish",
+        "aluminum polish",
+        "mothers mag",
+        "exhaust"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spray-bottle",
+      "display": "Spray bottle",
+      "aliases": ["sprayer", "pump sprayer", "spray bottles"],
+      "pop": 3
+    },
+    {
+      "id": "car-cover",
+      "display": "Car cover",
+      "aliases": ["cover", "cover it up"],
+      "pop": 3
+    },
+    {
+      "id": "empty-the-trash",
+      "display": "Empty the trash",
+      "aliases": [
+        "remove trash",
+        "throw out trash",
+        "clean out the trash",
+        "take out the trash",
+        "trash",
+        "empty the car",
+        "clear out the junk",
+        "garbage"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-trunk",
+      "display": "Clean the trunk",
+      "aliases": ["trunk", "vacuum the trunk", "boot"],
+      "pop": 3
+    },
+    {
+      "id": "clean-the-wheel-wells",
+      "display": "Clean the wheel wells",
+      "aliases": [
+        "wheel wells",
+        "wheel well cleaner",
+        "fender wells",
+        "wheel arches",
+        "fender liners"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "undercarriage-wash",
+      "display": "Undercarriage wash",
+      "aliases": [
+        "wash underneath",
+        "underbody wash",
+        "rinse the undercarriage",
+        "clean the undercarriage",
+        "undercarriage",
+        "undercarriage cleaner",
+        "underbody"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "undercoating",
+      "display": "Undercoating",
+      "aliases": [
+        "rust protection",
+        "rustproofing",
+        "fluid film",
+        "rust prevention",
+        "rust proofing",
+        "rust treatment",
+        "rust remover",
+        "rust",
+        "rust converter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "baking-soda",
+      "display": "Baking soda",
+      "aliases": [
+        "odor eliminator",
+        "odor remover",
+        "ozone generator",
+        "ozone",
+        "deodorizer",
+        "odor bomb"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dent-repair",
+      "display": "Dent repair",
+      "aliases": [
+        "PDR",
+        "paintless dent repair",
+        "dent removal",
+        "dents",
+        "dent puller",
+        "dent"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dressing",
+      "display": "Dressing",
+      "aliases": [
+        "trim dressing",
+        "plastic dressing",
+        "interior dressing",
+        "shine",
+        "plastic shine"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gloves",
+      "display": "Gloves",
+      "aliases": ["nitrile gloves", "latex gloves", "rubber gloves"],
+      "pop": 3
+    },
+    {
+      "id": "automatic-car-wash",
+      "display": "Automatic car wash",
+      "aliases": [
+        "drive through car wash",
+        "touchless car wash",
+        "car wash tunnel",
+        "go to the car wash",
+        "self serve car wash",
+        "tunnel wash"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "professional-detailer",
+      "display": "Professional detailer",
+      "aliases": [
+        "detail shop",
+        "pay someone",
+        "hire a detailer",
+        "professional detail",
+        "take it to a detailer",
+        "detailing shop",
+        "full detail"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "inspection-light",
+      "display": "Inspection light",
+      "aliases": [
+        "light",
+        "flashlight",
+        "swirl finder light",
+        "work light",
+        "headlamp"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "paint-thickness-gauge",
+      "display": "Paint thickness gauge",
+      "aliases": ["paint gauge"],
+      "pop": 4
+    },
+    {
+      "id": "dehumidifier",
+      "display": "Dehumidifier",
+      "aliases": ["damp rid", "silica gel", "moisture absorber"],
+      "pop": 4
+    },
+    {
+      "id": "detailing-cart",
+      "display": "Detailing cart",
+      "aliases": [
+        "stool",
+        "creeper",
+        "rolling stool",
+        "detailing stool",
+        "detail cart"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "water-deionizer",
+      "display": "Water deionizer",
+      "aliases": [
+        "deionized water",
+        "spotless rinse",
+        "CR spotless",
+        "water softener",
+        "distilled water",
+        "DI water"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "water-blade",
+      "display": "Water blade",
+      "aliases": ["squeegee", "silicone blade", "silicone squeegee"],
+      "pop": 4
+    },
+    {
+      "id": "glaze",
+      "display": "Glaze",
+      "aliases": [
+        "paint glaze",
+        "filler glaze",
+        "poorboy's glaze",
+        "poorboys black hole"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "paint-cleanser",
+      "display": "Paint cleanser",
+      "aliases": ["paint cleaner", "pre-wax cleaner", "cleaner wax"],
+      "pop": 4
+    },
+    {
+      "id": "badge-cleaning",
+      "display": "Badge cleaning",
+      "aliases": [
+        "clean the badges",
+        "emblem",
+        "emblems",
+        "badges",
+        "badge",
+        "clean the emblem",
+        "debadge"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel-cleaning",
+      "display": "Steering wheel cleaning",
+      "aliases": [
+        "clean the steering wheel",
+        "steering wheel",
+        "steering wheel cleaner",
+        "shift knob",
+        "clean the shifter"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "remove-the-seats",
+      "display": "Remove the seats",
+      "aliases": [
+        "take the seats out",
+        "seat removal",
+        "take out the seats",
+        "pull the seats"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ammonia-free-glass-cleaner",
+      "display": "Ammonia-free glass cleaner",
+      "aliases": ["ammonia free", "ammonia free window cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "mirror-polish",
+      "display": "Mirror polish",
+      "aliases": ["mirrors", "clean the mirrors", "mirror", "clean mirrors"],
+      "pop": 4
+    },
+    {
+      "id": "bucket-dolly",
+      "display": "Bucket dolly",
+      "aliases": ["dolly"],
+      "pop": 4
+    },
+    {
+      "id": "microfiber-detergent",
+      "display": "Microfiber detergent",
+      "aliases": [
+        "wash the towels",
+        "rags and roses",
+        "wash the microfibers",
+        "detergent"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wheel-coating",
+      "display": "Wheel coating",
+      "aliases": ["wheel sealant", "wheel wax", "ceramic wheel coating"],
+      "pop": 4
+    },
+    {
+      "id": "lubricate-the-latches",
+      "display": "Lubricate the latches",
+      "aliases": [
+        "lube the hinges",
+        "WD-40",
+        "door hinge grease",
+        "white lithium grease",
+        "grease",
+        "lubricant",
+        "lube"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tornador",
+      "display": "Tornador",
+      "aliases": ["air gun cleaner", "interior air gun"],
+      "pop": 4
+    },
+    {
+      "id": "oxygen-cleaner",
+      "display": "Oxygen cleaner",
+      "aliases": [
+        "oxiclean",
+        "stain remover",
+        "stain removal",
+        "folex",
+        "resolve",
+        "woolite"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-polish",
+      "display": "Hardtop polish",
+      "aliases": ["wax the hardtop", "polish the hardtop", "hardtop"],
+      "pop": 4
+    },
+    {
+      "id": "mildew-remover",
+      "display": "Mildew remover",
+      "aliases": ["mold remover", "mildew cleaner", "mold cleaner", "mildew"],
+      "pop": 4
+    },
+    {
+      "id": "tree-sap-removal",
+      "display": "Tree sap removal",
+      "aliases": [
+        "tree sap",
+        "sap",
+        "bird poop",
+        "bird dropping remover",
+        "remove bird poop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "take-photos",
+      "display": "Take photos",
+      "aliases": ["photos", "take pictures", "pictures", "admire it"],
+      "pop": 5
+    },
+    {
+      "id": "test-spot",
+      "display": "Test spot",
+      "aliases": ["test panel", "test a spot"],
+      "pop": 4
+    },
+    {
+      "id": "have-a-beer",
+      "display": "Have a beer",
+      "aliases": ["beer", "cold beer", "music"],
+      "pop": 5
+    },
+    {
+      "id": "top-to-bottom-wash",
+      "display": "Top to bottom wash",
+      "aliases": ["start at the top", "wash top to bottom", "top to bottom"],
+      "pop": 4
+    },
+    {
+      "id": "gyeon",
+      "display": "Gyeon",
+      "aliases": ["gyeon Q2"],
+      "pop": 4
+    },
+    {
+      "id": "gtechniq",
+      "display": "Gtechniq",
+      "aliases": ["G techniq"],
+      "pop": 4
+    },
+    {
+      "id": "carpro",
+      "display": "CarPro",
+      "aliases": ["car pro", "CQuartz"],
+      "pop": 4
+    },
+    {
+      "id": "collinite",
+      "display": "Collinite",
+      "aliases": ["collinite 845"],
+      "pop": 5
+    },
+    {
+      "id": "p-s",
+      "display": "P&S",
+      "aliases": ["bead maker", "P&S bead maker"],
+      "pop": 4
+    },
+    {
+      "id": "the-rag-company",
+      "display": "The Rag Company",
+      "aliases": ["eagle edgeless"],
+      "pop": 4
+    },
+    {
+      "id": "koch-chemie",
+      "display": "Koch-Chemie",
+      "aliases": ["koch chemie", "green star"],
+      "pop": 5
+    },
+    {
+      "id": "sonax",
+      "display": "Sonax",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "autoglym",
+      "display": "Autoglym",
+      "aliases": ["auto glym"],
+      "pop": 5
+    },
+    {
+      "id": "raggtopp",
+      "display": "RaggTopp",
+      "aliases": ["ragtop", "ragg topp"],
+      "pop": 4
+    },
+    {
+      "id": "bilt-hamber",
+      "display": "Bilt Hamber",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "shine-armor",
+      "display": "Shine Armor",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "3m",
+      "display": "3M",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "armor-all",
+      "display": "Armor All",
+      "aliases": ["armorall"],
+      "pop": 3
+    },
+    {
+      "id": "poorboys-world",
+      "display": "Poorboy's World",
+      "aliases": ["poorboys"],
+      "pop": 4
+    },
+    {
+      "id": "rupes",
+      "display": "Rupes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "zymol",
+      "display": "Zymol",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wiper-blades",
+      "display": "Wiper blades",
+      "aliases": [
+        "windshield wipers",
+        "wipers",
+        "new wiper blades",
+        "clean the wipers",
+        "windshield washer fluid"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "paper-towels",
+      "display": "Paper towels",
+      "aliases": ["paper towel", "newspaper"],
+      "pop": 4
+    },
+    {
+      "id": "clean-the-cup-holders",
+      "display": "Clean the cup holders",
+      "aliases": [
+        "cup holders",
+        "cupholders",
+        "cup holder",
+        "center console",
+        "clean the console"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clear-coat",
+      "display": "Clear coat",
+      "aliases": [
+        "clearcoat",
+        "clear coat repair",
+        "respray",
+        "new paint",
+        "paint",
+        "paint job"
+      ],
+      "pop": 4
     }
   ]
 }

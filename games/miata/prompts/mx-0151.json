@@ -1,7 +1,7 @@
 {
   "id": "mx-0151",
   "text": "Name a reason people give for buying a Miata",
-  "tags": ["buying", "ownership"],
+  "tags": ["feelings-words", "buying", "ownership"],
   "loose": true,
   "answers": [
     {
@@ -106,7 +106,10 @@
         "nimble",
         "agility",
         "grip",
-        "takes corners"
+        "takes corners",
+        "handles good",
+        "good handling",
+        "handles like a go kart"
       ],
       "pop": 1
     },
@@ -149,7 +152,8 @@
         "parts are easy to find",
         "affordable parts",
         "lots of parts",
-        "easy to get parts"
+        "easy to get parts",
+        "parts"
       ],
       "pop": 2
     },
@@ -486,7 +490,15 @@
     {
       "id": "midlife-crisis",
       "display": "Midlife crisis",
-      "aliases": ["retirement", "retirement gift", "retired", "treat yourself"],
+      "aliases": [
+        "retirement",
+        "retirement gift",
+        "retired",
+        "treat yourself",
+        "divorce",
+        "got divorced",
+        "mid life crisis"
+      ],
       "pop": 2
     },
     {
@@ -499,7 +511,10 @@
         "smiles",
         "it smiles",
         "they are cute",
-        "so cute"
+        "so cute",
+        "looks cute",
+        "cute car",
+        "cute looks"
       ],
       "pop": 2
     },
@@ -933,7 +948,10 @@
         "porsche alternative",
         "cheaper than a corvette",
         "s2000 too expensive",
-        "cheaper than an s2000"
+        "cheaper than an s2000",
+        "couldn't afford a porsche",
+        "can't afford a ferrari",
+        "couldn't afford a corvette"
       ],
       "pop": 4
     },
@@ -1285,6 +1303,12 @@
       "id": "peer-pressure",
       "display": "Peer pressure",
       "aliases": ["friends have one", "memes", "trend", "meme", "fomo", "hype"],
+      "pop": 4
+    },
+    {
+      "id": "spouse-wanted-it",
+      "display": "Spouse wanted it",
+      "aliases": ["wife wanted it", "husband wanted it", "my wife wanted one"],
       "pop": 4
     }
   ]

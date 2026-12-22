@@ -1,8 +1,18 @@
 {
   "id": "mx-0152",
   "text": "Name a car with pop-up or hidden headlights, other than the Miata",
-  "tags": ["community", "pop-ups"],
-  "rejects": ["Miata", "MX-5", "Mazda MX-5", "Mazda Miata", "Eunos Roadster"],
+  "tags": ["cars", "community", "pop-ups"],
+  "rejects": [
+    "Miata",
+    "MX-5",
+    "Mazda MX-5",
+    "Mazda Miata",
+    "Eunos Roadster",
+    "NA Miata",
+    "Miata NA",
+    "Miada",
+    "Lotus Elise"
+  ],
   "answers": [
     {
       "id": "chevrolet-corvette",
@@ -20,50 +30,161 @@
         "Corvette Stingray",
         "Stingray",
         "C3",
-        "C2"
+        "C2",
+        "Chevy",
+        "Chevrolet",
+        "Corvette C3",
+        "Corvette C4",
+        "Corvette C5",
+        "Corvette C2",
+        "Corvette Z06",
+        "C5 Z06",
+        "ZR1",
+        "C4 ZR1",
+        "Corvette ZR1",
+        "Chevy C4",
+        "Chevy C5",
+        "old Corvette",
+        "63 Corvette",
+        "80s Corvette",
+        "split window Corvette",
+        "Sting Ray",
+        "90s Corvette",
+        "Vette C4",
+        "C4 Vette",
+        "C5 Vette",
+        "C3 Vette",
+        "Chevy Corvette C4",
+        "Chevy Corvette C5",
+        "Chevy Corvette C3",
+        "Chevrolet Corvette C4",
+        "Chevrolet Corvette C5",
+        "Chevrolet Corvette C3",
+        "Corvette Stingray C3",
+        "Chevy Vette"
       ],
       "pop": 1
     },
     {
       "id": "mazda-rx-7",
       "display": "Mazda RX-7",
-      "aliases": ["RX-7", "FD", "FC", "FB", "FD RX-7", "FC RX-7"],
+      "aliases": [
+        "RX-7",
+        "FD",
+        "FC",
+        "FB",
+        "FD RX-7",
+        "FC RX-7",
+        "Mazda",
+        "RX7 FC",
+        "RX7 FD",
+        "RX7 FB",
+        "RX-7 FC3S",
+        "FC3S",
+        "FD3S",
+        "SA22C",
+        "Savanna",
+        "Efini RX-7",
+        "Mazda FC",
+        "Mazda FD",
+        "RX7 Turbo II",
+        "Turbo II",
+        "third gen RX7",
+        "second gen RX7",
+        "first gen RX7",
+        "Mazda RX7 FD",
+        "Mazda RX7 FC",
+        "Mazda RX7 FB",
+        "Mazda RX7 FC3S",
+        "Mazda RX7 FD3S"
+      ],
       "pop": 1
     },
     {
       "id": "toyota-mr2",
       "display": "Toyota MR2",
-      "aliases": ["MR2", "AW11", "SW20"],
+      "aliases": [
+        "MR2",
+        "AW11",
+        "SW20",
+        "MR2 AW11",
+        "MR2 SW20",
+        "MR2 Mk1",
+        "MR2 Mk2",
+        "Mk1 MR2",
+        "Mk2 MR2",
+        "MR2 Turbo",
+        "first gen MR2",
+        "second gen MR2",
+        "Toyota",
+        "Toyota MR2 AW11",
+        "Toyota MR2 SW20",
+        "Toyota MR2 Mk1"
+      ],
       "pop": 2
     },
     {
       "id": "lamborghini-countach",
       "display": "Lamborghini Countach",
-      "aliases": ["Countach", "Lambo Countach"],
+      "aliases": [
+        "Countach",
+        "Lambo Countach",
+        "Lamborghini",
+        "Lambo",
+        "Lamborgini"
+      ],
       "pop": 2
     },
     {
       "id": "ferrari-testarossa",
       "display": "Ferrari Testarossa",
-      "aliases": ["Testarossa"],
+      "aliases": [
+        "Testarossa",
+        "Ferrari",
+        "Testerosa",
+        "Miami Vice Ferrari",
+        "Miami Vice car"
+      ],
       "pop": 2
     },
     {
       "id": "pontiac-fiero",
       "display": "Pontiac Fiero",
-      "aliases": ["Fiero"],
+      "aliases": ["Fiero", "Fiero GT", "Pontiac Fiero GT", "Formula Fiero"],
       "pop": 2
     },
     {
       "id": "mitsubishi-3000gt",
       "display": "Mitsubishi 3000GT",
-      "aliases": ["3000GT", "GTO", "Mitsubishi GTO", "VR4", "3000GT VR4"],
+      "aliases": [
+        "3000GT",
+        "GTO",
+        "Mitsubishi GTO",
+        "VR4",
+        "3000GT VR4",
+        "Mitsubishi",
+        "3000 VR4",
+        "Mitsubishi VR4",
+        "GTO VR4",
+        "Mitsubishi 3000",
+        "3000GT SL"
+      ],
       "pop": 2
     },
     {
       "id": "honda-nsx",
       "display": "Honda NSX",
-      "aliases": ["NSX", "Acura NSX"],
+      "aliases": [
+        "NSX",
+        "Acura NSX",
+        "Honda NSX NA1",
+        "Acura",
+        "NSX NA1",
+        "NA1",
+        "NA1 NSX",
+        "Senna's car",
+        "old NSX"
+      ],
       "pop": 2
     },
     {
@@ -78,26 +199,72 @@
         "Corolla",
         "Toyota Corolla",
         "Toyota Trueno",
-        "Toyota Sprinter"
+        "Toyota Sprinter",
+        "AE86 Trueno",
+        "Trueno AE86",
+        "86",
+        "Corolla AE86",
+        "Toyota Corolla AE86",
+        "Initial D car",
+        "Initial D",
+        "Panda Trueno",
+        "tofu car",
+        "Takumi's car",
+        "Hachiroku",
+        "Toyota Corolla GTS"
       ],
       "pop": 2
     },
     {
       "id": "lotus-esprit",
       "display": "Lotus Esprit",
-      "aliases": ["Esprit"],
+      "aliases": [
+        "Esprit",
+        "Lotus",
+        "James Bond Lotus",
+        "submarine car",
+        "Bond car"
+      ],
       "pop": 3
     },
     {
       "id": "porsche-944",
       "display": "Porsche 944",
-      "aliases": ["944"],
+      "aliases": [
+        "944",
+        "Porsche",
+        "Porche",
+        "Porsche 944 Turbo",
+        "944 Turbo",
+        "944 S2"
+      ],
       "pop": 2
     },
     {
       "id": "pontiac-firebird",
       "display": "Pontiac Firebird",
-      "aliases": ["Firebird", "Trans Am", "Pontiac Trans Am"],
+      "aliases": [
+        "Firebird",
+        "Trans Am",
+        "Pontiac Trans Am",
+        "Pontiac",
+        "Firebird Trans Am",
+        "Trans Am GTA",
+        "KITT",
+        "Knight Rider car",
+        "Knight Rider",
+        "Knight Rider Trans Am",
+        "WS6",
+        "Trans Am WS6",
+        "80s Firebird",
+        "90s Trans Am",
+        "Firebird Formula",
+        "Firehawk",
+        "TransAm",
+        "third gen Firebird",
+        "fourth gen Firebird",
+        "80s Trans Am"
+      ],
       "pop": 2
     },
     {
@@ -109,7 +276,19 @@
     {
       "id": "toyota-celica",
       "display": "Toyota Celica",
-      "aliases": ["Celica"],
+      "aliases": [
+        "Celica",
+        "Celica GT",
+        "Celica GT-Four",
+        "Celica All-Trac",
+        "All-Trac",
+        "ST185",
+        "ST165",
+        "Celica GTS",
+        "fourth gen Celica",
+        "80s Celica",
+        "T160"
+      ],
       "pop": 2
     },
     {
@@ -121,104 +300,199 @@
         "A70",
         "Celica Supra",
         "Mk3 Supra",
-        "Mk2 Supra"
+        "Mk2 Supra",
+        "Supra Mk3",
+        "Supra Mk2",
+        "Supra MkIII",
+        "Supra A70",
+        "Supra A60",
+        "A60",
+        "MA70",
+        "JZA70",
+        "third gen Supra",
+        "Toyota Supra Mk3",
+        "Toyota Supra Mk2",
+        "old Supra",
+        "Celica XX",
+        "Toyota Celica Supra",
+        "MK3 Toyota Supra"
       ],
       "pop": 2
     },
     {
       "id": "honda-prelude",
       "display": "Honda Prelude",
-      "aliases": ["Prelude", "Prelude Si"],
+      "aliases": [
+        "Prelude",
+        "Prelude Si",
+        "Honda",
+        "Prelude 2.0 Si",
+        "third gen Prelude",
+        "3rd gen Prelude",
+        "2nd gen Prelude",
+        "Prelude BA5"
+      ],
       "pop": 2
     },
     {
       "id": "nissan-240sx",
       "display": "Nissan 240SX",
-      "aliases": ["240SX", "S13", "S13 240SX"],
+      "aliases": [
+        "240SX",
+        "S13",
+        "S13 240SX",
+        "Silvia S13",
+        "S13 Silvia",
+        "Nissan Silvia S13",
+        "Nissan S13",
+        "240",
+        "Nissan 240",
+        "S13 hatch",
+        "Nissan",
+        "S-chassis"
+      ],
       "pop": 2
     },
     {
       "id": "nissan-300zx",
       "display": "Nissan 300ZX",
-      "aliases": ["300ZX", "Z31", "Z31 300ZX"],
+      "aliases": [
+        "300ZX",
+        "Z31",
+        "Z31 300ZX",
+        "300ZX Z31",
+        "Nissan Z31",
+        "Nissan 300",
+        "Nissan Z",
+        "Z car",
+        "Fairlady Z",
+        "Nissan Fairlady Z",
+        "300Z",
+        "Nissan 300Z",
+        "old Nissan Z"
+      ],
       "pop": 3
     },
     {
       "id": "mitsubishi-eclipse",
       "display": "Mitsubishi Eclipse",
-      "aliases": ["Eclipse"],
+      "aliases": [
+        "Eclipse",
+        "1G Eclipse",
+        "first gen Eclipse",
+        "Eclipse GSX",
+        "DSM",
+        "1G DSM",
+        "Eclipse GS-T",
+        "old Eclipse",
+        "Eclipse 1G"
+      ],
       "pop": 2
     },
     {
       "id": "lamborghini-diablo",
       "display": "Lamborghini Diablo",
-      "aliases": ["Diablo", "Lambo Diablo"],
+      "aliases": [
+        "Diablo",
+        "Lambo Diablo",
+        "early Diablo",
+        "Diablo VT",
+        "Lamborghini Diablo VT"
+      ],
       "pop": 3
     },
     {
       "id": "porsche-928",
       "display": "Porsche 928",
-      "aliases": ["928"],
+      "aliases": [
+        "928",
+        "Risky Business car",
+        "Risky Business Porsche",
+        "928 GTS",
+        "928 S4",
+        "928S"
+      ],
       "pop": 3
     },
     {
       "id": "porsche-924",
       "display": "Porsche 924",
-      "aliases": ["924"],
+      "aliases": ["924", "924 Turbo", "924S", "Porsche 924S"],
       "pop": 3
     },
     {
       "id": "acura-integra",
       "display": "Acura Integra",
-      "aliases": ["Integra", "Honda Integra"],
+      "aliases": [
+        "Integra",
+        "Honda Integra",
+        "DA Integra",
+        "first gen Integra",
+        "Integra LS",
+        "Honda Quint Integra",
+        "Quint Integra",
+        "1986 Integra",
+        "old Integra",
+        "DA1"
+      ],
       "pop": 3
     },
     {
       "id": "opel-gt",
       "display": "Opel GT",
-      "aliases": ["Buick Opel GT"],
+      "aliases": ["Buick Opel GT", "Opel", "Get Smart car", "baby Corvette"],
       "pop": 3
     },
     {
       "id": "triumph-tr7",
       "display": "Triumph TR7",
-      "aliases": ["TR7"],
+      "aliases": ["TR7", "Triumph", "the wedge Triumph"],
       "pop": 3
     },
     {
       "id": "fiat-x1-9",
       "display": "Fiat X1/9",
-      "aliases": ["X1/9"],
+      "aliases": ["X1/9", "Fiat", "Bertone X1/9", "Fiat X 1 9"],
       "pop": 3
     },
     {
       "id": "ford-probe",
       "display": "Ford Probe",
-      "aliases": ["Probe"],
+      "aliases": ["Probe", "Ford", "Probe GT", "Ford Probe GT"],
       "pop": 3
     },
     {
       "id": "lancia-stratos",
       "display": "Lancia Stratos",
-      "aliases": ["Stratos"],
+      "aliases": ["Stratos", "Lancia", "Stratos HF"],
       "pop": 3
     },
     {
       "id": "ferrari-308",
       "display": "Ferrari 308",
-      "aliases": ["308", "308 GTS", "308 GTB", "Magnum PI Ferrari"],
+      "aliases": [
+        "308",
+        "308 GTS",
+        "308 GTB",
+        "Magnum PI Ferrari",
+        "Magnum PI car",
+        "Magnum PI",
+        "308 GTSi",
+        "308 GTBi",
+        "Magnum car"
+      ],
       "pop": 3
     },
     {
       "id": "ferrari-328",
       "display": "Ferrari 328",
-      "aliases": ["328"],
+      "aliases": ["328", "328 GTS", "328 GTB", "Ferrari 328 GTS"],
       "pop": 4
     },
     {
       "id": "ferrari-348",
       "display": "Ferrari 348",
-      "aliases": ["348"],
+      "aliases": ["348", "348 TS", "348 TB", "348 Spider"],
       "pop": 4
     },
     {
@@ -232,7 +506,23 @@
         "850CSi",
         "BMW E31",
         "BMW 850i",
-        "BMW 840"
+        "BMW 840",
+        "BMW",
+        "8 series",
+        "850",
+        "840",
+        "BMW 8",
+        "old 8 series",
+        "850 CSi",
+        "BMW 850CSi",
+        "BMW 840Ci",
+        "840Ci",
+        "BMW 850CI",
+        "850CI",
+        "E31 BMW",
+        "E31 8 series",
+        "E31 850",
+        "BMW E31 850"
       ],
       "pop": 3
     },
@@ -245,7 +535,7 @@
     {
       "id": "nissan-180sx",
       "display": "Nissan 180SX",
-      "aliases": ["180SX", "180"],
+      "aliases": ["180SX", "180", "180SX Type X", "RPS13", "Nissan 180"],
       "pop": 3
     },
     {
@@ -257,7 +547,14 @@
     {
       "id": "volvo-480",
       "display": "Volvo 480",
-      "aliases": ["480", "Volvo 480 ES", "Volvo"],
+      "aliases": [
+        "480",
+        "Volvo 480 ES",
+        "Volvo",
+        "Volvo 480 Turbo",
+        "480 Turbo",
+        "Volvo 480ES"
+      ],
       "pop": 4
     },
     {
@@ -287,7 +584,15 @@
     {
       "id": "dodge-daytona",
       "display": "Dodge Daytona",
-      "aliases": ["Daytona"],
+      "aliases": [
+        "Daytona",
+        "Daytona Shelby",
+        "Shelby Daytona Z",
+        "Daytona Turbo Z",
+        "Daytona Turbo",
+        "Dodge Daytona Shelby",
+        "IROC Daytona"
+      ],
       "pop": 4
     },
     {
@@ -298,7 +603,9 @@
         "Astina",
         "Familia Astina",
         "Mazda Astina",
-        "Mazda 323"
+        "Mazda 323",
+        "323 F",
+        "323 Astina"
       ],
       "pop": 5
     },
@@ -311,37 +618,85 @@
     {
       "id": "honda-accord",
       "display": "Honda Accord",
-      "aliases": ["Accord"],
+      "aliases": [
+        "Accord",
+        "80s Accord",
+        "1987 Accord",
+        "1988 Accord",
+        "1989 Accord",
+        "Accord hatchback",
+        "Accord LXi",
+        "third gen Accord",
+        "3rd gen Accord",
+        "1986 Accord",
+        "Honda Accord 1988",
+        "Honda Accord 1989",
+        "89 Accord",
+        "88 Accord",
+        "old Accord",
+        "Honda Accord hatchback"
+      ],
       "pop": 3
     },
     {
       "id": "dodge-charger",
       "display": "Dodge Charger",
-      "aliases": ["Charger", "1969 Charger", "69 Charger", "Charger R/T"],
+      "aliases": [
+        "Charger",
+        "1969 Charger",
+        "69 Charger",
+        "Charger R/T",
+        "Dodge",
+        "68 Charger",
+        "1968 Charger",
+        "1970 Charger",
+        "70 Charger",
+        "General Lee",
+        "Dukes of Hazzard car",
+        "Dukes of Hazzard",
+        "Dom's Charger",
+        "Bullitt Charger",
+        "old Charger",
+        "1966 Charger",
+        "67 Charger"
+      ],
       "pop": 2
     },
     {
       "id": "dodge-charger-daytona",
       "display": "Dodge Charger Daytona",
-      "aliases": ["Charger Daytona", "1969 Daytona"],
+      "aliases": [
+        "Charger Daytona",
+        "1969 Daytona",
+        "Dodge Charger Daytona Hemi",
+        "Winged Dodge",
+        "Dodge Daytona Charger",
+        "69 Daytona",
+        "winged Charger"
+      ],
       "pop": 3
     },
     {
       "id": "plymouth-superbird",
       "display": "Plymouth Superbird",
-      "aliases": ["Superbird", "Road Runner Superbird"],
+      "aliases": [
+        "Superbird",
+        "Road Runner Superbird",
+        "Plymouth",
+        "Super Bird"
+      ],
       "pop": 4
     },
     {
       "id": "dodge-stealth",
       "display": "Dodge Stealth",
-      "aliases": ["Stealth"],
+      "aliases": ["Stealth", "Stealth R/T", "Dodge Stealth RT"],
       "pop": 3
     },
     {
       "id": "eagle-talon",
       "display": "Eagle Talon",
-      "aliases": ["Talon"],
+      "aliases": ["Talon", "Eagle", "Talon TSi", "Eagle Talon TSi"],
       "pop": 3
     },
     {
@@ -353,7 +708,7 @@
     {
       "id": "chrysler-lebaron",
       "display": "Chrysler LeBaron",
-      "aliases": ["LeBaron"],
+      "aliases": ["LeBaron", "Chrysler", "LeBaron convertible", "LeBaron GTC"],
       "pop": 4
     },
     {
@@ -407,7 +762,16 @@
         "Chevrolet Camaro",
         "Rally Sport",
         "Camaro Rally Sport",
-        "Chevy Camaro RS"
+        "Chevy Camaro RS",
+        "RS Camaro",
+        "69 Camaro",
+        "1969 Camaro",
+        "69 Camaro RS",
+        "67 Camaro",
+        "Camaro SS",
+        "Camaro RS SS",
+        "Camaro RS/SS",
+        "hideaway Camaro"
       ],
       "pop": 4
     },
@@ -420,7 +784,13 @@
     {
       "id": "pontiac-gto",
       "display": "Pontiac GTO",
-      "aliases": ["Pontiac GTO Judge", "The Judge"],
+      "aliases": [
+        "Pontiac GTO Judge",
+        "The Judge",
+        "69 GTO",
+        "68 GTO",
+        "1969 GTO"
+      ],
       "pop": 4
     },
     {
@@ -438,7 +808,7 @@
     {
       "id": "buick-riviera",
       "display": "Buick Riviera",
-      "aliases": ["Riviera"],
+      "aliases": ["Riviera", "Buick", "Riv"],
       "pop": 4
     },
     {
@@ -450,13 +820,13 @@
     {
       "id": "oldsmobile-toronado",
       "display": "Oldsmobile Toronado",
-      "aliases": ["Toronado"],
+      "aliases": ["Toronado", "Oldsmobile", "Olds Toronado", "Olds"],
       "pop": 4
     },
     {
       "id": "cadillac-eldorado",
       "display": "Cadillac Eldorado",
-      "aliases": ["Eldorado"],
+      "aliases": ["Eldorado", "Cadillac", "El Dorado", "Caddy"],
       "pop": 5
     },
     {
@@ -467,20 +837,36 @@
         "SC2",
         "Saturn",
         "Saturn SC1",
-        "Saturn S-Series Coupe"
+        "Saturn S-Series Coupe",
+        "SC1",
+        "Saturn coupe"
       ],
       "pop": 4
     },
     {
       "id": "ford-thunderbird",
       "display": "Ford Thunderbird",
-      "aliases": ["Thunderbird", "T-Bird"],
+      "aliases": [
+        "Thunderbird",
+        "T-Bird",
+        "Ford T-Bird",
+        "60s Thunderbird",
+        "Thunderbird 1967"
+      ],
       "pop": 4
     },
     {
       "id": "mercury-cougar",
       "display": "Mercury Cougar",
-      "aliases": ["Cougar"],
+      "aliases": [
+        "Cougar",
+        "Mercury",
+        "67 Cougar",
+        "1967 Cougar",
+        "Cougar Eliminator",
+        "XR7",
+        "Cougar XR7"
+      ],
       "pop": 4
     },
     {
@@ -504,7 +890,13 @@
     {
       "id": "ford-galaxie",
       "display": "Ford Galaxie",
-      "aliases": ["Galaxie", "Ford Galaxie XL"],
+      "aliases": [
+        "Galaxie",
+        "Ford Galaxie XL",
+        "Galaxy",
+        "Ford Galaxy",
+        "Ford XL"
+      ],
       "pop": 5
     },
     {
@@ -516,7 +908,13 @@
     {
       "id": "lincoln-continental",
       "display": "Lincoln Continental",
-      "aliases": ["Continental", "Lincoln", "Lincoln Town Car"],
+      "aliases": [
+        "Continental",
+        "Lincoln",
+        "Lincoln Town Car",
+        "Lincoln Town Coupe",
+        "Lincoln Mark"
+      ],
       "pop": 4
     },
     {
@@ -558,7 +956,15 @@
     {
       "id": "nissan-pulsar-nx",
       "display": "Nissan Pulsar NX",
-      "aliases": ["Pulsar", "Nissan Pulsar", "Nissan EXA", "EXA"],
+      "aliases": [
+        "Pulsar",
+        "Nissan Pulsar",
+        "Nissan EXA",
+        "EXA",
+        "NX",
+        "Pulsar NX",
+        "Exa Canopy"
+      ],
       "pop": 4
     },
     {
@@ -570,14 +976,17 @@
         "Nissan Silvia",
         "Nissan 200SX",
         "200SX",
-        "S12 Silvia"
+        "S12 Silvia",
+        "Silvia S12",
+        "Nissan S12",
+        "Nissan 200"
       ],
       "pop": 4
     },
     {
       "id": "mazda-cosmo",
       "display": "Mazda Cosmo",
-      "aliases": ["Cosmo"],
+      "aliases": ["Cosmo", "Mazda Cosmo HB", "Cosmo HB"],
       "pop": 4
     },
     {
@@ -595,13 +1004,22 @@
     {
       "id": "subaru-xt",
       "display": "Subaru XT",
-      "aliases": ["XT", "Subaru Alcyone", "Alcyone", "XT6", "Subaru XT6"],
+      "aliases": [
+        "XT",
+        "Subaru Alcyone",
+        "Alcyone",
+        "XT6",
+        "Subaru XT6",
+        "Subaru",
+        "Subaru XT Turbo",
+        "XT Turbo"
+      ],
       "pop": 4
     },
     {
       "id": "porsche-914",
       "display": "Porsche 914",
-      "aliases": ["914"],
+      "aliases": ["914", "Porsche 914-6", "914-6"],
       "pop": 4
     },
     {
@@ -619,7 +1037,13 @@
         "930 Slantnose",
         "Porsche 930 Slantnose",
         "flat nose 911",
-        "Flatnose"
+        "Flatnose",
+        "slant nose",
+        "Porsche slantnose",
+        "slantnose 911",
+        "slant nose 911",
+        "935 style 911",
+        "Porsche flatnose"
       ],
       "pop": 4
     },
@@ -675,13 +1099,13 @@
     {
       "id": "aston-martin-lagonda",
       "display": "Aston Martin Lagonda",
-      "aliases": ["Lagonda", "Aston Martin"],
+      "aliases": ["Lagonda", "Aston Martin", "Aston"],
       "pop": 4
     },
     {
       "id": "jaguar-xj220",
       "display": "Jaguar XJ220",
-      "aliases": ["XJ220", "Jag XJ220"],
+      "aliases": ["XJ220", "Jag XJ220", "Jaguar", "Jag", "XJ 220"],
       "pop": 4
     },
     {
@@ -723,13 +1147,19 @@
     {
       "id": "matra-murena",
       "display": "Matra Murena",
-      "aliases": ["Murena"],
+      "aliases": ["Murena", "Matra"],
       "pop": 5
     },
     {
       "id": "alpine-a610",
       "display": "Alpine A610",
-      "aliases": ["A610", "Renault Alpine A610"],
+      "aliases": [
+        "A610",
+        "Renault Alpine A610",
+        "Alpine",
+        "Renault Alpine",
+        "Renault"
+      ],
       "pop": 5
     },
     {
@@ -741,7 +1171,16 @@
     {
       "id": "ferrari-f355",
       "display": "Ferrari F355",
-      "aliases": ["F355", "Ferrari 355", "355"],
+      "aliases": [
+        "F355",
+        "Ferrari 355",
+        "355",
+        "355 Spider",
+        "355 Berlinetta",
+        "355 GTS",
+        "F355 Spider",
+        "Ferrari 355 Spider"
+      ],
       "pop": 3
     },
     {
@@ -759,25 +1198,34 @@
     {
       "id": "ferrari-288-gto",
       "display": "Ferrari 288 GTO",
-      "aliases": ["288 GTO"],
+      "aliases": ["288 GTO", "Ferrari GTO", "288"],
       "pop": 4
     },
     {
       "id": "ferrari-512-bb",
       "display": "Ferrari 512 BB",
-      "aliases": ["Berlinetta Boxer", "Ferrari Boxer", "512 BB", "365 GT4 BB"],
+      "aliases": [
+        "Berlinetta Boxer",
+        "Ferrari Boxer",
+        "512 BB",
+        "365 GT4 BB",
+        "BB512",
+        "512 BBi",
+        "365 BB",
+        "BB 512i"
+      ],
       "pop": 4
     },
     {
       "id": "ferrari-512-tr",
       "display": "Ferrari 512 TR",
-      "aliases": ["512 TR"],
+      "aliases": ["512 TR", "Ferrari 512", "512"],
       "pop": 4
     },
     {
       "id": "ferrari-daytona",
       "display": "Ferrari Daytona",
-      "aliases": ["365 GTB/4", "Ferrari 365 GTB/4"],
+      "aliases": ["365 GTB/4", "Ferrari 365 GTB/4", "365", "Ferrari 365"],
       "pop": 4
     },
     {
@@ -819,13 +1267,13 @@
     {
       "id": "lamborghini-miura",
       "display": "Lamborghini Miura",
-      "aliases": ["Miura", "Lambo Miura"],
+      "aliases": ["Miura", "Lambo Miura", "Miura SV"],
       "pop": 4
     },
     {
       "id": "maserati-bora",
       "display": "Maserati Bora",
-      "aliases": ["Bora"],
+      "aliases": ["Bora", "Maserati"],
       "pop": 5
     },
     {
@@ -855,7 +1303,13 @@
     {
       "id": "de-tomaso-pantera",
       "display": "De Tomaso Pantera",
-      "aliases": ["Pantera"],
+      "aliases": [
+        "Pantera",
+        "De Tomaso",
+        "DeTomaso",
+        "Ford Pantera",
+        "DeTomaso Pantera"
+      ],
       "pop": 4
     },
     {
@@ -867,19 +1321,25 @@
     {
       "id": "geo-storm",
       "display": "Geo Storm",
-      "aliases": ["Storm"],
+      "aliases": ["Storm", "Geo", "Geo Storm GSi"],
       "pop": 4
     },
     {
       "id": "isuzu-piazza",
       "display": "Isuzu Piazza",
-      "aliases": ["Piazza", "Isuzu Impulse"],
+      "aliases": [
+        "Piazza",
+        "Isuzu Impulse",
+        "Isuzu",
+        "Impulse",
+        "Isuzu Impulse Turbo"
+      ],
       "pop": 4
     },
     {
       "id": "alfa-romeo-montreal",
       "display": "Alfa Romeo Montreal",
-      "aliases": ["Montreal"],
+      "aliases": ["Montreal", "Alfa Romeo", "Alfa", "Alfa Montreal"],
       "pop": 5
     },
     {
@@ -1071,7 +1531,7 @@
     {
       "id": "amc-amx-3",
       "display": "AMC AMX/3",
-      "aliases": ["AMX/3", "AMX"],
+      "aliases": ["AMX/3", "AMX", "AMC"],
       "pop": 5
     },
     {
@@ -1079,6 +1539,13 @@
       "display": "Buick Y-Job",
       "aliases": ["Y-Job"],
       "pop": 5
+    },
+    {
+      "id": "honda-cr-x",
+      "display": "Honda CR-X",
+      "aliases": ["CR-X", "Ballade Sports CR-X", "Ballade CR-X"],
+      "pop": 4,
+      "note": "the first Japanese model, sold as the Ballade Sports CR-X"
     }
   ]
 }

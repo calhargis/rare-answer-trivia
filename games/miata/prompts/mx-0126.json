@@ -1,200 +1,1630 @@
 {
   "id": "mx-0126",
-  "text": "Name a famous endurance race",
+  "text": "Name a famous endurance or long-distance motor race",
   "tags": ["racing", "endurance"],
   "answers": [
     {
       "id": "24-hours-of-le-mans",
       "display": "24 Hours of Le Mans",
-      "aliases": ["Le Mans", "24h Le Mans", "Le Mans 24"],
+      "aliases": [
+        "Le Mans",
+        "24h Le Mans",
+        "Le Mans 24",
+        "LeMans 24 Hours",
+        "the 24",
+        "24 heures du mans",
+        "24 le mans",
+        "24 hour le mans",
+        "le mans 24 hour race",
+        "6 hours of le mans",
+        "lemans race",
+        "24hr le mans",
+        "le mans 24hr",
+        "Le Mans 24 hours",
+        "24 hours Le Mans",
+        "Le Mans 24h",
+        "24 hour race",
+        "24 hours",
+        "24hr race",
+        "24 hr race",
+        "24hrs of le mans",
+        "24hrs le mans",
+        "24 hr le mans"
+      ],
       "pop": 1,
       "note": "Mazda won it in 1991 with the 787B"
     },
     {
       "id": "24-hours-of-daytona",
       "display": "24 Hours of Daytona",
-      "aliases": ["Rolex 24", "Daytona 24"],
+      "aliases": [
+        "Rolex 24",
+        "Daytona 24",
+        "Daytona",
+        "Rolex 24 at Daytona",
+        "Rolex",
+        "Daytona 24 Hours",
+        "24h daytona",
+        "24 daytona",
+        "Rolex 24 hours",
+        "24 hour daytona",
+        "rolex 24 hours at daytona",
+        "rolex 24 daytona",
+        "daytona rolex 24",
+        "rolex daytona",
+        "daytona 24 hour race",
+        "daytona 24hr",
+        "24hr daytona",
+        "24 hours Daytona",
+        "Daytona 24h",
+        "24hrs of daytona",
+        "daytona 24 hour"
+      ],
       "pop": 1
     },
     {
       "id": "12-hours-of-sebring",
       "display": "12 Hours of Sebring",
-      "aliases": ["Sebring 12", "Sebring"],
+      "aliases": [
+        "Sebring 12",
+        "Sebring",
+        "Sebring 12 Hours",
+        "12h sebring",
+        "sebring 12 hour",
+        "12 hours Sebring",
+        "Sebring 12 hour race",
+        "Sebring 12h",
+        "12 hours",
+        "12 hour race",
+        "12hrs of sebring"
+      ],
       "pop": 2
     },
     {
       "id": "nurburgring-24-hours",
       "display": "Nürburgring 24 Hours",
-      "aliases": ["N24", "Nurburgring 24", "Ring 24"],
+      "aliases": [
+        "N24",
+        "Nurburgring 24",
+        "Ring 24",
+        "Nurburgring",
+        "24 Hours of Nurburgring",
+        "24h Nurburgring",
+        "Nordschleife",
+        "the ring",
+        "Nurburgring 24 hour",
+        "24 nurburgring",
+        "24 hours Nürburgring",
+        "Nürburgring 24 hour race",
+        "Nürburgring 24h"
+      ],
       "pop": 2
     },
     {
       "id": "spa-24-hours",
       "display": "Spa 24 Hours",
-      "aliases": ["24 Hours of Spa"],
+      "aliases": [
+        "24 Hours of Spa",
+        "Spa",
+        "Spa 24",
+        "24h Spa",
+        "Spa Francorchamps",
+        "CrowdStrike 24 Hours of Spa",
+        "24 hours Spa",
+        "Spa 24 hour race",
+        "Spa 24h"
+      ],
       "pop": 2
     },
     {
       "id": "petit-le-mans",
       "display": "Petit Le Mans",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Road Atlanta", "10 hours of road atlanta", "petit"],
+      "pop": 2
     },
     {
       "id": "bathurst-12-hour",
       "display": "Bathurst 12 Hour",
-      "aliases": ["Bathurst 12"],
+      "aliases": [
+        "Bathurst 12",
+        "12 Hours of Bathurst",
+        "Bathurst 12 hours",
+        "Bathurst 12h",
+        "12 hours Bathurst",
+        "Bathurst 12 hour race",
+        "12h Bathurst"
+      ],
       "pop": 3
     },
     {
       "id": "bathurst-1000",
       "display": "Bathurst 1000",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Bathurst",
+        "Mount Panorama",
+        "Great Race",
+        "Bathurst 1000km"
+      ],
+      "pop": 2
     },
     {
       "id": "24-hours-of-lemons",
       "display": "24 Hours of Lemons",
-      "aliases": ["Lemons"],
+      "aliases": [
+        "Lemons",
+        "24h of Lemons",
+        "Lemons race",
+        "Lemons 24",
+        "Lemons 24 hours",
+        "24 hours Lemons",
+        "Lemons 24 hour race",
+        "24h Lemons",
+        "Lemons 24h",
+        "24hrs of lemons",
+        "24hr lemons"
+      ],
       "pop": 2
     },
     {
       "id": "25-hours-of-thunderhill",
       "display": "25 Hours of Thunderhill",
-      "aliases": ["Thunderhill"],
+      "aliases": [
+        "Thunderhill",
+        "Thunderhill 25",
+        "25 hour thunderhill",
+        "thunderhill 25 hours",
+        "25 hours Thunderhill",
+        "Thunderhill 25 hour race",
+        "25h Thunderhill",
+        "Thunderhill 25h",
+        "25 hours",
+        "25 hour race"
+      ],
       "pop": 4
     },
     {
       "id": "dubai-24-hour",
       "display": "Dubai 24 Hour",
-      "aliases": ["24H Dubai"],
+      "aliases": [
+        "24H Dubai",
+        "Dubai",
+        "Dubai 24",
+        "24 Hours of Dubai",
+        "24h of dubai",
+        "Dubai 24 hours",
+        "24 hours Dubai",
+        "Dubai 24 hour race",
+        "Dubai 24h"
+      ],
       "pop": 4
     },
     {
       "id": "24-hours-of-barcelona",
       "display": "24 Hours of Barcelona",
-      "aliases": ["24H Barcelona"],
+      "aliases": [
+        "24H Barcelona",
+        "Barcelona",
+        "Barcelona 24 hours",
+        "24 hours of catalunya",
+        "24 hours Barcelona",
+        "Barcelona 24 hour race",
+        "Barcelona 24h",
+        "Barcelona 24"
+      ],
       "pop": 5
     },
     {
       "id": "24-hours-of-zolder",
       "display": "24 Hours of Zolder",
-      "aliases": ["Zolder 24"],
+      "aliases": [
+        "Zolder 24",
+        "Zolder",
+        "Zolder 24 hours",
+        "24 hours Zolder",
+        "Zolder 24 hour race",
+        "24h Zolder",
+        "Zolder 24h"
+      ],
       "pop": 5
     },
     {
       "id": "fuji-24-hours",
       "display": "Fuji 24 Hours",
-      "aliases": ["Fuji 24"],
+      "aliases": [
+        "Fuji 24",
+        "24 Hours of Fuji",
+        "24h fuji",
+        "24 hours Fuji",
+        "Fuji 24 hour race",
+        "Fuji 24h"
+      ],
       "pop": 4
     },
     {
       "id": "suzuka-1000km",
       "display": "Suzuka 1000km",
-      "aliases": ["Suzuka 1000"],
+      "aliases": [
+        "Suzuka 1000",
+        "Suzuka 1000 km",
+        "Suzuka",
+        "1000 km of Suzuka",
+        "1000km suzuka"
+      ],
       "pop": 4
     },
     {
       "id": "suzuka-10-hours",
       "display": "Suzuka 10 Hours",
-      "aliases": [],
+      "aliases": [
+        "10 hours of suzuka",
+        "Suzuka 10h",
+        "10 hours Suzuka",
+        "Suzuka 10 hour race",
+        "10h Suzuka",
+        "Suzuka 10"
+      ],
       "pop": 5
     },
     {
       "id": "watkins-glen-6-hours",
       "display": "Watkins Glen 6 Hours",
-      "aliases": ["6 Hours of the Glen", "Six Hours of the Glen"],
+      "aliases": [
+        "6 Hours of the Glen",
+        "Six Hours of the Glen",
+        "Watkins Glen",
+        "6 Hours of Watkins Glen",
+        "the Glen",
+        "Watkins Glen 6 Hour",
+        "glen 6 hours",
+        "Sahlens Six Hours of the Glen",
+        "6 hours Watkins Glen",
+        "Watkins Glen 6 hour race",
+        "6h Watkins Glen",
+        "Watkins Glen 6h",
+        "Watkins Glen 6",
+        "sahlens six hours",
+        "sahlens 6 hours"
+      ],
       "pop": 4
     },
     {
       "id": "indianapolis-8-hour",
       "display": "Indianapolis 8 Hour",
-      "aliases": ["Indy 8 Hour"],
+      "aliases": [
+        "Indy 8 Hour",
+        "Indy 8 Hours",
+        "8 Hours of Indianapolis",
+        "Indianapolis 8 hours",
+        "Indy 8",
+        "8 hours Indianapolis",
+        "Indianapolis 8 hour race",
+        "8h Indianapolis",
+        "Indianapolis 8h",
+        "Indianapolis 8"
+      ],
       "pop": 5
     },
     {
       "id": "kyalami-9-hours",
       "display": "Kyalami 9 Hours",
-      "aliases": [],
+      "aliases": [
+        "Kyalami",
+        "9 Hours of Kyalami",
+        "Kyalami 9 hour",
+        "9 hours Kyalami",
+        "Kyalami 9 hour race",
+        "9h Kyalami",
+        "Kyalami 9h",
+        "Kyalami 9"
+      ],
       "pop": 5
     },
     {
       "id": "6-hours-of-spa",
       "display": "6 Hours of Spa",
-      "aliases": ["Spa 6 Hours"],
+      "aliases": [
+        "Spa 6 Hours",
+        "Six hours of spa",
+        "6h spa",
+        "TotalEnergies 6 Hours of Spa",
+        "6 hours Spa",
+        "Spa 6 hour race",
+        "Spa 6h",
+        "Spa 6"
+      ],
       "pop": 4
     },
     {
       "id": "6-hours-of-fuji",
       "display": "6 Hours of Fuji",
-      "aliases": ["Fuji 6 Hours"],
+      "aliases": [
+        "Fuji 6 Hours",
+        "Fuji",
+        "6h fuji",
+        "six hours of fuji",
+        "6 hours Fuji",
+        "Fuji 6 hour race",
+        "Fuji 6h",
+        "Fuji 6"
+      ],
       "pop": 4
     },
     {
       "id": "8-hours-of-bahrain",
       "display": "8 Hours of Bahrain",
-      "aliases": ["Bahrain 8 Hours"],
+      "aliases": [
+        "Bahrain 8 Hours",
+        "Bahrain",
+        "6 hours of bahrain",
+        "bahrain 8 hour",
+        "8h bahrain",
+        "8 hours Bahrain",
+        "Bahrain 8 hour race",
+        "Bahrain 8h",
+        "Bahrain 8"
+      ],
       "pop": 4
     },
     {
       "id": "1000-miles-of-sebring",
       "display": "1000 Miles of Sebring",
-      "aliases": [],
+      "aliases": [
+        "Sebring 1000 miles",
+        "sebring 1000",
+        "1000Miles Sebring",
+        "Sebring 1000Miles"
+      ],
       "pop": 4
     },
     {
       "id": "6-hours-of-monza",
       "display": "6 Hours of Monza",
-      "aliases": [],
+      "aliases": [
+        "Monza",
+        "Monza 6 hours",
+        "6h monza",
+        "6 hours Monza",
+        "Monza 6 hour race",
+        "Monza 6h",
+        "Monza 6"
+      ],
       "pop": 5
     },
     {
       "id": "6-hours-of-imola",
       "display": "6 Hours of Imola",
-      "aliases": [],
+      "aliases": [
+        "Imola",
+        "Imola 6 hours",
+        "6h imola",
+        "6 hours Imola",
+        "Imola 6 hour race",
+        "Imola 6h",
+        "Imola 6"
+      ],
       "pop": 5
     },
     {
       "id": "qatar-1812-km",
       "display": "Qatar 1812 km",
-      "aliases": ["Qatar 1812"],
+      "aliases": [
+        "Qatar 1812",
+        "Qatar",
+        "Qatar 1812km",
+        "Qatar 10 hours",
+        "1812km Qatar",
+        "1812 km of Qatar"
+      ],
       "pop": 5
     },
     {
       "id": "6-hours-of-shanghai",
       "display": "6 Hours of Shanghai",
-      "aliases": [],
+      "aliases": [
+        "Shanghai",
+        "Shanghai 6 hours",
+        "6 hours Shanghai",
+        "Shanghai 6 hour race",
+        "6h Shanghai",
+        "Shanghai 6h",
+        "Shanghai 6"
+      ],
       "pop": 5
     },
     {
       "id": "mille-miglia",
       "display": "Mille Miglia",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["1000 miglia", "thousand miles", "mille"],
+      "pop": 2
     },
     {
       "id": "targa-florio",
       "display": "Targa Florio",
-      "aliases": [],
+      "aliases": ["targa"],
       "pop": 3
     },
     {
       "id": "carrera-panamericana",
       "display": "Carrera Panamericana",
-      "aliases": [],
+      "aliases": [
+        "La Carrera Panamericana",
+        "pan american road race",
+        "carrera",
+        "pan american",
+        "panamericana",
+        "la carrera"
+      ],
       "pop": 3
     },
     {
       "id": "baja-1000",
       "display": "Baja 1000",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Baja", "SCORE Baja 1000", "Tecate Baja 1000"],
+      "pop": 2
     },
     {
       "id": "dakar-rally",
       "display": "Dakar Rally",
-      "aliases": ["Dakar", "Paris Dakar"],
+      "aliases": [
+        "Dakar",
+        "Paris Dakar",
+        "Paris to Dakar",
+        "Paris-Dakar rally",
+        "race to dakar"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "indianapolis-500",
+      "display": "Indianapolis 500",
+      "aliases": [
+        "Indy 500",
+        "Indy",
+        "Indianapolis",
+        "500 miles of Indianapolis"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "daytona-500",
+      "display": "Daytona 500",
+      "aliases": ["the 500", "great american race"],
+      "pop": 2
+    },
+    {
+      "id": "coca-cola-600",
+      "display": "Coca-Cola 600",
+      "aliases": [
+        "Coke 600",
+        "World 600",
+        "Charlotte 600",
+        "Coca Cola 600 at Charlotte"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "suzuka-8-hours",
+      "display": "Suzuka 8 Hours",
+      "aliases": [
+        "Suzuka 8 Hour",
+        "8 Hours of Suzuka",
+        "Suzuka 8",
+        "8 hours Suzuka",
+        "Suzuka 8 hour race",
+        "8h Suzuka",
+        "Suzuka 8h"
+      ],
+      "pop": 3,
+      "note": "motorcycles"
+    },
+    {
+      "id": "cannonball-run",
+      "display": "Cannonball Run",
+      "aliases": [
+        "Cannonball",
+        "Cannonball Baker Sea-to-Shining-Sea",
+        "Cannonball Dash"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "champcar-endurance-race",
+      "display": "ChampCar endurance race",
+      "aliases": [
+        "ChampCar",
+        "ChumpCar",
+        "ChampCar 24",
+        "Champ Car",
+        "ChampCar Endurance Series",
+        "champ car 24",
+        "24 hours of vir",
+        "champcar vir 24"
+      ],
       "pop": 3
+    },
+    {
+      "id": "lucky-dog-endurance-race",
+      "display": "Lucky Dog endurance race",
+      "aliases": ["Lucky Dog", "Lucky Dog Racing League", "LDRL"],
+      "pop": 4
+    },
+    {
+      "id": "world-racing-league-endurance-race",
+      "display": "World Racing League endurance race",
+      "aliases": ["WRL", "World Racing League"],
+      "pop": 4
+    },
+    {
+      "id": "6-hours-of-silverstone",
+      "display": "6 Hours of Silverstone",
+      "aliases": [
+        "Silverstone",
+        "Silverstone 6 hours",
+        "1000 km of Silverstone",
+        "Silverstone 1000km",
+        "4 hours of silverstone",
+        "6 hours Silverstone",
+        "Silverstone 6 hour race",
+        "6h Silverstone",
+        "Silverstone 6h",
+        "Silverstone 6"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "6-hours-of-sao-paulo",
+      "display": "6 Hours of São Paulo",
+      "aliases": [
+        "Interlagos",
+        "Sao Paulo",
+        "6 Hours of Interlagos",
+        "Brazil 6 hours",
+        "6 hours of brazil",
+        "Rolex 6 Hours of Sao Paulo",
+        "São Paulo 6 hours",
+        "6 hours São Paulo",
+        "São Paulo 6 hour race",
+        "6h São Paulo",
+        "São Paulo 6h",
+        "São Paulo 6"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lone-star-le-mans",
+      "display": "Lone Star Le Mans",
+      "aliases": [
+        "COTA",
+        "6 Hours of COTA",
+        "Circuit of the Americas",
+        "6 Hours of Circuit of the Americas",
+        "Austin",
+        "6 hours of austin",
+        "cota 6 hours",
+        "cota 6 hour",
+        "lone star"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "8-hours-of-portimao",
+      "display": "8 Hours of Portimão",
+      "aliases": [
+        "Portimao",
+        "6 Hours of Portimao",
+        "Algarve",
+        "4 hours of portimao",
+        "Portimao 8 hours",
+        "8 hours Portimão",
+        "Portimão 8 hour race",
+        "8h Portimão",
+        "Portimão 8h",
+        "Portimão 8"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "6-hours-of-mexico",
+      "display": "6 Hours of Mexico",
+      "aliases": [
+        "Mexico City",
+        "Mexico 6 hours",
+        "6 hours of mexico city",
+        "Mexico",
+        "6 hours Mexico",
+        "Mexico 6 hour race",
+        "6h Mexico",
+        "Mexico 6h",
+        "Mexico 6"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "6-hours-of-the-nurburgring",
+      "display": "6 Hours of the Nürburgring",
+      "aliases": [
+        "6 Hours of Nurburgring",
+        "Nurburgring 6 hours",
+        "6 hours the Nürburgring",
+        "the Nürburgring 6 hour race",
+        "6h the Nürburgring",
+        "the Nürburgring 6h",
+        "the Nürburgring 6"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nurburgring-1000-km",
+      "display": "Nürburgring 1000 km",
+      "aliases": [
+        "1000 km of Nurburgring",
+        "Nurburgring 1000",
+        "1000km nurburgring",
+        "1000 km Nurburgring",
+        "Nürburgring 1000km"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "1000-km-of-monza",
+      "display": "1000 km of Monza",
+      "aliases": ["Monza 1000", "Monza 1000km", "1000km monza"],
+      "pop": 4
+    },
+    {
+      "id": "1000-km-of-spa",
+      "display": "1000 km of Spa",
+      "aliases": ["Spa 1000", "Spa 1000km", "1000km spa"],
+      "pop": 4
+    },
+    {
+      "id": "1000-km-of-paris",
+      "display": "1000 km of Paris",
+      "aliases": [
+        "Paris 1000 km",
+        "Paris 1000",
+        "1000km paris",
+        "Montlhery",
+        "Paris 1000km"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "1000-km-of-buenos-aires",
+      "display": "1000 km of Buenos Aires",
+      "aliases": [
+        "Buenos Aires 1000 km",
+        "Buenos Aires 1000",
+        "Buenos Aires",
+        "1000km Buenos Aires",
+        "Buenos Aires 1000km"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "1000-km-of-brands-hatch",
+      "display": "1000 km of Brands Hatch",
+      "aliases": [
+        "Brands Hatch 1000 km",
+        "Brands Hatch 1000",
+        "Brands Hatch",
+        "Brands Hatch 6 Hours",
+        "6 Hours of Brands Hatch",
+        "BOAC 500",
+        "1000km Brands Hatch",
+        "Brands Hatch 1000km"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuji-1000-km",
+      "display": "Fuji 1000 km",
+      "aliases": ["1000 km of Fuji", "Fuji 1000", "1000km Fuji", "Fuji 1000km"],
+      "pop": 4
+    },
+    {
+      "id": "fuji-500-miles",
+      "display": "Fuji 500 miles",
+      "aliases": ["500 miles of fuji"],
+      "pop": 5
+    },
+    {
+      "id": "suzuka-500-km",
+      "display": "Suzuka 500 km",
+      "aliases": [
+        "500 km of Suzuka",
+        "Suzuka 500",
+        "500km Suzuka",
+        "Suzuka 500km"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sugo-inter-500-km",
+      "display": "Sugo Inter 500 km",
+      "aliases": [
+        "Sugo 500 km",
+        "Sugo",
+        "500km Sugo Inter",
+        "Sugo Inter 500km",
+        "500 km of Sugo Inter",
+        "Sugo Inter 500"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "sandown-500",
+      "display": "Sandown 500",
+      "aliases": ["Sandown", "Sandown 500km"],
+      "pop": 4
+    },
+    {
+      "id": "the-bend-500",
+      "display": "The Bend 500",
+      "aliases": ["Tailem Bend", "the bend"],
+      "pop": 5
+    },
+    {
+      "id": "bathurst-24-hour",
+      "display": "Bathurst 24 Hour",
+      "aliases": [
+        "24 hours of bathurst",
+        "Bathurst 24",
+        "Bathurst 24 hours",
+        "24 hours Bathurst",
+        "Bathurst 24 hour race",
+        "24h Bathurst",
+        "Bathurst 24h"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "james-hardie-12-hour",
+      "display": "James Hardie 12 Hour",
+      "aliases": [
+        "Bathurst production car 12 hour",
+        "James Hardie 12 hours",
+        "12 hours James Hardie",
+        "James Hardie 12 hour race",
+        "12h James Hardie",
+        "James Hardie 12h",
+        "12 hours of James Hardie",
+        "James Hardie 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "24-hours-of-portimao",
+      "display": "24 Hours of Portimão",
+      "aliases": [
+        "Portimao 24 hours",
+        "24 hours Portimão",
+        "Portimão 24 hour race",
+        "24h Portimão",
+        "Portimão 24h",
+        "Portimão 24"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "24-hours-of-silverstone",
+      "display": "24 Hours of Silverstone",
+      "aliases": [
+        "Silverstone 24",
+        "Britcar 24",
+        "Silverstone 24 Hours",
+        "Britcar 24-Hour",
+        "Silverstone Britcar 24-Hour",
+        "24 hours Silverstone",
+        "Silverstone 24 hour race",
+        "24h Silverstone",
+        "Silverstone 24h"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "12-hours-of-mugello",
+      "display": "12 Hours of Mugello",
+      "aliases": [
+        "Mugello",
+        "Mugello 12 hours",
+        "Mugello 12",
+        "12 hours Mugello",
+        "Mugello 12 hour race",
+        "12h Mugello",
+        "Mugello 12h"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "12-hours-of-brno",
+      "display": "12 Hours of Brno",
+      "aliases": [
+        "Brno",
+        "24 hours of brno",
+        "Brno 12 hours",
+        "12 hours Brno",
+        "Brno 12 hour race",
+        "12h Brno",
+        "Brno 12h",
+        "Brno 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "12-hours-of-hungary",
+      "display": "12 Hours of Hungary",
+      "aliases": [
+        "Hungaroring",
+        "Hungaroring 12 hours",
+        "Hungary 12 hours",
+        "12 hours Hungary",
+        "Hungary 12 hour race",
+        "12h Hungary",
+        "Hungary 12h",
+        "Hungary 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "12-hours-of-reims",
+      "display": "12 Hours of Reims",
+      "aliases": [
+        "Reims",
+        "Reims 12 hours",
+        "12 hours Reims",
+        "Reims 12 hour race",
+        "12h Reims",
+        "Reims 12h",
+        "Reims 12"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "12-hours-of-casablanca",
+      "display": "12 Hours of Casablanca",
+      "aliases": [
+        "Casablanca",
+        "Casablanca 12 hours",
+        "12 hours Casablanca",
+        "Casablanca 12 hour race",
+        "12h Casablanca",
+        "Casablanca 12h",
+        "Casablanca 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "12-hours-of-spa-francorchamps",
+      "display": "12 Hours of Spa-Francorchamps",
+      "aliases": [
+        "12 hours of spa",
+        "spa 12 hours",
+        "Spa-Francorchamps 12 hours",
+        "12 hours Spa-Francorchamps",
+        "Spa-Francorchamps 12 hour race",
+        "12h Spa-Francorchamps",
+        "Spa-Francorchamps 12h",
+        "Spa-Francorchamps 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "12-hours-of-kuwait",
+      "display": "12 Hours of Kuwait",
+      "aliases": [
+        "Kuwait",
+        "Hankook 12H Kuwait",
+        "Kuwait 12 hours",
+        "12 hours Kuwait",
+        "Kuwait 12 hour race",
+        "12h Kuwait",
+        "Kuwait 12h",
+        "Kuwait 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "gulf-12-hours",
+      "display": "Gulf 12 Hours",
+      "aliases": [
+        "Abu Dhabi",
+        "Abu Dhabi 12 hours",
+        "Yas Marina",
+        "12 hours of abu dhabi",
+        "Gulf 12 Hour",
+        "12 hours Gulf",
+        "Gulf 12 hour race",
+        "12h Gulf",
+        "Gulf 12h",
+        "12 hours of Gulf",
+        "Gulf 12"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "6-hours-of-vallelunga",
+      "display": "6 Hours of Vallelunga",
+      "aliases": [
+        "Vallelunga",
+        "Vallelunga 6 hours",
+        "6 hours Vallelunga",
+        "Vallelunga 6 hour race",
+        "6h Vallelunga",
+        "Vallelunga 6h",
+        "Vallelunga 6"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "6-hours-of-bogota",
+      "display": "6 Hours of Bogotá",
+      "aliases": [
+        "Bogota",
+        "Bogotá 6 hours",
+        "6 hours Bogotá",
+        "Bogotá 6 hour race",
+        "6h Bogotá",
+        "Bogotá 6h",
+        "Bogotá 6"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "4-hours-of-shanghai",
+      "display": "4 Hours of Shanghai",
+      "aliases": [
+        "shanghai 4 hours",
+        "4 hours Shanghai",
+        "Shanghai 4 hour race",
+        "4h Shanghai",
+        "Shanghai 4h",
+        "Shanghai 4"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "4-hours-of-sepang",
+      "display": "4 Hours of Sepang",
+      "aliases": [
+        "Sepang",
+        "Sepang 12 Hours",
+        "12 hours of sepang",
+        "Sepang 4 hours",
+        "4 hours Sepang",
+        "Sepang 4 hour race",
+        "4h Sepang",
+        "Sepang 4h",
+        "Sepang 4"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "1000-km-of-zhuhai",
+      "display": "1000 km of Zhuhai",
+      "aliases": [
+        "Zhuhai",
+        "6 hours of zhuhai",
+        "1000km Zhuhai",
+        "Zhuhai 1000km",
+        "Zhuhai 1000"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "1000-km-of-okayama",
+      "display": "1000 km of Okayama",
+      "aliases": [
+        "Okayama",
+        "1000km Okayama",
+        "Okayama 1000km",
+        "Okayama 1000"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "4-hours-of-le-castellet",
+      "display": "4 Hours of Le Castellet",
+      "aliases": [
+        "Paul Ricard",
+        "Le Castellet",
+        "Paul Ricard 1000 km",
+        "1000km paul ricard",
+        "6 hours of paul ricard",
+        "Le Castellet 4 hours",
+        "4 hours Le Castellet",
+        "Le Castellet 4 hour race",
+        "4h Le Castellet",
+        "Le Castellet 4h",
+        "Le Castellet 4"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "4-hours-of-estoril",
+      "display": "4 Hours of Estoril",
+      "aliases": [
+        "Estoril",
+        "estoril 1000 km",
+        "Estoril 4 hours",
+        "4 hours Estoril",
+        "Estoril 4 hour race",
+        "4h Estoril",
+        "Estoril 4h",
+        "Estoril 4"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "4-hours-of-mugello",
+      "display": "4 Hours of Mugello",
+      "aliases": [
+        "mugello 4 hours",
+        "4 hours Mugello",
+        "Mugello 4 hour race",
+        "4h Mugello",
+        "Mugello 4h",
+        "Mugello 4"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "4-hours-of-the-red-bull-ring",
+      "display": "4 Hours of the Red Bull Ring",
+      "aliases": [
+        "Red Bull Ring",
+        "A1 Ring",
+        "Zeltweg",
+        "Osterreichring 1000 km",
+        "1000 km of zeltweg",
+        "the Red Bull Ring 4 hours",
+        "4 hours the Red Bull Ring",
+        "the Red Bull Ring 4 hour race",
+        "4h the Red Bull Ring",
+        "the Red Bull Ring 4h",
+        "the Red Bull Ring 4"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tokachi-24-hours",
+      "display": "Tokachi 24 Hours",
+      "aliases": [
+        "Tokachi",
+        "24 hours of tokachi",
+        "24 hours Tokachi",
+        "Tokachi 24 hour race",
+        "24h Tokachi",
+        "Tokachi 24h",
+        "Tokachi 24"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "california-8-hours",
+      "display": "California 8 Hours",
+      "aliases": [
+        "Laguna Seca",
+        "Laguna Seca 8 hours",
+        "8 hours of laguna seca",
+        "8 hours California",
+        "California 8 hour race",
+        "8h California",
+        "California 8h",
+        "8 hours of California",
+        "California 8"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "texas-8-hour",
+      "display": "Texas 8 Hour",
+      "aliases": [
+        "Texas 8 hours",
+        "8 hours Texas",
+        "Texas 8 hour race",
+        "8h Texas",
+        "Texas 8h",
+        "8 hours of Texas",
+        "Texas 8"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "longest-day-of-nelson",
+      "display": "Longest Day of Nelson",
+      "aliases": [
+        "Nelson Ledges",
+        "24 hours of nelson ledges",
+        "Nelson Ledges 24",
+        "longest day",
+        "ledges"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "road-america-500",
+      "display": "Road America 500",
+      "aliases": ["Road America", "Elkhart Lake"],
+      "pop": 4
+    },
+    {
+      "id": "mosport-6-hours",
+      "display": "Mosport 6 Hours",
+      "aliases": [
+        "Mosport",
+        "Mosport 1000 km",
+        "Canadian Tire Motorsport Park",
+        "1000 km of mosport",
+        "6 hours Mosport",
+        "Mosport 6 hour race",
+        "6h Mosport",
+        "Mosport 6h",
+        "6 hours of Mosport",
+        "Mosport 6"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "six-hours-of-riverside",
+      "display": "Six Hours of Riverside",
+      "aliases": [
+        "Riverside",
+        "Riverside 6 Hours",
+        "Los Angeles Times 6 hours",
+        "Riverside Six hours",
+        "Six hours Riverside",
+        "Riverside Six hour race",
+        "Sixh Riverside",
+        "Riverside Sixh",
+        "Riverside Six"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "imsa-battle-on-the-bricks",
+      "display": "IMSA Battle on the Bricks",
+      "aliases": [
+        "Battle on the Bricks",
+        "indianapolis 6 hours",
+        "6 hours of indianapolis"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bol-dor",
+      "display": "Bol d'Or",
+      "aliases": ["Bol d'Or 24"],
+      "pop": 4,
+      "note": "motorcycles, 24 hours"
+    },
+    {
+      "id": "24-heures-motos",
+      "display": "24 Heures Motos",
+      "aliases": [
+        "Le Mans 24 Hours motorcycle race",
+        "Le Mans moto",
+        "24 hours of le mans motorcycle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "24-hours-of-spa-motos",
+      "display": "24 Hours of Spa Motos",
+      "aliases": [
+        "spa motos",
+        "8 hours of spa motos",
+        "Spa Motos 24 hours",
+        "24 hours Spa Motos",
+        "Spa Motos 24 hour race",
+        "24h Spa Motos",
+        "Spa Motos 24h",
+        "Spa Motos 24"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "isle-of-man-tt",
+      "display": "Isle of Man TT",
+      "aliases": ["Isle of Man", "TT", "iom tt", "isle of man race"],
+      "pop": 4,
+      "note": "motorcycle road race over 37.7-mile laps"
+    },
+    {
+      "id": "baja-500",
+      "display": "Baja 500",
+      "aliases": ["SCORE Baja 500"],
+      "pop": 4
+    },
+    {
+      "id": "mint-400",
+      "display": "Mint 400",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "san-felipe-250",
+      "display": "San Felipe 250",
+      "aliases": ["San Felipe"],
+      "pop": 5
+    },
+    {
+      "id": "vegas-to-reno",
+      "display": "Vegas to Reno",
+      "aliases": ["Best in the Desert"],
+      "pop": 5
+    },
+    {
+      "id": "king-of-the-hammers",
+      "display": "King of the Hammers",
+      "aliases": ["KOH", "ultra4", "king of hammers"],
+      "pop": 4
+    },
+    {
+      "id": "safari-rally",
+      "display": "Safari Rally",
+      "aliases": [
+        "East African Safari Rally",
+        "Safari Rally Kenya",
+        "Kenya safari",
+        "safari",
+        "east african safari"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "silk-way-rally",
+      "display": "Silk Way Rally",
+      "aliases": ["silk way"],
+      "pop": 4
+    },
+    {
+      "id": "africa-eco-race",
+      "display": "Africa Eco Race",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "finke-desert-race",
+      "display": "Finke Desert Race",
+      "aliases": ["finke", "Tatts Finke Desert Race"],
+      "pop": 5
+    },
+    {
+      "id": "australian-safari",
+      "display": "Australian Safari",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "liege-rome-liege",
+      "display": "Liège–Rome–Liège",
+      "aliases": [
+        "Marathon de la Route",
+        "liege rome liege",
+        "84 hours of nurburgring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "london-sydney-marathon",
+      "display": "London–Sydney Marathon",
+      "aliases": ["London to Sydney", "london sydney rally"],
+      "pop": 4
+    },
+    {
+      "id": "london-mexico-world-cup-rally",
+      "display": "London–Mexico World Cup Rally",
+      "aliases": ["London to Mexico", "World Cup Rally"],
+      "pop": 5
+    },
+    {
+      "id": "peking-to-paris",
+      "display": "Peking to Paris",
+      "aliases": ["Peking Paris", "Beijing to Paris"],
+      "pop": 4
+    },
+    {
+      "id": "new-york-to-paris-race",
+      "display": "New York to Paris Race",
+      "aliases": [
+        "1908 New York to Paris",
+        "Great Race of 1908",
+        "new york to paris"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "monte-carlo-rally",
+      "display": "Monte Carlo Rally",
+      "aliases": ["Monte Carlo", "rallye monte carlo", "the monte"],
+      "pop": 4
+    },
+    {
+      "id": "mil-milhas-brasil",
+      "display": "Mil Milhas Brasil",
+      "aliases": ["Mil Milhas", "1000 miles of brazil"],
+      "pop": 4
+    },
+    {
+      "id": "coppa-florio",
+      "display": "Coppa Florio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pescara-12-hours",
+      "display": "Pescara 12 Hours",
+      "aliases": [
+        "12 hours of pescara",
+        "pescara",
+        "12 hours Pescara",
+        "Pescara 12 hour race",
+        "12h Pescara",
+        "Pescara 12h",
+        "Pescara 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tour-de-france-automobile",
+      "display": "Tour de France Automobile",
+      "aliases": ["Tour Auto", "tour de france auto", "tour de france"],
+      "pop": 5
+    },
+    {
+      "id": "tourist-trophy",
+      "display": "Tourist Trophy",
+      "aliases": ["RAC Tourist Trophy", "TT race"],
+      "pop": 4
+    },
+    {
+      "id": "southern-500",
+      "display": "Southern 500",
+      "aliases": ["Darlington", "Darlington 500", "Southern 500 at Darlington"],
+      "pop": 4
+    },
+    {
+      "id": "talladega-500",
+      "display": "Talladega 500",
+      "aliases": ["Talladega", "winston 500"],
+      "pop": 4
+    },
+    {
+      "id": "pocono-500",
+      "display": "Pocono 500",
+      "aliases": ["Pocono"],
+      "pop": 5
+    },
+    {
+      "id": "ontario-500",
+      "display": "Ontario 500",
+      "aliases": ["california 500"],
+      "pop": 5
+    },
+    {
+      "id": "brickyard-400",
+      "display": "Brickyard 400",
+      "aliases": ["Brickyard"],
+      "pop": 4
+    },
+    {
+      "id": "le-mans-classic",
+      "display": "Le Mans Classic",
+      "aliases": ["classic le mans"],
+      "pop": 4
+    },
+    {
+      "id": "race-of-remembrance",
+      "display": "Race of Remembrance",
+      "aliases": ["Anglesey"],
+      "pop": 4
+    },
+    {
+      "id": "mx-5-miata-4-hour-race",
+      "display": "MX-5 Miata 4-hour race",
+      "aliases": [
+        "Miata endurance race",
+        "Media 4 hours",
+        "Roadster media race",
+        "Media Endurance Race",
+        "media 4 hour roadster race",
+        "media 4 hour race",
+        "media race",
+        "tsukuba 4 hour",
+        "roadster media 4 hour"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "2cv-24-hour-race",
+      "display": "2CV 24 Hour race",
+      "aliases": ["2CV 24", "24 hours of 2cv", "Citroen 2CV 24 Hours"],
+      "pop": 5
+    },
+    {
+      "id": "birkett-relay",
+      "display": "Birkett Relay",
+      "aliases": ["Birkett 6 hour relay", "750 Motor Club relay"],
+      "pop": 5
+    },
+    {
+      "id": "merdeka-endurance-race",
+      "display": "Merdeka Endurance Race",
+      "aliases": [
+        "Merdeka Millennium Endurance Race",
+        "merdeka 12 hours",
+        "Sepang 1000km"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "one-lap-of-america",
+      "display": "One Lap of America",
+      "aliases": ["Tire Rack One Lap", "one lap"],
+      "pop": 4
+    },
+    {
+      "id": "world-solar-challenge",
+      "display": "World Solar Challenge",
+      "aliases": ["solar race", "Bridgestone World Solar Challenge"],
+      "pop": 5
+    },
+    {
+      "id": "american-solar-challenge",
+      "display": "American Solar Challenge",
+      "aliases": ["sunrayce"],
+      "pop": 5
+    },
+    {
+      "id": "lawn-mower-12-hour",
+      "display": "Lawn Mower 12 Hour",
+      "aliases": [
+        "lawnmower 12 hours",
+        "BLMRA 12 hour",
+        "lawn mower race",
+        "Lawn Mower 12 hours",
+        "12 hours Lawn Mower",
+        "Lawn Mower 12 hour race",
+        "12h Lawn Mower",
+        "Lawn Mower 12h",
+        "12 hours of Lawn Mower",
+        "Lawn Mower 12"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "nls-nurburgring-endurance-race",
+      "display": "NLS Nürburgring endurance race",
+      "aliases": ["NLS", "VLN", "Nurburgring Langstrecken Serie"],
+      "pop": 5
+    },
+    {
+      "id": "bathurst-6-hour",
+      "display": "Bathurst 6 Hour",
+      "aliases": [
+        "6 hours of bathurst",
+        "bathurst production 6 hour",
+        "Bathurst 6 hours",
+        "6 hours Bathurst",
+        "Bathurst 6 hour race",
+        "6h Bathurst",
+        "Bathurst 6h",
+        "Bathurst 6"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "super-taikyu-endurance-race",
+      "display": "Super Taikyu endurance race",
+      "aliases": ["super taikyu", "S-tai"],
+      "pop": 4
+    },
+    {
+      "id": "gumball-3000",
+      "display": "Gumball 3000",
+      "aliases": ["gumball", "gumball rally", "gumball 3000 rally"],
+      "pop": 3
+    },
+    {
+      "id": "tour-de-corse",
+      "display": "Tour de Corse",
+      "aliases": ["rally corsica", "corsica rally", "rallye de france"],
+      "pop": 5,
+      "note": "Corsica's rally"
+    },
+    {
+      "id": "acropolis-rally",
+      "display": "Acropolis Rally",
+      "aliases": ["acropolis"],
+      "pop": 5,
+      "note": "Greece"
+    },
+    {
+      "id": "rac-rally",
+      "display": "RAC Rally",
+      "aliases": ["wales rally gb", "rally gb", "rally great britain"],
+      "pop": 5,
+      "note": "Great Britain"
+    },
+    {
+      "id": "rally-finland",
+      "display": "Rally Finland",
+      "aliases": ["1000 lakes", "1000 lakes rally"],
+      "pop": 5,
+      "note": "once the 1000 Lakes Rally"
+    },
+    {
+      "id": "daytona-200",
+      "display": "Daytona 200",
+      "aliases": [],
+      "pop": 4,
+      "note": "motorcycles"
+    },
+    {
+      "id": "hot-rod-drag-week",
+      "display": "Hot Rod Drag Week",
+      "aliases": ["drag week"],
+      "pop": 4
+    },
+    {
+      "id": "gambler-500",
+      "display": "Gambler 500",
+      "aliases": ["gambler"],
+      "pop": 4
+    },
+    {
+      "id": "norra-mexican-1000",
+      "display": "NORRA Mexican 1000",
+      "aliases": ["norra", "norra 1000", "mexican 1000"],
+      "pop": 5
+    },
+    {
+      "id": "rebelle-rally",
+      "display": "Rebelle Rally",
+      "aliases": ["rebelle"],
+      "pop": 5
+    },
+    {
+      "id": "sonora-rally",
+      "display": "Sonora Rally",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "alcan-5000-rally",
+      "display": "Alcan 5000 Rally",
+      "aliases": ["alcan", "alcan 5000"],
+      "pop": 5
+    },
+    {
+      "id": "silver-state-classic-challenge",
+      "display": "Silver State Classic Challenge",
+      "aliases": [
+        "silver state",
+        "silver state classic",
+        "nevada open road challenge",
+        "nevada open road race"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "big-bend-open-road-race",
+      "display": "Big Bend Open Road Race",
+      "aliases": ["big bend"],
+      "pop": 5
+    },
+    {
+      "id": "american-endurance-racing-race",
+      "display": "American Endurance Racing race",
+      "aliases": ["aer", "american endurance racing"],
+      "pop": 5
+    },
+    {
+      "id": "24-hours-of-cota",
+      "display": "24 Hours of COTA",
+      "aliases": ["24h cota", "cota 24"],
+      "pop": 5
     }
   ]
 }

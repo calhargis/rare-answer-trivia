@@ -2,48 +2,116 @@
   "id": "mx-0039",
   "text": "Name a part of a Miata drivetrain",
   "tags": ["drivetrain", "parts"],
+  "loose": true,
+  "rejects": [
+    "clutch cable",
+    "transfer case",
+    "front diff",
+    "front differential",
+    "front axle",
+    "drive belt"
+  ],
   "answers": [
     {
       "id": "clutch",
       "display": "Clutch",
-      "aliases": [],
+      "aliases": ["clutch kit", "clutch assembly"],
       "pop": 1
     },
     {
       "id": "transmission",
       "display": "Transmission",
-      "aliases": ["gearbox", "trans"],
+      "aliases": [
+        "gearbox",
+        "trans",
+        "tranny",
+        "manual transmission",
+        "gear box",
+        "5 speed",
+        "6 speed",
+        "five speed",
+        "six speed",
+        "automatic transmission"
+      ],
       "pop": 1
     },
     {
       "id": "shifter",
       "display": "Shifter",
-      "aliases": ["gear shifter", "gear stick", "shift lever"],
-      "pop": 1
+      "aliases": [
+        "gear shifter",
+        "gear stick",
+        "shift lever",
+        "stick",
+        "stick shift",
+        "gear lever",
+        "gear selector",
+        "shifter lever",
+        "gear shift"
+      ],
+      "pop": 2
     },
     {
       "id": "driveshaft",
       "display": "Driveshaft",
-      "aliases": ["propeller shaft", "prop shaft"],
+      "aliases": [
+        "propeller shaft",
+        "prop shaft",
+        "tailshaft",
+        "propshaft",
+        "drive line",
+        "shaft",
+        "drive"
+      ],
       "pop": 1
     },
     {
       "id": "differential",
       "display": "Differential",
-      "aliases": ["diff", "rear end"],
+      "aliases": [
+        "diff",
+        "rear end",
+        "rear differential",
+        "rear diff",
+        "open diff",
+        "open differential",
+        "welded diff"
+      ],
       "pop": 1
     },
     {
       "id": "limited-slip-differential",
       "display": "Limited-slip differential",
-      "aliases": ["lsd", "limited slip"],
+      "aliases": [
+        "lsd",
+        "limited slip",
+        "limited slip diff",
+        "lsd diff",
+        "kaaz lsd",
+        "OS Giken LSD",
+        "Cusco LSD",
+        "2 way LSD"
+      ],
       "pop": 2
     },
     {
       "id": "axles",
       "display": "Axles",
-      "aliases": ["half shafts", "halfshafts", "axle"],
-      "pop": 2
+      "aliases": [
+        "half shafts",
+        "halfshafts",
+        "axle",
+        "drive axles",
+        "half shaft",
+        "drive axle",
+        "axle shafts",
+        "rear axle",
+        "rear axles",
+        "axel",
+        "axels",
+        "axels and shafts"
+      ],
+      "pop": 1
     },
     {
       "id": "flywheel",
@@ -54,57 +122,67 @@
     {
       "id": "clutch-disc",
       "display": "Clutch disc",
-      "aliases": ["clutch plate"],
+      "aliases": [
+        "clutch plate",
+        "friction disc",
+        "clutch disk",
+        "friction plate"
+      ],
       "pop": 2
     },
     {
       "id": "pressure-plate",
       "display": "Pressure plate",
       "aliases": [],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "throwout-bearing",
       "display": "Throwout bearing",
-      "aliases": ["release bearing"],
+      "aliases": [
+        "release bearing",
+        "clutch bearing",
+        "throw out bearing",
+        "tob"
+      ],
       "pop": 3
     },
     {
       "id": "pilot-bearing",
       "display": "Pilot bearing",
-      "aliases": [],
+      "aliases": ["pilot bushing", "spigot bearing"],
       "pop": 4
     },
     {
       "id": "clutch-master-cylinder",
       "display": "Clutch master cylinder",
-      "aliases": [],
+      "aliases": ["clutch master", "cmc"],
       "pop": 3
     },
     {
       "id": "clutch-slave-cylinder",
       "display": "Clutch slave cylinder",
-      "aliases": ["slave cylinder"],
-      "pop": 3
+      "aliases": ["slave cylinder", "slave", "clutch slave"],
+      "pop": 2
     },
     {
       "id": "clutch-fork",
       "display": "Clutch fork",
-      "aliases": ["release fork"],
+      "aliases": ["release fork", "clutch arm", "fork", "throwout arm"],
       "pop": 4
     },
     {
       "id": "power-plant-frame",
       "display": "Power Plant Frame",
-      "aliases": ["ppf"],
-      "pop": 3,
+      "aliases": ["ppf", "powerplant frame", "backbone frame"],
+      "pop": 2,
       "note": "Ties the transmission to the differential"
     },
     {
       "id": "cv-joints",
       "display": "CV joints",
-      "aliases": ["cv joint", "cv axles"],
-      "pop": 3
+      "aliases": ["cv joint", "cv axles", "cv", "constant velocity joint"],
+      "pop": 2
     },
     {
       "id": "cv-boots",
@@ -115,31 +193,38 @@
     {
       "id": "u-joints",
       "display": "U-joints",
-      "aliases": ["universal joints", "u joint"],
-      "pop": 3
+      "aliases": ["universal joints", "u joint", "universal joint"],
+      "pop": 2
     },
     {
       "id": "wheel-bearings",
       "display": "Wheel bearings",
-      "aliases": ["wheel bearing"],
-      "pop": 3
+      "aliases": ["wheel bearing", "bearings", "bearing"],
+      "pop": 2
     },
     {
       "id": "hubs",
       "display": "Hubs",
-      "aliases": ["wheel hubs"],
+      "aliases": ["wheel hubs", "hub", "rear hubs"],
       "pop": 3
     },
     {
       "id": "ring-and-pinion",
       "display": "Ring and pinion",
-      "aliases": ["ring gear", "final drive"],
-      "pop": 3
+      "aliases": [
+        "ring gear",
+        "final drive",
+        "pinion",
+        "pinion gear",
+        "crown wheel",
+        "crown wheel and pinion"
+      ],
+      "pop": 2
     },
     {
       "id": "synchros",
       "display": "Synchros",
-      "aliases": ["synchronizers", "synchro"],
+      "aliases": ["synchronizers", "synchro", "synchro rings", "synchromesh"],
       "pop": 3
     },
     {
@@ -151,13 +236,13 @@
     {
       "id": "shift-boot",
       "display": "Shift boot",
-      "aliases": [],
+      "aliases": ["shifter boot", "gear boot", "boot"],
       "pop": 3
     },
     {
       "id": "shift-knob",
       "display": "Shift knob",
-      "aliases": [],
+      "aliases": ["shifter knob", "gear knob"],
       "pop": 2
     },
     {
@@ -169,7 +254,7 @@
     {
       "id": "transmission-mount",
       "display": "Transmission mount",
-      "aliases": ["trans mount"],
+      "aliases": ["trans mount", "gearbox mount", "mount"],
       "pop": 4
     },
     {
@@ -181,13 +266,22 @@
     {
       "id": "gear-oil",
       "display": "Gear oil",
-      "aliases": ["transmission fluid", "diff oil"],
+      "aliases": [
+        "transmission fluid",
+        "diff oil",
+        "gear lube",
+        "atf",
+        "trans fluid",
+        "differential fluid",
+        "diff fluid",
+        "transmission oil"
+      ],
       "pop": 3
     },
     {
       "id": "torque-converter",
       "display": "Torque converter",
-      "aliases": [],
+      "aliases": ["converter"],
       "pop": 3,
       "note": "Automatic cars"
     },
@@ -200,8 +294,435 @@
     {
       "id": "shift-tower",
       "display": "Shift tower",
-      "aliases": ["turret"],
+      "aliases": ["turret", "shift turret", "turret oil"],
       "pop": 4
+    },
+    {
+      "id": "gears",
+      "display": "Gears",
+      "aliases": ["gear", "cogs", "gear set", "gearset"],
+      "pop": 2
+    },
+    {
+      "id": "torsen-differential",
+      "display": "Torsen differential",
+      "aliases": ["torsen", "torsen lsd", "torsen diff", "helical diff"],
+      "pop": 2
+    },
+    {
+      "id": "viscous-differential",
+      "display": "Viscous differential",
+      "aliases": [
+        "viscous",
+        "viscous lsd",
+        "vlsd",
+        "viscous diff",
+        "viscous coupling"
+      ],
+      "pop": 4,
+      "note": "NA 1.6"
+    },
+    {
+      "id": "super-fuji-differential",
+      "display": "Super Fuji differential",
+      "aliases": [
+        "super fuji",
+        "fuji lsd",
+        "clutch type lsd",
+        "clutch lsd",
+        "tochigi fuji"
+      ],
+      "pop": 4,
+      "note": "NB and NC"
+    },
+    {
+      "id": "drive-wheels",
+      "display": "Drive wheels",
+      "aliases": ["rear wheels", "wheels", "driven wheels"],
+      "pop": 2
+    },
+    {
+      "id": "input-shaft",
+      "display": "Input shaft",
+      "aliases": ["trans input shaft"],
+      "pop": 4
+    },
+    {
+      "id": "output-shaft",
+      "display": "Output shaft",
+      "aliases": ["trans output shaft", "tail shaft"],
+      "pop": 4
+    },
+    {
+      "id": "countershaft",
+      "display": "Countershaft",
+      "aliases": ["layshaft", "lay shaft", "counter shaft"],
+      "pop": 4
+    },
+    {
+      "id": "main-shaft",
+      "display": "Main shaft",
+      "aliases": ["mainshaft"],
+      "pop": 4
+    },
+    {
+      "id": "first-gear",
+      "display": "First gear",
+      "aliases": ["1st gear", "1st", "first"],
+      "pop": 4
+    },
+    {
+      "id": "second-gear",
+      "display": "Second gear",
+      "aliases": ["2nd gear", "2nd", "second"],
+      "pop": 4
+    },
+    {
+      "id": "third-gear",
+      "display": "Third gear",
+      "aliases": ["3rd gear", "3rd", "third"],
+      "pop": 4
+    },
+    {
+      "id": "fourth-gear",
+      "display": "Fourth gear",
+      "aliases": ["4th gear", "4th", "fourth"],
+      "pop": 4
+    },
+    {
+      "id": "fifth-gear",
+      "display": "Fifth gear",
+      "aliases": ["5th gear", "overdrive", "5th", "fifth"],
+      "pop": 4
+    },
+    {
+      "id": "sixth-gear",
+      "display": "Sixth gear",
+      "aliases": ["6th gear", "6th", "sixth"],
+      "pop": 4
+    },
+    {
+      "id": "reverse-gear",
+      "display": "Reverse gear",
+      "aliases": ["reverse", "reverse idler"],
+      "pop": 3
+    },
+    {
+      "id": "reverse-light-switch",
+      "display": "Reverse light switch",
+      "aliases": ["reverse switch", "neutral switch"],
+      "pop": 4
+    },
+    {
+      "id": "shift-rods",
+      "display": "Shift rods",
+      "aliases": [
+        "shift rod",
+        "shift rail",
+        "shift rails",
+        "selector rod",
+        "shift linkage",
+        "shifter linkage",
+        "linkage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shift-detents",
+      "display": "Shift detents",
+      "aliases": ["detent spring", "detent balls", "detent"],
+      "pop": 4
+    },
+    {
+      "id": "shifter-bushings",
+      "display": "Shifter bushings",
+      "aliases": [
+        "shifter bushing",
+        "shift bushing",
+        "nylon bushing",
+        "shifter cup",
+        "turret bushing",
+        "turret bushings",
+        "shifter turret bushing",
+        "shift turret bushing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "inner-shift-boot",
+      "display": "Inner shift boot",
+      "aliases": [
+        "lower shift boot",
+        "shifter dust boot",
+        "rubber shift boot",
+        "turret boot"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "short-shifter",
+      "display": "Short shifter",
+      "aliases": ["short throw shifter", "short throw kit"],
+      "pop": 4
+    },
+    {
+      "id": "flywheel-bolts",
+      "display": "Flywheel bolts",
+      "aliases": ["flywheel bolt"],
+      "pop": 4
+    },
+    {
+      "id": "pressure-plate-springs",
+      "display": "Pressure plate springs",
+      "aliases": [
+        "diaphragm spring",
+        "clutch spring",
+        "clutch springs",
+        "clutch cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ring-gear-teeth",
+      "display": "Ring gear teeth",
+      "aliases": ["starter ring gear", "flywheel ring gear"],
+      "pop": 4
+    },
+    {
+      "id": "clutch-line",
+      "display": "Clutch line",
+      "aliases": [
+        "clutch hydraulic line",
+        "clutch hose",
+        "braided clutch line",
+        "clutch lines"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutch-fluid",
+      "display": "Clutch fluid",
+      "aliases": ["clutch hydraulics", "hydraulic clutch"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-reservoir",
+      "display": "Clutch reservoir",
+      "aliases": ["clutch fluid reservoir"],
+      "pop": 4
+    },
+    {
+      "id": "dust-boot",
+      "display": "Dust boot",
+      "aliases": ["clutch fork boot"],
+      "pop": 4
+    },
+    {
+      "id": "slip-yoke",
+      "display": "Slip yoke",
+      "aliases": ["yoke", "driveshaft yoke", "splined yoke"],
+      "pop": 4
+    },
+    {
+      "id": "driveshaft-flange",
+      "display": "Driveshaft flange",
+      "aliases": ["flange", "diff flange", "companion flange", "pinion flange"],
+      "pop": 4
+    },
+    {
+      "id": "driveshaft-bolts",
+      "display": "Driveshaft bolts",
+      "aliases": ["drive shaft bolts"],
+      "pop": 4
+    },
+    {
+      "id": "stub-axles",
+      "display": "Stub axles",
+      "aliases": ["stub axle", "output flange", "diff stubs"],
+      "pop": 4
+    },
+    {
+      "id": "side-gears",
+      "display": "Side gears",
+      "aliases": ["spider gears", "spider gear", "planetary gears"],
+      "pop": 4
+    },
+    {
+      "id": "differential-cover",
+      "display": "Differential cover",
+      "aliases": ["diff cover", "rear diff cover"],
+      "pop": 4
+    },
+    {
+      "id": "differential-case",
+      "display": "Differential case",
+      "aliases": [
+        "diff case",
+        "diff housing",
+        "diff carrier",
+        "pumpkin",
+        "carrier"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "differential-bearings",
+      "display": "Differential bearings",
+      "aliases": ["diff bearings", "carrier bearings", "pinion bearing"],
+      "pop": 4
+    },
+    {
+      "id": "side-seals",
+      "display": "Side seals",
+      "aliases": ["diff seals", "axle seals", "axle seal"],
+      "pop": 4
+    },
+    {
+      "id": "crush-sleeve",
+      "display": "Crush sleeve",
+      "aliases": ["crush washer"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-case",
+      "display": "Transmission case",
+      "aliases": ["gearbox housing", "transmission housing", "trans case"],
+      "pop": 4
+    },
+    {
+      "id": "tail-housing",
+      "display": "Tail housing",
+      "aliases": ["tailhousing", "extension housing"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-seals",
+      "display": "Transmission seals",
+      "aliases": [
+        "seals",
+        "seal",
+        "input shaft seal",
+        "output shaft seal",
+        "trans seal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": ["rms"],
+      "pop": 4
+    },
+    {
+      "id": "fill-plug",
+      "display": "Fill plug",
+      "aliases": ["filler plug", "drain plug", "gear oil plug"],
+      "pop": 4
+    },
+    {
+      "id": "breather",
+      "display": "Breather",
+      "aliases": ["transmission vent", "diff breather"],
+      "pop": 4
+    },
+    {
+      "id": "axle-nut",
+      "display": "Axle nut",
+      "aliases": ["axle nuts", "hub nut"],
+      "pop": 4
+    },
+    {
+      "id": "cv-grease",
+      "display": "CV grease",
+      "aliases": ["grease", "axle grease"],
+      "pop": 4
+    },
+    {
+      "id": "lug-studs",
+      "display": "Lug studs",
+      "aliases": ["wheel studs", "lug nuts", "studs"],
+      "pop": 4
+    },
+    {
+      "id": "speed-sensor",
+      "display": "Speed sensor",
+      "aliases": [
+        "vehicle speed sensor",
+        "vss",
+        "speedo gear",
+        "speedometer cable"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "valve-body",
+      "display": "Valve body",
+      "aliases": ["solenoids", "shift solenoid"],
+      "pop": 4,
+      "note": "Automatic cars"
+    },
+    {
+      "id": "transmission-fluid-cooler",
+      "display": "Transmission fluid cooler",
+      "aliases": ["trans cooler", "transmission cooler"],
+      "pop": 4,
+      "note": "Automatic cars"
+    },
+    {
+      "id": "transmission-pan",
+      "display": "Transmission pan",
+      "aliases": ["trans pan", "transmission filter"],
+      "pop": 4,
+      "note": "Automatic cars"
+    },
+    {
+      "id": "paddle-shifters",
+      "display": "Paddle shifters",
+      "aliases": ["paddles"],
+      "pop": 4,
+      "note": "Automatic NC and ND"
+    },
+    {
+      "id": "gear-selector-switch",
+      "display": "Gear selector switch",
+      "aliases": ["inhibitor switch", "automatic shifter", "prnd"],
+      "pop": 4
+    },
+    {
+      "id": "snap-rings",
+      "display": "Snap rings",
+      "aliases": ["snap ring", "circlip", "circlips", "c clip"],
+      "pop": 4
+    },
+    {
+      "id": "shift-hub",
+      "display": "Shift hub",
+      "aliases": ["hub and slider", "synchro hub", "slider", "dog teeth"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-brace",
+      "display": "Transmission brace",
+      "aliases": ["bellhousing brace", "trans brace"],
+      "pop": 5
+    },
+    {
+      "id": "clutch-alignment-dowels",
+      "display": "Clutch alignment dowels",
+      "aliases": ["dowel pins", "dowels"],
+      "pop": 5
+    },
+    {
+      "id": "clutch-pivot",
+      "display": "Clutch pivot",
+      "aliases": ["pivot ball", "clutch fork pivot"],
+      "pop": 5
+    },
+    {
+      "id": "clutch-pedal-bracket",
+      "display": "Clutch pedal bracket",
+      "aliases": ["clutch switch", "clutch interlock switch", "clutch pushrod"],
+      "pop": 5
     }
   ]
 }

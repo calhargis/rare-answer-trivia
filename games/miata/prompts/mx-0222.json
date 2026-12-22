@@ -1,0 +1,1200 @@
+{
+  "id": "mx-0222",
+  "text": "Name something you might smell with the top down in a Miata",
+  "tags": ["smells", "open-top"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": [
+        "exhaust fumes",
+        "car exhaust",
+        "fumes",
+        "car fumes",
+        "tailpipe",
+        "motorcycle exhaust",
+        "other cars"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "fresh-air",
+      "display": "Fresh air",
+      "aliases": ["air", "clean air", "breeze", "wind", "country air"],
+      "pop": 1
+    },
+    {
+      "id": "gasoline",
+      "display": "Gasoline",
+      "aliases": [
+        "gas",
+        "petrol",
+        "fuel",
+        "gas station",
+        "gas fumes",
+        "gass",
+        "gas smell",
+        "smell of gas"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "cut-grass",
+      "display": "Cut grass",
+      "aliases": [
+        "fresh cut grass",
+        "grass",
+        "freshly cut grass",
+        "mowed lawn",
+        "lawn"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "flowers",
+      "display": "Flowers",
+      "aliases": ["flower", "wildflowers", "blossoms", "wisteria"],
+      "pop": 2
+    },
+    {
+      "id": "skunk",
+      "display": "Skunk",
+      "aliases": ["skunks", "dead skunk"],
+      "pop": 2
+    },
+    {
+      "id": "ocean",
+      "display": "Ocean",
+      "aliases": [
+        "sea",
+        "sea air",
+        "salt air",
+        "salt water",
+        "sea breeze",
+        "ocean air",
+        "ocean breeze",
+        "salty air",
+        "saltwater"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": [
+        "petrichor",
+        "wet pavement",
+        "rain coming",
+        "after the rain",
+        "wet road",
+        "rain on pavement",
+        "rain on hot pavement",
+        "rain on asphalt",
+        "wet asphalt"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "pine-trees",
+      "display": "Pine trees",
+      "aliases": [
+        "pine",
+        "pines",
+        "pine forest",
+        "pine needles",
+        "evergreen",
+        "christmas trees",
+        "christmas tree"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "barbecue",
+      "display": "Barbecue",
+      "aliases": [
+        "BBQ",
+        "grill",
+        "grilling",
+        "cookout",
+        "smoked meat",
+        "bbq smoke",
+        "barbeque",
+        "korean bbq",
+        "kbbq"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "burning-rubber",
+      "display": "Burning rubber",
+      "aliases": [
+        "rubber",
+        "tires",
+        "burnt rubber",
+        "burnt tires",
+        "tyres",
+        "burnout"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "manure",
+      "display": "Manure",
+      "aliases": [
+        "cow manure",
+        "cow poop",
+        "cows",
+        "poop",
+        "fertilizer",
+        "horse poop",
+        "horse manure",
+        "dung",
+        "muck"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "food",
+      "display": "Food",
+      "aliases": [
+        "restaurants",
+        "restaurant",
+        "someone cooking",
+        "cooking",
+        "dinner"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "weed",
+      "display": "Weed",
+      "aliases": ["marijuana", "pot", "cannabis", "ganja"],
+      "pop": 2
+    },
+    {
+      "id": "cigarette-smoke",
+      "display": "Cigarette smoke",
+      "aliases": [
+        "cigarettes",
+        "smoke",
+        "cigarette",
+        "smoking",
+        "tobacco",
+        "cigs",
+        "cig smoke"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "oil",
+      "display": "Oil",
+      "aliases": [
+        "burning oil",
+        "motor oil",
+        "engine oil",
+        "hot oil",
+        "oil leak",
+        "burnt oil",
+        "burning motor oil",
+        "burned oil"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "garbage",
+      "display": "Garbage",
+      "aliases": [
+        "trash",
+        "garbage truck",
+        "rubbish",
+        "dumpster",
+        "bin lorry",
+        "landfill",
+        "dump",
+        "trash truck"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "diesel",
+      "display": "Diesel",
+      "aliases": [
+        "diesel fumes",
+        "truck exhaust",
+        "semi truck exhaust",
+        "trucks",
+        "bus fumes",
+        "diesel smoke",
+        "bus",
+        "city bus"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fast-food",
+      "display": "Fast food",
+      "aliases": [
+        "french fries",
+        "fries",
+        "burgers",
+        "McDonalds",
+        "hamburgers",
+        "burger",
+        "fryer",
+        "In-N-Out"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coffee",
+      "display": "Coffee",
+      "aliases": [
+        "coffee shop",
+        "coffee roasting",
+        "starbucks",
+        "roasting coffee"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "trees",
+      "display": "Trees",
+      "aliases": [
+        "forest",
+        "woods",
+        "nature",
+        "outdoors",
+        "redwoods",
+        "redwood trees"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "roadkill",
+      "display": "Roadkill",
+      "aliases": ["dead animal", "dead animals", "dead deer", "road kill"],
+      "pop": 2
+    },
+    {
+      "id": "farm",
+      "display": "Farm",
+      "aliases": [
+        "farms",
+        "farm animals",
+        "barn",
+        "livestock",
+        "farmyard",
+        "dairy farm",
+        "farmland",
+        "farm land"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "campfire",
+      "display": "Campfire",
+      "aliases": [
+        "bonfire",
+        "wood smoke",
+        "wood fire",
+        "fire",
+        "fireplace",
+        "firewood",
+        "burning wood",
+        "chimney smoke",
+        "fire pit"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "burning-leaves",
+      "display": "Burning leaves",
+      "aliases": [
+        "leaf burning",
+        "leaves",
+        "brush fire",
+        "fallen leaves",
+        "autumn leaves"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wildfire-smoke",
+      "display": "Wildfire smoke",
+      "aliases": ["forest fire", "wildfire"],
+      "pop": 3
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": [
+        "sun cream",
+        "suncream",
+        "sun lotion",
+        "coconut",
+        "tanning lotion",
+        "coconut sunscreen",
+        "suntan lotion",
+        "tanning oil",
+        "sun tan lotion"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "beach",
+      "display": "Beach",
+      "aliases": ["sand", "beach air"],
+      "pop": 3
+    },
+    {
+      "id": "seaweed",
+      "display": "Seaweed",
+      "aliases": ["low tide", "fish", "fishy smell", "harbor", "fishing boats"],
+      "pop": 3
+    },
+    {
+      "id": "hay",
+      "display": "Hay",
+      "aliases": ["fresh hay", "straw", "hay fields", "cut hay", "alfalfa"],
+      "pop": 3
+    },
+    {
+      "id": "hot-asphalt",
+      "display": "Hot asphalt",
+      "aliases": [
+        "asphalt",
+        "tar",
+        "fresh asphalt",
+        "hot pavement",
+        "fresh tar",
+        "road",
+        "new road",
+        "roadworks",
+        "paving",
+        "hot air"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "burning-clutch",
+      "display": "Burning clutch",
+      "aliases": ["clutch", "burnt clutch"],
+      "pop": 3
+    },
+    {
+      "id": "hot-brakes",
+      "display": "Hot brakes",
+      "aliases": [
+        "brakes",
+        "brake dust",
+        "brake pads",
+        "burning brakes",
+        "burnt brakes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze", "sweet coolant", "burning coolant"],
+      "pop": 3
+    },
+    {
+      "id": "leather",
+      "display": "Leather",
+      "aliases": ["leather seats", "seats", "leather interior"],
+      "pop": 3
+    },
+    {
+      "id": "perfume",
+      "display": "Perfume",
+      "aliases": ["cologne", "aftershave", "body spray", "deodorant"],
+      "pop": 3
+    },
+    {
+      "id": "air-freshener",
+      "display": "Air freshener",
+      "aliases": [
+        "car freshener",
+        "little trees",
+        "black ice",
+        "new car smell",
+        "new car",
+        "vanilla"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lavender",
+      "display": "Lavender",
+      "aliases": ["lavender fields"],
+      "pop": 3
+    },
+    {
+      "id": "roses",
+      "display": "Roses",
+      "aliases": ["rose"],
+      "pop": 3
+    },
+    {
+      "id": "honeysuckle",
+      "display": "Honeysuckle",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "jasmine",
+      "display": "Jasmine",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lilacs",
+      "display": "Lilacs",
+      "aliases": ["lilac"],
+      "pop": 3
+    },
+    {
+      "id": "cherry-blossoms",
+      "display": "Cherry blossoms",
+      "aliases": ["cherry blossom", "magnolia", "magnolias"],
+      "pop": 3
+    },
+    {
+      "id": "orange-blossoms",
+      "display": "Orange blossoms",
+      "aliases": [
+        "orange blossom",
+        "orange groves",
+        "citrus",
+        "oranges",
+        "lemons",
+        "orange trees",
+        "lemon trees"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "eucalyptus",
+      "display": "Eucalyptus",
+      "aliases": ["eucalyptus trees", "gum trees"],
+      "pop": 3
+    },
+    {
+      "id": "bakery",
+      "display": "Bakery",
+      "aliases": [
+        "fresh bread",
+        "bread",
+        "baking bread",
+        "baked goods",
+        "cookies"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "donuts",
+      "display": "Donuts",
+      "aliases": ["doughnuts", "donut shop", "krispy kreme", "dunkin"],
+      "pop": 3
+    },
+    {
+      "id": "pizza",
+      "display": "Pizza",
+      "aliases": ["pizza place", "pizzeria"],
+      "pop": 3
+    },
+    {
+      "id": "fried-chicken",
+      "display": "Fried chicken",
+      "aliases": [
+        "KFC",
+        "chicken",
+        "Chick-fil-A",
+        "popeyes",
+        "fried food",
+        "kfc chicken"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tacos",
+      "display": "Tacos",
+      "aliases": ["taco truck", "Mexican food", "food truck", "taco bell"],
+      "pop": 3
+    },
+    {
+      "id": "bacon",
+      "display": "Bacon",
+      "aliases": ["breakfast", "bacon cooking"],
+      "pop": 3
+    },
+    {
+      "id": "curry",
+      "display": "Curry",
+      "aliases": [
+        "Indian food",
+        "Chinese food",
+        "spices",
+        "ramen",
+        "asian food"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "garlic",
+      "display": "Garlic",
+      "aliases": ["garlic fields", "garlic bread", "Gilroy garlic"],
+      "pop": 3
+    },
+    {
+      "id": "onions",
+      "display": "Onions",
+      "aliases": ["onion", "onion fields"],
+      "pop": 3
+    },
+    {
+      "id": "sewage",
+      "display": "Sewage",
+      "aliases": [
+        "sewer",
+        "sewage plant",
+        "sewer gas",
+        "drains",
+        "septic tank",
+        "porta potty"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fart",
+      "display": "Fart",
+      "aliases": ["farts", "passenger farting", "passengers fart"],
+      "pop": 3
+    },
+    {
+      "id": "body-odor",
+      "display": "Body odor",
+      "aliases": [
+        "sweat",
+        "BO",
+        "sweaty passenger",
+        "armpits",
+        "body odour",
+        "yourself"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vape",
+      "display": "Vape",
+      "aliases": [
+        "vape smoke",
+        "vape cloud",
+        "vaping",
+        "fruity vape",
+        "somebody vaping",
+        "someone vaping",
+        "vaper",
+        "vape juice"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cigar",
+      "display": "Cigar",
+      "aliases": ["cigars", "cigar smoke", "pipe tobacco"],
+      "pop": 3
+    },
+    {
+      "id": "pigs",
+      "display": "Pigs",
+      "aliases": ["pig farm", "hog farm", "pig manure"],
+      "pop": 3
+    },
+    {
+      "id": "chicken-farm",
+      "display": "Chicken farm",
+      "aliases": ["chicken coop", "chicken houses", "poultry farm", "chickens"],
+      "pop": 3
+    },
+    {
+      "id": "horses",
+      "display": "Horses",
+      "aliases": ["horse", "stable", "stables"],
+      "pop": 3
+    },
+    {
+      "id": "dirt",
+      "display": "Dirt",
+      "aliases": ["earth", "soil", "mud", "dust", "wet earth", "wet dirt"],
+      "pop": 3
+    },
+    {
+      "id": "lake",
+      "display": "Lake",
+      "aliases": ["lake water", "river", "pond", "water", "creek"],
+      "pop": 3
+    },
+    {
+      "id": "swamp",
+      "display": "Swamp",
+      "aliases": [
+        "marsh",
+        "bog",
+        "algae",
+        "stagnant water",
+        "swamp water",
+        "swampy water"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "laundry",
+      "display": "Laundry",
+      "aliases": [
+        "dryer sheets",
+        "laundry detergent",
+        "fabric softener",
+        "clean laundry",
+        "dryer vent"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "summer",
+      "display": "Summer",
+      "aliases": [
+        "summer air",
+        "sunshine",
+        "warm air",
+        "sun",
+        "heat",
+        "summer rain"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "snow",
+      "display": "Snow",
+      "aliases": ["cold air", "winter air", "winter", "crisp air", "cold"],
+      "pop": 3
+    },
+    {
+      "id": "spring",
+      "display": "Spring",
+      "aliases": ["springtime", "spring flowers", "spring air", "pollen"],
+      "pop": 3
+    },
+    {
+      "id": "freedom",
+      "display": "Freedom",
+      "aliases": ["happiness", "joy", "adventure", "success"],
+      "pop": 3
+    },
+    {
+      "id": "pollution",
+      "display": "Pollution",
+      "aliases": ["smog", "city", "city air", "traffic", "bad air"],
+      "pop": 3
+    },
+    {
+      "id": "factory",
+      "display": "Factory",
+      "aliases": [
+        "factories",
+        "refinery",
+        "oil refinery",
+        "paper mill",
+        "chemical plant",
+        "industrial smell"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "popcorn",
+      "display": "Popcorn",
+      "aliases": ["kettle corn", "movie theater"],
+      "pop": 3
+    },
+    {
+      "id": "hot-dogs",
+      "display": "Hot dogs",
+      "aliases": ["hot dog", "hot dog stand"],
+      "pop": 3
+    },
+    {
+      "id": "steak",
+      "display": "Steak",
+      "aliases": ["steakhouse", "meat", "burning meat", "grilled meat"],
+      "pop": 3
+    },
+    {
+      "id": "mountain-air",
+      "display": "Mountain air",
+      "aliases": ["mountain breeze", "mountains"],
+      "pop": 3
+    },
+    {
+      "id": "fresh-paint",
+      "display": "Fresh paint",
+      "aliases": ["paint", "paint fumes", "spray paint"],
+      "pop": 3
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["rotten eggs", "sulfur", "cat converter", "egg", "sulphur"],
+      "pop": 3
+    },
+    {
+      "id": "brewery",
+      "display": "Brewery",
+      "aliases": ["hops", "malt", "beer", "brewing"],
+      "pop": 4
+    },
+    {
+      "id": "winery",
+      "display": "Winery",
+      "aliases": ["grapes", "wine", "vineyard", "vineyards", "crushed grapes"],
+      "pop": 4
+    },
+    {
+      "id": "distillery",
+      "display": "Distillery",
+      "aliases": ["whiskey", "mash"],
+      "pop": 4
+    },
+    {
+      "id": "chocolate-factory",
+      "display": "Chocolate factory",
+      "aliases": ["chocolate", "Hershey"],
+      "pop": 4
+    },
+    {
+      "id": "ice-cream-shop",
+      "display": "Ice cream shop",
+      "aliases": ["ice cream", "waffle cones", "waffle cone"],
+      "pop": 4
+    },
+    {
+      "id": "cotton-candy",
+      "display": "Cotton candy",
+      "aliases": [
+        "county fair",
+        "state fair",
+        "fairground",
+        "carnival",
+        "funnel cake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cinnamon",
+      "display": "Cinnamon",
+      "aliases": ["cinnamon rolls", "Cinnabon", "pumpkin spice"],
+      "pop": 4
+    },
+    {
+      "id": "apple-orchard",
+      "display": "Apple orchard",
+      "aliases": ["apples", "apple cider", "cider"],
+      "pop": 4
+    },
+    {
+      "id": "peaches",
+      "display": "Peaches",
+      "aliases": [
+        "peach orchard",
+        "fruit",
+        "strawberries",
+        "strawberry fields",
+        "strawberry"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "corn-field",
+      "display": "Corn field",
+      "aliases": ["corn", "cornfields", "corn fields", "fields", "crops"],
+      "pop": 4
+    },
+    {
+      "id": "cedar",
+      "display": "Cedar",
+      "aliases": ["cedar trees", "juniper"],
+      "pop": 4
+    },
+    {
+      "id": "sagebrush",
+      "display": "Sagebrush",
+      "aliases": ["sage", "desert", "creosote", "creosote bush", "desert rain"],
+      "pop": 4
+    },
+    {
+      "id": "wild-garlic",
+      "display": "Wild garlic",
+      "aliases": ["ramps", "wild onions"],
+      "pop": 4
+    },
+    {
+      "id": "mint",
+      "display": "Mint",
+      "aliases": ["mint fields", "peppermint", "mint farm"],
+      "pop": 4
+    },
+    {
+      "id": "rosemary",
+      "display": "Rosemary",
+      "aliases": ["herbs", "basil", "thyme"],
+      "pop": 4
+    },
+    {
+      "id": "lilies",
+      "display": "Lilies",
+      "aliases": ["lily", "hyacinth", "tulips"],
+      "pop": 4
+    },
+    {
+      "id": "gardenia",
+      "display": "Gardenia",
+      "aliases": ["gardenias", "plumeria", "frangipani"],
+      "pop": 4
+    },
+    {
+      "id": "linden-trees",
+      "display": "Linden trees",
+      "aliases": ["lime trees", "linden"],
+      "pop": 4
+    },
+    {
+      "id": "bradford-pears",
+      "display": "Bradford pears",
+      "aliases": ["bradford pear", "pear trees", "callery pear"],
+      "pop": 4
+    },
+    {
+      "id": "wet-dog",
+      "display": "Wet dog",
+      "aliases": ["dog", "dogs", "dog breath", "dog smell"],
+      "pop": 4
+    },
+    {
+      "id": "cat-pee",
+      "display": "Cat pee",
+      "aliases": ["pee", "urine"],
+      "pop": 4
+    },
+    {
+      "id": "mold",
+      "display": "Mold",
+      "aliases": [
+        "mildew",
+        "musty",
+        "mildewed soft top",
+        "musty carpet",
+        "damp",
+        "mould",
+        "wet carpet",
+        "old car smell",
+        "old car",
+        "old carpet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wet-soft-top",
+      "display": "Wet soft top",
+      "aliases": ["vinyl", "canvas top", "soft top"],
+      "pop": 4
+    },
+    {
+      "id": "sawdust",
+      "display": "Sawdust",
+      "aliases": [
+        "lumber",
+        "sawmill",
+        "wood chips",
+        "mulch",
+        "fresh cut wood",
+        "lumber yard"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fireworks",
+      "display": "Fireworks",
+      "aliases": ["gunpowder", "firecrackers"],
+      "pop": 4
+    },
+    {
+      "id": "chlorine",
+      "display": "Chlorine",
+      "aliases": ["swimming pool", "pool", "hotel pool"],
+      "pop": 4
+    },
+    {
+      "id": "car-wash",
+      "display": "Car wash",
+      "aliases": ["car wash soap", "car wax", "soap", "wax"],
+      "pop": 4
+    },
+    {
+      "id": "wd-40",
+      "display": "WD-40",
+      "aliases": ["degreaser", "brake cleaner"],
+      "pop": 4
+    },
+    {
+      "id": "race-fuel",
+      "display": "Race fuel",
+      "aliases": [
+        "E85",
+        "ethanol",
+        "two stroke",
+        "nitro",
+        "2 stroke",
+        "race gas",
+        "racing gas"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "transmission-fluid",
+      "display": "Transmission fluid",
+      "aliases": ["gear oil", "differential fluid"],
+      "pop": 4
+    },
+    {
+      "id": "electrical-burning",
+      "display": "Electrical burning",
+      "aliases": [
+        "burning wires",
+        "burning plastic",
+        "electrical fire",
+        "burnt plastic",
+        "something burning",
+        "burning smell",
+        "burning wire"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "overheated-engine",
+      "display": "Overheated engine",
+      "aliases": [
+        "hot engine",
+        "engine",
+        "engine bay",
+        "hot metal",
+        "engine heat",
+        "overheating"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "unburnt-fuel",
+      "display": "Unburnt fuel",
+      "aliases": ["running rich", "rich exhaust"],
+      "pop": 4
+    },
+    {
+      "id": "leaf-blower-exhaust",
+      "display": "Leaf blower exhaust",
+      "aliases": ["lawn mower", "lawnmower", "lawn mower exhaust"],
+      "pop": 4
+    },
+    {
+      "id": "bug-spray",
+      "display": "Bug spray",
+      "aliases": [
+        "insect repellent",
+        "citronella",
+        "pesticide",
+        "pesticides",
+        "crop dusting"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hairspray",
+      "display": "Hairspray",
+      "aliases": ["shampoo", "hair gel", "hair products"],
+      "pop": 4
+    },
+    {
+      "id": "mint-gum",
+      "display": "Mint gum",
+      "aliases": ["gum", "chewing gum"],
+      "pop": 4
+    },
+    {
+      "id": "old-food-in-the-car",
+      "display": "Old food in the car",
+      "aliases": ["old french fries", "old food", "leftovers", "takeout"],
+      "pop": 4
+    },
+    {
+      "id": "fish-and-chips",
+      "display": "Fish and chips",
+      "aliases": ["fish market", "seafood", "crab shack", "seafood restaurant"],
+      "pop": 4
+    },
+    {
+      "id": "teriyaki",
+      "display": "Teriyaki",
+      "aliases": ["sushi", "yakitori", "hibachi"],
+      "pop": 4
+    },
+    {
+      "id": "kebab",
+      "display": "Kebab",
+      "aliases": ["kebabs", "shawarma", "gyros", "gyro"],
+      "pop": 4
+    },
+    {
+      "id": "waffle-house",
+      "display": "Waffle House",
+      "aliases": ["waffles", "pancakes", "IHOP", "syrup"],
+      "pop": 4
+    },
+    {
+      "id": "smokehouse",
+      "display": "Smokehouse",
+      "aliases": ["smoker", "brisket", "hickory smoke", "ribs"],
+      "pop": 4
+    },
+    {
+      "id": "slaughterhouse",
+      "display": "Slaughterhouse",
+      "aliases": [
+        "feedlot",
+        "meat packing plant",
+        "cattle feedlot",
+        "stockyard"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "compost",
+      "display": "Compost",
+      "aliases": ["silage", "rotting vegetables", "rotten fruit"],
+      "pop": 4
+    },
+    {
+      "id": "goats",
+      "display": "Goats",
+      "aliases": ["sheep", "llamas"],
+      "pop": 4
+    },
+    {
+      "id": "sugar-beet-factory",
+      "display": "Sugar beet factory",
+      "aliases": ["sugar factory", "molasses"],
+      "pop": 4
+    },
+    {
+      "id": "dog-food-factory",
+      "display": "Dog food factory",
+      "aliases": ["pet food factory", "cereal factory"],
+      "pop": 4
+    },
+    {
+      "id": "tire-shop",
+      "display": "Tire shop",
+      "aliases": ["auto shop", "garage", "mechanic shop"],
+      "pop": 4
+    },
+    {
+      "id": "ozone",
+      "display": "Ozone",
+      "aliases": [
+        "thunderstorm",
+        "storm",
+        "lightning",
+        "storm coming",
+        "before a storm"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fog",
+      "display": "Fog",
+      "aliases": ["morning dew", "dew", "morning air", "mist"],
+      "pop": 4
+    },
+    {
+      "id": "night-air",
+      "display": "Night air",
+      "aliases": ["evening air"],
+      "pop": 4
+    },
+    {
+      "id": "moss",
+      "display": "Moss",
+      "aliases": ["ferns", "mushrooms", "damp forest"],
+      "pop": 4
+    },
+    {
+      "id": "incense",
+      "display": "Incense",
+      "aliases": ["patchouli", "church"],
+      "pop": 4
+    },
+    {
+      "id": "candle-shop",
+      "display": "Candle shop",
+      "aliases": ["candles", "scented candles", "Bath and Body Works"],
+      "pop": 4
+    },
+    {
+      "id": "ferry-fumes",
+      "display": "Ferry fumes",
+      "aliases": ["boat fuel", "boats", "marina"],
+      "pop": 4
+    },
+    {
+      "id": "hot-springs",
+      "display": "Hot springs",
+      "aliases": ["geysers", "geyser", "yellowstone"],
+      "pop": 4
+    },
+    {
+      "id": "train-smoke",
+      "display": "Train smoke",
+      "aliases": ["steam train", "coal", "coal smoke"],
+      "pop": 4
+    },
+    {
+      "id": "airport",
+      "display": "Airport",
+      "aliases": ["jet fuel"],
+      "pop": 4
+    },
+    {
+      "id": "autumn",
+      "display": "Autumn",
+      "aliases": ["fall", "fall air", "autumn air", "fall leaves"],
+      "pop": 4
+    },
+    {
+      "id": "candy",
+      "display": "Candy",
+      "aliases": ["candy factory", "candy store", "bubble gum"],
+      "pop": 4
+    },
+    {
+      "id": "cheese",
+      "display": "Cheese",
+      "aliases": ["cheese factory"],
+      "pop": 5
+    },
+    {
+      "id": "hot-plastic",
+      "display": "Hot plastic",
+      "aliases": ["plastic", "melted plastic", "hot dashboard"],
+      "pop": 4
+    }
+  ]
+}

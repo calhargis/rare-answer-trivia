@@ -1,375 +1,555 @@
 {
   "id": "od-0059",
   "text": "Name a US city where One Direction played a concert",
-  "tags": ["cities", "usa"],
+  "tags": ["tour-places", "cities", "usa"],
   "answers": [
     {
       "id": "new-york-city",
       "display": "New York City",
-      "aliases": ["New York", "NYC", "Manhattan"],
+      "aliases": [
+        "New York",
+        "NYC",
+        "Manhattan",
+        "The Big Apple",
+        "NY",
+        "New York New York",
+        "Midtown Manhattan",
+        "Madison Square Garden",
+        "MSG",
+        "New York City New York",
+        "New York City NY"
+      ],
       "pop": 1,
       "note": "Beacon Theatre 2012; Madison Square Garden 2012"
     },
     {
       "id": "los-angeles",
       "display": "Los Angeles",
-      "aliases": ["LA"],
+      "aliases": [
+        "LA",
+        "City of Angels",
+        "Hollywood",
+        "Universal City",
+        "LA California",
+        "Downtown LA",
+        "Los Angeles California",
+        "Staples Center",
+        "Los Angeles CA",
+        "Los Angeles Cali"
+      ],
       "pop": 1
     },
     {
       "id": "chicago",
       "display": "Chicago",
-      "aliases": [],
+      "aliases": [
+        "The Windy City",
+        "Chitown",
+        "Chicago Illinois",
+        "Chi Town",
+        "Soldier Field",
+        "Chicago IL"
+      ],
       "pop": 1
     },
     {
       "id": "miami",
       "display": "Miami",
-      "aliases": [],
+      "aliases": ["Miami Florida", "Miami Beach", "Miami FL"],
       "pop": 2
     },
     {
       "id": "philadelphia",
       "display": "Philadelphia",
-      "aliases": ["Philly"],
+      "aliases": [
+        "Philly",
+        "City of Brotherly Love",
+        "Philadelphia Pennsylvania",
+        "Phila",
+        "Philadelphia PA"
+      ],
       "pop": 2
     },
     {
       "id": "detroit",
       "display": "Detroit",
-      "aliases": [],
+      "aliases": ["Motor City", "Detroit Michigan", "Detroit MI"],
       "pop": 2
     },
     {
       "id": "atlanta",
       "display": "Atlanta",
-      "aliases": [],
+      "aliases": ["ATL", "Hotlanta", "Atlanta Georgia", "Atlanta GA"],
       "pop": 2
     },
     {
       "id": "dallas",
       "display": "Dallas",
-      "aliases": [],
+      "aliases": [
+        "Dallas Texas",
+        "Big D",
+        "DFW",
+        "Dallas Fort Worth",
+        "Dallas TX"
+      ],
       "pop": 2
     },
     {
       "id": "houston",
       "display": "Houston",
-      "aliases": [],
+      "aliases": ["H-Town", "Houston Texas", "Houston TX"],
       "pop": 2
     },
     {
       "id": "nashville",
       "display": "Nashville",
-      "aliases": [],
+      "aliases": ["Music City", "Nashville Tennessee", "Nashville TN"],
       "pop": 2
     },
     {
       "id": "seattle",
       "display": "Seattle",
-      "aliases": [],
+      "aliases": ["Emerald City", "Seattle Washington", "Seattle WA"],
       "pop": 2
     },
     {
       "id": "san-diego",
       "display": "San Diego",
-      "aliases": [],
+      "aliases": ["San Diego California", "San Diego CA"],
       "pop": 2
     },
     {
       "id": "las-vegas",
       "display": "Las Vegas",
-      "aliases": ["Vegas"],
+      "aliases": [
+        "Vegas",
+        "Sin City",
+        "Paradise",
+        "Las Vegas Nevada",
+        "Paradise Nevada",
+        "Las Vegas NV"
+      ],
       "pop": 2
     },
     {
       "id": "phoenix",
       "display": "Phoenix",
-      "aliases": [],
+      "aliases": ["Phoenix Arizona", "Phoenix AZ"],
       "pop": 2
+    },
+    {
+      "id": "washington-d-c",
+      "display": "Washington, D.C.",
+      "aliases": [
+        "DC",
+        "Washington",
+        "District of Columbia",
+        "The nation's capital"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "orlando",
+      "display": "Orlando",
+      "aliases": ["Orlando Florida", "Orlando FL"],
+      "pop": 2
+    },
+    {
+      "id": "santa-clara",
+      "display": "Santa Clara",
+      "aliases": [
+        "San Francisco",
+        "Bay Area",
+        "San Fran",
+        "SF",
+        "Levi's Stadium",
+        "Santa Clara California",
+        "Santa Clara CA"
+      ],
+      "pop": 2,
+      "note": "Levi's Stadium, 2015"
+    },
+    {
+      "id": "east-rutherford",
+      "display": "East Rutherford",
+      "aliases": [
+        "New Jersey",
+        "Meadowlands",
+        "Newark",
+        "Rutherford",
+        "MetLife",
+        "MetLife Stadium",
+        "NJ",
+        "Jersey",
+        "East Rutherford New Jersey",
+        "East Rutherford NJ"
+      ],
+      "pop": 2,
+      "note": "MetLife Stadium and Izod Center"
+    },
+    {
+      "id": "boston",
+      "display": "Boston",
+      "aliases": [
+        "Beantown",
+        "Boston Massachusetts",
+        "Bean Town",
+        "Boston MA",
+        "Boston Mass"
+      ],
+      "pop": 2,
+      "note": "Agganis Arena, 2012, opening for Big Time Rush; also plays near Boston at Foxborough"
     },
     {
       "id": "denver",
       "display": "Denver",
-      "aliases": [],
+      "aliases": ["Mile High City", "Denver Colorado", "Denver CO"],
       "pop": 3
     },
     {
       "id": "minneapolis",
       "display": "Minneapolis",
-      "aliases": [],
+      "aliases": [
+        "Twin Cities",
+        "Minneapolis Saint Paul",
+        "Minneapolis Minnesota",
+        "Minneapolis MN"
+      ],
       "pop": 3
     },
     {
       "id": "kansas-city",
       "display": "Kansas City",
-      "aliases": [],
+      "aliases": ["KC", "Kansas City Missouri", "Kansas City MO"],
       "pop": 3
     },
     {
       "id": "pittsburgh",
       "display": "Pittsburgh",
-      "aliases": [],
+      "aliases": [
+        "Steel City",
+        "Pitt",
+        "Pittsburgh Pennsylvania",
+        "Pittsburgh PA"
+      ],
       "pop": 3
-    },
-    {
-      "id": "washington-d-c",
-      "display": "Washington, D.C.",
-      "aliases": ["DC"],
-      "pop": 2
     },
     {
       "id": "baltimore",
       "display": "Baltimore",
-      "aliases": [],
+      "aliases": ["B-more", "Baltimore Maryland", "Baltimore MD"],
       "pop": 3
     },
     {
       "id": "indianapolis",
       "display": "Indianapolis",
-      "aliases": [],
+      "aliases": ["Indy", "Indianapolis Indiana", "Indianapolis IN"],
       "pop": 3
     },
     {
       "id": "columbus",
       "display": "Columbus",
-      "aliases": [],
+      "aliases": ["Columbus Ohio", "Columbus OH"],
       "pop": 3
     },
     {
       "id": "cleveland",
       "display": "Cleveland",
-      "aliases": [],
+      "aliases": ["Cleveland Ohio", "Cleveland OH"],
       "pop": 3
     },
     {
       "id": "milwaukee",
       "display": "Milwaukee",
-      "aliases": [],
+      "aliases": ["Milwaukee Wisconsin", "Milwaukee WI"],
       "pop": 3
     },
     {
       "id": "tampa",
       "display": "Tampa",
-      "aliases": [],
+      "aliases": ["Tampa Bay", "Tampa Florida", "Tampa FL"],
       "pop": 3
-    },
-    {
-      "id": "orlando",
-      "display": "Orlando",
-      "aliases": [],
-      "pop": 2
     },
     {
       "id": "charlotte",
       "display": "Charlotte",
-      "aliases": [],
+      "aliases": ["Queen City", "Charlotte North Carolina", "Charlotte NC"],
       "pop": 3
-    },
-    {
-      "id": "raleigh",
-      "display": "Raleigh",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "louisville",
-      "display": "Louisville",
-      "aliases": [],
-      "pop": 4
     },
     {
       "id": "st-louis",
       "display": "St. Louis",
-      "aliases": ["Saint Louis"],
+      "aliases": ["Saint Louis", "STL", "St Louis Missouri", "St. Louis MO"],
       "pop": 3
     },
     {
       "id": "new-orleans",
       "display": "New Orleans",
-      "aliases": [],
+      "aliases": [
+        "NOLA",
+        "The Big Easy",
+        "New Orleans Louisiana",
+        "New Orleans LA"
+      ],
       "pop": 3
     },
     {
       "id": "san-antonio",
       "display": "San Antonio",
-      "aliases": [],
+      "aliases": ["Alamo City", "San Antonio Texas", "San Antonio TX"],
       "pop": 3
+    },
+    {
+      "id": "san-jose",
+      "display": "San Jose",
+      "aliases": [
+        "Silicon Valley",
+        "San Jose California",
+        "San Jose CA",
+        "San Hose"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pasadena",
+      "display": "Pasadena",
+      "aliases": ["Rose Bowl", "Pasadena California", "Pasadena CA"],
+      "pop": 3,
+      "note": "Rose Bowl, 2014"
+    },
+    {
+      "id": "foxborough",
+      "display": "Foxborough",
+      "aliases": [
+        "Foxboro",
+        "Foxborough Massachusetts",
+        "Gillette Stadium",
+        "Gillette",
+        "Foxborough MA"
+      ],
+      "pop": 3,
+      "note": "Gillette Stadium"
+    },
+    {
+      "id": "west-valley-city",
+      "display": "West Valley City",
+      "aliases": [
+        "Salt Lake City",
+        "Salt Lake",
+        "SLC",
+        "Utah",
+        "West Valley",
+        "Salt Lake City Utah",
+        "West Valley City Utah",
+        "West Valley City UT"
+      ],
+      "pop": 3,
+      "note": "Maverik Center, 2013"
+    },
+    {
+      "id": "orchard-park",
+      "display": "Orchard Park",
+      "aliases": [
+        "Buffalo",
+        "Buffalo New York",
+        "Buffalo NY",
+        "Orchard Park New York",
+        "Orchard Park NY"
+      ],
+      "pop": 3,
+      "note": "Ralph Wilson Stadium, 2015"
+    },
+    {
+      "id": "raleigh",
+      "display": "Raleigh",
+      "aliases": ["Raleigh North Carolina", "Raleigh NC"],
+      "pop": 4
+    },
+    {
+      "id": "louisville",
+      "display": "Louisville",
+      "aliases": ["Louisville Kentucky", "Derby City", "Louisville KY"],
+      "pop": 4
     },
     {
       "id": "el-paso",
       "display": "El Paso",
-      "aliases": [],
+      "aliases": ["El Paso Texas", "El Paso TX"],
       "pop": 4
     },
     {
       "id": "tulsa",
       "display": "Tulsa",
-      "aliases": [],
+      "aliases": ["Tulsa Oklahoma", "Tulsa OK"],
       "pop": 4
-    },
-    {
-      "id": "san-jose",
-      "display": "San Jose",
-      "aliases": [],
-      "pop": 3
     },
     {
       "id": "oakland",
       "display": "Oakland",
-      "aliases": [],
+      "aliases": ["East Bay", "Oakland California", "Oakland CA"],
       "pop": 4
-    },
-    {
-      "id": "santa-clara",
-      "display": "Santa Clara",
-      "aliases": [],
-      "pop": 4,
-      "note": "Levi's Stadium, 2015"
-    },
-    {
-      "id": "pasadena",
-      "display": "Pasadena",
-      "aliases": [],
-      "pop": 3,
-      "note": "Rose Bowl, 2014"
     },
     {
       "id": "anaheim",
       "display": "Anaheim",
-      "aliases": [],
+      "aliases": ["Anaheim California", "Anaheim CA"],
       "pop": 4
-    },
-    {
-      "id": "chula-vista",
-      "display": "Chula Vista",
-      "aliases": [],
-      "pop": 5
     },
     {
       "id": "glendale",
       "display": "Glendale",
-      "aliases": [],
+      "aliases": ["Glendale Arizona", "Glendale AZ"],
       "pop": 4,
       "note": "University of Phoenix Stadium, 2014"
     },
     {
       "id": "arlington",
       "display": "Arlington",
-      "aliases": [],
+      "aliases": ["Arlington Texas", "Fort Worth", "Arlington TX"],
       "pop": 4,
       "note": "AT&T Stadium, 2014"
     },
     {
-      "id": "the-woodlands",
-      "display": "The Woodlands",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "duluth",
-      "display": "Duluth",
-      "aliases": [],
-      "pop": 5,
-      "note": "Arena at Gwinnett Center, 2012"
-    },
-    {
       "id": "sunrise",
       "display": "Sunrise",
-      "aliases": [],
+      "aliases": [
+        "Fort Lauderdale",
+        "Ft Lauderdale",
+        "Sunrise Florida",
+        "Sunrise FL",
+        "Fort Lauderdale Florida"
+      ],
       "pop": 4
     },
     {
       "id": "miami-gardens",
       "display": "Miami Gardens",
-      "aliases": [],
+      "aliases": [
+        "Hard Rock Stadium",
+        "Sun Life Stadium",
+        "Miami Gardens Florida",
+        "Miami Gardens FL"
+      ],
       "pop": 4,
       "note": "Sun Life Stadium, 2014"
     },
     {
-      "id": "foxborough",
-      "display": "Foxborough",
-      "aliases": ["Foxboro", "Boston"],
-      "pop": 2,
-      "note": "Gillette Stadium"
+      "id": "hershey",
+      "display": "Hershey",
+      "aliases": [
+        "Hersheypark",
+        "Hershey Pennsylvania",
+        "Chocolate Town",
+        "Hershey PA"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chula-vista",
+      "display": "Chula Vista",
+      "aliases": ["Chula Vista California", "Chula Vista CA"],
+      "pop": 5
+    },
+    {
+      "id": "the-woodlands",
+      "display": "The Woodlands",
+      "aliases": ["Woodlands Texas", "The Woodlands TX"],
+      "pop": 5
+    },
+    {
+      "id": "duluth",
+      "display": "Duluth",
+      "aliases": ["Gwinnett", "Duluth Georgia", "Duluth GA"],
+      "pop": 5,
+      "note": "Arena at Gwinnett Center, 2012"
     },
     {
       "id": "mansfield",
       "display": "Mansfield",
-      "aliases": [],
+      "aliases": ["Great Woods", "Mansfield Massachusetts", "Mansfield MA"],
       "pop": 5,
       "note": "Comcast Center, 2013"
     },
     {
-      "id": "east-rutherford",
-      "display": "East Rutherford",
-      "aliases": ["New Jersey"],
-      "pop": 3,
-      "note": "MetLife Stadium and Izod Center"
-    },
-    {
       "id": "wantagh",
       "display": "Wantagh",
-      "aliases": ["Jones Beach"],
+      "aliases": [
+        "Jones Beach",
+        "Long Island",
+        "Jones Beach State Park",
+        "Wantagh New York",
+        "Wantagh NY"
+      ],
       "pop": 5,
       "note": "Jones Beach Theater, 2013"
     },
     {
-      "id": "hershey",
-      "display": "Hershey",
-      "aliases": ["Hersheypark"],
-      "pop": 4
-    },
-    {
       "id": "auburn-hills",
       "display": "Auburn Hills",
-      "aliases": [],
+      "aliases": ["Auburn Hills Michigan", "Auburn Hills MI"],
       "pop": 5
     },
     {
       "id": "rosemont",
       "display": "Rosemont",
-      "aliases": [],
+      "aliases": ["Rosemont Illinois", "Rosemont IL"],
       "pop": 5
     },
     {
       "id": "tinley-park",
       "display": "Tinley Park",
-      "aliases": [],
+      "aliases": ["Tinley Park Illinois", "Tinley Park IL"],
       "pop": 5
-    },
-    {
-      "id": "west-valley-city",
-      "display": "West Valley City",
-      "aliases": ["Salt Lake City"],
-      "pop": 5,
-      "note": "Maverik Center, 2013"
     },
     {
       "id": "uncasville",
       "display": "Uncasville",
-      "aliases": [],
+      "aliases": [
+        "Mohegan Sun",
+        "Connecticut",
+        "Uncasville Connecticut",
+        "Uncasville CT"
+      ],
       "pop": 5,
       "note": "Mohegan Sun Arena, 2012"
     },
     {
       "id": "fairfax",
       "display": "Fairfax",
-      "aliases": [],
+      "aliases": ["Fairfax Virginia", "Fairfax VA", "Northern Virginia"],
       "pop": 5
     },
     {
       "id": "camden",
       "display": "Camden",
-      "aliases": [],
+      "aliases": ["Camden New Jersey", "Camden NJ"],
       "pop": 5
     },
     {
-      "id": "orchard-park",
-      "display": "Orchard Park",
-      "aliases": ["Buffalo"],
-      "pop": 4,
-      "note": "Ralph Wilson Stadium, 2015"
+      "id": "albany",
+      "display": "Albany",
+      "aliases": ["Albany New York", "Albany NY"],
+      "pop": 5,
+      "note": "Palace Theatre, 2012, opening for Big Time Rush"
+    },
+    {
+      "id": "ledyard",
+      "display": "Ledyard",
+      "aliases": [
+        "Mashantucket",
+        "Foxwoods",
+        "Ledyard Connecticut",
+        "Ledyard CT"
+      ],
+      "pop": 5,
+      "note": "MGM Grand Theater at Foxwoods, 2012, opening for Big Time Rush"
+    },
+    {
+      "id": "durham",
+      "display": "Durham",
+      "aliases": ["Durham North Carolina", "Durham NC"],
+      "pop": 5,
+      "note": "Durham Performing Arts Center, 2012, opening for Big Time Rush"
     }
   ]
 }

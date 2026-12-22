@@ -1,7 +1,7 @@
 {
   "id": "od-0126",
-  "text": "Name a song from Harry Styles' or Niall Horan's first two solo albums",
-  "tags": ["early-solo", "solo-harry", "solo-niall"],
+  "text": "Name a song from any solo album by Harry Styles or Niall Horan",
+  "tags": ["songs-b", "early-solo", "solo-harry", "solo-niall"],
   "answers": [
     {
       "id": "adore-you",
@@ -14,7 +14,7 @@
       "id": "nice-to-meet-ya",
       "display": "Nice to Meet Ya",
       "aliases": [],
-      "pop": 1,
+      "pop": 2,
       "note": "Niall Horan, Heartbreak Weather"
     },
     {
@@ -27,7 +27,7 @@
     {
       "id": "slow-hands",
       "display": "Slow Hands",
-      "aliases": [],
+      "aliases": ["slow hands niall"],
       "pop": 1,
       "note": "Niall Horan, Flicker"
     },
@@ -35,13 +35,13 @@
       "id": "this-town",
       "display": "This Town",
       "aliases": [],
-      "pop": 1,
+      "pop": 2,
       "note": "Niall Horan, Flicker"
     },
     {
       "id": "watermelon-sugar",
       "display": "Watermelon Sugar",
-      "aliases": [],
+      "aliases": ["Watermelon"],
       "pop": 1,
       "note": "Harry Styles, Fine Line"
     },
@@ -359,6 +359,312 @@
       "aliases": [],
       "pop": 4,
       "note": "Niall Horan, Heartbreak Weather"
+    },
+    {
+      "id": "music-for-a-sushi-restaurant",
+      "display": "Music for a Sushi Restaurant",
+      "aliases": ["Sushi Restaurant", "Sushi"],
+      "pop": 2
+    },
+    {
+      "id": "late-night-talking",
+      "display": "Late Night Talking",
+      "aliases": ["LNT"],
+      "pop": 2
+    },
+    {
+      "id": "grapejuice",
+      "display": "Grapejuice",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "as-it-was",
+      "display": "As It Was",
+      "aliases": ["as it was harry"],
+      "pop": 1
+    },
+    {
+      "id": "daylight",
+      "display": "Daylight",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "little-freak",
+      "display": "Little Freak",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "matilda",
+      "display": "Matilda",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "cinema",
+      "display": "Cinema",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "daydreaming",
+      "display": "Daydreaming",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "keep-driving",
+      "display": "Keep Driving",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "satellite",
+      "display": "Satellite",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "boyfriends",
+      "display": "Boyfriends",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "love-of-my-life",
+      "display": "Love of My Life",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "aperture",
+      "display": "Aperture",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "american-girls",
+      "display": "American Girls",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "ready-steady-go",
+      "display": "Ready, Steady, Go!",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "are-you-listening-yet",
+      "display": "Are You Listening Yet?",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "taste-back",
+      "display": "Taste Back",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-waiting-game",
+      "display": "The Waiting Game",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "season-2-weight-loss",
+      "display": "Season 2 Weight Loss",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "coming-up-roses",
+      "display": "Coming Up Roses",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "pop",
+      "display": "Pop",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dance-no-more",
+      "display": "Dance No More",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "paint-by-numbers",
+      "display": "Paint by Numbers",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "carlas-song",
+      "display": "Carla's Song",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "heaven",
+      "display": "Heaven",
+      "aliases": ["heaven niall"],
+      "pop": 2
+    },
+    {
+      "id": "if-you-leave-me",
+      "display": "If You Leave Me",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "meltdown",
+      "display": "Meltdown",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "never-grow-up",
+      "display": "Never Grow Up",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-show",
+      "display": "The Show",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "you-could-start-a-cult",
+      "display": "You Could Start a Cult",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "save-my-life",
+      "display": "Save My Life",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "on-a-night-like-tonight",
+      "display": "On a Night Like Tonight",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "science",
+      "display": "Science",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "must-be-love",
+      "display": "Must Be Love",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "everybody-wants-to-rule-the-world",
+      "display": "Everybody Wants to Rule the World",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "something-in-the-orange",
+      "display": "Something in the Orange",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tastes-so-good",
+      "display": "Tastes So Good",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dinner-party",
+      "display": "Dinner Party",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "monochromatic",
+      "display": "Monochromatic",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "she-gets-it-from-her-mother",
+      "display": "She Gets It from Her Mother",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "better-man",
+      "display": "Better Man",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "little-more-time",
+      "display": "Little More Time",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "flowers",
+      "display": "Flowers",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "boys-are-fun",
+      "display": "Boys Are Fun",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fighting-over-nothing",
+      "display": "Fighting over Nothing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pretty",
+      "display": "Pretty",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "die-if-i-dont",
+      "display": "Die If I Don't",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "end-of-an-era",
+      "display": "End of an Era",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mia",
+      "display": "Mia",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "loneliest-girl-in-the-world",
+      "display": "Loneliest Girl in the World",
+      "aliases": [],
+      "pop": 5
     }
   ]
 }

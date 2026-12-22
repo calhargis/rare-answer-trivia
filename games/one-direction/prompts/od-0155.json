@@ -1,0 +1,1275 @@
+{
+  "id": "od-0155",
+  "text": "Name a job someone has on a concert tour",
+  "tags": ["tour-jobs", "tour-life"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "singer",
+      "display": "Singer",
+      "aliases": [
+        "lead singer",
+        "vocalist",
+        "performer",
+        "artist",
+        "lead vocalist",
+        "band member",
+        "frontman",
+        "band",
+        "pop star",
+        "star"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "security-guard",
+      "display": "Security guard",
+      "aliases": [
+        "security",
+        "bouncer",
+        "guard",
+        "crowd control",
+        "head of security",
+        "crowd safety"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "bus-driver",
+      "display": "Bus driver",
+      "aliases": ["driver", "tour bus driver", "chauffeur", "coach driver"],
+      "pop": 1
+    },
+    {
+      "id": "drummer",
+      "display": "Drummer",
+      "aliases": ["percussionist", "plays the drums", "drums"],
+      "pop": 1
+    },
+    {
+      "id": "roadie",
+      "display": "Roadie",
+      "aliases": [
+        "roadies",
+        "road crew",
+        "crew",
+        "crew member",
+        "stage crew",
+        "gear carrier"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tour-manager",
+      "display": "Tour manager",
+      "aliases": ["road manager", "tour director", "tour organiser"],
+      "pop": 2
+    },
+    {
+      "id": "manager",
+      "display": "Manager",
+      "aliases": ["band manager", "artist manager", "management"],
+      "pop": 2
+    },
+    {
+      "id": "guitarist",
+      "display": "Guitarist",
+      "aliases": [
+        "guitar player",
+        "lead guitarist",
+        "rhythm guitarist",
+        "lead guitar",
+        "guitar"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bodyguard",
+      "display": "Bodyguard",
+      "aliases": ["personal security", "minder", "close protection"],
+      "pop": 2
+    },
+    {
+      "id": "makeup-artist",
+      "display": "Makeup artist",
+      "aliases": [
+        "make up artist",
+        "mua",
+        "makeup",
+        "make up",
+        "hair and makeup",
+        "makeup person",
+        "makeup lady",
+        "makeup girl"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "sound-engineer",
+      "display": "Sound engineer",
+      "aliases": [
+        "sound guy",
+        "sound technician",
+        "sound tech",
+        "sound man",
+        "audio engineer",
+        "sound",
+        "sound mixer",
+        "foh engineer",
+        "sound operator",
+        "sound crew",
+        "audio tech",
+        "front of house engineer",
+        "sound check person",
+        "soundcheck person",
+        "sound person",
+        "pa system guy",
+        "sound desk operator",
+        "audio guy",
+        "audio person",
+        "sound board operator",
+        "soundboard operator"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lighting-technician",
+      "display": "Lighting technician",
+      "aliases": [
+        "lighting guy",
+        "lights",
+        "lighting engineer",
+        "lighting tech",
+        "lighting",
+        "light operator",
+        "lighting operator",
+        "lighting crew",
+        "lights person",
+        "light guy"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "dancer",
+      "display": "Dancer",
+      "aliases": [
+        "backup dancer",
+        "backing dancer",
+        "back up dancer",
+        "dancers",
+        "dance"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "merch-seller",
+      "display": "Merch seller",
+      "aliases": [
+        "merch",
+        "merchandise seller",
+        "merch person",
+        "merch girl",
+        "merch stand worker",
+        "merchandiser",
+        "merch guy",
+        "selling merch",
+        "t shirt seller",
+        "merch stand",
+        "merch stand person",
+        "merch lady",
+        "merch worker"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "stage-manager",
+      "display": "Stage manager",
+      "aliases": ["stage management"],
+      "pop": 2
+    },
+    {
+      "id": "photographer",
+      "display": "Photographer",
+      "aliases": [
+        "tour photographer",
+        "camera man photographer",
+        "photography"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hair-stylist",
+      "display": "Hair stylist",
+      "aliases": [
+        "hairdresser",
+        "hairstylist",
+        "hair",
+        "barber",
+        "hair artist",
+        "hair person",
+        "hair guy",
+        "hair lady"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "backing-singer",
+      "display": "Backing singer",
+      "aliases": [
+        "backup singer",
+        "back up singer",
+        "background singer",
+        "backing vocalist",
+        "backup vocalist",
+        "backing vocals",
+        "backup vocals"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bassist",
+      "display": "Bassist",
+      "aliases": ["bass player", "bass guitarist"],
+      "pop": 2
+    },
+    {
+      "id": "cameraman",
+      "display": "Cameraman",
+      "aliases": [
+        "camera operator",
+        "videographer",
+        "camera man",
+        "camera crew",
+        "video",
+        "filming",
+        "cinematographer",
+        "camera guy",
+        "camera person",
+        "camera woman"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "stagehand",
+      "display": "Stagehand",
+      "aliases": [
+        "stage hand",
+        "stage builder",
+        "stage worker",
+        "set up crew",
+        "set builder",
+        "setup",
+        "stage setup",
+        "stage technician",
+        "stage hands",
+        "stage tech",
+        "stage guy",
+        "stage person",
+        "instrument carrier",
+        "prop master",
+        "props",
+        "prop manager",
+        "props manager"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "costume-designer",
+      "display": "Costume designer",
+      "aliases": [
+        "wardrobe",
+        "costumes",
+        "stylist",
+        "wardrobe stylist",
+        "wardrobe assistant",
+        "fashion designer",
+        "dresser",
+        "fashion stylist"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "keyboard-player",
+      "display": "Keyboard player",
+      "aliases": ["keyboardist", "pianist", "piano player", "keyboards"],
+      "pop": 3
+    },
+    {
+      "id": "caterer",
+      "display": "Caterer",
+      "aliases": [
+        "catering",
+        "chef",
+        "cook",
+        "food service",
+        "caterers",
+        "tour chef"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "choreographer",
+      "display": "Choreographer",
+      "aliases": ["dance teacher", "dance captain", "movement director"],
+      "pop": 3
+    },
+    {
+      "id": "truck-driver",
+      "display": "Truck driver",
+      "aliases": ["lorry driver", "haulage driver", "trucker"],
+      "pop": 3
+    },
+    {
+      "id": "opening-act",
+      "display": "Opening act",
+      "aliases": [
+        "support act",
+        "opener",
+        "support singer",
+        "support band",
+        "warm up act",
+        "opening singer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "promoter",
+      "display": "Promoter",
+      "aliases": ["concert promoter", "tour promoter", "event promoter"],
+      "pop": 3
+    },
+    {
+      "id": "publicist",
+      "display": "Publicist",
+      "aliases": [
+        "pr",
+        "press officer",
+        "public relations",
+        "pr manager",
+        "press agent",
+        "pr person",
+        "pr guy",
+        "pr team",
+        "media manager"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "assistant",
+      "display": "Assistant",
+      "aliases": [
+        "personal assistant",
+        "pa",
+        "helper",
+        "runner",
+        "gofer",
+        "band assistant",
+        "water boy",
+        "towel guy",
+        "the guy who hands out water",
+        "water guy",
+        "gopher",
+        "towel boy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ticket-taker",
+      "display": "Ticket taker",
+      "aliases": [
+        "ticket seller",
+        "box office",
+        "ticket checker",
+        "tickets",
+        "ticket collector",
+        "ticket scanner",
+        "box office worker",
+        "ticketing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "usher",
+      "display": "Usher",
+      "aliases": [
+        "steward",
+        "attendant",
+        "stewards",
+        "door staff",
+        "seat usher"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dj",
+      "display": "DJ",
+      "aliases": ["disc jockey"],
+      "pop": 3
+    },
+    {
+      "id": "pyrotechnician",
+      "display": "Pyrotechnician",
+      "aliases": [
+        "pyrotechnics",
+        "fireworks guy",
+        "fireworks",
+        "special effects",
+        "pyro",
+        "special effects technician",
+        "pyro technician",
+        "sfx",
+        "pyro guy",
+        "fire guy",
+        "fire person",
+        "flame operator"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "medic",
+      "display": "Medic",
+      "aliases": [
+        "paramedic",
+        "first aider",
+        "doctor",
+        "nurse",
+        "first aid",
+        "tour doctor",
+        "emt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "producer",
+      "display": "Producer",
+      "aliases": [
+        "music producer",
+        "record producer",
+        "show producer",
+        "executive producer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rigger",
+      "display": "Rigger",
+      "aliases": ["rigging", "rigging crew", "climber", "welder"],
+      "pop": 3
+    },
+    {
+      "id": "guitar-tech",
+      "display": "Guitar tech",
+      "aliases": [
+        "guitar technician",
+        "instrument tech",
+        "instrument technician",
+        "guitar roadie",
+        "the guy who tunes guitars",
+        "guitar guy",
+        "tunes the guitars"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cleaner",
+      "display": "Cleaner",
+      "aliases": [
+        "janitor",
+        "cleaning crew",
+        "cleaning",
+        "custodian",
+        "litter picker"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "social-media-manager",
+      "display": "Social media manager",
+      "aliases": [
+        "social media",
+        "content creator",
+        "social media person",
+        "digital manager",
+        "tiktok person"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vocal-coach",
+      "display": "Vocal coach",
+      "aliases": [
+        "singing coach",
+        "voice coach",
+        "singing teacher",
+        "voice teacher"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "musical-director",
+      "display": "Musical director",
+      "aliases": ["music director", "md", "band leader", "conductor"],
+      "pop": 3
+    },
+    {
+      "id": "production-manager",
+      "display": "Production manager",
+      "aliases": ["production", "head of production", "production crew"],
+      "pop": 3
+    },
+    {
+      "id": "bartender",
+      "display": "Bartender",
+      "aliases": [
+        "bar staff",
+        "barman",
+        "barmaid",
+        "bar worker",
+        "drinks seller"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "food-vendor",
+      "display": "Food vendor",
+      "aliases": [
+        "concessions",
+        "concession worker",
+        "popcorn seller",
+        "hot dog seller",
+        "food seller",
+        "concession stand worker",
+        "snack seller",
+        "food truck worker",
+        "food worker",
+        "waiter",
+        "waitress",
+        "server",
+        "food truck"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "triangle-player",
+      "display": "Triangle player",
+      "aliases": ["tambourine player", "tambourine", "percussion player"],
+      "pop": 3
+    },
+    {
+      "id": "electrician",
+      "display": "Electrician",
+      "aliases": ["electrics", "head electrician", "power technician"],
+      "pop": 4
+    },
+    {
+      "id": "carpenter",
+      "display": "Carpenter",
+      "aliases": ["set carpenter", "scenic carpenter", "joiner"],
+      "pop": 4
+    },
+    {
+      "id": "lighting-designer",
+      "display": "Lighting designer",
+      "aliases": ["lighting director", "light designer"],
+      "pop": 4
+    },
+    {
+      "id": "set-designer",
+      "display": "Set designer",
+      "aliases": [
+        "stage designer",
+        "production designer",
+        "stage design",
+        "set design",
+        "stage decorator",
+        "decorator",
+        "designer",
+        "stage dresser"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "creative-director",
+      "display": "Creative director",
+      "aliases": [
+        "artistic director",
+        "art director",
+        "show director",
+        "director",
+        "creative"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tour-accountant",
+      "display": "Tour accountant",
+      "aliases": [
+        "accountant",
+        "finance manager",
+        "bookkeeper",
+        "money person",
+        "finance",
+        "money manager"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "booking-agent",
+      "display": "Booking agent",
+      "aliases": ["agent", "booker", "talent agent", "music agent"],
+      "pop": 4
+    },
+    {
+      "id": "pilot",
+      "display": "Pilot",
+      "aliases": [
+        "private jet pilot",
+        "plane pilot",
+        "flight attendant",
+        "cabin crew",
+        "helicopter pilot"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "monitor-engineer",
+      "display": "Monitor engineer",
+      "aliases": [
+        "monitor tech",
+        "monitors",
+        "monitor mixer",
+        "in ear tech",
+        "ear piece guy",
+        "in ear monitor tech"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drum-tech",
+      "display": "Drum tech",
+      "aliases": ["drum technician", "drum roadie"],
+      "pop": 4
+    },
+    {
+      "id": "keyboard-tech",
+      "display": "Keyboard tech",
+      "aliases": ["keyboard technician", "keys tech", "midi tech"],
+      "pop": 4
+    },
+    {
+      "id": "backline-technician",
+      "display": "Backline technician",
+      "aliases": ["backline tech", "backline", "backline crew"],
+      "pop": 4
+    },
+    {
+      "id": "video-engineer",
+      "display": "Video engineer",
+      "aliases": [
+        "video director",
+        "screens operator",
+        "vj",
+        "video technician",
+        "screen technician",
+        "led technician",
+        "live video director",
+        "visuals",
+        "visual artist",
+        "video tech",
+        "graphics",
+        "screen guy",
+        "video guy",
+        "screen operator"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "playback-engineer",
+      "display": "Playback engineer",
+      "aliases": [
+        "playback",
+        "playback operator",
+        "pro tools operator",
+        "pro tools engineer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mechanic",
+      "display": "Mechanic",
+      "aliases": ["bus mechanic"],
+      "pop": 4
+    },
+    {
+      "id": "physiotherapist",
+      "display": "Physiotherapist",
+      "aliases": [
+        "physio",
+        "massage therapist",
+        "masseuse",
+        "physical therapist",
+        "masseur"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "personal-trainer",
+      "display": "Personal trainer",
+      "aliases": ["fitness coach", "trainer", "gym coach", "fitness trainer"],
+      "pop": 4
+    },
+    {
+      "id": "seamstress",
+      "display": "Seamstress",
+      "aliases": ["tailor", "sewing", "costume maker", "wardrobe seamstress"],
+      "pop": 4
+    },
+    {
+      "id": "nutritionist",
+      "display": "Nutritionist",
+      "aliases": ["dietitian", "dietician"],
+      "pop": 4
+    },
+    {
+      "id": "songwriter",
+      "display": "Songwriter",
+      "aliases": ["song writer", "writer", "composer"],
+      "pop": 4
+    },
+    {
+      "id": "nanny",
+      "display": "Nanny",
+      "aliases": ["babysitter", "tutor", "childminder", "teacher"],
+      "pop": 4
+    },
+    {
+      "id": "tour-planner",
+      "display": "Tour planner",
+      "aliases": [
+        "logistics coordinator",
+        "logistics",
+        "logistics manager",
+        "tour coordinator",
+        "tour booker",
+        "travel agent",
+        "travel coordinator",
+        "travel manager",
+        "planner",
+        "route planner"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "venue-manager",
+      "display": "Venue manager",
+      "aliases": [
+        "venue staff",
+        "venue worker",
+        "arena manager",
+        "venue owner"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "interpreter",
+      "display": "Interpreter",
+      "aliases": ["translator"],
+      "pop": 4
+    },
+    {
+      "id": "lawyer",
+      "display": "Lawyer",
+      "aliases": ["legal team", "tour lawyer"],
+      "pop": 4
+    },
+    {
+      "id": "journalist",
+      "display": "Journalist",
+      "aliases": [
+        "reporter",
+        "interviewer",
+        "music journalist",
+        "press",
+        "reviewer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "documentary-maker",
+      "display": "Documentary maker",
+      "aliases": [
+        "documentary director",
+        "film director",
+        "film crew",
+        "filmmaker",
+        "movie director"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "graphic-designer",
+      "display": "Graphic designer",
+      "aliases": [
+        "poster designer",
+        "merch designer",
+        "graphic artist",
+        "tour poster artist",
+        "artwork designer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "meet-and-greet-coordinator",
+      "display": "Meet and greet coordinator",
+      "aliases": [
+        "vip coordinator",
+        "vip host",
+        "fan liaison",
+        "meet and greet host",
+        "vip manager",
+        "vip"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "saxophonist",
+      "display": "Saxophonist",
+      "aliases": [
+        "horn player",
+        "sax player",
+        "saxophone player",
+        "brass player",
+        "trombone player"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "violinist",
+      "display": "Violinist",
+      "aliases": [
+        "string player",
+        "cellist",
+        "strings",
+        "string section",
+        "fiddle player",
+        "violin player",
+        "violin",
+        "cello player"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spotlight-operator",
+      "display": "Spotlight operator",
+      "aliases": [
+        "spotlight",
+        "follow spot operator",
+        "spot operator",
+        "followspot"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "laser-operator",
+      "display": "Laser operator",
+      "aliases": ["laser technician", "laser tech", "lasers"],
+      "pop": 4
+    },
+    {
+      "id": "loader",
+      "display": "Loader",
+      "aliases": [
+        "load in crew",
+        "local crew",
+        "loaders",
+        "equipment carrier",
+        "mover",
+        "carrying equipment",
+        "equipment mover",
+        "unloader",
+        "packer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parking-attendant",
+      "display": "Parking attendant",
+      "aliases": ["car park attendant", "traffic control", "parking", "valet"],
+      "pop": 4
+    },
+    {
+      "id": "host",
+      "display": "Host",
+      "aliases": [
+        "mc",
+        "announcer",
+        "hype man",
+        "compere",
+        "emcee",
+        "presenter"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "merch-manager",
+      "display": "Merch manager",
+      "aliases": [
+        "merchandise manager",
+        "head of merch",
+        "merchandising manager"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "record-label-executive",
+      "display": "Record label executive",
+      "aliases": [
+        "record label owner",
+        "record executive",
+        "label rep",
+        "a&r",
+        "record label",
+        "ceo",
+        "record company",
+        "label boss"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "forklift-driver",
+      "display": "Forklift driver",
+      "aliases": ["crane operator", "forklift operator"],
+      "pop": 4
+    },
+    {
+      "id": "scaffolder",
+      "display": "Scaffolder",
+      "aliases": ["scaffolding", "steel crew", "steel worker"],
+      "pop": 4
+    },
+    {
+      "id": "bag-checker",
+      "display": "Bag checker",
+      "aliases": [
+        "bag searcher",
+        "metal detector operator",
+        "bag search",
+        "security scanner"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "advance-manager",
+      "display": "Advance manager",
+      "aliases": ["advance team", "tour advance", "advance person"],
+      "pop": 4
+    },
+    {
+      "id": "production-assistant",
+      "display": "Production assistant",
+      "aliases": [
+        "production coordinator",
+        "office assistant",
+        "production runner",
+        "intern"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "safety-officer",
+      "display": "Safety officer",
+      "aliases": [
+        "health and safety officer",
+        "fire marshal",
+        "safety manager",
+        "health and safety",
+        "fire safety",
+        "safety inspector",
+        "security officer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fan",
+      "display": "Fan",
+      "aliases": ["fans", "audience", "superfan", "groupie"],
+      "pop": 4
+    },
+    {
+      "id": "insurance-agent",
+      "display": "Insurance agent",
+      "aliases": ["insurance broker", "risk manager"],
+      "pop": 4
+    },
+    {
+      "id": "sponsor",
+      "display": "Sponsor",
+      "aliases": [
+        "brand manager",
+        "marketing manager",
+        "marketing",
+        "marketer",
+        "advertiser"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tour-guide",
+      "display": "Tour guide",
+      "aliases": ["guide", "local guide"],
+      "pop": 4
+    },
+    {
+      "id": "guitar-tuner",
+      "display": "Guitar tuner",
+      "aliases": ["instrument tuner", "piano tuner"],
+      "pop": 4
+    },
+    {
+      "id": "painter",
+      "display": "Painter",
+      "aliases": ["set painter", "scenic artist"],
+      "pop": 4
+    },
+    {
+      "id": "video-editor",
+      "display": "Video editor",
+      "aliases": ["editor", "film editor"],
+      "pop": 4
+    },
+    {
+      "id": "magician",
+      "display": "Magician",
+      "aliases": ["clown", "juggler", "acrobat"],
+      "pop": 4
+    },
+    {
+      "id": "barista",
+      "display": "Barista",
+      "aliases": [
+        "coffee maker",
+        "coffee runner",
+        "coffee girl",
+        "coffee person"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "police-officer",
+      "display": "Police officer",
+      "aliases": ["police", "policeman", "cop"],
+      "pop": 4
+    },
+    {
+      "id": "equipment-manager",
+      "display": "Equipment manager",
+      "aliases": [
+        "equipment",
+        "gear manager",
+        "equipment tech",
+        "equipment handler"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trumpeter",
+      "display": "Trumpeter",
+      "aliases": ["trumpet player", "trumpet"],
+      "pop": 4
+    },
+    {
+      "id": "harpist",
+      "display": "Harpist",
+      "aliases": [
+        "harp player",
+        "flautist",
+        "flute player",
+        "banjo player",
+        "harmonica player"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spokesperson",
+      "display": "Spokesperson",
+      "aliases": ["spokesman"],
+      "pop": 4
+    },
+    {
+      "id": "engineer",
+      "display": "Engineer",
+      "aliases": [
+        "technician",
+        "tech",
+        "technical director",
+        "tech support",
+        "it guy",
+        "it",
+        "tech guy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hotel-booker",
+      "display": "Hotel booker",
+      "aliases": ["hotel manager", "hotel staff"],
+      "pop": 4
+    },
+    {
+      "id": "organiser",
+      "display": "Organiser",
+      "aliases": [
+        "event organiser",
+        "event planner",
+        "event manager",
+        "event coordinator",
+        "coordinator",
+        "organizer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ground-crew",
+      "display": "Ground crew",
+      "aliases": ["baggage handler", "luggage handler", "porter"],
+      "pop": 4
+    },
+    {
+      "id": "automation-operator",
+      "display": "Automation operator",
+      "aliases": [
+        "automation technician",
+        "stage lift operator",
+        "automation",
+        "hydraulics operator"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "show-caller",
+      "display": "Show caller",
+      "aliases": ["cue caller", "showcaller"],
+      "pop": 5
+    },
+    {
+      "id": "system-technician",
+      "display": "System technician",
+      "aliases": [
+        "pa tech",
+        "pa system tech",
+        "system tech",
+        "systems engineer",
+        "speaker tech",
+        "rf technician",
+        "rf tech",
+        "wireless tech"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "confetti-operator",
+      "display": "Confetti operator",
+      "aliases": ["confetti cannon operator", "confetti person", "confetti"],
+      "pop": 5
+    },
+    {
+      "id": "wig-maker",
+      "display": "Wig maker",
+      "aliases": ["wigs", "wig stylist"],
+      "pop": 5
+    },
+    {
+      "id": "nail-technician",
+      "display": "Nail technician",
+      "aliases": ["nail artist", "nails"],
+      "pop": 5
+    },
+    {
+      "id": "laundry-person",
+      "display": "Laundry person",
+      "aliases": ["laundry", "launderer", "washing clothes"],
+      "pop": 5
+    },
+    {
+      "id": "dog-handler",
+      "display": "Dog handler",
+      "aliases": ["sniffer dog handler", "dog sitter"],
+      "pop": 5
+    },
+    {
+      "id": "sign-language-interpreter",
+      "display": "Sign language interpreter",
+      "aliases": ["asl interpreter", "bsl interpreter", "sign language"],
+      "pop": 5
+    },
+    {
+      "id": "hospitality-manager",
+      "display": "Hospitality manager",
+      "aliases": [
+        "hospitality",
+        "dressing room manager",
+        "dressing room assistant",
+        "rider person"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "chief-of-staff",
+      "display": "Chief of staff",
+      "aliases": ["head of tour", "ceo of tour"],
+      "pop": 5
+    },
+    {
+      "id": "stunt-coordinator",
+      "display": "Stunt coordinator",
+      "aliases": [
+        "aerialist",
+        "flying technician",
+        "stunt person",
+        "stunt double"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "mascot",
+      "display": "Mascot",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "therapist",
+      "display": "Therapist",
+      "aliases": [
+        "psychologist",
+        "tour therapist",
+        "wellness coach",
+        "counsellor"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "teleprompter-operator",
+      "display": "Teleprompter operator",
+      "aliases": ["autocue operator", "prompter operator"],
+      "pop": 5
+    },
+    {
+      "id": "traffic-controller",
+      "display": "Traffic controller",
+      "aliases": ["traffic cop", "traffic warden", "traffic police"],
+      "pop": 5
+    },
+    {
+      "id": "tattoo-artist",
+      "display": "Tattoo artist",
+      "aliases": ["tattooist"],
+      "pop": 5
+    },
+    {
+      "id": "coat-check-attendant",
+      "display": "Coat check attendant",
+      "aliases": ["coat check", "cloakroom attendant", "cloakroom"],
+      "pop": 5
+    }
+  ]
+}

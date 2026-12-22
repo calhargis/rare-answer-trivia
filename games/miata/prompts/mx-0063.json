@@ -6,44 +6,67 @@
     {
       "id": "radiator",
       "display": "Radiator",
-      "aliases": [],
+      "aliases": ["rad", "aluminum radiator"],
       "pop": 1
     },
     {
       "id": "water-pump",
       "display": "Water pump",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["coolant pump", "pump"],
+      "pop": 1
     },
     {
       "id": "thermostat",
       "display": "Thermostat",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["stat", "tstat"],
+      "pop": 1
     },
     {
       "id": "coolant",
       "display": "Coolant",
-      "aliases": ["antifreeze"],
+      "aliases": [
+        "antifreeze",
+        "fluid",
+        "radiator fluid",
+        "anti freeze",
+        "green stuff",
+        "engine coolant"
+      ],
       "pop": 1
     },
     {
       "id": "radiator-hoses",
       "display": "Radiator hoses",
-      "aliases": ["hoses", "coolant hoses"],
+      "aliases": [
+        "hoses",
+        "coolant hoses",
+        "hose",
+        "radiator hose",
+        "rad hose",
+        "coolant hose",
+        "coolant lines"
+      ],
       "pop": 2
     },
     {
       "id": "radiator-fan",
       "display": "Radiator fan",
-      "aliases": ["cooling fan", "electric fan", "fan"],
+      "aliases": [
+        "cooling fan",
+        "electric fan",
+        "fan",
+        "fans",
+        "electric cooling fan",
+        "engine fan",
+        "rad fan"
+      ],
       "pop": 2
     },
     {
       "id": "radiator-cap",
       "display": "Radiator cap",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["rad cap", "pressure cap", "cap", "coolant cap"],
+      "pop": 2
     },
     {
       "id": "coolant-reservoir",
@@ -52,147 +75,767 @@
         "overflow tank",
         "expansion tank",
         "coolant tank",
-        "overflow bottle"
+        "overflow bottle",
+        "overflow",
+        "reservoir",
+        "coolant bottle",
+        "header tank",
+        "coolant overflow",
+        "overflow reservoir",
+        "radiator overflow"
       ],
       "pop": 2
     },
     {
       "id": "heater-core",
       "display": "Heater core",
-      "aliases": [],
+      "aliases": [
+        "heater matrix",
+        "heater",
+        "heat",
+        "core",
+        "heater radiator",
+        "hot air",
+        "heating"
+      ],
       "pop": 2
     },
     {
       "id": "blower-motor",
       "display": "Blower motor",
-      "aliases": ["heater fan"],
-      "pop": 3
+      "aliases": [
+        "heater fan",
+        "blower",
+        "heater blower",
+        "blower fan",
+        "cabin fan",
+        "ac fan motor",
+        "hvac fan"
+      ],
+      "pop": 2
     },
     {
       "id": "ac-compressor",
       "display": "AC compressor",
-      "aliases": ["compressor"],
+      "aliases": [
+        "compressor",
+        "air compressor",
+        "air con compressor",
+        "ac pump",
+        "ac",
+        "air conditioning",
+        "air conditioner",
+        "air con",
+        "ac comp",
+        "comp"
+      ],
       "pop": 2
     },
     {
       "id": "ac-condenser",
       "display": "AC condenser",
-      "aliases": ["condenser"],
-      "pop": 3
+      "aliases": ["condenser", "ac radiator", "air con condenser"],
+      "pop": 2
     },
     {
       "id": "evaporator",
       "display": "Evaporator",
-      "aliases": ["evaporator core"],
+      "aliases": ["evaporator core", "ac evaporator", "evap core"],
       "pop": 3
     },
     {
       "id": "receiver-drier",
       "display": "Receiver drier",
-      "aliases": ["receiver dryer", "accumulator"],
+      "aliases": [
+        "receiver dryer",
+        "accumulator",
+        "drier",
+        "dryer",
+        "ac drier",
+        "ac filter",
+        "filter drier"
+      ],
       "pop": 4
     },
     {
       "id": "refrigerant",
       "display": "Refrigerant",
-      "aliases": ["freon", "r134a", "r-12"],
-      "pop": 3
+      "aliases": [
+        "freon",
+        "r134a",
+        "r-12",
+        "r134",
+        "ac gas",
+        "ac charge",
+        "ac refrigerant",
+        "r1234yf",
+        "ac recharge"
+      ],
+      "pop": 2
     },
     {
       "id": "heater-hoses",
       "display": "Heater hoses",
-      "aliases": [],
+      "aliases": ["heater hose", "heater lines", "heater pipes"],
       "pop": 3
     },
     {
       "id": "heater-control-valve",
       "display": "Heater control valve",
-      "aliases": ["heater valve"],
+      "aliases": ["heater valve", "coolant valve", "heater tap"],
       "pop": 4
     },
     {
       "id": "coolant-temperature-sensor",
       "display": "Coolant temperature sensor",
-      "aliases": ["temp sensor", "coolant sensor"],
+      "aliases": [
+        "temp sensor",
+        "coolant sensor",
+        "temperature sensor",
+        "ect",
+        "water temp sensor",
+        "coolant temp sensor",
+        "coolant temp sender",
+        "sensor"
+      ],
       "pop": 3
     },
     {
       "id": "temperature-gauge",
       "display": "Temperature gauge",
-      "aliases": ["temp gauge"],
+      "aliases": ["temp gauge", "heat gauge", "water temp gauge"],
       "pop": 2
     },
     {
       "id": "cabin-air-filter",
       "display": "Cabin air filter",
-      "aliases": ["cabin filter"],
+      "aliases": ["cabin filter", "pollen filter", "air filter", "filter"],
       "pop": 3
     },
     {
       "id": "air-vents",
       "display": "Air vents",
-      "aliases": ["vents"],
+      "aliases": [
+        "vents",
+        "vent",
+        "ac vents",
+        "eyeball vents",
+        "dash vents",
+        "round vents",
+        "heater vents"
+      ],
       "pop": 2
     },
     {
       "id": "defroster",
       "display": "Defroster",
-      "aliases": ["defrost"],
-      "pop": 2
+      "aliases": ["defrost", "windshield defroster", "defogger", "demister"],
+      "pop": 3
     },
     {
       "id": "heated-seats",
       "display": "Heated seats",
-      "aliases": ["seat heaters"],
-      "pop": 3
+      "aliases": ["seat heaters", "seat warmers", "seat heater", "heated seat"],
+      "pop": 2
     },
     {
       "id": "climate-control-knobs",
       "display": "Climate control knobs",
-      "aliases": ["hvac controls", "climate controls", "heater controls"],
+      "aliases": [
+        "hvac controls",
+        "climate controls",
+        "heater controls",
+        "knob",
+        "knobs",
+        "heater knobs",
+        "ac knobs",
+        "ac controls",
+        "temp controls",
+        "climate control panel",
+        "hvac panel",
+        "dial",
+        "dials",
+        "controls",
+        "control"
+      ],
       "pop": 2
     },
     {
       "id": "fan-relay",
       "display": "Fan relay",
-      "aliases": ["radiator fan relay"],
+      "aliases": ["radiator fan relay", "cooling fan relay", "relay"],
       "pop": 4
     },
     {
       "id": "thermostat-housing",
       "display": "Thermostat housing",
-      "aliases": ["coolant filler neck"],
+      "aliases": ["coolant filler neck", "thermostat cover", "stat housing"],
       "pop": 4
     },
     {
       "id": "ac-belt",
       "display": "AC belt",
-      "aliases": [],
+      "aliases": ["belt", "belts", "air con belt", "compressor belt"],
       "pop": 3
     },
     {
       "id": "fan-shroud",
       "display": "Fan shroud",
-      "aliases": ["radiator shroud"],
+      "aliases": ["radiator shroud", "shroud", "fan housing"],
       "pop": 4
     },
     {
       "id": "bleeder-screw",
       "display": "Bleeder screw",
-      "aliases": ["bleed screw", "air bleed"],
+      "aliases": [
+        "bleed screw",
+        "air bleed",
+        "bleeder",
+        "bleeder valve",
+        "air bleed screw"
+      ],
       "pop": 4
     },
     {
       "id": "oil-cooler",
       "display": "Oil cooler",
-      "aliases": [],
+      "aliases": ["cooler"],
       "pop": 4
     },
     {
       "id": "recirculation-door",
       "display": "Recirculation door",
-      "aliases": ["recirc flap", "blend door"],
+      "aliases": [
+        "recirc flap",
+        "blend door",
+        "recirculate button",
+        "recirc",
+        "recirculation button",
+        "air recirculation",
+        "recirc button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": ["distilled water", "h2o"],
+      "pop": 3
+    },
+    {
+      "id": "fan-speed-knob",
+      "display": "Fan speed knob",
+      "aliases": [
+        "fan switch",
+        "fan knob",
+        "fan speed switch",
+        "blower switch",
+        "fan control",
+        "fan speed"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "temperature-knob",
+      "display": "Temperature knob",
+      "aliases": [
+        "temp knob",
+        "temperature dial",
+        "temperature slider",
+        "hot cold knob",
+        "temp dial",
+        "temperature control"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mode-knob",
+      "display": "Mode knob",
+      "aliases": [
+        "vent selector",
+        "airflow knob",
+        "mode dial",
+        "air direction knob"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ac-button",
+      "display": "AC button",
+      "aliases": ["ac switch", "air con button", "snowflake button"],
+      "pop": 3
+    },
+    {
+      "id": "serpentine-belt",
+      "display": "Serpentine belt",
+      "aliases": [
+        "drive belt",
+        "alternator belt",
+        "accessory belt",
+        "fan belt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hose-clamps",
+      "display": "Hose clamps",
+      "aliases": ["clamps", "clamp", "radiator clamp"],
+      "pop": 4
+    },
+    {
+      "id": "water-pump-pulley",
+      "display": "Water pump pulley",
+      "aliases": ["pulley", "pulleys"],
+      "pop": 4
+    },
+    {
+      "id": "water-pump-gasket",
+      "display": "Water pump gasket",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "thermostat-gasket",
+      "display": "Thermostat gasket",
+      "aliases": ["gasket", "gaskets"],
+      "pop": 3
+    },
+    {
+      "id": "head-gasket",
+      "display": "Head gasket",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "radiator-drain-plug",
+      "display": "Radiator drain plug",
+      "aliases": [
+        "petcock",
+        "drain plug",
+        "drain cock",
+        "drain",
+        "radiator drain"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-mounts",
+      "display": "Radiator mounts",
+      "aliases": [
+        "radiator brackets",
+        "radiator bushings",
+        "mounts",
+        "radiator support"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-core",
+      "display": "Radiator core",
+      "aliases": ["cooling fins", "fins", "radiator fins"],
+      "pop": 4
+    },
+    {
+      "id": "radiator-end-tank",
+      "display": "Radiator end tank",
+      "aliases": ["plastic end tank", "radiator tank", "end tanks"],
+      "pop": 4
+    },
+    {
+      "id": "water-neck",
+      "display": "Water neck",
+      "aliases": ["water outlet", "coolant neck", "coolant outlet"],
+      "pop": 4
+    },
+    {
+      "id": "water-inlet",
+      "display": "Water inlet",
+      "aliases": ["mixing manifold", "coolant inlet", "lower thermostat pipe"],
+      "pop": 5
+    },
+    {
+      "id": "coolant-reroute",
+      "display": "Coolant reroute",
+      "aliases": ["reroute", "coolant reroute kit", "rear water outlet"],
+      "pop": 4
+    },
+    {
+      "id": "heater-return-pipe",
+      "display": "Heater return pipe",
+      "aliases": [
+        "coolant pipe",
+        "coolant tube",
+        "hard line",
+        "coolant hard line"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "freeze-plugs",
+      "display": "Freeze plugs",
+      "aliases": ["core plugs", "frost plugs", "freeze plug"],
+      "pop": 4
+    },
+    {
+      "id": "water-jacket",
+      "display": "Water jacket",
+      "aliases": ["coolant passages", "coolant passage"],
+      "pop": 4
+    },
+    {
+      "id": "engine-block",
+      "display": "Engine block",
+      "aliases": ["block"],
+      "pop": 4
+    },
+    {
+      "id": "cylinder-head",
+      "display": "Cylinder head",
+      "aliases": ["head"],
+      "pop": 4
+    },
+    {
+      "id": "timing-belt",
+      "display": "Timing belt",
+      "aliases": ["cam belt"],
+      "pop": 4,
+      "note": "Drives the NA and NB water pump"
+    },
+    {
+      "id": "coolant-temperature-sender",
+      "display": "Coolant temperature sender",
+      "aliases": ["gauge sender", "temp sender"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-level-sensor",
+      "display": "Coolant level sensor",
+      "aliases": ["low coolant sensor", "coolant light", "low coolant light"],
+      "pop": 5
+    },
+    {
+      "id": "radiator-fan-switch",
+      "display": "Radiator fan switch",
+      "aliases": [
+        "fan thermo switch",
+        "thermoswitch",
+        "fan temp switch",
+        "thermo switch"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "radiator-fan-motor",
+      "display": "Radiator fan motor",
+      "aliases": ["fan motor"],
+      "pop": 4
+    },
+    {
+      "id": "radiator-fan-blades",
+      "display": "Radiator fan blades",
+      "aliases": ["fan blade", "blades"],
+      "pop": 5
+    },
+    {
+      "id": "ac-lines",
+      "display": "AC lines",
+      "aliases": [
+        "ac hoses",
+        "ac hose",
+        "ac pipes",
+        "refrigerant line",
+        "ac line"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "expansion-valve",
+      "display": "Expansion valve",
+      "aliases": ["txv", "orifice tube"],
+      "pop": 4
+    },
+    {
+      "id": "ac-relay",
+      "display": "AC relay",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ac-pressure-switch",
+      "display": "AC pressure switch",
+      "aliases": ["pressure switch", "ac pressure sensor"],
+      "pop": 4
+    },
+    {
+      "id": "ac-service-port",
+      "display": "AC service port",
+      "aliases": [
+        "schrader valve",
+        "charge port",
+        "low side port",
+        "ac port",
+        "recharge port"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ac-o-rings",
+      "display": "AC O-rings",
+      "aliases": ["o rings", "o ring", "ac seals"],
+      "pop": 5
+    },
+    {
+      "id": "ac-compressor-clutch",
+      "display": "AC compressor clutch",
+      "aliases": ["ac clutch", "compressor clutch"],
+      "pop": 4
+    },
+    {
+      "id": "ac-compressor-pulley",
+      "display": "AC compressor pulley",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ac-belt-tensioner",
+      "display": "AC belt tensioner",
+      "aliases": [
+        "tensioner",
+        "idler pulley",
+        "tensioner pulley",
+        "belt tensioner"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "ac-condenser-fan",
+      "display": "AC condenser fan",
+      "aliases": ["ac fan", "condenser fan"],
+      "pop": 4
+    },
+    {
+      "id": "compressor-oil",
+      "display": "Compressor oil",
+      "aliases": ["pag oil", "ac oil"],
+      "pop": 5
+    },
+    {
+      "id": "ac-drain-tube",
+      "display": "AC drain tube",
+      "aliases": [
+        "ac drain",
+        "evaporator drain",
+        "drain tube",
+        "condensation drain"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "air-ducts",
+      "display": "Air ducts",
+      "aliases": ["ducts", "duct", "ducting", "vent hose", "heater ducts"],
+      "pop": 4
+    },
+    {
+      "id": "defroster-vents",
+      "display": "Defroster vents",
+      "aliases": ["defrost vent", "windshield vents"],
+      "pop": 4
+    },
+    {
+      "id": "center-vents",
+      "display": "Center vents",
+      "aliases": ["centre vents", "middle vents"],
+      "pop": 4
+    },
+    {
+      "id": "side-vents",
+      "display": "Side vents",
+      "aliases": ["corner vents", "door vents"],
+      "pop": 4
+    },
+    {
+      "id": "footwell-vents",
+      "display": "Footwell vents",
+      "aliases": ["floor vents", "feet vents", "foot vent"],
+      "pop": 4
+    },
+    {
+      "id": "heater-box",
+      "display": "Heater box",
+      "aliases": ["hvac box", "heater housing", "ac box", "hvac unit"],
+      "pop": 4
+    },
+    {
+      "id": "heater-control-cables",
+      "display": "Heater control cables",
+      "aliases": ["heater cable", "control cable", "temperature cable"],
+      "pop": 4
+    },
+    {
+      "id": "blower-motor-resistor",
+      "display": "Blower motor resistor",
+      "aliases": ["resistor", "heater resistor", "fan resistor"],
+      "pop": 4
+    },
+    {
+      "id": "vent-louvers",
+      "display": "Vent louvers",
+      "aliases": ["vent flaps", "louvers", "louvres", "vent tabs"],
+      "pop": 4
+    },
+    {
+      "id": "mode-door-actuator",
+      "display": "Mode door actuator",
+      "aliases": [
+        "actuator",
+        "blend door actuator",
+        "hvac actuator",
+        "door actuator"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "cowl-air-intake",
+      "display": "Cowl air intake",
+      "aliases": ["cowl", "fresh air intake", "fresh air vent", "fresh air"],
+      "pop": 4
+    },
+    {
+      "id": "automatic-climate-control",
+      "display": "Automatic climate control",
+      "aliases": [
+        "auto climate",
+        "auto ac",
+        "climate control",
+        "auto climate control",
+        "hvac"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sunload-sensor",
+      "display": "Sunload sensor",
+      "aliases": ["sun sensor", "solar sensor"],
+      "pop": 5
+    },
+    {
+      "id": "ambient-temperature-sensor",
+      "display": "Ambient temperature sensor",
+      "aliases": [
+        "outside temp sensor",
+        "ambient sensor",
+        "outside temperature"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "cabin-temperature-sensor",
+      "display": "Cabin temperature sensor",
+      "aliases": ["interior temp sensor", "cabin temp sensor"],
+      "pop": 5
+    },
+    {
+      "id": "undertray",
+      "display": "Undertray",
+      "aliases": [
+        "splash shield",
+        "under tray",
+        "belly pan",
+        "engine undertray"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "grille",
+      "display": "Grille",
+      "aliases": [
+        "front grill",
+        "grill",
+        "mouth",
+        "bumper opening",
+        "front bumper opening"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "radiator-cooling-panel",
+      "display": "Radiator cooling panel",
+      "aliases": ["cooling panel", "radiator panel", "radiator cover"],
+      "pop": 4
+    },
+    {
+      "id": "foam-seals",
+      "display": "Foam seals",
+      "aliases": ["foam", "radiator foam", "weatherstrip"],
+      "pop": 5
+    },
+    {
+      "id": "rear-window-defroster",
+      "display": "Rear window defroster",
+      "aliases": [
+        "rear defrost",
+        "rear defogger",
+        "heated rear window",
+        "heated glass"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "overflow-hose",
+      "display": "Overflow hose",
+      "aliases": ["overflow tube", "reservoir hose"],
+      "pop": 4
+    },
+    {
+      "id": "hood-vents",
+      "display": "Hood vents",
+      "aliases": ["hood louvers", "vented hood", "bonnet vents"],
+      "pop": 4
+    },
+    {
+      "id": "heated-mirrors",
+      "display": "Heated mirrors",
+      "aliases": ["mirror heaters"],
+      "pop": 4
+    },
+    {
+      "id": "fuse",
+      "display": "Fuse",
+      "aliases": ["fuses", "ac fuse", "fan fuse"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-cooler",
+      "display": "Transmission cooler",
+      "aliases": ["trans cooler"],
+      "pop": 5
+    },
+    {
+      "id": "turbo-coolant-lines",
+      "display": "Turbo coolant lines",
+      "aliases": ["turbo water lines"],
+      "pop": 5
+    },
+    {
+      "id": "oil-warmer",
+      "display": "Oil warmer",
+      "aliases": ["oil water heat exchanger", "heat exchanger"],
+      "pop": 5
+    },
+    {
+      "id": "upper-radiator-hose",
+      "display": "Upper radiator hose",
+      "aliases": ["top hose", "upper hose"],
+      "pop": 4
+    },
+    {
+      "id": "lower-radiator-hose",
+      "display": "Lower radiator hose",
+      "aliases": ["bottom hose", "lower hose"],
       "pop": 4
     }
-  ]
+  ],
+  "loose": true,
+  "rejects": ["fan clutch", "clutch fan"]
 }

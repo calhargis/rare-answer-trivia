@@ -2,47 +2,78 @@
   "id": "mx-0128",
   "text": "Name something you'd pack for an autocross or track day",
   "tags": ["track-day", "racing", "ownership"],
+  "loose": true,
   "answers": [
     {
       "id": "helmet",
       "display": "Helmet",
-      "aliases": [],
+      "aliases": [
+        "race helmet",
+        "full face helmet",
+        "brain bucket",
+        "Snell helmet"
+      ],
       "pop": 1
     },
     {
       "id": "tire-pressure-gauge",
       "display": "Tire pressure gauge",
-      "aliases": ["tire gauge", "pressure gauge"],
+      "aliases": [
+        "tire gauge",
+        "pressure gauge",
+        "tire pressure gage",
+        "air gauge"
+      ],
       "pop": 1
     },
     {
       "id": "water",
       "display": "Water",
-      "aliases": ["water bottle"],
+      "aliases": ["water bottle", "bottled water", "water bottles", "waters"],
       "pop": 1
     },
     {
       "id": "sunscreen",
       "display": "Sunscreen",
-      "aliases": ["sunblock"],
+      "aliases": ["sunblock", "sun screen", "spf"],
       "pop": 2
     },
     {
       "id": "snacks",
       "display": "Snacks",
-      "aliases": ["food", "lunch"],
+      "aliases": [
+        "food",
+        "lunch",
+        "chips",
+        "sandwich",
+        "sandwiches",
+        "granola bars",
+        "protein bars",
+        "trail mix",
+        "jerky",
+        "food and drinks"
+      ],
       "pop": 2
     },
     {
       "id": "folding-chair",
       "display": "Folding chair",
-      "aliases": ["chairs", "camp chair"],
+      "aliases": [
+        "chairs",
+        "camp chair",
+        "chair",
+        "lawn chair",
+        "seat",
+        "camping chair",
+        "camp chairs",
+        "foldable chair"
+      ],
       "pop": 2
     },
     {
       "id": "cooler",
       "display": "Cooler",
-      "aliases": [],
+      "aliases": ["ice chest", "esky", "cool box"],
       "pop": 2
     },
     {
@@ -54,86 +85,172 @@
     {
       "id": "tools",
       "display": "Tools",
-      "aliases": ["toolbox", "tool kit"],
+      "aliases": [
+        "toolbox",
+        "tool kit",
+        "tool box",
+        "wrenches",
+        "wrench",
+        "socket set",
+        "sockets",
+        "ratchet",
+        "screwdriver",
+        "hand tools",
+        "tool bag",
+        "10mm",
+        "10mm socket"
+      ],
       "pop": 1
     },
     {
       "id": "spare-brake-pads",
       "display": "Spare brake pads",
-      "aliases": ["brake pads"],
+      "aliases": [
+        "brake pads",
+        "brakes",
+        "extra brake pads",
+        "track pads",
+        "rotors",
+        "pads"
+      ],
       "pop": 3
     },
     {
       "id": "brake-fluid",
       "display": "Brake fluid",
-      "aliases": [],
+      "aliases": ["DOT 4", "motul", "extra brake fluid", "fluids", "fluid"],
       "pop": 3
     },
     {
       "id": "motor-oil",
       "display": "Motor oil",
-      "aliases": ["oil", "quart of oil"],
+      "aliases": [
+        "oil",
+        "quart of oil",
+        "extra oil",
+        "spare oil",
+        "engine oil"
+      ],
       "pop": 2
     },
     {
       "id": "painter-s-tape",
       "display": "Painter's tape",
-      "aliases": ["blue tape", "tape"],
+      "aliases": ["blue tape", "tape", "masking tape", "gaffer tape"],
       "pop": 2
     },
     {
       "id": "car-numbers",
       "display": "Car numbers",
-      "aliases": ["numbers", "number magnets"],
+      "aliases": [
+        "numbers",
+        "number magnets",
+        "magnetic numbers",
+        "number stickers",
+        "race number",
+        "magnets"
+      ],
       "pop": 3
     },
     {
       "id": "shoe-polish",
       "display": "Shoe polish",
-      "aliases": ["tire chalk", "chalk"],
+      "aliases": [
+        "tire chalk",
+        "chalk",
+        "tire paint",
+        "white paint",
+        "window chalk",
+        "liquid chalk",
+        "white tire paint",
+        "window paint"
+      ],
       "pop": 3
     },
     {
       "id": "canopy",
       "display": "Canopy",
-      "aliases": ["pop up tent", "ez up", "tent"],
+      "aliases": [
+        "pop up tent",
+        "ez up",
+        "tent",
+        "shade",
+        "pop up canopy",
+        "easy up",
+        "gazebo",
+        "awning",
+        "popup",
+        "shade tent"
+      ],
       "pop": 2
     },
     {
       "id": "driving-gloves",
       "display": "Driving gloves",
-      "aliases": ["gloves"],
+      "aliases": ["gloves", "racing gloves", "race gloves", "race glove"],
       "pop": 3
     },
     {
       "id": "driving-shoes",
       "display": "Driving shoes",
-      "aliases": [],
+      "aliases": [
+        "race shoes",
+        "racing shoes",
+        "good shoes",
+        "sneakers",
+        "shoes",
+        "closed toe shoes",
+        "thin soled shoes",
+        "vans"
+      ],
       "pop": 3
     },
     {
       "id": "floor-jack",
       "display": "Floor jack",
-      "aliases": ["jack"],
+      "aliases": ["jack", "low profile jack", "car jack"],
       "pop": 2
     },
     {
       "id": "jack-stands",
       "display": "Jack stands",
-      "aliases": [],
+      "aliases": ["stands", "axle stands"],
       "pop": 3
     },
     {
       "id": "air-compressor",
       "display": "Air compressor",
-      "aliases": ["tire inflator"],
+      "aliases": [
+        "tire inflator",
+        "compressor",
+        "air pump",
+        "air tank",
+        "portable compressor",
+        "tire pump",
+        "bike pump"
+      ],
       "pop": 3
     },
     {
       "id": "extra-wheels-and-tires",
       "display": "Extra wheels and tires",
-      "aliases": ["spare wheels", "extra tires"],
-      "pop": 3
+      "aliases": [
+        "spare wheels",
+        "extra tires",
+        "tires",
+        "wheels",
+        "spare tires",
+        "race tires",
+        "track tires",
+        "slicks",
+        "r comps",
+        "spare tire",
+        "extra set of tires",
+        "sticky tires",
+        "track wheels",
+        "spare wheel"
+      ],
+      "pop": 2
     },
     {
       "id": "tarp",
@@ -144,43 +261,69 @@
     {
       "id": "hat",
       "display": "Hat",
-      "aliases": ["cap"],
+      "aliases": ["cap", "bucket hat", "visor"],
       "pop": 2
     },
     {
       "id": "rain-gear",
       "display": "Rain gear",
-      "aliases": ["raincoat"],
+      "aliases": ["raincoat", "poncho", "rain jacket", "rain coat"],
       "pop": 3
     },
     {
       "id": "camera",
       "display": "Camera",
-      "aliases": ["GoPro", "dash cam"],
+      "aliases": [
+        "GoPro",
+        "dash cam",
+        "go pro",
+        "action camera",
+        "video camera",
+        "camera mount"
+      ],
       "pop": 2
     },
     {
       "id": "lap-timer",
       "display": "Lap timer",
-      "aliases": ["timing app"],
+      "aliases": [
+        "timing app",
+        "stopwatch",
+        "timer",
+        "lap timing app",
+        "AiM Solo",
+        "transponder",
+        "harrys lap timer",
+        "timing equipment",
+        "timing gear"
+      ],
       "pop": 3
     },
     {
       "id": "phone-charger",
       "display": "Phone charger",
-      "aliases": ["charger"],
+      "aliases": ["charger", "charging cable", "phone cable"],
       "pop": 3
     },
     {
       "id": "gas-can",
       "display": "Gas can",
-      "aliases": ["jerry can", "fuel can"],
+      "aliases": [
+        "jerry can",
+        "fuel can",
+        "gas",
+        "extra gas",
+        "fuel",
+        "spare fuel",
+        "petrol",
+        "race gas"
+      ],
       "pop": 3
     },
     {
       "id": "zip-ties",
       "display": "Zip ties",
-      "aliases": ["cable ties"],
+      "aliases": ["cable ties", "zipties"],
       "pop": 3
     },
     {
@@ -192,31 +335,53 @@
     {
       "id": "rags",
       "display": "Rags",
-      "aliases": ["shop towels"],
+      "aliases": [
+        "shop towels",
+        "rag",
+        "paper towels",
+        "microfiber towel",
+        "cloth",
+        "microfiber"
+      ],
       "pop": 3
     },
     {
       "id": "first-aid-kit",
       "display": "First aid kit",
-      "aliases": [],
+      "aliases": ["first aid", "band aids", "bandages"],
       "pop": 3
     },
     {
       "id": "storage-bin",
       "display": "Storage bin",
-      "aliases": ["tote"],
+      "aliases": [
+        "tote",
+        "bin",
+        "plastic bin",
+        "tub",
+        "box",
+        "crate",
+        "storage tub"
+      ],
       "pop": 4
     },
     {
       "id": "driver-s-license",
       "display": "Driver's license",
-      "aliases": ["license"],
+      "aliases": ["license", "ID", "wallet"],
       "pop": 3
     },
     {
       "id": "notebook",
       "display": "Notebook",
-      "aliases": [],
+      "aliases": [
+        "pen and paper",
+        "notepad",
+        "clipboard",
+        "pen",
+        "log book",
+        "logbook"
+      ],
       "pop": 4
     },
     {
@@ -234,26 +399,1058 @@
     {
       "id": "fire-extinguisher",
       "display": "Fire extinguisher",
-      "aliases": [],
+      "aliases": ["extinguisher"],
       "pop": 3
     },
     {
       "id": "coolant",
       "display": "Coolant",
-      "aliases": [],
+      "aliases": ["antifreeze", "distilled water"],
       "pop": 4
     },
     {
       "id": "lug-wrench",
       "display": "Lug wrench",
-      "aliases": ["breaker bar"],
+      "aliases": ["breaker bar", "tire iron", "breaker bars"],
       "pop": 4
     },
     {
       "id": "glass-cleaner",
       "display": "Glass cleaner",
-      "aliases": ["windex"],
+      "aliases": ["windex", "window cleaner"],
       "pop": 4
+    },
+    {
+      "id": "spare-parts",
+      "display": "Spare parts",
+      "aliases": ["parts", "extra parts", "spares"],
+      "pop": 2
+    },
+    {
+      "id": "towel",
+      "display": "Towel",
+      "aliases": ["towels", "beach towel"],
+      "pop": 2
+    },
+    {
+      "id": "gatorade",
+      "display": "Gatorade",
+      "aliases": [
+        "electrolytes",
+        "sports drink",
+        "powerade",
+        "liquid iv",
+        "electrolyte drink"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "phone",
+      "display": "Phone",
+      "aliases": ["cell phone", "smartphone", "iPhone"],
+      "pop": 2
+    },
+    {
+      "id": "umbrella",
+      "display": "Umbrella",
+      "aliases": ["sun umbrella", "parasol"],
+      "pop": 2
+    },
+    {
+      "id": "ice",
+      "display": "Ice",
+      "aliases": ["ice packs", "bag of ice", "ice pack"],
+      "pop": 2
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": [
+        "beers",
+        "drinks",
+        "soda",
+        "after party beers",
+        "coke",
+        "pop",
+        "juice",
+        "lemonade",
+        "coca cola",
+        "soda pop"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "energy-drink",
+      "display": "Energy drink",
+      "aliases": [
+        "red bull",
+        "monster",
+        "energy drinks",
+        "celsius",
+        "mountain dew",
+        "mtn dew"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coffee",
+      "display": "Coffee",
+      "aliases": ["thermos", "coffee thermos"],
+      "pop": 2
+    },
+    {
+      "id": "jacket",
+      "display": "Jacket",
+      "aliases": [
+        "coat",
+        "hoodie",
+        "sweatshirt",
+        "sweater",
+        "windbreaker",
+        "layers"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "long-pants",
+      "display": "Long pants",
+      "aliases": ["pants", "jeans", "trousers"],
+      "pop": 2
+    },
+    {
+      "id": "long-sleeve-shirt",
+      "display": "Long-sleeve shirt",
+      "aliases": [
+        "long sleeves",
+        "cotton shirt",
+        "shirt",
+        "long sleeve",
+        "t shirt"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "change-of-clothes",
+      "display": "Change of clothes",
+      "aliases": [
+        "extra clothes",
+        "clothes",
+        "spare clothes",
+        "clean shirt",
+        "extra shirt",
+        "spare shirt"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "socks",
+      "display": "Socks",
+      "aliases": ["extra socks", "nomex socks"],
+      "pop": 3
+    },
+    {
+      "id": "race-suit",
+      "display": "Race suit",
+      "aliases": [
+        "racing suit",
+        "fire suit",
+        "firesuit",
+        "driving suit",
+        "nomex suit",
+        "jumpsuit"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "balaclava",
+      "display": "Balaclava",
+      "aliases": ["head sock", "helmet liner", "skull cap"],
+      "pop": 3
+    },
+    {
+      "id": "hans-device",
+      "display": "HANS device",
+      "aliases": [
+        "hans",
+        "neck brace",
+        "head and neck restraint",
+        "FHR",
+        "neck restraint"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "harness",
+      "display": "Harness",
+      "aliases": ["racing harness", "seat belt", "CG lock", "harnesses"],
+      "pop": 3
+    },
+    {
+      "id": "arm-restraints",
+      "display": "Arm restraints",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "impact-wrench",
+      "display": "Impact wrench",
+      "aliases": [
+        "impact gun",
+        "impact",
+        "cordless impact",
+        "impact driver",
+        "electric impact",
+        "milwaukee"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sockets-for-lug-nuts",
+      "display": "Sockets for lug nuts",
+      "aliases": ["lug socket", "21mm socket", "deep socket"],
+      "pop": 3
+    },
+    {
+      "id": "lug-nuts",
+      "display": "Lug nuts",
+      "aliases": [
+        "extra lug nuts",
+        "wheel studs",
+        "wheel locks key",
+        "wheel lock key"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wd-40",
+      "display": "WD-40",
+      "aliases": ["penetrating oil", "lubricant", "pb blaster"],
+      "pop": 3
+    },
+    {
+      "id": "bug-spray",
+      "display": "Bug spray",
+      "aliases": ["insect repellent", "mosquito spray", "OFF"],
+      "pop": 3
+    },
+    {
+      "id": "ear-plugs",
+      "display": "Ear plugs",
+      "aliases": [
+        "earplugs",
+        "ear protection",
+        "hearing protection",
+        "earmuffs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "walkie-talkie",
+      "display": "Walkie-talkie",
+      "aliases": [
+        "radio",
+        "radios",
+        "two way radio",
+        "helmet communicator",
+        "helmet comms",
+        "intercom",
+        "headset",
+        "radio headset",
+        "helmet radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cash",
+      "display": "Cash",
+      "aliases": ["money", "entry fee", "credit card"],
+      "pop": 3
+    },
+    {
+      "id": "registration-confirmation",
+      "display": "Registration confirmation",
+      "aliases": [
+        "registration",
+        "ticket",
+        "entry form",
+        "paperwork",
+        "waiver",
+        "tech form",
+        "tech sheet",
+        "tech inspection form"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "insurance-papers",
+      "display": "Insurance papers",
+      "aliases": ["insurance", "track insurance"],
+      "pop": 4
+    },
+    {
+      "id": "club-membership-card",
+      "display": "Club membership card",
+      "aliases": ["SCCA card", "membership card", "NASA card"],
+      "pop": 4
+    },
+    {
+      "id": "medical-info-card",
+      "display": "Medical info card",
+      "aliases": ["emergency contact", "medical card"],
+      "pop": 4
+    },
+    {
+      "id": "rule-book",
+      "display": "Rule book",
+      "aliases": ["rulebook", "rules"],
+      "pop": 4
+    },
+    {
+      "id": "course-map",
+      "display": "Course map",
+      "aliases": ["track map", "map", "course notes"],
+      "pop": 4
+    },
+    {
+      "id": "spare-key",
+      "display": "Spare key",
+      "aliases": ["keys", "car keys", "extra key", "key"],
+      "pop": 3
+    },
+    {
+      "id": "battery-pack",
+      "display": "Battery pack",
+      "aliases": [
+        "portable charger",
+        "power bank",
+        "power station",
+        "generator",
+        "solar generator",
+        "battery charger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "jump-starter",
+      "display": "Jump starter",
+      "aliases": [
+        "jumper cables",
+        "jump pack",
+        "jump leads",
+        "booster cables",
+        "jump box"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "spare-battery",
+      "display": "Spare battery",
+      "aliases": ["battery", "extra batteries", "AA batteries", "batteries"],
+      "pop": 4
+    },
+    {
+      "id": "friends",
+      "display": "Friends",
+      "aliases": [
+        "friend",
+        "buddy",
+        "crew",
+        "family",
+        "co driver",
+        "codriver",
+        "instructor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blanket",
+      "display": "Blanket",
+      "aliases": ["picnic blanket"],
+      "pop": 3
+    },
+    {
+      "id": "toilet-paper",
+      "display": "Toilet paper",
+      "aliases": ["TP", "tissues", "kleenex"],
+      "pop": 3
+    },
+    {
+      "id": "wet-wipes",
+      "display": "Wet wipes",
+      "aliases": ["baby wipes", "hand wipes", "wipes"],
+      "pop": 3
+    },
+    {
+      "id": "hand-sanitizer",
+      "display": "Hand sanitizer",
+      "aliases": ["hand soap", "soap", "hand cleaner"],
+      "pop": 3
+    },
+    {
+      "id": "nitrile-gloves",
+      "display": "Nitrile gloves",
+      "aliases": [
+        "mechanic gloves",
+        "latex gloves",
+        "work gloves",
+        "disposable gloves"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trash-bags",
+      "display": "Trash bags",
+      "aliases": ["garbage bags", "trash bag", "plastic bag", "ziploc bags"],
+      "pop": 3
+    },
+    {
+      "id": "bag",
+      "display": "Bag",
+      "aliases": ["duffel bag", "backpack", "helmet bag", "gear bag"],
+      "pop": 3
+    },
+    {
+      "id": "fan",
+      "display": "Fan",
+      "aliases": ["portable fan", "battery fan", "electric fan", "cooling fan"],
+      "pop": 3
+    },
+    {
+      "id": "cooling-towel",
+      "display": "Cooling towel",
+      "aliases": ["neck cooler", "cooling vest", "cool shirt"],
+      "pop": 4
+    },
+    {
+      "id": "spray-bottle",
+      "display": "Spray bottle",
+      "aliases": [
+        "water sprayer",
+        "pump sprayer",
+        "tire sprayer",
+        "garden sprayer",
+        "tire water",
+        "bug sprayer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pyrometer",
+      "display": "Pyrometer",
+      "aliases": [
+        "tire pyrometer",
+        "infrared thermometer",
+        "temp gun",
+        "thermometer",
+        "IR gun",
+        "pyro"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kneeling-pad",
+      "display": "Kneeling pad",
+      "aliases": [
+        "knee pad",
+        "kneepads",
+        "foam mat",
+        "mat",
+        "creeper",
+        "knee pads"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "flashlight",
+      "display": "Flashlight",
+      "aliases": ["lantern", "headlamp", "torch", "work light", "head lamp"],
+      "pop": 4
+    },
+    {
+      "id": "multimeter",
+      "display": "Multimeter",
+      "aliases": ["voltmeter"],
+      "pop": 4
+    },
+    {
+      "id": "obd2-scanner",
+      "display": "OBD2 scanner",
+      "aliases": ["code reader", "scan tool", "scanner", "OBD reader"],
+      "pop": 4
+    },
+    {
+      "id": "laptop",
+      "display": "Laptop",
+      "aliases": ["tuning laptop", "computer"],
+      "pop": 4
+    },
+    {
+      "id": "data-logger",
+      "display": "Data logger",
+      "aliases": [
+        "AiM",
+        "data acquisition",
+        "race capture",
+        "Garmin Catalyst",
+        "catalyst"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "suction-cup-mount",
+      "display": "Suction cup mount",
+      "aliases": ["phone mount", "phone holder"],
+      "pop": 4
+    },
+    {
+      "id": "sd-card",
+      "display": "SD card",
+      "aliases": ["memory card", "extra sd cards"],
+      "pop": 4
+    },
+    {
+      "id": "tow-strap",
+      "display": "Tow strap",
+      "aliases": ["tow rope", "recovery strap"],
+      "pop": 4
+    },
+    {
+      "id": "tow-hook",
+      "display": "Tow hook",
+      "aliases": ["tow loop"],
+      "pop": 3
+    },
+    {
+      "id": "trailer",
+      "display": "Trailer",
+      "aliases": ["car trailer", "U-Haul trailer", "tire trailer"],
+      "pop": 4
+    },
+    {
+      "id": "truck",
+      "display": "Truck",
+      "aliases": ["tow vehicle", "support vehicle"],
+      "pop": 4
+    },
+    {
+      "id": "ratchet-straps",
+      "display": "Ratchet straps",
+      "aliases": ["tie downs", "straps", "bungee cords", "bungee"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-fluid",
+      "display": "Transmission fluid",
+      "aliases": ["gear oil", "diff oil"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-fluid",
+      "display": "Power steering fluid",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "brake-cleaner",
+      "display": "Brake cleaner",
+      "aliases": ["brake clean", "brakleen"],
+      "pop": 4
+    },
+    {
+      "id": "brake-bleeder",
+      "display": "Brake bleeder",
+      "aliases": [
+        "bleeder bottle",
+        "brake bleeding kit",
+        "brake bleed kit",
+        "speed bleeders",
+        "speed bleeder"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "funnel",
+      "display": "Funnel",
+      "aliases": ["oil funnel"],
+      "pop": 4
+    },
+    {
+      "id": "drain-pan",
+      "display": "Drain pan",
+      "aliases": ["oil pan"],
+      "pop": 4
+    },
+    {
+      "id": "oil-absorbent",
+      "display": "Oil absorbent",
+      "aliases": ["kitty litter", "cat litter", "absorbent"],
+      "pop": 4
+    },
+    {
+      "id": "hose-clamps",
+      "display": "Hose clamps",
+      "aliases": ["clamps", "hose clamp"],
+      "pop": 4
+    },
+    {
+      "id": "safety-wire",
+      "display": "Safety wire",
+      "aliases": ["baling wire", "wire", "mechanics wire"],
+      "pop": 4
+    },
+    {
+      "id": "bolts-and-nuts",
+      "display": "Bolts and nuts",
+      "aliases": [
+        "bolts",
+        "hardware",
+        "nuts and bolts",
+        "spare bolts",
+        "spare hardware"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pliers",
+      "display": "Pliers",
+      "aliases": ["vise grips", "channel locks"],
+      "pop": 4
+    },
+    {
+      "id": "allen-keys",
+      "display": "Allen keys",
+      "aliases": ["hex keys", "allen wrench", "hex wrench"],
+      "pop": 4
+    },
+    {
+      "id": "hammer",
+      "display": "Hammer",
+      "aliases": ["mallet", "rubber mallet", "BFH", "dead blow"],
+      "pop": 4
+    },
+    {
+      "id": "pry-bar",
+      "display": "Pry bar",
+      "aliases": ["prybar", "crowbar"],
+      "pop": 4
+    },
+    {
+      "id": "knife",
+      "display": "Knife",
+      "aliases": [
+        "pocket knife",
+        "box cutter",
+        "multitool",
+        "multi tool",
+        "leatherman",
+        "swiss army knife"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "scissors",
+      "display": "Scissors",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "electrical-tape",
+      "display": "Electrical tape",
+      "aliases": ["racer tape", "race tape", "helicopter tape", "speed tape"],
+      "pop": 4
+    },
+    {
+      "id": "jb-weld",
+      "display": "JB Weld",
+      "aliases": ["epoxy", "super glue", "glue"],
+      "pop": 4
+    },
+    {
+      "id": "belts-and-hoses",
+      "display": "Belts and hoses",
+      "aliases": [
+        "spare belts",
+        "belt",
+        "radiator hose",
+        "extra belts",
+        "hoses"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["spare plugs", "coil pack", "ignition coil"],
+      "pop": 4
+    },
+    {
+      "id": "fuses",
+      "display": "Fuses",
+      "aliases": ["spare fuses", "fuse"],
+      "pop": 4
+    },
+    {
+      "id": "camber-bolts",
+      "display": "Camber bolts",
+      "aliases": [
+        "alignment tools",
+        "camber plates",
+        "toe plates",
+        "string kit"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spare-axle",
+      "display": "Spare axle",
+      "aliases": ["axle", "CV axle"],
+      "pop": 4
+    },
+    {
+      "id": "spare-hub",
+      "display": "Spare hub",
+      "aliases": ["wheel hub", "wheel bearing", "hub", "spare wheel bearing"],
+      "pop": 4
+    },
+    {
+      "id": "sway-bar-end-links",
+      "display": "Sway bar end links",
+      "aliases": ["end links", "sway bar"],
+      "pop": 4
+    },
+    {
+      "id": "marker",
+      "display": "Marker",
+      "aliases": [
+        "sharpie",
+        "paint pen",
+        "markers",
+        "paint marker",
+        "dry erase marker",
+        "pencil",
+        "sharpie marker"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ibuprofen",
+      "display": "Ibuprofen",
+      "aliases": [
+        "advil",
+        "pain killers",
+        "tylenol",
+        "aspirin",
+        "headache medicine",
+        "medicine",
+        "meds"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "motion-sickness-pills",
+      "display": "Motion sickness pills",
+      "aliases": ["dramamine", "ginger", "motion sickness medicine"],
+      "pop": 4
+    },
+    {
+      "id": "lip-balm",
+      "display": "Lip balm",
+      "aliases": ["chapstick"],
+      "pop": 4
+    },
+    {
+      "id": "deodorant",
+      "display": "Deodorant",
+      "aliases": ["cologne", "body spray"],
+      "pop": 4
+    },
+    {
+      "id": "gum",
+      "display": "Gum",
+      "aliases": ["candy", "mints"],
+      "pop": 4
+    },
+    {
+      "id": "fruit",
+      "display": "Fruit",
+      "aliases": ["bananas", "oranges", "banana", "watermelon"],
+      "pop": 4
+    },
+    {
+      "id": "pizza",
+      "display": "Pizza",
+      "aliases": ["burgers", "hot dogs", "donuts"],
+      "pop": 4
+    },
+    {
+      "id": "grill",
+      "display": "Grill",
+      "aliases": ["bbq", "barbecue", "charcoal"],
+      "pop": 4
+    },
+    {
+      "id": "table",
+      "display": "Table",
+      "aliases": ["folding table"],
+      "pop": 4
+    },
+    {
+      "id": "wagon",
+      "display": "Wagon",
+      "aliases": ["cart", "hand truck", "utility wagon"],
+      "pop": 4
+    },
+    {
+      "id": "pop-up-tent-weights",
+      "display": "Pop-up tent weights",
+      "aliases": ["sandbags", "tent weights", "stakes"],
+      "pop": 4
+    },
+    {
+      "id": "sleeping-bag",
+      "display": "Sleeping bag",
+      "aliases": ["air mattress", "pillow", "camping gear"],
+      "pop": 4
+    },
+    {
+      "id": "bluetooth-speaker",
+      "display": "Bluetooth speaker",
+      "aliases": ["speaker", "music", "playlist"],
+      "pop": 4
+    },
+    {
+      "id": "book",
+      "display": "Book",
+      "aliases": ["magazine", "cards"],
+      "pop": 4
+    },
+    {
+      "id": "watch",
+      "display": "Watch",
+      "aliases": ["clock"],
+      "pop": 4
+    },
+    {
+      "id": "racing-seat",
+      "display": "Racing seat",
+      "aliases": [
+        "seat cushion",
+        "seat pad",
+        "seat insert",
+        "bucket seat",
+        "cushion"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sun-shade",
+      "display": "Sun shade",
+      "aliases": ["sunshade", "windshield shade", "windshield sunshade"],
+      "pop": 4
+    },
+    {
+      "id": "leaf-blower",
+      "display": "Leaf blower",
+      "aliases": ["broom", "brush", "blower"],
+      "pop": 4
+    },
+    {
+      "id": "window-net",
+      "display": "Window net",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "roll-bar-padding",
+      "display": "Roll bar padding",
+      "aliases": ["roll bar", "SFI padding"],
+      "pop": 4
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["hard top", "roof"],
+      "pop": 4
+    },
+    {
+      "id": "wax-and-detailer",
+      "display": "Wax and detailer",
+      "aliases": [
+        "quick detailer",
+        "car wash stuff",
+        "detail spray",
+        "wax",
+        "car cover"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stickers",
+      "display": "Stickers",
+      "aliases": ["decals", "class letters", "class stickers"],
+      "pop": 4
+    },
+    {
+      "id": "safety-glasses",
+      "display": "Safety glasses",
+      "aliases": ["goggles", "eye protection", "glasses", "contacts"],
+      "pop": 4
+    },
+    {
+      "id": "safety-pins",
+      "display": "Safety pins",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "good-attitude",
+      "display": "Good attitude",
+      "aliases": [
+        "confidence",
+        "courage",
+        "enthusiasm",
+        "positive attitude",
+        "patience"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "miata",
+      "display": "Miata",
+      "aliases": ["my Miata", "the car", "your car"],
+      "pop": 4
+    },
+    {
+      "id": "dog",
+      "display": "Dog",
+      "aliases": ["my dog"],
+      "pop": 4
+    },
+    {
+      "id": "hair-ties",
+      "display": "Hair ties",
+      "aliases": ["hair tie", "scrunchie"],
+      "pop": 4
+    },
+    {
+      "id": "ramps",
+      "display": "Ramps",
+      "aliases": ["race ramps", "car ramps", "wood blocks", "2x4", "wood"],
+      "pop": 4
+    },
+    {
+      "id": "alignment-string",
+      "display": "Alignment string",
+      "aliases": ["string", "level", "tape measure", "measuring tape", "ruler"],
+      "pop": 4
+    },
+    {
+      "id": "tire-marking-crayon",
+      "display": "Tire marking crayon",
+      "aliases": ["tire crayon"],
+      "pop": 4
+    },
+    {
+      "id": "extension-cord",
+      "display": "Extension cord",
+      "aliases": ["power strip", "inverter"],
+      "pop": 4
+    },
+    {
+      "id": "hood-pins",
+      "display": "Hood pins",
+      "aliases": ["spare hood pins"],
+      "pop": 4
+    },
+    {
+      "id": "water-jug",
+      "display": "Water jug",
+      "aliases": [
+        "jug of water",
+        "big water jug",
+        "water jug refill",
+        "gallon of water",
+        "water gallon"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bucket",
+      "display": "Bucket",
+      "aliases": ["buckets"],
+      "pop": 4
+    },
+    {
+      "id": "coffee-maker",
+      "display": "Coffee maker",
+      "aliases": ["kettle", "breakfast", "burritos"],
+      "pop": 4
+    },
+    {
+      "id": "hair-brush",
+      "display": "Hair brush",
+      "aliases": ["hairbrush", "comb", "toothbrush", "toiletries"],
+      "pop": 4
+    },
+    {
+      "id": "ear-buds",
+      "display": "Ear buds",
+      "aliases": ["earbuds", "headphones", "airpods"],
+      "pop": 4
+    },
+    {
+      "id": "passenger",
+      "display": "Passenger",
+      "aliases": ["navigator", "girlfriend", "wife", "kids", "mechanic"],
+      "pop": 4
+    },
+    {
+      "id": "tire-temperature-notes",
+      "display": "Tire temperature notes",
+      "aliases": ["setup sheet", "setup notes"],
+      "pop": 4
+    },
+    {
+      "id": "hand-warmers",
+      "display": "Hand warmers",
+      "aliases": ["handwarmers", "hot hands", "heated blanket"],
+      "pop": 4
+    },
+    {
+      "id": "cones",
+      "display": "Cones",
+      "aliases": ["traffic cones", "orange cones"],
+      "pop": 4
+    },
+    {
+      "id": "drill",
+      "display": "Drill",
+      "aliases": ["cordless drill", "power drill"],
+      "pop": 4
+    },
+    {
+      "id": "bandana",
+      "display": "Bandana",
+      "aliases": ["buff", "neck gaiter", "sweatband"],
+      "pop": 4
+    },
+    {
+      "id": "allergy-medicine",
+      "display": "Allergy medicine",
+      "aliases": ["benadryl", "claritin", "zyrtec"],
+      "pop": 4
+    },
+    {
+      "id": "spare-brake-rotors",
+      "display": "Spare brake rotors",
+      "aliases": ["brake rotors", "extra rotors", "spare rotors"],
+      "pop": 4
+    },
+    {
+      "id": "tire-warmers",
+      "display": "Tire warmers",
+      "aliases": ["tire blankets"],
+      "pop": 5
     }
   ]
 }

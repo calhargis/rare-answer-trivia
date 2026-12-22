@@ -2,47 +2,111 @@
   "id": "mx-0130",
   "text": "Name a style or type of Miata build",
   "tags": ["builds", "aftermarket", "community"],
+  "loose": true,
   "answers": [
     {
       "id": "track-build",
       "display": "Track build",
-      "aliases": ["track car", "track Miata"],
+      "aliases": [
+        "track car",
+        "track Miata",
+        "track",
+        "track toy",
+        "track rat",
+        "track day car",
+        "trackday build",
+        "circuit car",
+        "HPDE car",
+        "track monster",
+        "track weapon",
+        "track dog"
+      ],
       "pop": 1
     },
     {
       "id": "autocross-build",
       "display": "Autocross build",
-      "aliases": ["autocross car", "autox build", "autox car"],
+      "aliases": [
+        "autocross car",
+        "autox build",
+        "autox car",
+        "autocross",
+        "autox",
+        "autocross Miata",
+        "cone killer",
+        "solo",
+        "scca solo"
+      ],
       "pop": 2
     },
     {
       "id": "spec-miata",
       "display": "Spec Miata",
-      "aliases": ["Spec Miata race car"],
+      "aliases": ["Spec Miata race car", "SM", "spec racer", "spec"],
       "pop": 1
     },
     {
       "id": "daily-driver",
       "display": "Daily driver",
-      "aliases": ["daily", "commuter"],
+      "aliases": [
+        "daily",
+        "commuter",
+        "everyday car",
+        "daily build",
+        "grocery getter"
+      ],
       "pop": 1
     },
     {
       "id": "stance-build",
       "display": "Stance build",
-      "aliases": ["stanced", "stance", "slammed", "hellaflush"],
+      "aliases": [
+        "stanced",
+        "stance",
+        "slammed",
+        "hellaflush",
+        "low",
+        "lowered",
+        "lowrider",
+        "low rider",
+        "hella flush",
+        "camber build",
+        "cambered",
+        "dumped",
+        "slammed Miata",
+        "stance Miata",
+        "low and slow",
+        "dropped",
+        "hydraulics"
+      ],
       "pop": 2
     },
     {
       "id": "drift-build",
       "display": "Drift build",
-      "aliases": ["drift car", "drift Miata"],
+      "aliases": [
+        "drift car",
+        "drift Miata",
+        "drift",
+        "drifter",
+        "drifting",
+        "missile car",
+        "drift missile"
+      ],
       "pop": 2
     },
     {
       "id": "rally-build",
       "display": "Rally build",
-      "aliases": ["rally car", "rally Miata"],
+      "aliases": [
+        "rally car",
+        "rally Miata",
+        "rally",
+        "rallycross",
+        "rallycross build",
+        "gravel build",
+        "WRC style"
+      ],
       "pop": 3
     },
     {
@@ -53,104 +117,214 @@
         "safari Miata",
         "off-road build",
         "overland build",
-        "lifted"
+        "lifted",
+        "off road",
+        "offroad",
+        "off roader",
+        "overlander",
+        "overland",
+        "baja build",
+        "baja",
+        "4x4",
+        "mall crawler",
+        "prerunner",
+        "desert",
+        "desert racer"
       ],
       "pop": 3
     },
     {
       "id": "v8-swap",
       "display": "V8 swap",
-      "aliases": ["LS swap", "V8 Miata", "LS Miata", "LS-swapped"],
+      "aliases": [
+        "LS swap",
+        "V8 Miata",
+        "LS Miata",
+        "LS-swapped",
+        "V8",
+        "LS",
+        "LS1 swap",
+        "LS3 swap",
+        "5.0 swap",
+        "small block swap",
+        "coyote swap",
+        "coyote",
+        "mustang engine swap",
+        "hemi swap"
+      ],
       "pop": 2
     },
     {
       "id": "turbo-build",
       "display": "Turbo build",
-      "aliases": ["turbo Miata", "turbocharged"],
+      "aliases": [
+        "turbo Miata",
+        "turbocharged",
+        "turbo",
+        "boosted",
+        "turbo kit",
+        "forced induction",
+        "big turbo"
+      ],
       "pop": 1
     },
     {
       "id": "supercharged-build",
       "display": "Supercharged build",
-      "aliases": ["supercharged", "supercharged Miata"],
+      "aliases": [
+        "supercharged",
+        "supercharged Miata",
+        "blown",
+        "supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "sleeper",
       "display": "Sleeper",
-      "aliases": ["sleeper build"],
+      "aliases": ["sleeper build", "sleeper Miata"],
       "pop": 2
     },
     {
       "id": "restomod",
       "display": "Restomod",
-      "aliases": [],
+      "aliases": ["resto mod", "retro mod"],
       "pop": 2
     },
     {
       "id": "restoration",
       "display": "Restoration",
-      "aliases": ["resto", "restored", "restoration project"],
+      "aliases": [
+        "resto",
+        "restored",
+        "restoration project",
+        "full restoration",
+        "resto build",
+        "concours restoration",
+        "concours",
+        "numbers matching"
+      ],
       "pop": 3
     },
     {
       "id": "survivor",
       "display": "Survivor",
-      "aliases": ["all original", "unmolested", "original"],
+      "aliases": [
+        "all original",
+        "unmolested",
+        "original",
+        "unrestored",
+        "untouched",
+        "time capsule"
+      ],
       "pop": 3
     },
     {
       "id": "stock",
       "display": "Stock",
-      "aliases": ["bone stock", "stock Miata"],
+      "aliases": [
+        "bone stock",
+        "stock Miata",
+        "factory",
+        "stock build",
+        "showroom stock",
+        "factory fresh",
+        "unmodified",
+        "grandma spec",
+        "old man spec",
+        "old man",
+        "grandpa spec"
+      ],
       "pop": 2
     },
     {
       "id": "garage-queen",
       "display": "Garage queen",
-      "aliases": [],
+      "aliases": ["trailer queen", "low mileage"],
       "pop": 3
     },
     {
       "id": "show-car",
       "display": "Show car",
-      "aliases": ["show build"],
+      "aliases": [
+        "show build",
+        "show",
+        "car show build",
+        "show Miata",
+        "SEMA build",
+        "SEMA",
+        "show and shine"
+      ],
       "pop": 2
     },
     {
       "id": "time-attack-build",
       "display": "Time attack build",
-      "aliases": ["time attack car", "time attack"],
+      "aliases": [
+        "time attack car",
+        "time attack",
+        "time trial",
+        "time trials",
+        "TT build"
+      ],
       "pop": 3
     },
     {
       "id": "widebody",
       "display": "Widebody",
-      "aliases": ["widebody build", "wide body"],
+      "aliases": [
+        "widebody build",
+        "wide body",
+        "wide body kit",
+        "flared fenders",
+        "fender flares",
+        "flares",
+        "overfenders"
+      ],
       "pop": 2
     },
     {
       "id": "jdm-build",
       "display": "JDM build",
-      "aliases": ["JDM style", "JDM"],
+      "aliases": [
+        "JDM style",
+        "JDM",
+        "Japanese style",
+        "JDM Roadster",
+        "Eunos build"
+      ],
       "pop": 2
     },
     {
       "id": "oem",
       "display": "OEM+",
-      "aliases": [],
+      "aliases": ["OEM plus build", "OEM"],
       "pop": 3
     },
     {
       "id": "budget-build",
       "display": "Budget build",
-      "aliases": ["$2000 Challenge", "challenge car", "cheap build"],
+      "aliases": [
+        "$2000 Challenge",
+        "challenge car",
+        "cheap build",
+        "cheap",
+        "budget",
+        "junkyard build",
+        "beater build",
+        "low budget"
+      ],
       "pop": 3
     },
     {
       "id": "lemons-car",
       "display": "Lemons car",
-      "aliases": ["24 Hours of Lemons car", "Lemons"],
+      "aliases": [
+        "24 Hours of Lemons car",
+        "Lemons",
+        "Lemons build",
+        "24 Hours of Lemons"
+      ],
       "pop": 3
     },
     {
@@ -162,56 +336,1154 @@
     {
       "id": "endurance-race-car",
       "display": "Endurance race car",
-      "aliases": ["endurance build", "endurance car"],
+      "aliases": [
+        "endurance build",
+        "endurance car",
+        "endurance",
+        "enduro car",
+        "enduro build"
+      ],
       "pop": 3
     },
     {
       "id": "hill-climb-car",
       "display": "Hill climb car",
-      "aliases": ["hill climb build", "hillclimb"],
+      "aliases": [
+        "hill climb build",
+        "hillclimb",
+        "hillclimb car",
+        "Pikes Peak build",
+        "Pikes Peak"
+      ],
       "pop": 4
     },
     {
       "id": "street-build",
       "display": "Street build",
-      "aliases": ["street car", "street Miata"],
+      "aliases": [
+        "street car",
+        "street Miata",
+        "street",
+        "street legal build",
+        "fast street car",
+        "street machine"
+      ],
       "pop": 3
     },
     {
       "id": "canyon-carver",
       "display": "Canyon carver",
-      "aliases": ["canyon car", "canyon build"],
+      "aliases": [
+        "canyon car",
+        "canyon build",
+        "canyon",
+        "mountain build",
+        "twisties build",
+        "backroad car"
+      ],
       "pop": 3
     },
     {
       "id": "vintage-racer-look",
       "display": "Vintage racer look",
-      "aliases": ["retro racer", "vintage race car", "vintage racer"],
+      "aliases": [
+        "retro racer",
+        "vintage race car",
+        "vintage racer",
+        "vintage racing build",
+        "classic race look"
+      ],
       "pop": 4
     },
     {
       "id": "electric-conversion",
       "display": "Electric conversion",
-      "aliases": ["EV swap", "electric Miata", "EV conversion", "EV Miata"],
+      "aliases": [
+        "EV swap",
+        "electric Miata",
+        "EV conversion",
+        "EV Miata",
+        "electric",
+        "EV",
+        "electric swap",
+        "Tesla swap",
+        "EV build"
+      ],
       "pop": 4
     },
     {
       "id": "bosozoku",
       "display": "Bosozoku",
-      "aliases": ["bosozoku style"],
+      "aliases": ["bosozoku style", "kaido racer", "shakotan", "yankee style"],
       "pop": 4
     },
     {
       "id": "speedster",
       "display": "Speedster",
-      "aliases": ["speedster conversion", "chopped windshield"],
+      "aliases": [
+        "speedster conversion",
+        "chopped windshield",
+        "no windshield",
+        "roadster speedster",
+        "brooklands",
+        "spyder",
+        "barchetta",
+        "spider"
+      ],
       "pop": 4
     },
     {
       "id": "itasha",
       "display": "Itasha",
-      "aliases": ["anime livery", "anime wrap"],
+      "aliases": [
+        "anime livery",
+        "anime wrap",
+        "anime",
+        "anime build",
+        "anime car"
+      ],
       "pop": 4
+    },
+    {
+      "id": "k-swap",
+      "display": "K-swap",
+      "aliases": [
+        "K swap build",
+        "K20 swap",
+        "K24 swap",
+        "Honda swap",
+        "K Miata",
+        "KMiata",
+        "K-swapped",
+        "Honda engine swap",
+        "K24",
+        "K20",
+        "honda K24"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "race-car",
+      "display": "Race car",
+      "aliases": [
+        "racecar",
+        "race build",
+        "race",
+        "racing",
+        "racing build",
+        "full race",
+        "dedicated race car",
+        "racer",
+        "competition",
+        "comp",
+        "competition build"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drag-build",
+      "display": "Drag build",
+      "aliases": [
+        "drag",
+        "drag car",
+        "drag racer",
+        "drag Miata",
+        "drag racing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "exocet",
+      "display": "Exocet",
+      "aliases": [
+        "kit car",
+        "exomotive exocet",
+        "exoskeleton",
+        "exo car",
+        "Ariel Atom style",
+        "exo"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cruiser",
+      "display": "Cruiser",
+      "aliases": [
+        "cruising",
+        "weekend cruiser",
+        "weekend car",
+        "sunday driver",
+        "sunday cruiser",
+        "cruise car",
+        "summer car",
+        "fun car",
+        "sunday car"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rat-rod",
+      "display": "Rat rod",
+      "aliases": ["ratrod", "rat look", "patina build", "rusty", "rust"],
+      "pop": 3
+    },
+    {
+      "id": "rocket-bunny",
+      "display": "Rocket Bunny",
+      "aliases": ["pandem", "rocket bunny kit", "pandem build"],
+      "pop": 3
+    },
+    {
+      "id": "monster-miata",
+      "display": "Monster Miata",
+      "aliases": ["Ford V8 swap", "302 swap", "5.0 Miata", "monster"],
+      "pop": 3,
+      "note": "Ford V8 conversion"
+    },
+    {
+      "id": "retro-british-look",
+      "display": "Retro British look",
+      "aliases": [
+        "British",
+        "british roadster",
+        "british style",
+        "classic british",
+        "lotus elan look",
+        "british racing green build",
+        "english roadster",
+        "elan",
+        "elan replica"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vintage-build",
+      "display": "Vintage build",
+      "aliases": [
+        "vintage",
+        "retro",
+        "classic",
+        "old school",
+        "retro build",
+        "period correct",
+        "classic build",
+        "70s style",
+        "heritage build"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clean-build",
+      "display": "Clean build",
+      "aliases": [
+        "clean",
+        "simple",
+        "simple and clean",
+        "tasteful",
+        "subtle",
+        "mild build",
+        "minimal"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tuner-build",
+      "display": "Tuner build",
+      "aliases": [
+        "rice",
+        "ricer",
+        "riced out",
+        "ricer build",
+        "rice rocket",
+        "fast and furious",
+        "tuner"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bagged-build",
+      "display": "Bagged build",
+      "aliases": [
+        "bagged",
+        "air suspension",
+        "air ride",
+        "airbags",
+        "on air",
+        "airbagged"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "static-build",
+      "display": "Static build",
+      "aliases": ["static", "static drop"],
+      "pop": 4
+    },
+    {
+      "id": "naturally-aspirated-build",
+      "display": "Naturally aspirated build",
+      "aliases": [
+        "naturally aspirated",
+        "NA build",
+        "all motor",
+        "n/a",
+        "NA power",
+        "ITBs",
+        "ITB build",
+        "high revving NA"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "project-car",
+      "display": "Project car",
+      "aliases": [
+        "project",
+        "unfinished project",
+        "work in progress",
+        "project Miata",
+        "forever project",
+        "never finished"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "barn-find",
+      "display": "Barn find",
+      "aliases": ["abandoned car", "field find"],
+      "pop": 3
+    },
+    {
+      "id": "rotary-swap",
+      "display": "Rotary swap",
+      "aliases": ["rotary", "13B swap", "RX-7 swap", "wankel swap", "13B"],
+      "pop": 3
+    },
+    {
+      "id": "ecotec-swap",
+      "display": "Ecotec swap",
+      "aliases": ["ecotec"],
+      "pop": 4
+    },
+    {
+      "id": "v6-swap",
+      "display": "V6 swap",
+      "aliases": [
+        "V6",
+        "J swap",
+        "J32 swap",
+        "J35 swap",
+        "J-series swap",
+        "LFX swap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bmw-swap",
+      "display": "BMW swap",
+      "aliases": ["S54 swap", "M50 swap", "S52 swap"],
+      "pop": 4
+    },
+    {
+      "id": "2jz-swap",
+      "display": "2JZ swap",
+      "aliases": ["2JZ", "JZ swap", "1JZ swap", "supra swap"],
+      "pop": 4
+    },
+    {
+      "id": "sr20-swap",
+      "display": "SR20 swap",
+      "aliases": ["SR20", "SR20DET swap", "nissan swap"],
+      "pop": 4
+    },
+    {
+      "id": "duratec-swap",
+      "display": "Duratec swap",
+      "aliases": [
+        "2.5 swap",
+        "2.3 swap",
+        "MZR swap",
+        "ford duratec",
+        "2.5 swap NC"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hayabusa-swap",
+      "display": "Hayabusa swap",
+      "aliases": ["bike engine swap", "motorcycle engine swap", "busa swap"],
+      "pop": 4
+    },
+    {
+      "id": "diesel-swap",
+      "display": "Diesel swap",
+      "aliases": ["diesel", "TDI swap", "cummins swap"],
+      "pop": 4
+    },
+    {
+      "id": "hybrid-build",
+      "display": "Hybrid build",
+      "aliases": ["hybrid"],
+      "pop": 4
+    },
+    {
+      "id": "engine-swap",
+      "display": "Engine swap",
+      "aliases": ["engine swapped", "motor swap", "swapped", "swap"],
+      "pop": 3
+    },
+    {
+      "id": "beater",
+      "display": "Beater",
+      "aliases": [
+        "winter beater",
+        "beater car",
+        "junker",
+        "hooptie",
+        "winter car",
+        "clapped out",
+        "clapped",
+        "trashed",
+        "shitbox",
+        "rust bucket",
+        "flood car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lightweight-build",
+      "display": "Lightweight build",
+      "aliases": [
+        "lightweight",
+        "stripped out",
+        "gutted",
+        "weight reduction",
+        "lightened",
+        "ultra light",
+        "light",
+        "weight saver",
+        "minimalist",
+        "superlight",
+        "super light",
+        "minimalist build"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "aero-build",
+      "display": "Aero build",
+      "aliases": ["aero", "big wing", "downforce build", "wing and splitter"],
+      "pop": 4
+    },
+    {
+      "id": "roll-caged-build",
+      "display": "Roll-caged build",
+      "aliases": ["caged", "full cage", "roll cage", "roll bar build"],
+      "pop": 4
+    },
+    {
+      "id": "tube-frame-build",
+      "display": "Tube-frame build",
+      "aliases": ["tube frame", "tube chassis", "tubbed", "space frame"],
+      "pop": 4
+    },
+    {
+      "id": "dirt-oval-car",
+      "display": "Dirt oval car",
+      "aliases": [
+        "dirt track",
+        "circle track",
+        "circle track car",
+        "oval racer",
+        "oval car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ice-racer",
+      "display": "Ice racer",
+      "aliases": [
+        "ice racing",
+        "snow build",
+        "ice race car",
+        "winter build",
+        "snow car",
+        "ice"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ute-conversion",
+      "display": "Ute conversion",
+      "aliases": [
+        "pickup",
+        "truck",
+        "ute",
+        "miata truck",
+        "truck conversion",
+        "pickup conversion"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shooting-brake",
+      "display": "Shooting brake",
+      "aliases": [
+        "wagon",
+        "wagon conversion",
+        "shooting brake conversion",
+        "estate"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "coupe-conversion",
+      "display": "Coupe conversion",
+      "aliases": [
+        "coupe",
+        "hardtop build",
+        "hard top",
+        "fastback",
+        "fastback conversion",
+        "hardtop Miata",
+        "rf",
+        "retractable hardtop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gambler-500-build",
+      "display": "Gambler 500 build",
+      "aliases": ["gambler", "gambler 500", "gambler car"],
+      "pop": 4
+    },
+    {
+      "id": "trail-build",
+      "display": "Trail build",
+      "aliases": [
+        "dune buggy",
+        "buggy",
+        "trail rig",
+        "kart cross",
+        "sand rail"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cafe-racer",
+      "display": "Cafe racer",
+      "aliases": ["cafe racer style", "scrambler"],
+      "pop": 4
+    },
+    {
+      "id": "outlaw-build",
+      "display": "Outlaw build",
+      "aliases": [
+        "outlaw",
+        "RWB style",
+        "porsche outlaw style",
+        "singer style"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "m2-roadster-tribute",
+      "display": "M2 Roadster tribute",
+      "aliases": [
+        "M2 1001 replica",
+        "club racer",
+        "club racer style",
+        "M2 1028 replica",
+        "mazda M2",
+        "m2"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "replica",
+      "display": "Replica",
+      "aliases": [
+        "tribute",
+        "replica build",
+        "kit replica",
+        "ferrari replica",
+        "kit body",
+        "ferrari kit",
+        "ferrari",
+        "250 gto kit",
+        "corvette kit",
+        "jaguar kit",
+        "porsche kit",
+        "ferrari kit car",
+        "ferrari 250 gto kit",
+        "race car tribute"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cobra-replica-body-kit",
+      "display": "Cobra replica body kit",
+      "aliases": [
+        "cobra kit",
+        "cobra",
+        "cobra replica",
+        "shelby",
+        "shelby cobra replica"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lotus-seven-style-kit",
+      "display": "Lotus Seven-style kit",
+      "aliases": [
+        "lotus seven",
+        "caterham style",
+        "locost",
+        "locost build",
+        "westfield",
+        "seven kit"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "catfish",
+      "display": "Catfish",
+      "aliases": ["Bauer Catfish", "bauer ltd catfish"],
+      "pop": 4
+    },
+    {
+      "id": "euro-style",
+      "display": "Euro style",
+      "aliases": ["euro", "german style", "euro look", "VW style"],
+      "pop": 4
+    },
+    {
+      "id": "usdm-style",
+      "display": "USDM style",
+      "aliases": [
+        "USDM",
+        "american style",
+        "muscle",
+        "muscle car",
+        "hot rod",
+        "american muscle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vip-style",
+      "display": "VIP style",
+      "aliases": ["VIP", "bippu"],
+      "pop": 4
+    },
+    {
+      "id": "touge-build",
+      "display": "Touge build",
+      "aliases": [
+        "touge",
+        "touge runner",
+        "initial d",
+        "initial d style",
+        "mountain pass",
+        "downhill build"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fitment-build",
+      "display": "Fitment build",
+      "aliases": [
+        "fitment",
+        "flush",
+        "deep dish wheels",
+        "big wheels",
+        "donk",
+        "wheel fitment"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "meme-build",
+      "display": "Meme build",
+      "aliases": [
+        "meme car",
+        "joke build",
+        "meme",
+        "funny build",
+        "silly build"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cute-build",
+      "display": "Cute build",
+      "aliases": [
+        "cute",
+        "kawaii",
+        "pink build",
+        "cute Miata",
+        "girly build",
+        "pink",
+        "barbie",
+        "hello kitty",
+        "sanrio"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "art-car",
+      "display": "Art car",
+      "aliases": [
+        "art",
+        "custom paint",
+        "painted",
+        "wrapped",
+        "wrap build",
+        "wrap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "audio-build",
+      "display": "Audio build",
+      "aliases": ["sound system build", "stereo build", "bass build"],
+      "pop": 4
+    },
+    {
+      "id": "luxury-build",
+      "display": "Luxury build",
+      "aliases": [
+        "luxury",
+        "leather interior build",
+        "grand tourer",
+        "GT build",
+        "grand touring",
+        "comfort",
+        "comfortable",
+        "comfort build",
+        "quiet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "touring-build",
+      "display": "Touring build",
+      "aliases": [
+        "touring",
+        "road trip build",
+        "road trip car",
+        "long distance build",
+        "camping build"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "race-replica",
+      "display": "Race replica",
+      "aliases": [
+        "race livery",
+        "787B livery",
+        "livery build",
+        "renown livery",
+        "race livery build",
+        "liveried"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gymkhana-build",
+      "display": "Gymkhana build",
+      "aliases": ["gymkhana", "hoonigan", "hoon car", "hoonicorn"],
+      "pop": 4
+    },
+    {
+      "id": "super-miata",
+      "display": "Super Miata",
+      "aliases": ["supermiata", "949racing super miata", "S1", "S2"],
+      "pop": 4
+    },
+    {
+      "id": "global-mx-5-cup-car",
+      "display": "Global MX-5 Cup car",
+      "aliases": ["MX-5 Cup", "cup car", "miata cup"],
+      "pop": 4
+    },
+    {
+      "id": "scca-street-class-car",
+      "display": "SCCA Street-class car",
+      "aliases": [
+        "street class",
+        "STS build",
+        "C street",
+        "STR build",
+        "STS",
+        "solo build",
+        "SCCA build"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "street-mod-build",
+      "display": "Street Mod build",
+      "aliases": [
+        "street mod",
+        "CSP",
+        "prepared class",
+        "SSM",
+        "XP",
+        "street prepared",
+        "prep",
+        "street prep"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gridlife-build",
+      "display": "Gridlife build",
+      "aliases": ["gridlife", "club TR", "street mod time attack"],
+      "pop": 4
+    },
+    {
+      "id": "learning-car",
+      "display": "Learning car",
+      "aliases": [
+        "first car",
+        "teaching car",
+        "student car",
+        "starter car",
+        "beginner build"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dual-purpose-build",
+      "display": "Dual-purpose build",
+      "aliases": [
+        "dual purpose",
+        "all rounder",
+        "do it all",
+        "street and track",
+        "streetable track car",
+        "jack of all trades",
+        "dual duty",
+        "weekend warrior",
+        "street/track"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "high-horsepower-build",
+      "display": "High-horsepower build",
+      "aliases": [
+        "high horsepower",
+        "big power",
+        "500hp build",
+        "1000hp build",
+        "built motor",
+        "high power",
+        "fast",
+        "built engine",
+        "high hp",
+        "1000hp",
+        "500hp"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "low-budget-turbo",
+      "display": "Low-budget turbo",
+      "aliases": ["junkyard turbo", "cheap turbo", "ebay turbo", "junkyard"],
+      "pop": 4
+    },
+    {
+      "id": "twin-charged-build",
+      "display": "Twin-charged build",
+      "aliases": ["twincharged", "twin turbo"],
+      "pop": 4
+    },
+    {
+      "id": "barebones",
+      "display": "Barebones",
+      "aliases": ["bare bones", "no radio", "delete build", "radio delete"],
+      "pop": 4
+    },
+    {
+      "id": "convertible-cruiser-with-luggage-rack",
+      "display": "Convertible cruiser with luggage rack",
+      "aliases": ["luggage rack", "luggage rack build"],
+      "pop": 4
+    },
+    {
+      "id": "steampunk",
+      "display": "Steampunk",
+      "aliases": [
+        "cyberpunk",
+        "futuristic",
+        "mad max",
+        "mad max build",
+        "post apocalyptic"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "murdered-out",
+      "display": "Murdered out",
+      "aliases": ["blacked out", "all black"],
+      "pop": 4
+    },
+    {
+      "id": "collector-car",
+      "display": "Collector car",
+      "aliases": [
+        "collector",
+        "collectible",
+        "investment",
+        "low miles collector"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mid-engine-conversion",
+      "display": "Mid-engine conversion",
+      "aliases": ["mid engine", "mid engined"],
+      "pop": 4
+    },
+    {
+      "id": "all-wheel-drive-conversion",
+      "display": "All-wheel-drive conversion",
+      "aliases": ["AWD", "AWD swap", "AWD conversion", "all wheel drive"],
+      "pop": 5
+    },
+    {
+      "id": "four-seat-conversion",
+      "display": "Four-seat conversion",
+      "aliases": ["four seater", "4 seater"],
+      "pop": 5
+    },
+    {
+      "id": "three-wheeler",
+      "display": "Three-wheeler",
+      "aliases": ["3 wheeler"],
+      "pop": 5
+    },
+    {
+      "id": "miata-go-kart",
+      "display": "Miata go-kart",
+      "aliases": ["go kart", "kart", "power wheels build"],
+      "pop": 5
+    },
+    {
+      "id": "right-hand-drive-conversion",
+      "display": "Right-hand-drive conversion",
+      "aliases": ["RHD", "right hand drive"],
+      "pop": 5
+    },
+    {
+      "id": "parts-car",
+      "display": "Parts car",
+      "aliases": ["donor car", "donor", "parts bin build"],
+      "pop": 4
+    },
+    {
+      "id": "purist-build",
+      "display": "Purist build",
+      "aliases": ["purist", "purist spec"],
+      "pop": 4
+    },
+    {
+      "id": "monster-truck-build",
+      "display": "Monster truck build",
+      "aliases": ["monster truck"],
+      "pop": 4
+    },
+    {
+      "id": "garage-built",
+      "display": "Garage-built",
+      "aliases": [
+        "garage build",
+        "home built",
+        "homemade",
+        "DIY",
+        "backyard build"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aesthetic-build",
+      "display": "Aesthetic build",
+      "aliases": ["aesthetic", "vaporwave", "instagram build", "photo car"],
+      "pop": 4
+    },
+    {
+      "id": "kei-style-build",
+      "display": "Kei-style build",
+      "aliases": ["kei", "kei car style"],
+      "pop": 4
+    },
+    {
+      "id": "topless-build",
+      "display": "Topless build",
+      "aliases": ["topless", "no top", "no roof", "roofless", "top delete"],
+      "pop": 4
+    },
+    {
+      "id": "bumperless-build",
+      "display": "Bumperless build",
+      "aliases": ["bumperless", "no bumpers", "tube bumper", "bumper delete"],
+      "pop": 4
+    },
+    {
+      "id": "wrecked-or-salvage-rebuild",
+      "display": "Wrecked or salvage rebuild",
+      "aliases": ["salvage", "salvage title", "rebuild", "rebuilt"],
+      "pop": 4
+    },
+    {
+      "id": "mild-street-build",
+      "display": "Mild street build",
+      "aliases": [
+        "stage 1",
+        "bolt ons",
+        "basic bolt ons",
+        "bolt-on build",
+        "lightly modded",
+        "stage 2"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fully-built",
+      "display": "Fully built",
+      "aliases": [
+        "full build",
+        "full send",
+        "no expense spared",
+        "crazy build",
+        "fully modded",
+        "modded",
+        "modified"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "burnout-car",
+      "display": "Burnout car",
+      "aliases": ["burnout", "skid car", "skid pad car"],
+      "pop": 4
+    },
+    {
+      "id": "police-car-replica",
+      "display": "Police car replica",
+      "aliases": ["police car", "cop car"],
+      "pop": 4
+    },
+    {
+      "id": "military-style",
+      "display": "Military-style",
+      "aliases": ["military", "army"],
+      "pop": 4
+    },
+    {
+      "id": "camper",
+      "display": "Camper",
+      "aliases": ["camper build", "camping", "car camping"],
+      "pop": 4
+    },
+    {
+      "id": "mazdaspeed-build",
+      "display": "Mazdaspeed build",
+      "aliases": ["mazdaspeed", "mazdaspeed clone", "msm"],
+      "pop": 4
+    },
+    {
+      "id": "color-matched-build",
+      "display": "Color-matched build",
+      "aliases": ["color matched", "themed build", "theme"],
+      "pop": 4
+    },
+    {
+      "id": "flyin-miata-build",
+      "display": "Flyin' Miata build",
+      "aliases": ["FM build", "flyin miata V8"],
+      "pop": 4
+    },
+    {
+      "id": "beach-cruiser",
+      "display": "Beach cruiser",
+      "aliases": ["beach car"],
+      "pop": 4
+    },
+    {
+      "id": "video-game-build",
+      "display": "Video game build",
+      "aliases": ["forza build", "need for speed", "nfs build"],
+      "pop": 4
+    },
+    {
+      "id": "two-tone-build",
+      "display": "Two-tone build",
+      "aliases": ["two tone", "two-tone paint"],
+      "pop": 4
+    },
+    {
+      "id": "roadster",
+      "display": "Roadster",
+      "aliases": ["convertible", "open top", "classic roadster", "soft top"],
+      "pop": 4
+    },
+    {
+      "id": "gt-race-car-style",
+      "display": "GT race car style",
+      "aliases": [
+        "gt3 style",
+        "super gt style",
+        "gt300",
+        "imsa style",
+        "le mans style",
+        "imsa",
+        "gt3",
+        "super gt",
+        "le mans"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "special-edition",
+      "display": "Special edition",
+      "aliases": [
+        "limited edition",
+        "m edition",
+        "club sport",
+        "shinsen",
+        "anniversary edition",
+        "r package",
+        "se"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "movie-car",
+      "display": "Movie car",
+      "aliases": ["batman", "batmobile", "barbie car", "movie car replica"],
+      "pop": 4
+    },
+    {
+      "id": "chop-top",
+      "display": "Chop top",
+      "aliases": ["chopped", "chopped top", "chopped roof"],
+      "pop": 4
+    },
+    {
+      "id": "carbon-fiber-build",
+      "display": "Carbon fiber build",
+      "aliases": ["carbon fiber", "carbon", "carbon everything", "fiberglass"],
+      "pop": 4
+    },
+    {
+      "id": "gasser",
+      "display": "Gasser",
+      "aliases": [],
+      "pop": 5
     }
   ]
 }

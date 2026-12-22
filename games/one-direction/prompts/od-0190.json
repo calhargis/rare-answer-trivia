@@ -1,0 +1,2329 @@
+{
+  "id": "od-0190",
+  "text": "Name something every good boy band needs",
+  "tags": ["boy-band-needs", "pop-music"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "good-looks",
+      "display": "Good looks",
+      "aliases": [
+        "facial hair",
+        "good bone structure",
+        "bone structure",
+        "jawlines",
+        "cheekbones",
+        "good jawlines",
+        "a hunk",
+        "pretty faces",
+        "nice faces",
+        "good faces",
+        "hot men",
+        "sexy men",
+        "hot members",
+        "attractive guys",
+        "looks",
+        "cute boys",
+        "good looking members",
+        "handsome boys",
+        "hot guys",
+        "attractive members",
+        "hot boys",
+        "handsome",
+        "cute guys",
+        "cute faces",
+        "cute members",
+        "pretty boys",
+        "hotness",
+        "attractiveness",
+        "good looking boys"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "good-songs",
+      "display": "Good songs",
+      "aliases": [
+        "songs",
+        "music",
+        "catchy songs",
+        "good music",
+        "great songs"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "singers",
+      "display": "Singers",
+      "aliases": [
+        "good singers",
+        "singing",
+        "someone who can sing",
+        "vocalist",
+        "people who can sing",
+        "lead singer",
+        "singing ability"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "dance-moves",
+      "display": "Dance moves",
+      "aliases": [
+        "dancing",
+        "dance routine",
+        "good dancers",
+        "dancers",
+        "dance",
+        "someone who can dance",
+        "moves",
+        "dance skills"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "fans",
+      "display": "Fans",
+      "aliases": [
+        "a fanbase",
+        "loyal fans",
+        "screaming fans",
+        "fandom",
+        "crazy fans",
+        "teenage fans"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "talent",
+      "display": "Talent",
+      "aliases": ["talented members", "skill", "musical talent", "ability"],
+      "pop": 2
+    },
+    {
+      "id": "good-hair",
+      "display": "Good hair",
+      "aliases": [
+        "hair",
+        "great hair",
+        "nice hair",
+        "hairstyles",
+        "curly hair",
+        "a good haircut",
+        "curls",
+        "cool hair"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "charisma",
+      "display": "Charisma",
+      "aliases": ["appeal", "swagger"],
+      "pop": 2
+    },
+    {
+      "id": "bad-boy",
+      "display": "Bad boy",
+      "aliases": ["rebel", "the edgy one"],
+      "pop": 2
+    },
+    {
+      "id": "cute-one",
+      "display": "Cute one",
+      "aliases": ["a hot one", "the good looking one", "the pretty one"],
+      "pop": 2
+    },
+    {
+      "id": "manager",
+      "display": "Manager",
+      "aliases": [
+        "good manager",
+        "management",
+        "good management",
+        "management team"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "harmonies",
+      "display": "Harmonies",
+      "aliases": [
+        "good harmonies",
+        "harmonising",
+        "vocal harmonies",
+        "harmonizing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "matching-outfits",
+      "display": "Matching outfits",
+      "aliases": [
+        "outfits",
+        "coordinated outfits",
+        "good outfits",
+        "matching clothes",
+        "matching suits",
+        "cool outfits"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "friendship",
+      "display": "Friendship",
+      "aliases": ["friends", "unity"],
+      "pop": 2
+    },
+    {
+      "id": "catchy-name",
+      "display": "Catchy name",
+      "aliases": [
+        "a good name",
+        "name",
+        "band name",
+        "a cool name",
+        "cool band name"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "love-songs",
+      "display": "Love songs",
+      "aliases": ["slow song", "romantic songs", "romantic lyrics"],
+      "pop": 2
+    },
+    {
+      "id": "microphones",
+      "display": "Microphones",
+      "aliases": ["mic", "mic stands"],
+      "pop": 2
+    },
+    {
+      "id": "five-members",
+      "display": "Five members",
+      "aliases": [
+        "5 guys",
+        "4 or 5 members",
+        "4 members",
+        "five boys",
+        "members",
+        "5 members",
+        "four or five guys",
+        "five guys",
+        "enough members",
+        "5 boys",
+        "at least 3 members",
+        "band members",
+        "multiple members"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "style",
+      "display": "Style",
+      "aliases": ["good style", "swag", "cool style", "an image"],
+      "pop": 2
+    },
+    {
+      "id": "record-deal",
+      "display": "Record deal",
+      "aliases": ["record contract"],
+      "pop": 2
+    },
+    {
+      "id": "tour",
+      "display": "Tour",
+      "aliases": ["a world tour", "touring", "sold out tour"],
+      "pop": 2
+    },
+    {
+      "id": "teamwork",
+      "display": "Teamwork",
+      "aliases": [
+        "working together",
+        "cooperation",
+        "team spirit",
+        "being a team",
+        "getting along"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "fun",
+      "display": "Fun",
+      "aliases": ["having fun", "good time", "fun music"],
+      "pop": 3
+    },
+    {
+      "id": "costume-changes",
+      "display": "Costume changes",
+      "aliases": ["outfit changes", "quick changes", "a wardrobe change"],
+      "pop": 3
+    },
+    {
+      "id": "blonde-one",
+      "display": "Blonde one",
+      "aliases": [
+        "a blonde",
+        "a blond",
+        "blonde hair",
+        "a blonde member",
+        "ginger one"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "funny-one",
+      "display": "Funny one",
+      "aliases": ["someone funny", "a funny guy"],
+      "pop": 3
+    },
+    {
+      "id": "shy-one",
+      "display": "Shy one",
+      "aliases": ["the quiet one", "the sweet one", "sensitive one"],
+      "pop": 3
+    },
+    {
+      "id": "leader",
+      "display": "Leader",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "baby-of-the-group",
+      "display": "Baby of the group",
+      "aliases": [
+        "the youngest",
+        "the baby",
+        "the young one",
+        "youngest member"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "harry-styles",
+      "display": "Harry Styles",
+      "aliases": ["a harry"],
+      "pop": 3
+    },
+    {
+      "id": "music-videos",
+      "display": "Music videos",
+      "aliases": [
+        "a good music video",
+        "cool music videos",
+        "cheesy music video",
+        "videos",
+        "iconic music videos"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "songwriters",
+      "display": "Songwriters",
+      "aliases": [
+        "good songwriters",
+        "songwriting",
+        "songwriting skills",
+        "writers"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "producer",
+      "display": "Producer",
+      "aliases": ["good producers", "good production", "production"],
+      "pop": 3
+    },
+    {
+      "id": "catchy-chorus",
+      "display": "Catchy chorus",
+      "aliases": [
+        "hooks",
+        "catchy hooks",
+        "choruses",
+        "catchy beat",
+        "catchy lyrics"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "merch",
+      "display": "Merch",
+      "aliases": [
+        "merchandise",
+        "t-shirts",
+        "merch line",
+        "perfume",
+        "lunchboxes",
+        "good merch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smiles",
+      "display": "Smiles",
+      "aliases": ["nice smile", "winning smiles", "winks"],
+      "pop": 3
+    },
+    {
+      "id": "high-notes",
+      "display": "High notes",
+      "aliases": [
+        "a high note singer",
+        "someone who hits high notes",
+        "high singer",
+        "vocal range",
+        "a tenor",
+        "a high voice"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rapper",
+      "display": "Rapper",
+      "aliases": ["rap", "rap verse"],
+      "pop": 3
+    },
+    {
+      "id": "guitar",
+      "display": "Guitar",
+      "aliases": [
+        "a guitarist",
+        "guitar player",
+        "someone who plays guitar",
+        "acoustic guitar"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "confidence",
+      "display": "Confidence",
+      "aliases": ["self confidence", "courage", "attitude", "sass"],
+      "pop": 3
+    },
+    {
+      "id": "hard-work",
+      "display": "Hard work",
+      "aliases": ["work ethic", "hard working members"],
+      "pop": 3
+    },
+    {
+      "id": "money",
+      "display": "Money",
+      "aliases": ["cash"],
+      "pop": 3
+    },
+    {
+      "id": "luck",
+      "display": "Luck",
+      "aliases": ["good luck", "a lucky break", "a big break"],
+      "pop": 3
+    },
+    {
+      "id": "social-media",
+      "display": "Social media",
+      "aliases": ["social media presence"],
+      "pop": 3
+    },
+    {
+      "id": "stylist",
+      "display": "Stylist",
+      "aliases": ["wardrobe", "hair stylist"],
+      "pop": 3
+    },
+    {
+      "id": "choreographer",
+      "display": "Choreographer",
+      "aliases": ["dance teacher", "dance coach"],
+      "pop": 3
+    },
+    {
+      "id": "album",
+      "display": "Album",
+      "aliases": [
+        "a good album",
+        "debut album",
+        "number one album",
+        "debut single",
+        "single",
+        "cds"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "key-change",
+      "display": "Key change",
+      "aliases": [
+        "standing up for the key change",
+        "stools for the key change"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "different-personalities",
+      "display": "Different personalities",
+      "aliases": [
+        "a mix of personalities",
+        "different types",
+        "being different",
+        "roles"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "energy",
+      "display": "Energy",
+      "aliases": ["enthusiasm", "good energy", "excitement", "high energy"],
+      "pop": 3
+    },
+    {
+      "id": "new-music",
+      "display": "New music",
+      "aliases": ["new songs", "regular releases", "fresh music", "new albums"],
+      "pop": 4
+    },
+    {
+      "id": "consistency",
+      "display": "Consistency",
+      "aliases": [
+        "reliability",
+        "reliable members",
+        "punctuality",
+        "focus on music",
+        "flexibility"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rain-on-stage",
+      "display": "Rain on stage",
+      "aliases": ["water effects"],
+      "pop": 4
+    },
+    {
+      "id": "falling-to-their-knees",
+      "display": "Falling to their knees",
+      "aliases": [
+        "hand on heart",
+        "closed fist",
+        "grabbing the air",
+        "fist grab",
+        "air grab",
+        "clenched fist",
+        "falling to knees",
+        "dropping to their knees",
+        "sliding on knees"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brothers",
+      "display": "Brothers",
+      "aliases": ["best friend duo", "sibling", "a pair of brothers", "a twin"],
+      "pop": 4
+    },
+    {
+      "id": "vests",
+      "display": "Vests",
+      "aliases": ["hoodies", "shirts", "cool clothes"],
+      "pop": 4
+    },
+    {
+      "id": "dreamy-eyes",
+      "display": "Dreamy eyes",
+      "aliases": ["a dreamy look", "dreaminess", "dreamy guys", "dreamy"],
+      "pop": 4
+    },
+    {
+      "id": "someone-with-long-hair",
+      "display": "Someone with long hair",
+      "aliases": [
+        "long hair",
+        "the one with long hair",
+        "curly haired one",
+        "one with curly hair",
+        "the curly one"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "voice-range",
+      "display": "Voice range",
+      "aliases": [
+        "low voice",
+        "bass voice",
+        "a soprano",
+        "mix of voices",
+        "different voices"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "earring",
+      "display": "Earring",
+      "aliases": ["one earring", "ear piercings", "diamond earrings"],
+      "pop": 4
+    },
+    {
+      "id": "sunglasses-indoors",
+      "display": "Sunglasses indoors",
+      "aliases": ["frosted highlights"],
+      "pop": 4
+    },
+    {
+      "id": "dance-break",
+      "display": "Dance break",
+      "aliases": [
+        "dancing in the rain",
+        "dancing in a warehouse",
+        "warehouse",
+        "dance break video"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "heart-of-gold",
+      "display": "A heart of gold",
+      "aliases": [
+        "good hearts",
+        "big hearts",
+        "good person",
+        "good people",
+        "nice personality",
+        "good morals",
+        "morals"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "piggyback-rides",
+      "display": "Piggyback rides",
+      "aliases": [
+        "messing around on stage",
+        "goofing around",
+        "fooling around"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "encore",
+      "display": "Encore",
+      "aliases": ["setlist", "a good setlist", "good concerts"],
+      "pop": 4
+    },
+    {
+      "id": "goals",
+      "display": "Goals",
+      "aliases": [
+        "plan",
+        "dreams",
+        "strategy",
+        "focus",
+        "direction",
+        "purpose"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "movie-cameo",
+      "display": "Movie cameo",
+      "aliases": [
+        "tv cameo",
+        "snl appearance",
+        "late night performance",
+        "super bowl performance",
+        "a tv special",
+        "christmas special"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mum-appeal",
+      "display": "Mum appeal",
+      "aliases": ["appeal to mums", "moms who love them"],
+      "pop": 4
+    },
+    {
+      "id": "choir",
+      "display": "Choir",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fame",
+      "display": "Fame",
+      "aliases": ["recognition", "stardom"],
+      "pop": 4
+    },
+    {
+      "id": "other-one",
+      "display": "The other one",
+      "aliases": ["the forgotten one", "filler member", "the extra one"],
+      "pop": 4
+    },
+    {
+      "id": "sporty-one",
+      "display": "Sporty one",
+      "aliases": [
+        "the athletic one",
+        "the buff one",
+        "the muscly one",
+        "the tall one",
+        "the smart one",
+        "the smart guy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "synchronised-moves",
+      "display": "Synchronised moves",
+      "aliases": [
+        "synchronisation",
+        "synchronized dancing",
+        "sync",
+        "formation",
+        "coordination",
+        "synchronicity"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "skinny-jeans",
+      "display": "Skinny jeans",
+      "aliases": [
+        "jeans",
+        "tight jeans",
+        "tight trousers",
+        "chinos",
+        "tight pants"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "leather-jacket",
+      "display": "Leather jacket",
+      "aliases": ["jackets", "varsity jackets"],
+      "pop": 4
+    },
+    {
+      "id": "accessories",
+      "display": "Accessories",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "shoes",
+      "display": "Shoes",
+      "aliases": ["cool shoes", "good shoes"],
+      "pop": 4
+    },
+    {
+      "id": "abs",
+      "display": "Abs",
+      "aliases": ["shirtless scene", "shirtless photos"],
+      "pop": 4
+    },
+    {
+      "id": "tattoos",
+      "display": "Tattoos",
+      "aliases": ["a tattooed member"],
+      "pop": 4
+    },
+    {
+      "id": "accents",
+      "display": "Accents",
+      "aliases": [
+        "a foreign member",
+        "British accents",
+        "irish accent",
+        "cute accents"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wind-machine",
+      "display": "Wind machine",
+      "aliases": ["rain machine", "fog machine", "special effects"],
+      "pop": 4
+    },
+    {
+      "id": "lights",
+      "display": "Lights",
+      "aliases": [
+        "stage lights",
+        "lighting",
+        "spotlight",
+        "light show",
+        "stage lighting"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stage",
+      "display": "Stage",
+      "aliases": [
+        "a good stage",
+        "stage design",
+        "venue",
+        "arena",
+        "stadium",
+        "big stage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "security",
+      "display": "Security",
+      "aliases": ["security guards", "security team", "protection"],
+      "pop": 4
+    },
+    {
+      "id": "tour-bus",
+      "display": "Tour bus",
+      "aliases": ["transport", "bus"],
+      "pop": 4
+    },
+    {
+      "id": "crew",
+      "display": "Crew",
+      "aliases": [
+        "roadies",
+        "tour crew",
+        "staff",
+        "support team",
+        "a team",
+        "a good team"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vocal-coach",
+      "display": "Vocal coach",
+      "aliases": ["singing teacher", "vocal training"],
+      "pop": 4
+    },
+    {
+      "id": "publicist",
+      "display": "Publicist",
+      "aliases": ["pr team", "pr", "good pr", "media training", "press"],
+      "pop": 4
+    },
+    {
+      "id": "radio-play",
+      "display": "Radio play",
+      "aliases": [
+        "radio airplay",
+        "airplay",
+        "radio",
+        "exposure",
+        "media attention"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "x-factor-audition",
+      "display": "X Factor audition",
+      "aliases": ["auditions"],
+      "pop": 4
+    },
+    {
+      "id": "film",
+      "display": "Film",
+      "aliases": ["a movie", "a concert film"],
+      "pop": 4
+    },
+    {
+      "id": "awards",
+      "display": "Awards",
+      "aliases": ["brit award"],
+      "pop": 4
+    },
+    {
+      "id": "fan-club",
+      "display": "Fan club",
+      "aliases": ["a fan name", "official fan club", "street team"],
+      "pop": 4
+    },
+    {
+      "id": "website",
+      "display": "Website",
+      "aliases": ["official website", "mailing list"],
+      "pop": 4
+    },
+    {
+      "id": "photo-shoot",
+      "display": "Photo shoot",
+      "aliases": ["good photos", "photos", "posing", "press photos"],
+      "pop": 4
+    },
+    {
+      "id": "good-vibes",
+      "display": "Good vibes",
+      "aliases": ["happiness", "good attitude", "good manners", "sweetness"],
+      "pop": 4
+    },
+    {
+      "id": "humility",
+      "display": "Humility",
+      "aliases": [
+        "being humble",
+        "down to earth",
+        "staying grounded",
+        "humbleness"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trust",
+      "display": "Trust",
+      "aliases": ["friendliness"],
+      "pop": 4
+    },
+    {
+      "id": "creativity",
+      "display": "Creativity",
+      "aliases": ["creative control", "artistry"],
+      "pop": 4
+    },
+    {
+      "id": "solo-careers",
+      "display": "Solo careers",
+      "aliases": ["solo potential"],
+      "pop": 4
+    },
+    {
+      "id": "signature-song",
+      "display": "Signature song",
+      "aliases": [
+        "party song",
+        "upbeat songs",
+        "up tempo songs",
+        "pop songs",
+        "an iconic song",
+        "christmas song",
+        "a cover song",
+        "fun songs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oh-ohs-and-na-nas",
+      "display": "Oh ohs and na nas",
+      "aliases": [
+        "na na nas",
+        "oh oh ohs",
+        "oohs and aahs",
+        "yeah yeah yeahs",
+        "na na na",
+        "oohs",
+        "ooh baby"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "spoken-bit",
+      "display": "Spoken bit",
+      "aliases": ["spoken intro", "talking bit", "spoken word bit"],
+      "pop": 5
+    },
+    {
+      "id": "autotune",
+      "display": "Autotune",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "in-ear-monitors",
+      "display": "In-ear monitors",
+      "aliases": ["in ears", "earpieces"],
+      "pop": 5
+    },
+    {
+      "id": "video-diaries",
+      "display": "Video diaries",
+      "aliases": [
+        "behind the scenes content",
+        "vlogs",
+        "livestreams",
+        "funny videos",
+        "funny interviews",
+        "behind the scenes videos",
+        "content"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "handshake",
+      "display": "Handshake",
+      "aliases": ["a secret handshake"],
+      "pop": 5
+    },
+    {
+      "id": "lawyer",
+      "display": "Lawyer",
+      "aliases": ["good lawyer", "legal team"],
+      "pop": 5
+    },
+    {
+      "id": "food",
+      "display": "Food",
+      "aliases": [
+        "snacks",
+        "a chef",
+        "drinks",
+        "throat lozenges",
+        "tea",
+        "a rider"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "sleep",
+      "display": "Sleep",
+      "aliases": ["privacy"],
+      "pop": 5
+    },
+    {
+      "id": "moisturiser",
+      "display": "Moisturiser",
+      "aliases": ["hygiene"],
+      "pop": 5
+    },
+    {
+      "id": "rival-boy-band",
+      "display": "Rival boy band",
+      "aliases": ["rivals", "rival band"],
+      "pop": 5
+    },
+    {
+      "id": "opening-act",
+      "display": "Opening act",
+      "aliases": ["support act", "supporting act"],
+      "pop": 5
+    },
+    {
+      "id": "tight-schedule",
+      "display": "Tight schedule",
+      "aliases": ["schedule", "time", "tour dates"],
+      "pop": 5
+    },
+    {
+      "id": "signing-pens",
+      "display": "Signing pens",
+      "aliases": ["sharpies", "autograph pens", "sharpie"],
+      "pop": 5
+    },
+    {
+      "id": "teen-magazine",
+      "display": "Teen magazine",
+      "aliases": ["magazines"],
+      "pop": 5
+    },
+    {
+      "id": "fan-fiction",
+      "display": "Fan fiction",
+      "aliases": [
+        "fan art",
+        "wattpad stories",
+        "fan accounts",
+        "tumblr",
+        "fan edits"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "global-appeal",
+      "display": "Global appeal",
+      "aliases": [
+        "mass appeal",
+        "international appeal",
+        "crowd appeal",
+        "parent approval",
+        "sex appeal",
+        "global fans"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "songs-about-girls",
+      "display": "Songs about girls",
+      "aliases": [
+        "songs about love",
+        "songs about heartbreak",
+        "flirtatiousness"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "cheesiness",
+      "display": "Cheesiness",
+      "aliases": [
+        "cheese",
+        "cheesy lyrics",
+        "cheesy grin",
+        "corny lyrics",
+        "cheesy songs"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "age-appropriate-image",
+      "display": "Age-appropriate image",
+      "aliases": [
+        "family friendly image",
+        "clean image",
+        "wholesomeness",
+        "innocence",
+        "wholesome image"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "supportive-parents",
+      "display": "Supportive parents",
+      "aliases": [
+        "supportive families",
+        "parents",
+        "family support",
+        "mums",
+        "family"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "towels",
+      "display": "Towels",
+      "aliases": ["beach balls"],
+      "pop": 5
+    },
+    {
+      "id": "moving-platform",
+      "display": "Moving platform",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "beach-scene",
+      "display": "Beach scene",
+      "aliases": [
+        "a beach music video",
+        "rooftop scene",
+        "rain scene",
+        "a beach",
+        "rain"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "audience",
+      "display": "Audience",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "intelligence",
+      "display": "Intelligence",
+      "aliases": ["brains", "common sense", "smarts", "wisdom"],
+      "pop": 5
+    },
+    {
+      "id": "magic",
+      "display": "Magic",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hits",
+      "display": "Hits",
+      "aliases": ["hit single", "hit songs"],
+      "pop": 2
+    },
+    {
+      "id": "bops",
+      "display": "Bops",
+      "aliases": ["bangers", "catchy tunes"],
+      "pop": 4
+    },
+    {
+      "id": "voices",
+      "display": "Voices",
+      "aliases": [
+        "good voices",
+        "great voices",
+        "vocals",
+        "good vocals",
+        "strong vocals"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "choreography",
+      "display": "Choreography",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "teenage-girls",
+      "display": "Teenage girls",
+      "aliases": ["girls", "screaming girls"],
+      "pop": 3
+    },
+    {
+      "id": "personality",
+      "display": "Personality",
+      "aliases": [
+        "attractive personality",
+        "great personality",
+        "big personalities"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "charm",
+      "display": "Charm",
+      "aliases": ["boyish charm", "charming", "charming personalities"],
+      "pop": 2
+    },
+    {
+      "id": "stage-presence",
+      "display": "Stage presence",
+      "aliases": ["presence"],
+      "pop": 2
+    },
+    {
+      "id": "star-quality",
+      "display": "Star quality",
+      "aliases": ["the x factor", "the it factor", "wow factor"],
+      "pop": 3
+    },
+    {
+      "id": "mysterious-one",
+      "display": "Mysterious one",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "heartthrob",
+      "display": "Heartthrob",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "simon-cowell",
+      "display": "Simon Cowell",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "costumes",
+      "display": "Costumes",
+      "aliases": ["good clothes", "clothes", "coordinated clothes"],
+      "pop": 3
+    },
+    {
+      "id": "chemistry",
+      "display": "Chemistry",
+      "aliases": ["group chemistry", "good chemistry"],
+      "pop": 3
+    },
+    {
+      "id": "bond",
+      "display": "Bond",
+      "aliases": ["a strong bond", "brotherhood", "bromance", "camaraderie"],
+      "pop": 3
+    },
+    {
+      "id": "ballads",
+      "display": "Ballads",
+      "aliases": ["power ballad"],
+      "pop": 3
+    },
+    {
+      "id": "headset-mics",
+      "display": "Headset mics",
+      "aliases": ["headset"],
+      "pop": 3
+    },
+    {
+      "id": "four-members",
+      "display": "Four members",
+      "aliases": ["4 guys"],
+      "pop": 4
+    },
+    {
+      "id": "boys",
+      "display": "Boys",
+      "aliases": ["guys", "men"],
+      "pop": 2
+    },
+    {
+      "id": "fashion",
+      "display": "Fashion",
+      "aliases": ["fashion sense"],
+      "pop": 3
+    },
+    {
+      "id": "contract",
+      "display": "Contract",
+      "aliases": ["good contract"],
+      "pop": 3
+    },
+    {
+      "id": "label",
+      "display": "Label",
+      "aliases": ["record label"],
+      "pop": 3
+    },
+    {
+      "id": "concerts",
+      "display": "Concerts",
+      "aliases": ["live shows", "gigs"],
+      "pop": 3
+    },
+    {
+      "id": "entertainment",
+      "display": "Entertainment",
+      "aliases": ["entertainment value"],
+      "pop": 4
+    },
+    {
+      "id": "redhead",
+      "display": "Redhead",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "brunette",
+      "display": "Brunette",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sense-of-humour",
+      "display": "Sense of humour",
+      "aliases": ["humour", "humor", "good sense of humor"],
+      "pop": 3
+    },
+    {
+      "id": "joker",
+      "display": "Joker",
+      "aliases": ["class clown", "comedian"],
+      "pop": 3
+    },
+    {
+      "id": "dad-of-the-group",
+      "display": "Dad of the group",
+      "aliases": [
+        "a dad figure",
+        "the responsible one",
+        "sensible one",
+        "the mature one"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "front-man",
+      "display": "Front man",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "older-one",
+      "display": "Older one",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "youth",
+      "display": "Youth",
+      "aliases": ["being young", "young boys", "young members"],
+      "pop": 3
+    },
+    {
+      "id": "justin-timberlake",
+      "display": "Justin Timberlake",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "niall",
+      "display": "Niall",
+      "aliases": ["niall horan"],
+      "pop": 4
+    },
+    {
+      "id": "zayn",
+      "display": "Zayn",
+      "aliases": ["zayn malik"],
+      "pop": 4
+    },
+    {
+      "id": "louis",
+      "display": "Louis",
+      "aliases": ["louis tomlinson"],
+      "pop": 4
+    },
+    {
+      "id": "liam",
+      "display": "Liam",
+      "aliases": ["liam payne"],
+      "pop": 4
+    },
+    {
+      "id": "lyrics",
+      "display": "Lyrics",
+      "aliases": ["good lyrics"],
+      "pop": 3
+    },
+    {
+      "id": "ed-sheeran",
+      "display": "Ed Sheeran",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "max-martin",
+      "display": "Max Martin",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sound-engineer",
+      "display": "Sound engineer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "beat",
+      "display": "Beat",
+      "aliases": ["a good beat", "rhythm"],
+      "pop": 3
+    },
+    {
+      "id": "melody",
+      "display": "Melody",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "posters",
+      "display": "Posters",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dolls",
+      "display": "Dolls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dimples",
+      "display": "Dimples",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "white-teeth",
+      "display": "White teeth",
+      "aliases": ["good teeth", "nice teeth"],
+      "pop": 3
+    },
+    {
+      "id": "falsetto",
+      "display": "Falsetto",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "deep-voice",
+      "display": "Deep voice",
+      "aliases": ["a bass singer", "deep singer", "low notes", "a baritone"],
+      "pop": 4
+    },
+    {
+      "id": "drummer",
+      "display": "Drummer",
+      "aliases": ["drums"],
+      "pop": 4
+    },
+    {
+      "id": "backing-band",
+      "display": "Backing band",
+      "aliases": ["live band", "musicians", "instruments"],
+      "pop": 4
+    },
+    {
+      "id": "bass-player",
+      "display": "Bass player",
+      "aliases": ["bass", "bassist"],
+      "pop": 4
+    },
+    {
+      "id": "keyboard-player",
+      "display": "Keyboard player",
+      "aliases": ["piano", "pianist", "synth"],
+      "pop": 5
+    },
+    {
+      "id": "dedication",
+      "display": "Dedication",
+      "aliases": ["commitment", "determination", "discipline", "perseverance"],
+      "pop": 3
+    },
+    {
+      "id": "practice",
+      "display": "Practice",
+      "aliases": ["rehearsals", "practise"],
+      "pop": 3
+    },
+    {
+      "id": "ambition",
+      "display": "Ambition",
+      "aliases": ["drive", "passion", "motivation"],
+      "pop": 4
+    },
+    {
+      "id": "budget",
+      "display": "Budget",
+      "aliases": ["funding", "investors", "financial backing", "investment"],
+      "pop": 4
+    },
+    {
+      "id": "timing",
+      "display": "Timing",
+      "aliases": ["good timing"],
+      "pop": 4
+    },
+    {
+      "id": "youtube-channel",
+      "display": "YouTube channel",
+      "aliases": ["youtube"],
+      "pop": 4
+    },
+    {
+      "id": "instagram",
+      "display": "Instagram",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tiktok",
+      "display": "TikTok",
+      "aliases": ["tiktok account"],
+      "pop": 4
+    },
+    {
+      "id": "twitter",
+      "display": "Twitter",
+      "aliases": ["twitter account"],
+      "pop": 4
+    },
+    {
+      "id": "hairdresser",
+      "display": "Hairdresser",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "makeup-artist",
+      "display": "Makeup artist",
+      "aliases": ["hair and makeup", "makeup"],
+      "pop": 4
+    },
+    {
+      "id": "number-one-single",
+      "display": "Number one single",
+      "aliases": ["a number one", "number 1 hit", "a number one hit"],
+      "pop": 3
+    },
+    {
+      "id": "stools",
+      "display": "Stools",
+      "aliases": ["bar stools"],
+      "pop": 3
+    },
+    {
+      "id": "diversity",
+      "display": "Diversity",
+      "aliases": ["variety", "someone for everyone", "something for everyone"],
+      "pop": 4
+    },
+    {
+      "id": "originality",
+      "display": "Originality",
+      "aliases": [
+        "uniqueness",
+        "unique style",
+        "individuality",
+        "unique sound"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stamina",
+      "display": "Stamina",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wind-blown-shirts",
+      "display": "Wind-blown shirts",
+      "aliases": ["open shirts", "ripped shirts"],
+      "pop": 5
+    },
+    {
+      "id": "tank-tops",
+      "display": "Tank tops",
+      "aliases": ["tank top", "sleeveless shirts"],
+      "pop": 4
+    },
+    {
+      "id": "baggy-trousers",
+      "display": "Baggy trousers",
+      "aliases": ["baggy pants", "baggy jeans", "cargo pants", "baggy clothes"],
+      "pop": 4
+    },
+    {
+      "id": "tracksuits",
+      "display": "Tracksuits",
+      "aliases": ["matching tracksuits"],
+      "pop": 4
+    },
+    {
+      "id": "white-outfits",
+      "display": "White outfits",
+      "aliases": ["white suits", "all white outfits", "white shirts"],
+      "pop": 3
+    },
+    {
+      "id": "suits",
+      "display": "Suits",
+      "aliases": ["blazers"],
+      "pop": 3
+    },
+    {
+      "id": "frosted-tips",
+      "display": "Frosted tips",
+      "aliases": [
+        "frosted hair",
+        "bleached blonde hair",
+        "frosted hair tips",
+        "highlights"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "strings",
+      "display": "Strings",
+      "aliases": ["orchestra", "string section"],
+      "pop": 5
+    },
+    {
+      "id": "performance",
+      "display": "Performance",
+      "aliases": [
+        "performance skills",
+        "performing skills",
+        "showmanship",
+        "good shows"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hand-gestures",
+      "display": "Hand gestures",
+      "aliases": ["pointing", "hand movements", "dramatic hand gestures"],
+      "pop": 4
+    },
+    {
+      "id": "hip-thrusts",
+      "display": "Hip thrusts",
+      "aliases": ["body rolls"],
+      "pop": 4
+    },
+    {
+      "id": "double-denim",
+      "display": "Double denim",
+      "aliases": ["denim"],
+      "pop": 4
+    },
+    {
+      "id": "leather-trousers",
+      "display": "Leather trousers",
+      "aliases": ["leather pants"],
+      "pop": 4
+    },
+    {
+      "id": "sunglasses",
+      "display": "Sunglasses",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "chains",
+      "display": "Chains",
+      "aliases": ["necklaces", "jewellery", "jewelry"],
+      "pop": 4
+    },
+    {
+      "id": "bandanas",
+      "display": "Bandanas",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hats",
+      "display": "Hats",
+      "aliases": ["snapbacks", "beanies"],
+      "pop": 4
+    },
+    {
+      "id": "trainers",
+      "display": "Trainers",
+      "aliases": ["sneakers", "converse"],
+      "pop": 4
+    },
+    {
+      "id": "boots",
+      "display": "Boots",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "personal-trainer",
+      "display": "Personal trainer",
+      "aliases": ["gym membership"],
+      "pop": 4
+    },
+    {
+      "id": "six-pack",
+      "display": "Six pack",
+      "aliases": ["muscles", "good bodies", "fit bodies"],
+      "pop": 3
+    },
+    {
+      "id": "piercings",
+      "display": "Piercings",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "irish-one",
+      "display": "Irish one",
+      "aliases": ["irish guy", "irish person", "irish boy", "irish member"],
+      "pop": 3
+    },
+    {
+      "id": "british-one",
+      "display": "British one",
+      "aliases": ["a british guy", "british member", "someone british"],
+      "pop": 3
+    },
+    {
+      "id": "smoke-machine",
+      "display": "Smoke machine",
+      "aliases": ["dry ice"],
+      "pop": 4
+    },
+    {
+      "id": "pyrotechnics",
+      "display": "Pyrotechnics",
+      "aliases": ["fireworks", "fire"],
+      "pop": 4
+    },
+    {
+      "id": "confetti",
+      "display": "Confetti",
+      "aliases": ["confetti cannons"],
+      "pop": 4
+    },
+    {
+      "id": "lasers",
+      "display": "Lasers",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bodyguards",
+      "display": "Bodyguards",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "private-jet",
+      "display": "Private jet",
+      "aliases": ["jet", "plane"],
+      "pop": 4
+    },
+    {
+      "id": "van",
+      "display": "Van",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "backup-dancers",
+      "display": "Backup dancers",
+      "aliases": ["backing dancers"],
+      "pop": 3
+    },
+    {
+      "id": "tour-manager",
+      "display": "Tour manager",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "backing-singers",
+      "display": "Backing singers",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "singing-lessons",
+      "display": "Singing lessons",
+      "aliases": ["voice lessons", "training"],
+      "pop": 4
+    },
+    {
+      "id": "marketing",
+      "display": "Marketing",
+      "aliases": [
+        "good marketing",
+        "marketing team",
+        "promotion",
+        "promo",
+        "publicity"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "agent",
+      "display": "Agent",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hype",
+      "display": "Hype",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "talent-show",
+      "display": "Talent show",
+      "aliases": ["reality show", "reality tv show"],
+      "pop": 3
+    },
+    {
+      "id": "backstory",
+      "display": "Backstory",
+      "aliases": ["an origin story", "good story"],
+      "pop": 4
+    },
+    {
+      "id": "tv-appearances",
+      "display": "TV appearances",
+      "aliases": ["tv show", "tv performances", "talk show appearances"],
+      "pop": 4
+    },
+    {
+      "id": "interviews",
+      "display": "Interviews",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "documentary",
+      "display": "Documentary",
+      "aliases": ["concert movie"],
+      "pop": 3
+    },
+    {
+      "id": "grammys",
+      "display": "Grammys",
+      "aliases": ["trophies", "brits"],
+      "pop": 4
+    },
+    {
+      "id": "fandom-name",
+      "display": "Fandom name",
+      "aliases": ["directioners"],
+      "pop": 3
+    },
+    {
+      "id": "logo",
+      "display": "Logo",
+      "aliases": ["good logo", "symbol"],
+      "pop": 4
+    },
+    {
+      "id": "branding",
+      "display": "Branding",
+      "aliases": ["a brand"],
+      "pop": 4
+    },
+    {
+      "id": "magazine-covers",
+      "display": "Magazine covers",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "album-cover",
+      "display": "Album cover",
+      "aliases": ["good album cover"],
+      "pop": 4
+    },
+    {
+      "id": "photographer",
+      "display": "Photographer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "smouldering-look",
+      "display": "Smouldering look",
+      "aliases": ["smoulder", "brooding stare"],
+      "pop": 4
+    },
+    {
+      "id": "positivity",
+      "display": "Positivity",
+      "aliases": ["positive attitude"],
+      "pop": 4
+    },
+    {
+      "id": "kindness",
+      "display": "Kindness",
+      "aliases": ["nice guys", "niceness", "being nice"],
+      "pop": 3
+    },
+    {
+      "id": "respect",
+      "display": "Respect",
+      "aliases": ["respect for fans", "respect for each other", "manners"],
+      "pop": 4
+    },
+    {
+      "id": "love-for-the-fans",
+      "display": "Love for the fans",
+      "aliases": ["love for fans", "loving their fans"],
+      "pop": 3
+    },
+    {
+      "id": "authenticity",
+      "display": "Authenticity",
+      "aliases": [
+        "being genuine",
+        "honesty",
+        "genuine",
+        "authentic",
+        "being real"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "loyalty",
+      "display": "Loyalty",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "communication",
+      "display": "Communication",
+      "aliases": ["communication skills"],
+      "pop": 3
+    },
+    {
+      "id": "support",
+      "display": "Support",
+      "aliases": [
+        "supporting each other",
+        "support system",
+        "support from each other"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "imagination",
+      "display": "Imagination",
+      "aliases": ["vision", "creative vision", "good ideas"],
+      "pop": 5
+    },
+    {
+      "id": "a-reunion-tour",
+      "display": "A reunion tour",
+      "aliases": ["a reunion"],
+      "pop": 3
+    },
+    {
+      "id": "a-hiatus",
+      "display": "A hiatus",
+      "aliases": ["a break"],
+      "pop": 4
+    },
+    {
+      "id": "breakout-star",
+      "display": "Breakout star",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "an-anthem",
+      "display": "An anthem",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "christmas-single",
+      "display": "Christmas single",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "charity-single",
+      "display": "Charity single",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pop-music",
+      "display": "Pop music",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dance-track",
+      "display": "Dance track",
+      "aliases": ["a summer hit"],
+      "pop": 5
+    },
+    {
+      "id": "bridge",
+      "display": "Bridge",
+      "aliases": ["dramatic bridge"],
+      "pop": 4
+    },
+    {
+      "id": "solos",
+      "display": "Solos",
+      "aliases": ["solo parts"],
+      "pop": 4
+    },
+    {
+      "id": "backing-track",
+      "display": "Backing track",
+      "aliases": ["lip syncing", "lip sync", "miming"],
+      "pop": 4
+    },
+    {
+      "id": "recording-studio",
+      "display": "Recording studio",
+      "aliases": ["studio", "studio time", "recording equipment"],
+      "pop": 4
+    },
+    {
+      "id": "sound-system",
+      "display": "Sound system",
+      "aliases": ["speakers", "amps", "good sound", "equipment"],
+      "pop": 4
+    },
+    {
+      "id": "inside-jokes",
+      "display": "Inside jokes",
+      "aliases": ["in-jokes", "banter"],
+      "pop": 4
+    },
+    {
+      "id": "memes",
+      "display": "Memes",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "catchphrase",
+      "display": "Catchphrase",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "matching-tattoos",
+      "display": "Matching tattoos",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "group-hug",
+      "display": "Group hug",
+      "aliases": ["hugs", "team huddle"],
+      "pop": 4
+    },
+    {
+      "id": "pre-show-ritual",
+      "display": "Pre-show ritual",
+      "aliases": ["rituals"],
+      "pop": 4
+    },
+    {
+      "id": "accountant",
+      "display": "Accountant",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": ["water bottles"],
+      "pop": 4
+    },
+    {
+      "id": "nandos",
+      "display": "Nando's",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pizza",
+      "display": "Pizza",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rest",
+      "display": "Rest",
+      "aliases": ["time off", "days off", "a holiday"],
+      "pop": 4
+    },
+    {
+      "id": "hair-gel",
+      "display": "Hair gel",
+      "aliases": [
+        "hairspray",
+        "hair wax",
+        "hair products",
+        "gel",
+        "hair straighteners"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hair-dye",
+      "display": "Hair dye",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cologne",
+      "display": "Cologne",
+      "aliases": ["aftershave", "deodorant"],
+      "pop": 4
+    },
+    {
+      "id": "clear-skin",
+      "display": "Clear skin",
+      "aliases": ["good skin", "skincare"],
+      "pop": 4
+    },
+    {
+      "id": "eyeliner",
+      "display": "Eyeliner",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "glitter",
+      "display": "Glitter",
+      "aliases": ["face glitter"],
+      "pop": 5
+    },
+    {
+      "id": "rivalry",
+      "display": "Rivalry",
+      "aliases": ["competition"],
+      "pop": 4
+    },
+    {
+      "id": "patience",
+      "display": "Patience",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "organisation",
+      "display": "Organisation",
+      "aliases": ["time management"],
+      "pop": 4
+    },
+    {
+      "id": "meet-and-greets",
+      "display": "Meet and greets",
+      "aliases": ["signings", "fan events", "fan interaction", "autographs"],
+      "pop": 3
+    },
+    {
+      "id": "rumours",
+      "display": "Rumours",
+      "aliases": ["gossip"],
+      "pop": 4
+    },
+    {
+      "id": "paparazzi",
+      "display": "Paparazzi",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "popularity",
+      "display": "Popularity",
+      "aliases": ["being famous", "fame and fortune"],
+      "pop": 3
+    },
+    {
+      "id": "longevity",
+      "display": "Longevity",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "success",
+      "display": "Success",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "relatability",
+      "display": "Relatability",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "flirting",
+      "display": "Flirting",
+      "aliases": ["flirtiness", "flirty lyrics"],
+      "pop": 4
+    },
+    {
+      "id": "eye-contact",
+      "display": "Eye contact",
+      "aliases": ["staring at the camera"],
+      "pop": 4
+    },
+    {
+      "id": "nice-eyes",
+      "display": "Nice eyes",
+      "aliases": ["eyes", "blue eyes", "puppy dog eyes"],
+      "pop": 3
+    },
+    {
+      "id": "romance",
+      "display": "Romance",
+      "aliases": ["romantic gestures", "roses"],
+      "pop": 4
+    },
+    {
+      "id": "silliness",
+      "display": "Silliness",
+      "aliases": ["goofiness", "being goofy", "silly dances", "playfulness"],
+      "pop": 4
+    },
+    {
+      "id": "good-role-models",
+      "display": "Good role models",
+      "aliases": ["role models"],
+      "pop": 4
+    },
+    {
+      "id": "single-members",
+      "display": "Single members",
+      "aliases": ["being single"],
+      "pop": 4
+    },
+    {
+      "id": "umbrellas",
+      "display": "Umbrellas",
+      "aliases": ["canes", "props"],
+      "pop": 5
+    },
+    {
+      "id": "chairs",
+      "display": "Chairs",
+      "aliases": ["chairs for dancing"],
+      "pop": 3
+    },
+    {
+      "id": "trampolines",
+      "display": "Trampolines",
+      "aliases": ["hoverboards"],
+      "pop": 5
+    },
+    {
+      "id": "big-screens",
+      "display": "Big screens",
+      "aliases": ["screens"],
+      "pop": 4
+    },
+    {
+      "id": "catwalk",
+      "display": "Catwalk",
+      "aliases": ["catwalk stage", "b stage"],
+      "pop": 4
+    },
+    {
+      "id": "harness",
+      "display": "Harness",
+      "aliases": ["harnesses", "flying harness", "flying stage"],
+      "pop": 4
+    },
+    {
+      "id": "crowd",
+      "display": "Crowd",
+      "aliases": ["sold out crowd", "a loud crowd"],
+      "pop": 3
+    },
+    {
+      "id": "fan-signs",
+      "display": "Fan signs",
+      "aliases": ["signs"],
+      "pop": 4
+    },
+    {
+      "id": "light-sticks",
+      "display": "Light sticks",
+      "aliases": ["glow sticks"],
+      "pop": 3
+    },
+    {
+      "id": "professionalism",
+      "display": "Professionalism",
+      "aliases": ["experience"],
+      "pop": 4
+    },
+    {
+      "id": "heart",
+      "display": "Heart",
+      "aliases": ["soul"],
+      "pop": 4
+    },
+    {
+      "id": "spark",
+      "display": "Spark",
+      "aliases": [
+        "sparkle",
+        "something special",
+        "that one thing",
+        "je ne sais quoi"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "love",
+      "display": "Love",
+      "aliases": [],
+      "pop": 4
+    }
+  ]
+}

@@ -2,66 +2,102 @@
   "id": "mx-0056",
   "text": "Name a maintenance job or wear item on a Miata",
   "tags": ["maintenance", "ownership"],
+  "loose": true,
   "answers": [
     {
       "id": "oil-change",
       "display": "Oil change",
-      "aliases": ["engine oil", "oil", "change the oil"],
+      "aliases": [
+        "engine oil",
+        "oil",
+        "change the oil",
+        "change oil",
+        "oil and filter",
+        "oil service",
+        "new oil"
+      ],
       "pop": 1
     },
     {
       "id": "oil-filter",
       "display": "Oil filter",
-      "aliases": [],
-      "pop": 1
+      "aliases": ["filter", "filters"],
+      "pop": 2
     },
     {
       "id": "air-filter",
       "display": "Air filter",
-      "aliases": ["engine air filter"],
-      "pop": 1
+      "aliases": ["engine air filter", "intake filter"],
+      "pop": 2
     },
     {
       "id": "spark-plugs",
       "display": "Spark plugs",
-      "aliases": ["plugs"],
+      "aliases": ["plugs", "spark plug change", "tune up", "tuneup"],
       "pop": 1
     },
     {
       "id": "timing-belt",
       "display": "Timing belt",
-      "aliases": ["timing belt change"],
-      "pop": 1,
+      "aliases": [
+        "timing belt change",
+        "cambelt",
+        "cam belt",
+        "timing belt job"
+      ],
+      "pop": 2,
       "note": "NA and NB"
     },
     {
       "id": "coolant-flush",
       "display": "Coolant flush",
-      "aliases": ["coolant", "antifreeze"],
+      "aliases": [
+        "coolant",
+        "antifreeze",
+        "coolant change",
+        "radiator flush",
+        "change coolant",
+        "radiator fluid"
+      ],
       "pop": 2
     },
     {
       "id": "brake-fluid-flush",
       "display": "Brake fluid flush",
-      "aliases": ["brake fluid", "brake bleed"],
+      "aliases": [
+        "brake fluid",
+        "brake bleed",
+        "bleed the brakes",
+        "bleeding brakes",
+        "brake bleeding",
+        "brake flush"
+      ],
       "pop": 2
     },
     {
       "id": "clutch-fluid",
       "display": "Clutch fluid",
-      "aliases": ["clutch bleed"],
+      "aliases": ["clutch bleed", "clutch fluid flush", "clutch fluid change"],
       "pop": 3
     },
     {
       "id": "transmission-fluid",
       "display": "Transmission fluid",
-      "aliases": ["gear oil", "transmission oil", "trans fluid"],
+      "aliases": [
+        "gear oil",
+        "transmission oil",
+        "trans fluid",
+        "gearbox oil",
+        "transmission service",
+        "trans oil",
+        "transmission"
+      ],
       "pop": 2
     },
     {
       "id": "differential-fluid",
       "display": "Differential fluid",
-      "aliases": ["diff oil", "diff fluid"],
+      "aliases": ["diff oil", "diff fluid", "differential oil", "diff service"],
       "pop": 3
     },
     {
@@ -73,49 +109,67 @@
     {
       "id": "brake-pads",
       "display": "Brake pads",
-      "aliases": ["pads"],
+      "aliases": ["pads", "brake pad", "new brake pads", "change brake pads"],
       "pop": 1
     },
     {
       "id": "brake-rotors",
       "display": "Brake rotors",
-      "aliases": ["rotors"],
+      "aliases": ["rotors", "brake discs", "discs", "rotor"],
       "pop": 2
     },
     {
       "id": "tires",
       "display": "Tires",
-      "aliases": ["new tires", "tyres"],
+      "aliases": [
+        "new tires",
+        "tyres",
+        "tire",
+        "tyre",
+        "tire change",
+        "tire replacement"
+      ],
       "pop": 1
     },
     {
       "id": "tire-rotation",
       "display": "Tire rotation",
-      "aliases": ["rotate tires"],
+      "aliases": ["rotate tires", "rotating tires", "tire rotate"],
       "pop": 2
     },
     {
       "id": "wheel-alignment",
       "display": "Wheel alignment",
-      "aliases": ["alignment"],
+      "aliases": ["alignment", "align wheels", "alignments"],
       "pop": 2
     },
     {
       "id": "wiper-blades",
       "display": "Wiper blades",
-      "aliases": ["wipers"],
+      "aliases": ["wipers", "windshield wipers", "wiper", "wiper replacement"],
       "pop": 2
     },
     {
       "id": "battery",
       "display": "Battery",
-      "aliases": ["new battery"],
+      "aliases": ["new battery", "battery replacement", "car battery"],
       "pop": 1
     },
     {
       "id": "drive-belts",
       "display": "Drive belts",
-      "aliases": ["serpentine belt", "accessory belts", "belts"],
+      "aliases": [
+        "serpentine belt",
+        "accessory belts",
+        "belts",
+        "belt",
+        "alternator belt",
+        "accessory belt",
+        "power steering belt",
+        "ac belt",
+        "fan belt",
+        "belts and hoses"
+      ],
       "pop": 2
     },
     {
@@ -134,99 +188,911 @@
     {
       "id": "radiator-hoses",
       "display": "Radiator hoses",
-      "aliases": ["coolant hoses", "hoses"],
+      "aliases": [
+        "coolant hoses",
+        "hoses",
+        "hose",
+        "radiator hose",
+        "heater hoses"
+      ],
       "pop": 3
     },
     {
       "id": "fuel-filter",
       "display": "Fuel filter",
-      "aliases": [],
+      "aliases": ["gas filter"],
       "pop": 3
     },
     {
       "id": "cabin-air-filter",
       "display": "Cabin air filter",
-      "aliases": ["cabin filter"],
+      "aliases": ["cabin filter", "ac filter", "pollen filter"],
       "pop": 3
     },
     {
       "id": "valve-cover-gasket",
       "display": "Valve cover gasket",
-      "aliases": ["cam cover gasket"],
+      "aliases": ["cam cover gasket", "rocker cover gasket", "cam cover seal"],
       "pop": 3
     },
     {
       "id": "spark-plug-wires",
       "display": "Spark plug wires",
-      "aliases": ["plug wires"],
+      "aliases": ["plug wires", "ignition wires", "ignition leads"],
       "pop": 3
     },
     {
       "id": "washer-fluid",
       "display": "Washer fluid",
-      "aliases": ["windshield washer fluid"],
+      "aliases": [
+        "windshield washer fluid",
+        "windshield fluid",
+        "wiper fluid",
+        "windshield wiper fluid",
+        "windshield washer"
+      ],
       "pop": 2
     },
     {
       "id": "soft-top-drain-tubes",
       "display": "Soft top drain tubes",
-      "aliases": ["top drains", "drain holes", "drain tubes"],
+      "aliases": [
+        "top drains",
+        "drain holes",
+        "drain tubes",
+        "clean drains",
+        "drains",
+        "rain rail",
+        "clogged drains",
+        "drain cleaning"
+      ],
       "pop": 3
     },
     {
       "id": "soft-top-replacement",
       "display": "Soft top replacement",
-      "aliases": ["new top", "convertible top replacement"],
-      "pop": 3
+      "aliases": [
+        "new top",
+        "convertible top replacement",
+        "soft top",
+        "convertible top",
+        "top replacement",
+        "ragtop",
+        "roof",
+        "top"
+      ],
+      "pop": 2
     },
     {
       "id": "clutch-replacement",
       "display": "Clutch replacement",
-      "aliases": ["clutch"],
+      "aliases": [
+        "clutch",
+        "new clutch",
+        "clutch kit",
+        "clutch disc",
+        "clutch job"
+      ],
       "pop": 2
     },
     {
       "id": "shocks",
       "display": "Shocks",
-      "aliases": ["dampers", "struts"],
-      "pop": 3
+      "aliases": [
+        "dampers",
+        "struts",
+        "struts and shocks",
+        "shock absorbers",
+        "suspension",
+        "shock replacement",
+        "coilovers"
+      ],
+      "pop": 2
     },
     {
       "id": "bushings",
       "display": "Bushings",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["bushing", "suspension bushings", "control arm bushings"],
+      "pop": 2
     },
     {
       "id": "ac-recharge",
       "display": "AC recharge",
-      "aliases": ["refrigerant recharge"],
+      "aliases": [
+        "refrigerant recharge",
+        "ac",
+        "air conditioning",
+        "freon",
+        "recharge ac",
+        "ac service"
+      ],
       "pop": 3
     },
     {
       "id": "headlight-motor",
       "display": "Headlight motor",
-      "aliases": ["pop-up motor"],
+      "aliases": [
+        "pop-up motor",
+        "pop up headlight motor",
+        "headlight bushings",
+        "pop up headlights"
+      ],
       "pop": 4,
       "note": "NA"
     },
     {
       "id": "cv-boots",
       "display": "CV boots",
-      "aliases": [],
+      "aliases": ["cv boot", "axle boots", "axle boot"],
       "pop": 4
     },
     {
       "id": "wheel-bearings",
       "display": "Wheel bearings",
-      "aliases": [],
+      "aliases": ["wheel bearing", "hub bearings", "bearings", "hubs"],
       "pop": 4
     },
     {
       "id": "engine-mounts",
       "display": "Engine mounts",
-      "aliases": ["motor mounts"],
+      "aliases": ["motor mounts", "engine mount", "motor mount"],
       "pop": 4
+    },
+    {
+      "id": "brakes",
+      "display": "Brakes",
+      "aliases": ["brake job", "brake service", "brake", "new brakes"],
+      "pop": 2
+    },
+    {
+      "id": "brake-calipers",
+      "display": "Brake calipers",
+      "aliases": ["calipers", "caliper rebuild", "caliper", "sticking caliper"],
+      "pop": 3
+    },
+    {
+      "id": "brake-lines",
+      "display": "Brake lines",
+      "aliases": ["brake hoses", "brake hose"],
+      "pop": 4
+    },
+    {
+      "id": "parking-brake-adjustment",
+      "display": "Parking brake adjustment",
+      "aliases": [
+        "parking brake",
+        "handbrake adjustment",
+        "e brake",
+        "handbrake",
+        "parking brake cable"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "greasing-slide-pins",
+      "display": "Greasing slide pins",
+      "aliases": [
+        "caliper pins",
+        "slide pins",
+        "lube caliper pins",
+        "grease caliper slides",
+        "caliper slides",
+        "caliper slide pins",
+        "lube the slide pins",
+        "greasing the calipers",
+        "grease the slides"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutch-slave-cylinder",
+      "display": "Clutch slave cylinder",
+      "aliases": ["slave cylinder", "slave", "clutch slave"],
+      "pop": 3
+    },
+    {
+      "id": "clutch-master-cylinder",
+      "display": "Clutch master cylinder",
+      "aliases": ["clutch master"],
+      "pop": 4
+    },
+    {
+      "id": "brake-master-cylinder",
+      "display": "Brake master cylinder",
+      "aliases": ["master cylinder"],
+      "pop": 4
+    },
+    {
+      "id": "fluid-check",
+      "display": "Fluid check",
+      "aliases": [
+        "fluids",
+        "check fluids",
+        "fluid change",
+        "top off fluids",
+        "topping off fluids",
+        "fluid flush"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "oil-check",
+      "display": "Oil check",
+      "aliases": [
+        "check oil",
+        "check the oil",
+        "dipstick",
+        "oil level",
+        "checking oil",
+        "top off oil"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tire-pressure-check",
+      "display": "Tire pressure check",
+      "aliases": [
+        "tire pressure",
+        "check tire pressure",
+        "air in tires",
+        "inflate tires",
+        "air up tires"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tire-balancing",
+      "display": "Tire balancing",
+      "aliases": ["wheel balancing", "balance tires", "wheel balance"],
+      "pop": 4
+    },
+    {
+      "id": "flat-tire-repair",
+      "display": "Flat tire repair",
+      "aliases": ["flat tire", "patch tire", "tire patch", "plug tire"],
+      "pop": 4
+    },
+    {
+      "id": "lug-nut-torque",
+      "display": "Lug nut torque",
+      "aliases": ["lug nuts", "torque lug nuts", "torque wheels"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-bulbs",
+      "display": "Headlight bulbs",
+      "aliases": [
+        "headlights",
+        "headlight",
+        "bulbs",
+        "light bulbs",
+        "headlight bulb",
+        "bulb",
+        "lights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "taillight-bulbs",
+      "display": "Taillight bulbs",
+      "aliases": [
+        "brake light bulb",
+        "turn signal bulb",
+        "brake light",
+        "taillight bulb",
+        "taillights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "headlight-restoration",
+      "display": "Headlight restoration",
+      "aliases": [
+        "foggy headlights",
+        "headlight polish",
+        "polish headlights",
+        "headlight lens"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ignition-coils",
+      "display": "Ignition coils",
+      "aliases": ["coil pack", "coils", "coil packs", "coil"],
+      "pop": 3
+    },
+    {
+      "id": "o2-sensor",
+      "display": "O2 sensor",
+      "aliases": ["oxygen sensor", "o2 sensors", "oxygen sensors"],
+      "pop": 3
+    },
+    {
+      "id": "mass-airflow-sensor-cleaning",
+      "display": "Mass airflow sensor cleaning",
+      "aliases": ["maf", "maf sensor", "clean maf"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-body-cleaning",
+      "display": "Throttle body cleaning",
+      "aliases": ["clean throttle body", "throttle body"],
+      "pop": 4
+    },
+    {
+      "id": "pcv-valve",
+      "display": "PCV valve",
+      "aliases": ["pcv"],
+      "pop": 4
+    },
+    {
+      "id": "cam-angle-sensor-o-ring",
+      "display": "Cam angle sensor o-ring",
+      "aliases": ["cas o ring", "cam angle sensor", "cas"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-injector-cleaning",
+      "display": "Fuel injector cleaning",
+      "aliases": [
+        "fuel injectors",
+        "injectors",
+        "injector cleaner",
+        "injector"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["gas pump"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-system-cleaner",
+      "display": "Fuel system cleaner",
+      "aliases": ["seafoam", "fuel additive", "fuel treatment"],
+      "pop": 4
+    },
+    {
+      "id": "valve-adjustment",
+      "display": "Valve adjustment",
+      "aliases": ["valve lash", "adjust valves", "valve clearance"],
+      "pop": 4
+    },
+    {
+      "id": "lifters",
+      "display": "Lifters",
+      "aliases": [
+        "hydraulic lifters",
+        "lifter tick",
+        "hla",
+        "hla tick",
+        "hlas",
+        "hydraulic lash adjusters",
+        "ticking lifters"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "head-gasket",
+      "display": "Head gasket",
+      "aliases": ["head gasket replacement", "blown head gasket"],
+      "pop": 3
+    },
+    {
+      "id": "oil-pan-gasket",
+      "display": "Oil pan gasket",
+      "aliases": ["oil pan"],
+      "pop": 4
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": ["rms"],
+      "pop": 3
+    },
+    {
+      "id": "front-crank-seal",
+      "display": "Front crank seal",
+      "aliases": [
+        "crank seal",
+        "front main seal",
+        "cam seals",
+        "cam seal",
+        "crankshaft seal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seals-and-gaskets",
+      "display": "Seals and gaskets",
+      "aliases": ["seals", "gaskets", "gasket", "oil leak", "oil leaks"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-gasket",
+      "display": "Exhaust gasket",
+      "aliases": ["exhaust manifold gasket"],
+      "pop": 4
+    },
+    {
+      "id": "timing-belt-tensioner",
+      "display": "Timing belt tensioner",
+      "aliases": [
+        "tensioner",
+        "idler pulley",
+        "timing belt pulleys",
+        "tensioners"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "timing-chain",
+      "display": "Timing chain",
+      "aliases": ["chain"],
+      "pop": 4
+    },
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": ["radiator replacement", "new radiator", "rad"],
+      "pop": 3
+    },
+    {
+      "id": "radiator-cap",
+      "display": "Radiator cap",
+      "aliases": ["rad cap"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-reservoir",
+      "display": "Coolant reservoir",
+      "aliases": ["expansion tank", "overflow tank"],
+      "pop": 4
+    },
+    {
+      "id": "vacuum-hoses",
+      "display": "Vacuum hoses",
+      "aliases": ["vacuum lines", "vacuum line", "vacuum leak"],
+      "pop": 4
+    },
+    {
+      "id": "heater-core",
+      "display": "Heater core",
+      "aliases": ["heater"],
+      "pop": 4
+    },
+    {
+      "id": "alternator",
+      "display": "Alternator",
+      "aliases": ["alternator replacement"],
+      "pop": 3
+    },
+    {
+      "id": "starter",
+      "display": "Starter",
+      "aliases": ["starter motor"],
+      "pop": 3
+    },
+    {
+      "id": "battery-terminals",
+      "display": "Battery terminals",
+      "aliases": [
+        "clean battery terminals",
+        "terminals",
+        "battery cleaning",
+        "battery cables",
+        "battery terminal cleaning"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "battery-tender",
+      "display": "Battery tender",
+      "aliases": ["trickle charger", "battery charging", "charge battery"],
+      "pop": 4
+    },
+    {
+      "id": "fuses",
+      "display": "Fuses",
+      "aliases": ["fuse", "fuse replacement", "relays"],
+      "pop": 4
+    },
+    {
+      "id": "ball-joints",
+      "display": "Ball joints",
+      "aliases": ["ball joint"],
+      "pop": 3
+    },
+    {
+      "id": "tie-rods",
+      "display": "Tie rods",
+      "aliases": ["tie rod", "tie rod ends"],
+      "pop": 4
+    },
+    {
+      "id": "control-arms",
+      "display": "Control arms",
+      "aliases": ["control arm"],
+      "pop": 4
+    },
+    {
+      "id": "sway-bar-end-links",
+      "display": "Sway bar end links",
+      "aliases": ["end links", "sway bar links", "sway bar bushings"],
+      "pop": 4
+    },
+    {
+      "id": "shock-mounts",
+      "display": "Shock mounts",
+      "aliases": ["top mounts", "bump stops", "shock mount", "strut mounts"],
+      "pop": 4
+    },
+    {
+      "id": "springs",
+      "display": "Springs",
+      "aliases": ["coil springs", "spring"],
+      "pop": 4
+    },
+    {
+      "id": "steering-rack",
+      "display": "Steering rack",
+      "aliases": ["rack bushings", "steering rack boots", "steering"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-pump",
+      "display": "Power steering pump",
+      "aliases": [
+        "power steering",
+        "power steering hose",
+        "power steering leak"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "driveshaft-u-joints",
+      "display": "Driveshaft u-joints",
+      "aliases": ["u joints", "u joint", "driveshaft"],
+      "pop": 4
+    },
+    {
+      "id": "axles",
+      "display": "Axles",
+      "aliases": ["axle", "half shaft", "cv joints", "cv axle", "cv joint"],
+      "pop": 4
+    },
+    {
+      "id": "differential-bushings",
+      "display": "Differential bushings",
+      "aliases": ["diff bushings", "diff mounts"],
+      "pop": 4
+    },
+    {
+      "id": "throwout-bearing",
+      "display": "Throwout bearing",
+      "aliases": ["release bearing", "pilot bearing"],
+      "pop": 4
+    },
+    {
+      "id": "flywheel-resurfacing",
+      "display": "Flywheel resurfacing",
+      "aliases": ["flywheel", "resurface flywheel"],
+      "pop": 4
+    },
+    {
+      "id": "shifter-bushings",
+      "display": "Shifter bushings",
+      "aliases": [
+        "shift boot",
+        "shifter boot",
+        "shifter rebuild",
+        "shift bushings",
+        "shifter boots"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "shifter-turret-oil",
+      "display": "Shifter turret oil",
+      "aliases": ["turret oil", "turret fluid", "shift turret refill"],
+      "pop": 4
+    },
+    {
+      "id": "shift-knob",
+      "display": "Shift knob",
+      "aliases": ["worn shift knob"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": ["muffler", "exhaust replacement", "exhaust system"],
+      "pop": 3
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat", "cat converter"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-hangers",
+      "display": "Exhaust hangers",
+      "aliases": ["exhaust hanger"],
+      "pop": 4
+    },
+    {
+      "id": "washing",
+      "display": "Washing",
+      "aliases": [
+        "car wash",
+        "wash",
+        "wash the car",
+        "cleaning",
+        "wash it",
+        "clean"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "waxing",
+      "display": "Waxing",
+      "aliases": [
+        "wax",
+        "wax the car",
+        "polish",
+        "ceramic coating",
+        "detailing",
+        "detail",
+        "polishing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "interior-cleaning",
+      "display": "Interior cleaning",
+      "aliases": [
+        "vacuum",
+        "vacuuming",
+        "vacuum interior",
+        "clean interior",
+        "leather conditioning"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "paint-touch-up",
+      "display": "Paint touch-up",
+      "aliases": [
+        "paint",
+        "touch up paint",
+        "paint correction",
+        "paint chips",
+        "clear coat"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rust-repair",
+      "display": "Rust repair",
+      "aliases": [
+        "rust",
+        "rocker rust",
+        "rust prevention",
+        "rockers",
+        "rust proofing",
+        "undercoating"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "soft-top-cleaning",
+      "display": "Soft top cleaning",
+      "aliases": [
+        "clean the top",
+        "top treatment",
+        "soft top treatment",
+        "waterproof top",
+        "top waterproofing",
+        "303"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-window",
+      "display": "Rear window",
+      "aliases": [
+        "plastic window",
+        "rear window replacement",
+        "plastic rear window"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "soft-top-latches",
+      "display": "Soft top latches",
+      "aliases": ["top latches", "latch adjustment", "adjust latches"],
+      "pop": 4
+    },
+    {
+      "id": "weatherstripping",
+      "display": "Weatherstripping",
+      "aliases": [
+        "door seals",
+        "window seals",
+        "weather stripping",
+        "seal treatment",
+        "rubber seals",
+        "gummi pflege"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "window-regulator",
+      "display": "Window regulator",
+      "aliases": [
+        "window motor",
+        "window cables",
+        "windows",
+        "window cable",
+        "power window motor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hinge-lubrication",
+      "display": "Hinge lubrication",
+      "aliases": [
+        "grease",
+        "lubrication",
+        "lube",
+        "grease hinges",
+        "door hinges",
+        "lubricate latches",
+        "lithium grease",
+        "lubing",
+        "lube the hinges"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seat-replacement",
+      "display": "Seat replacement",
+      "aliases": [
+        "seats",
+        "seat covers",
+        "seat foam",
+        "worn seats",
+        "seat bolster"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["carpet", "floor mat"],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel",
+      "display": "Steering wheel",
+      "aliases": ["steering wheel wrap"],
+      "pop": 4
+    },
+    {
+      "id": "frame-rails",
+      "display": "Frame rails",
+      "aliases": ["frame rail"],
+      "pop": 4
+    },
+    {
+      "id": "key-fob-battery",
+      "display": "Key fob battery",
+      "aliases": ["key battery", "key fob"],
+      "pop": 4
+    },
+    {
+      "id": "windshield",
+      "display": "Windshield",
+      "aliases": ["windshield replacement", "windshield chip"],
+      "pop": 4
+    },
+    {
+      "id": "winter-storage-prep",
+      "display": "Winter storage prep",
+      "aliases": [
+        "winterizing",
+        "fuel stabilizer",
+        "winter storage",
+        "winterize"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "inspection",
+      "display": "Inspection",
+      "aliases": [
+        "state inspection",
+        "smog check",
+        "emissions test",
+        "smog",
+        "safety inspection"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tpms-sensors",
+      "display": "TPMS sensors",
+      "aliases": ["tpms", "tire pressure sensor"],
+      "pop": 4
+    },
+    {
+      "id": "pedal-rubber",
+      "display": "Pedal rubber",
+      "aliases": ["pedal pads", "brake pedal pad"],
+      "pop": 4
+    },
+    {
+      "id": "crank-pulley-and-bolt",
+      "display": "Crank pulley and bolt",
+      "aliases": [
+        "short nose crank",
+        "crank bolt",
+        "crank pulley",
+        "crank keyway",
+        "crank key",
+        "crankshaft pulley",
+        "harmonic balancer",
+        "harmonic damper",
+        "crank",
+        "loctite the crank",
+        "woodruff key"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-fan",
+      "display": "Radiator fan",
+      "aliases": ["cooling fan", "fan", "fans", "fan motor", "electric fan"],
+      "pop": 4
+    },
+    {
+      "id": "antenna-mast",
+      "display": "Antenna mast",
+      "aliases": ["antenna", "power antenna", "antenna motor"],
+      "pop": 4
+    },
+    {
+      "id": "charcoal-canister",
+      "display": "Charcoal canister",
+      "aliases": ["evap canister", "evap system", "purge valve", "evap"],
+      "pop": 5
+    },
+    {
+      "id": "egr-valve",
+      "display": "EGR valve",
+      "aliases": ["egr"],
+      "pop": 5
+    },
+    {
+      "id": "brake-booster",
+      "display": "Brake booster",
+      "aliases": ["booster", "power brake booster"],
+      "pop": 5
+    },
+    {
+      "id": "carbon-cleaning",
+      "display": "Carbon cleaning",
+      "aliases": [
+        "walnut blasting",
+        "walnut blast",
+        "carbon buildup",
+        "intake valve cleaning"
+      ],
+      "pop": 5,
+      "note": "direct-injection ND engines"
     }
   ]
 }

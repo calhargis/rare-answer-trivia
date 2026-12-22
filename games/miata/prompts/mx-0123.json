@@ -2,89 +2,226 @@
   "id": "mx-0123",
   "text": "Name something that can go wrong at a track day",
   "tags": ["track-day", "problems"],
+  "loose": true,
   "answers": [
     {
       "id": "spin",
       "display": "Spin",
-      "aliases": ["spin out", "spun"],
+      "aliases": [
+        "spin out",
+        "spun",
+        "spinning out",
+        "spins",
+        "spun the car",
+        "360"
+      ],
       "pop": 1
     },
     {
       "id": "off-track",
       "display": "Off track",
-      "aliases": ["off", "two wheels off", "agricultural excursion"],
+      "aliases": [
+        "off",
+        "two wheels off",
+        "agricultural excursion",
+        "went off",
+        "going off",
+        "four wheels off",
+        "go off track",
+        "grass",
+        "off course",
+        "off roading",
+        "off into the grass"
+      ],
       "pop": 1
     },
     {
       "id": "crash",
       "display": "Crash",
-      "aliases": ["wreck", "accident", "hit the wall"],
+      "aliases": [
+        "wreck",
+        "accident",
+        "hit the wall",
+        "wrecked",
+        "crashing",
+        "hitting the wall",
+        "hit a wall",
+        "crash into the wall",
+        "wall",
+        "totaled",
+        "total the car",
+        "someone spins in front of you",
+        "someone spins",
+        "car spins in front of you"
+      ],
       "pop": 1
     },
     {
       "id": "brake-fade",
       "display": "Brake fade",
-      "aliases": ["fade"],
+      "aliases": [
+        "fade",
+        "brakes fade",
+        "faded brakes",
+        "hot brakes",
+        "overheated brakes",
+        "brakes overheat"
+      ],
       "pop": 2
     },
     {
       "id": "overheating",
       "display": "Overheating",
-      "aliases": ["overheat"],
+      "aliases": [
+        "overheat",
+        "engine overheats",
+        "overheated engine",
+        "car overheats",
+        "running hot"
+      ],
       "pop": 1
     },
     {
       "id": "flat-tire",
       "display": "Flat tire",
-      "aliases": ["puncture", "blowout"],
+      "aliases": [
+        "puncture",
+        "blowout",
+        "flat",
+        "blown tire",
+        "tire blowout",
+        "popped tire",
+        "tire failure",
+        "punctured tire",
+        "tire goes flat",
+        "tire pops"
+      ],
       "pop": 2
     },
     {
       "id": "black-flag",
       "display": "Black flag",
-      "aliases": [],
+      "aliases": ["black flagged", "getting black flagged", "meatball flag"],
       "pop": 2
     },
     {
       "id": "blown-engine",
       "display": "Blown engine",
-      "aliases": ["engine failure", "blew the engine"],
+      "aliases": [
+        "engine failure",
+        "blew the engine",
+        "blown motor",
+        "engine blows up",
+        "blow the engine",
+        "thrown rod",
+        "threw a rod",
+        "engine",
+        "spun bearing",
+        "rod knock",
+        "engine blew",
+        "rod through the block",
+        "rod through block",
+        "engine blows",
+        "blow up",
+        "engine seizes",
+        "rod"
+      ],
       "pop": 1
     },
     {
       "id": "out-of-gas",
       "display": "Out of gas",
-      "aliases": ["out of fuel"],
+      "aliases": [
+        "out of fuel",
+        "run out of gas",
+        "no gas",
+        "out of petrol",
+        "ran out of fuel",
+        "no fuel",
+        "fuel",
+        "gas",
+        "ran outta gas",
+        "outta gas",
+        "forgot gas",
+        "run outta gas",
+        "forgot to get gas"
+      ],
       "pop": 2
     },
     {
       "id": "oil-leak",
       "display": "Oil leak",
-      "aliases": [],
+      "aliases": ["leaking oil", "blown oil line", "oil line", "oil"],
       "pop": 2
     },
     {
       "id": "red-flag",
       "display": "Red flag",
-      "aliases": [],
+      "aliases": ["session stopped", "red flagged", "session red flagged"],
       "pop": 2
     },
     {
       "id": "contact",
       "display": "Contact",
-      "aliases": ["rubbing", "bumped"],
+      "aliases": [
+        "rubbing",
+        "bumped",
+        "car to car contact",
+        "bump",
+        "rubbed",
+        "collision",
+        "hit another car",
+        "hit someone",
+        "get hit",
+        "rear ended",
+        "fender bender",
+        "someone hits you",
+        "hitting another car",
+        "hitting someone",
+        "hit another driver",
+        "hitting a car"
+      ],
       "pop": 3
     },
     {
       "id": "boiled-brake-fluid",
       "display": "Boiled brake fluid",
-      "aliases": ["long pedal"],
+      "aliases": [
+        "long pedal",
+        "brake fluid",
+        "boiling brake fluid",
+        "brake fluid boils",
+        "soft pedal",
+        "soft brake pedal",
+        "spongy pedal",
+        "spongy brakes",
+        "brake fluid boiled",
+        "mushy pedal",
+        "break fluid boiling",
+        "break fluid",
+        "brake pedal to the floor",
+        "pedal goes to floor",
+        "pedal to the floor",
+        "pedal sinks",
+        "break fluid boils"
+      ],
       "pop": 3
     },
     {
       "id": "lost-wheel",
       "display": "Lost wheel",
-      "aliases": ["wheel came off"],
+      "aliases": [
+        "wheel came off",
+        "wheel falls off",
+        "wheel fell off",
+        "lose a wheel",
+        "wheel comes off",
+        "tire falls off",
+        "lose a tire",
+        "tire comes off",
+        "tire flies off",
+        "lost tire"
+      ],
       "pop": 3
     },
     {
@@ -96,122 +233,1641 @@
     {
       "id": "dehydration",
       "display": "Dehydration",
-      "aliases": [],
+      "aliases": ["dehydrated", "thirsty", "no water", "forgot water"],
       "pop": 3
     },
     {
       "id": "rain",
       "display": "Rain",
-      "aliases": ["wet track"],
+      "aliases": [
+        "wet track",
+        "bad weather",
+        "wet",
+        "weather",
+        "rainy",
+        "thunderstorm",
+        "storm",
+        "lightning",
+        "wet weather",
+        "it rains"
+      ],
       "pop": 2
     },
     {
       "id": "broken-axle",
       "display": "Broken axle",
-      "aliases": [],
+      "aliases": [
+        "axle",
+        "snapped axle",
+        "broken driveshaft",
+        "CV joint",
+        "break an axle",
+        "torn cv boot",
+        "cv boot",
+        "ripped cv boot",
+        "cv boot tears"
+      ],
       "pop": 3
     },
     {
       "id": "burned-clutch",
       "display": "Burned clutch",
-      "aliases": ["clutch failure"],
+      "aliases": [
+        "clutch failure",
+        "clutch",
+        "burnt clutch",
+        "clutch slipping",
+        "fried clutch",
+        "clutch goes out",
+        "blown clutch",
+        "clutch burns out",
+        "burn out the clutch",
+        "clutch dies",
+        "broken clutch",
+        "bad clutch"
+      ],
       "pop": 3
     },
     {
       "id": "oil-starvation",
       "display": "Oil starvation",
-      "aliases": [],
+      "aliases": [
+        "low oil pressure",
+        "oil pressure",
+        "no oil",
+        "low oil",
+        "oil pressure drop"
+      ],
       "pop": 3
     },
     {
       "id": "corded-tires",
       "display": "Corded tires",
-      "aliases": ["chunked tire", "tire wear"],
+      "aliases": [
+        "chunked tire",
+        "tire wear",
+        "worn tires",
+        "tires wear out",
+        "corded tire",
+        "chunking tires",
+        "bald tires",
+        "tires",
+        "tire delamination",
+        "delaminated tire",
+        "chewed up tires",
+        "blistered tires",
+        "blistering tires"
+      ],
       "pop": 3
     },
     {
       "id": "out-of-brake-pads",
       "display": "Out of brake pads",
-      "aliases": ["worn out pads"],
+      "aliases": [
+        "worn out pads",
+        "brake pads",
+        "worn brake pads",
+        "worn brakes",
+        "brakes worn out",
+        "no brake pads",
+        "ran out of brakes",
+        "run out of brakes",
+        "pads gone",
+        "glazed pads",
+        "glazed brakes",
+        "pads worn out",
+        "melted brake pads"
+      ],
       "pop": 3
     },
     {
       "id": "money-shift",
       "display": "Money shift",
-      "aliases": ["missed shift", "broken transmission"],
+      "aliases": [
+        "missed shift",
+        "over rev",
+        "over-rev",
+        "missed gear",
+        "mis-shift",
+        "miss shift"
+      ],
       "pop": 3
     },
     {
       "id": "rollover",
       "display": "Rollover",
-      "aliases": ["rolled over", "flip"],
+      "aliases": [
+        "rolled over",
+        "flip",
+        "flip over",
+        "flipped",
+        "flipped over",
+        "roll",
+        "roll over",
+        "car flips",
+        "rolling the car",
+        "flipping",
+        "flipping over"
+      ],
       "pop": 3
     },
     {
       "id": "cracked-rotor",
       "display": "Cracked rotor",
-      "aliases": [],
+      "aliases": [
+        "cracked rotors",
+        "rotors",
+        "warped rotors",
+        "warped rotor",
+        "brake rotor",
+        "cracked brake disc"
+      ],
       "pop": 4
     },
     {
       "id": "burst-coolant-hose",
       "display": "Burst coolant hose",
-      "aliases": ["coolant leak"],
+      "aliases": [
+        "coolant",
+        "leaking coolant",
+        "coolant hose",
+        "burst hose",
+        "blown hose",
+        "blown radiator hose",
+        "hose"
+      ],
       "pop": 3
     },
     {
       "id": "noise-violation",
       "display": "Noise violation",
-      "aliases": ["too loud", "sound limit"],
+      "aliases": [
+        "too loud",
+        "sound limit",
+        "noise limit",
+        "loud exhaust",
+        "noise",
+        "noise complaint",
+        "blew sound"
+      ],
       "pop": 3
     },
     {
       "id": "passing-violation",
       "display": "Passing violation",
-      "aliases": ["passing in a no-passing zone"],
+      "aliases": [
+        "passing in a no-passing zone",
+        "illegal pass",
+        "bad pass",
+        "passing without a point-by",
+        "pass without a point by"
+      ],
       "pop": 4
     },
     {
       "id": "failed-tech",
       "display": "Failed tech",
-      "aliases": ["tech failure"],
+      "aliases": [
+        "tech failure",
+        "fail tech",
+        "fail tech inspection",
+        "didn't pass tech",
+        "failed inspection",
+        "tech inspection"
+      ],
       "pop": 4
     },
     {
       "id": "dead-battery",
       "display": "Dead battery",
-      "aliases": [],
+      "aliases": ["battery", "car won't start", "won't start", "battery died"],
       "pop": 3
     },
     {
       "id": "car-fire",
       "display": "Car fire",
-      "aliases": ["fire"],
+      "aliases": [
+        "fire",
+        "engine fire",
+        "on fire",
+        "catch fire",
+        "fires",
+        "car catches fire",
+        "brake fire",
+        "refueling fire"
+      ],
       "pop": 3
     },
     {
       "id": "brake-failure",
       "display": "Brake failure",
-      "aliases": ["brakes failed"],
-      "pop": 2
+      "aliases": [
+        "brakes failed",
+        "no brakes",
+        "brakes",
+        "brakes fail",
+        "brakes go out",
+        "lose brakes",
+        "losing your brakes",
+        "lost brakes"
+      ],
+      "pop": 1
     },
     {
       "id": "mechanical-failure",
       "display": "Mechanical failure",
-      "aliases": ["breakdown", "broke down"],
+      "aliases": [
+        "breakdown",
+        "broke down",
+        "break down",
+        "car breaks down",
+        "something breaks",
+        "car breaks",
+        "car trouble",
+        "mechanical issue",
+        "mechanical problem",
+        "dead car",
+        "broken part",
+        "broken parts",
+        "broken car",
+        "part failure",
+        "breaking",
+        "breaking something"
+      ],
       "pop": 2
     },
     {
       "id": "stuck-in-the-gravel",
       "display": "Stuck in the gravel",
-      "aliases": ["beached", "stuck in gravel"],
+      "aliases": [
+        "beached",
+        "stuck in gravel",
+        "gravel",
+        "gravel trap",
+        "sand trap",
+        "stuck in the sand",
+        "stuck",
+        "stuck in the mud",
+        "mud"
+      ],
       "pop": 2
     },
     {
       "id": "oil-on-track",
       "display": "Oil on track",
-      "aliases": ["oil spill"],
+      "aliases": [
+        "oil spill",
+        "someone dropped oil",
+        "oil down",
+        "slippery track",
+        "coolant on track",
+        "slick track"
+      ],
       "pop": 2
+    },
+    {
+      "id": "broken-transmission",
+      "display": "Broken transmission",
+      "aliases": [
+        "transmission",
+        "transmission failure",
+        "gearbox",
+        "blown transmission",
+        "blown gearbox",
+        "lost a gear",
+        "stuck in gear",
+        "broken gearbox"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "losing-control",
+      "display": "Losing control",
+      "aliases": [
+        "lose control",
+        "loss of control",
+        "lost control",
+        "no grip",
+        "lost traction",
+        "slide",
+        "sliding",
+        "sliding off"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "braking-too-late",
+      "display": "Braking too late",
+      "aliases": [
+        "brake too late",
+        "missed braking point",
+        "overshoot the corner",
+        "missed the corner",
+        "overshoot",
+        "missed brake zone",
+        "too hot into a corner",
+        "too fast into a corner"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "loose-lug-nuts",
+      "display": "Loose lug nuts",
+      "aliases": [
+        "lug nuts",
+        "loose wheel",
+        "lug nut",
+        "forgot to torque the wheels",
+        "loose wheels",
+        "loose lug nut"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lockup",
+      "display": "Lockup",
+      "aliases": [
+        "locked brakes",
+        "locked up brakes",
+        "lock up",
+        "flat spot",
+        "flat spotted tire",
+        "brakes lock up",
+        "flat spots",
+        "locking up",
+        "locks up"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "coolant-leak",
+      "display": "Coolant leak",
+      "aliases": [
+        "radiator leak",
+        "broken radiator",
+        "radiator",
+        "cracked radiator",
+        "radiator failure"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "injury",
+      "display": "Injury",
+      "aliases": [
+        "getting hurt",
+        "hurt",
+        "injured",
+        "whiplash",
+        "getting injured",
+        "sore neck",
+        "hospital",
+        "broken bone",
+        "concussion",
+        "broken arm",
+        "broken leg",
+        "broken wrist"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bad-drivers",
+      "display": "Bad drivers",
+      "aliases": [
+        "other drivers",
+        "slow driver",
+        "idiot on track",
+        "inexperienced driver",
+        "dangerous driver",
+        "someone else crashes",
+        "reckless driver",
+        "amateur driver",
+        "other people",
+        "other cars"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "going-too-fast",
+      "display": "Going too fast",
+      "aliases": [
+        "too fast",
+        "driving too fast",
+        "overconfidence",
+        "overdriving",
+        "ego",
+        "over confident",
+        "pushing too hard",
+        "overcooking it",
+        "too much confidence",
+        "speeding"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "oversteer",
+      "display": "Oversteer",
+      "aliases": [
+        "snap oversteer",
+        "lift off oversteer",
+        "fishtail",
+        "tank slapper"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "understeer",
+      "display": "Understeer",
+      "aliases": ["pushing wide", "plowing"],
+      "pop": 3
+    },
+    {
+      "id": "forgot-your-helmet",
+      "display": "Forgot your helmet",
+      "aliases": [
+        "no helmet",
+        "forget helmet",
+        "forgot helmet",
+        "helmet",
+        "wrong helmet",
+        "expired helmet",
+        "old helmet"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "check-engine-light",
+      "display": "Check engine light",
+      "aliases": [
+        "warning light",
+        "warning lights",
+        "CEL",
+        "dash light",
+        "dashboard light",
+        "limp mode"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "broken-suspension",
+      "display": "Broken suspension",
+      "aliases": [
+        "suspension",
+        "suspension failure",
+        "broken control arm",
+        "blown shock",
+        "broken shock",
+        "suspension breaks",
+        "broken spring",
+        "bent control arm",
+        "broken ball joint",
+        "ball joint",
+        "ball joint fails",
+        "ball joint failure"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "needing-a-tow",
+      "display": "Needing a tow",
+      "aliases": [
+        "no ride home",
+        "towing",
+        "tow",
+        "need a tow",
+        "towed",
+        "tow truck",
+        "call a tow truck",
+        "stranded",
+        "flatbed",
+        "towing it home",
+        "get towed",
+        "tow bill",
+        "flatbed ride home"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "blown-head-gasket",
+      "display": "Blown head gasket",
+      "aliases": ["head gasket", "blow a gasket", "blown gasket"],
+      "pop": 3
+    },
+    {
+      "id": "debris-on-track",
+      "display": "Debris on track",
+      "aliases": [
+        "debris",
+        "animal on track",
+        "deer",
+        "deer on track",
+        "animals",
+        "bird",
+        "rock",
+        "rocks",
+        "hit an animal",
+        "bird strike",
+        "squirrel",
+        "dirt",
+        "dust",
+        "dirt on track",
+        "dog on track",
+        "squirrel on track"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "expensive-repair-bill",
+      "display": "Expensive repair bill",
+      "aliases": [
+        "expensive",
+        "money",
+        "cost",
+        "repair bill",
+        "damage",
+        "car damage",
+        "body damage",
+        "insurance",
+        "insurance won't cover it",
+        "cost too much",
+        "no insurance",
+        "broke",
+        "going broke"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "broken-windshield",
+      "display": "Broken windshield",
+      "aliases": [
+        "cracked windshield",
+        "rock chip",
+        "rock chips",
+        "stone chip",
+        "windshield",
+        "chipped windshield",
+        "paint chips",
+        "broken glass",
+        "broken window"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bent-wheel",
+      "display": "Bent wheel",
+      "aliases": [
+        "cracked wheel",
+        "broken wheel",
+        "bent rim",
+        "wheel",
+        "cracked rim",
+        "bent rims",
+        "wheels",
+        "broken rim"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "broken-wheel-stud",
+      "display": "Broken wheel stud",
+      "aliases": [
+        "wheel stud",
+        "wheel studs",
+        "broken studs",
+        "snapped wheel stud",
+        "stud"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearing-failure",
+      "display": "Wheel bearing failure",
+      "aliases": [
+        "wheel bearing",
+        "bad wheel bearing",
+        "wheel hub",
+        "hub failure",
+        "broken hub",
+        "hub",
+        "bearing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blown-differential",
+      "display": "Blown differential",
+      "aliases": [
+        "differential",
+        "diff",
+        "broken diff",
+        "blown diff",
+        "diff failure"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-failure",
+      "display": "Power steering failure",
+      "aliases": [
+        "power steering",
+        "steering failure",
+        "steering",
+        "power steering leak",
+        "broken tie rod",
+        "tie rod"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "turbo-failure",
+      "display": "Turbo failure",
+      "aliases": [
+        "turbo",
+        "blown turbo",
+        "boost leak",
+        "supercharger failure",
+        "boost",
+        "intercooler pipe pops off",
+        "vacuum leak",
+        "boost pipe pops off"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "broken-belt",
+      "display": "Broken belt",
+      "aliases": [
+        "belt",
+        "timing belt",
+        "snapped belt",
+        "serpentine belt",
+        "thrown belt",
+        "alternator belt",
+        "accessory belt",
+        "broken timing belt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fuel-starvation",
+      "display": "Fuel starvation",
+      "aliases": [
+        "fuel cut",
+        "fuel starve",
+        "fuel slosh",
+        "low fuel in corners"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fuel-leak",
+      "display": "Fuel leak",
+      "aliases": ["gas leak", "fuel spill", "leaking fuel"],
+      "pop": 3
+    },
+    {
+      "id": "leak",
+      "display": "Leak",
+      "aliases": ["leaks", "fluid leak", "leaking fluid", "leaking"],
+      "pop": 3
+    },
+    {
+      "id": "bent-valve",
+      "display": "Bent valve",
+      "aliases": ["valves", "dropped a valve", "dropped valve", "valve"],
+      "pop": 3
+    },
+    {
+      "id": "bent-frame",
+      "display": "Bent frame",
+      "aliases": ["frame damage", "chassis damage", "frame"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-falls-off",
+      "display": "Exhaust falls off",
+      "aliases": [
+        "exhaust",
+        "broken exhaust",
+        "exhaust leak",
+        "muffler",
+        "muffler falls off",
+        "cracked header",
+        "lost the muffler"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bumper-falls-off",
+      "display": "Bumper falls off",
+      "aliases": [
+        "bumper",
+        "splitter",
+        "lost bumper",
+        "lose a bumper",
+        "broken splitter",
+        "front lip",
+        "body panel",
+        "bodywork",
+        "wing falls off",
+        "undertray",
+        "something falls off",
+        "parts fall off",
+        "broken bumper",
+        "wing",
+        "wing flies off"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hood-flies-open",
+      "display": "Hood flies open",
+      "aliases": [
+        "hood",
+        "hood pops up",
+        "hood comes up",
+        "bonnet",
+        "hood flies up",
+        "hood flew open",
+        "hood flew up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "loose-items-in-the-car",
+      "display": "Loose items in the car",
+      "aliases": [
+        "loose stuff in the car",
+        "loose objects",
+        "forgot to empty the car",
+        "something rolls under the pedal",
+        "floor mat",
+        "floor mat stuck",
+        "water bottle under the pedal",
+        "floor mat under the pedal"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "heat-stroke",
+      "display": "Heat stroke",
+      "aliases": [
+        "heat",
+        "heat exhaustion",
+        "hot",
+        "too hot",
+        "hot weather",
+        "overheated driver",
+        "passing out",
+        "faint",
+        "sunstroke",
+        "sun stroke"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fatigue",
+      "display": "Fatigue",
+      "aliases": [
+        "tired",
+        "tiredness",
+        "exhaustion",
+        "exhausted",
+        "driver fatigue",
+        "lack of sleep",
+        "hungry"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "motion-sickness",
+      "display": "Motion sickness",
+      "aliases": [
+        "car sick",
+        "carsick",
+        "nausea",
+        "throwing up",
+        "puking",
+        "sick",
+        "vomit",
+        "puke"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nerves",
+      "display": "Nerves",
+      "aliases": [
+        "nervous",
+        "panic",
+        "anxiety",
+        "scared",
+        "fear",
+        "freeze up",
+        "panicking"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "loss-of-focus",
+      "display": "Loss of focus",
+      "aliases": [
+        "distraction",
+        "distracted",
+        "lack of concentration",
+        "losing focus",
+        "not paying attention",
+        "daydreaming"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "missed-session",
+      "display": "Missed session",
+      "aliases": [
+        "late",
+        "being late",
+        "overslept",
+        "miss your run group",
+        "missing your session",
+        "running late",
+        "late arrival",
+        "missed the drivers meeting",
+        "oversleep",
+        "show up late",
+        "sleeping in",
+        "alarm",
+        "traffic on the way"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "event-cancelled",
+      "display": "Event cancelled",
+      "aliases": [
+        "cancelled",
+        "canceled",
+        "cancellation",
+        "track closed",
+        "rain out",
+        "rained out",
+        "fog",
+        "snow",
+        "fog delay",
+        "event canceled"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sent-home",
+      "display": "Sent home",
+      "aliases": [
+        "kicked out",
+        "get kicked out",
+        "banned",
+        "thrown out",
+        "asked to leave",
+        "getting kicked out"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "traffic",
+      "display": "Traffic",
+      "aliases": [
+        "stuck in traffic",
+        "slow traffic",
+        "slow cars",
+        "too many cars",
+        "crowded track",
+        "crowded run group",
+        "stuck behind a slow car",
+        "slow car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "no-point-by",
+      "display": "No point-by",
+      "aliases": [
+        "no point by",
+        "driver won't let you by",
+        "blocking",
+        "won't let you pass",
+        "missed point by",
+        "blind spot",
+        "doesn't see you"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "missed-flag",
+      "display": "Missed flag",
+      "aliases": [
+        "missed a flag",
+        "ignoring flags",
+        "didn't see the flag",
+        "yellow flag",
+        "ignoring a yellow flag",
+        "flag",
+        "missed yellow flag"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "going-the-wrong-way",
+      "display": "Going the wrong way",
+      "aliases": [
+        "wrong way",
+        "lost",
+        "got lost",
+        "wrong turn",
+        "wrong line",
+        "missed apex",
+        "bad line",
+        "missed the apex"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hitting-a-cone",
+      "display": "Hitting a cone",
+      "aliases": [
+        "hit a cone",
+        "cones",
+        "cone",
+        "hitting cones",
+        "ran over cone",
+        "run over a cone",
+        "ran over a cone"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "curb-strike",
+      "display": "Curb strike",
+      "aliases": [
+        "hit the curb",
+        "hitting the curb",
+        "curb",
+        "curbs",
+        "hitting a kerb",
+        "jumping a curb",
+        "launch off a curb"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-alignment",
+      "display": "Bad alignment",
+      "aliases": ["alignment", "knocked out of alignment", "alignment off"],
+      "pop": 3
+    },
+    {
+      "id": "wrong-tire-pressure",
+      "display": "Wrong tire pressure",
+      "aliases": [
+        "tire pressure",
+        "too much tire pressure",
+        "over inflated tires",
+        "low tire pressure",
+        "overinflated tires",
+        "overheated tires",
+        "greasy tires",
+        "tires overheat"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cold-tires",
+      "display": "Cold tires",
+      "aliases": ["cold tyres", "cold tire spin"],
+      "pop": 3
+    },
+    {
+      "id": "camera-falls-off",
+      "display": "Camera falls off",
+      "aliases": [
+        "GoPro falls off",
+        "camera",
+        "GoPro",
+        "GoPro died",
+        "camera died",
+        "lost GoPro",
+        "GoPro battery",
+        "forgot to hit record",
+        "lost footage"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "forgot-tools",
+      "display": "Forgot tools",
+      "aliases": [
+        "no tools",
+        "tools",
+        "forgot jack",
+        "no spare parts",
+        "spare parts",
+        "missing tools",
+        "wrong tools",
+        "forgot something",
+        "forgot torque wrench"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "no-spare-tire",
+      "display": "No spare tire",
+      "aliases": ["spare tire", "no spare"],
+      "pop": 3
+    },
+    {
+      "id": "stalling",
+      "display": "Stalling",
+      "aliases": [
+        "stall",
+        "stalled car",
+        "stalled",
+        "stalling on track",
+        "stall on track",
+        "car dies",
+        "car dies on track"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "electrical-failure",
+      "display": "Electrical failure",
+      "aliases": [
+        "electrical",
+        "electrical problem",
+        "wiring",
+        "electrical issue",
+        "blown fuse",
+        "fuse",
+        "alternator",
+        "bad alternator",
+        "electrical gremlins"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sensor-failure",
+      "display": "Sensor failure",
+      "aliases": [
+        "sensor",
+        "ABS failure",
+        "ABS",
+        "ABS ice mode",
+        "ice mode",
+        "ABS sensor",
+        "melted wheel sensor",
+        "wheel speed sensor",
+        "melted wheel speed sensor",
+        "abs sensor melted"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "broken-brake-line",
+      "display": "Broken brake line",
+      "aliases": [
+        "brake line",
+        "burst brake line",
+        "cut brake line",
+        "brake leak",
+        "brake fluid leak"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stuck-caliper",
+      "display": "Stuck caliper",
+      "aliases": [
+        "caliper",
+        "seized caliper",
+        "stuck brakes",
+        "sticking caliper",
+        "dragging brake"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stuck-throttle",
+      "display": "Stuck throttle",
+      "aliases": [
+        "throttle sticks",
+        "stuck gas pedal",
+        "stuck accelerator",
+        "throttle",
+        "throttle cable",
+        "broken throttle cable"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-instructor",
+      "display": "Bad instructor",
+      "aliases": ["instructor", "no instructor"],
+      "pop": 3
+    },
+    {
+      "id": "broken-shifter",
+      "display": "Broken shifter",
+      "aliases": [
+        "shifter",
+        "shifter breaks",
+        "shift knob comes off",
+        "shift linkage",
+        "shift knob"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smoke",
+      "display": "Smoke",
+      "aliases": [
+        "smoking engine",
+        "smoking brakes",
+        "smoke from the engine",
+        "smoking car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "broken-engine-mount",
+      "display": "Broken engine mount",
+      "aliases": [
+        "motor mount",
+        "engine mount",
+        "motor mounts",
+        "broken motor mount"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seat-comes-loose",
+      "display": "Seat comes loose",
+      "aliases": ["loose seat", "seat", "seat broke"],
+      "pop": 4
+    },
+    {
+      "id": "seat-belt-trouble",
+      "display": "Seat belt trouble",
+      "aliases": [
+        "seatbelt",
+        "seat belt",
+        "harness",
+        "loose harness",
+        "seat belt won't latch",
+        "loose seatbelt",
+        "twisted harness"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "broomstick-test-failure",
+      "display": "Broomstick test failure",
+      "aliases": [
+        "no roll bar",
+        "roll bar",
+        "failed broomstick test",
+        "broomstick test",
+        "helmet over the roll bar",
+        "too tall"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "convertible-not-allowed",
+      "display": "Convertible not allowed",
+      "aliases": ["convertibles not allowed", "no convertibles"],
+      "pop": 4
+    },
+    {
+      "id": "bee-in-the-car",
+      "display": "Bee in the car",
+      "aliases": [
+        "bee",
+        "bug in the helmet",
+        "bee sting",
+        "wasp",
+        "bug",
+        "bugs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lost-key",
+      "display": "Lost key",
+      "aliases": [
+        "locked keys in the car",
+        "keys",
+        "key",
+        "lost keys",
+        "locked out",
+        "lose your keys",
+        "lose keys"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lost-phone",
+      "display": "Lost phone",
+      "aliases": ["phone", "dropped phone", "broken phone", "phone overheats"],
+      "pop": 4
+    },
+    {
+      "id": "wrong-shoes",
+      "display": "Wrong shoes",
+      "aliases": [
+        "shoes",
+        "sandals",
+        "shoe stuck",
+        "open-toed shoes",
+        "foot slips off the pedal",
+        "foot slip",
+        "wrong clothes",
+        "missed the brake pedal",
+        "wrong pedal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "foggy-visor",
+      "display": "Foggy visor",
+      "aliases": [
+        "fogged windshield",
+        "visor",
+        "foggy windshield",
+        "fogged up windows",
+        "visor fogs up",
+        "glasses fog up",
+        "sun in your eyes",
+        "sun glare",
+        "glare",
+        "visibility"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stripped-bolt",
+      "display": "Stripped bolt",
+      "aliases": [
+        "stripped lug nut",
+        "stuck lug nut",
+        "bolt",
+        "cross threaded lug nut",
+        "broken bolt",
+        "stripped threads"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "car-falls-off-the-jack",
+      "display": "Car falls off the jack",
+      "aliases": ["jack", "jack fails", "jack broke"],
+      "pop": 4
+    },
+    {
+      "id": "trailer-trouble",
+      "display": "Trailer trouble",
+      "aliases": [
+        "trailer",
+        "trailer tire blows",
+        "truck breaks down",
+        "tow vehicle breaks down",
+        "trailer flat tire"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pit-lane-speeding",
+      "display": "Pit lane speeding",
+      "aliases": [
+        "speeding in the pits",
+        "pit speeding",
+        "pit lane",
+        "unsafe pit exit",
+        "pit exit"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "being-too-slow",
+      "display": "Being too slow",
+      "aliases": [
+        "too slow",
+        "slow lap times",
+        "slow lap",
+        "bad lap time",
+        "bad lap times",
+        "embarrassment",
+        "slow",
+        "embarrassed",
+        "getting passed"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lapped-by-a-miata",
+      "display": "Lapped by a Miata",
+      "aliases": ["getting passed by a Miata", "passed by a slower car"],
+      "pop": 4
+    },
+    {
+      "id": "lap-timer-failure",
+      "display": "Lap timer failure",
+      "aliases": [
+        "lap timer",
+        "lap timer died",
+        "no lap times",
+        "transponder",
+        "data logger"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radio-failure",
+      "display": "Radio failure",
+      "aliases": [
+        "headset",
+        "intercom",
+        "intercom failure",
+        "communication",
+        "radio"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mirror-falls-off",
+      "display": "Mirror falls off",
+      "aliases": ["mirror", "broken mirror", "lost mirror"],
+      "pop": 4
+    },
+    {
+      "id": "burnt-hand",
+      "display": "Burnt hand",
+      "aliases": [
+        "burn",
+        "burned hand",
+        "burns",
+        "burned fingers",
+        "burning yourself"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "broken-wheel-spacer",
+      "display": "Broken wheel spacer",
+      "aliases": ["wheel spacer", "wheel spacers", "spacer"],
+      "pop": 4
+    },
+    {
+      "id": "heat-soak",
+      "display": "Heat soak",
+      "aliases": [
+        "intake temps",
+        "power loss",
+        "lost power",
+        "loss of power",
+        "down on power"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vapor-lock",
+      "display": "Vapor lock",
+      "aliases": ["fuel pump", "fuel pump failure"],
+      "pop": 4
+    },
+    {
+      "id": "misfire",
+      "display": "Misfire",
+      "aliases": [
+        "coil pack",
+        "spark plug",
+        "spark plugs",
+        "coil",
+        "misfiring",
+        "engine misfire"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "detonation",
+      "display": "Detonation",
+      "aliases": [
+        "knock",
+        "engine knock",
+        "bad tune",
+        "tune",
+        "lean",
+        "ran lean",
+        "pinging"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "crank-pulley-failure",
+      "display": "Crank pulley failure",
+      "aliases": ["crank pulley", "oil pump failure", "oil pump", "crank"],
+      "pop": 4
+    },
+    {
+      "id": "oil-filter-comes-loose",
+      "display": "Oil filter comes loose",
+      "aliases": [
+        "loose oil filter",
+        "oil filter",
+        "drain plug",
+        "loose drain plug",
+        "dipstick",
+        "oil cap",
+        "forgot the oil cap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "overfilled-oil",
+      "display": "Overfilled oil",
+      "aliases": ["too much oil", "catch can overflow", "catch can"],
+      "pop": 4
+    },
+    {
+      "id": "tire-rub",
+      "display": "Tire rub",
+      "aliases": [
+        "fender rub",
+        "tire rubs the fender",
+        "tire rubbing",
+        "fender",
+        "rubbing tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bad-food",
+      "display": "Bad food",
+      "aliases": ["no food", "food poisoning", "forgot lunch", "food", "lunch"],
+      "pop": 4
+    },
+    {
+      "id": "no-bathroom",
+      "display": "No bathroom",
+      "aliases": [
+        "bathroom",
+        "need to pee",
+        "had to pee",
+        "diarrhea",
+        "bathroom break"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chain-reaction-crash",
+      "display": "Chain reaction crash",
+      "aliases": ["pileup", "pile up", "multi car crash", "big crash"],
+      "pop": 4
+    },
+    {
+      "id": "cracked-oil-pan",
+      "display": "Cracked oil pan",
+      "aliases": ["ripped oil pan", "oil pan", "punctured oil pan"],
+      "pop": 4
+    },
+    {
+      "id": "track-limits-warning",
+      "display": "Track limits warning",
+      "aliases": [
+        "track limits",
+        "two wheels in the dirt",
+        "dropped a wheel",
+        "drop a tire"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "torn-soft-top",
+      "display": "Torn soft top",
+      "aliases": [
+        "soft top",
+        "convertible top",
+        "top flies up",
+        "top tears",
+        "top opens"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stolen-tools",
+      "display": "Stolen tools",
+      "aliases": ["theft", "stolen", "stolen wheels", "something stolen"],
+      "pop": 4
+    },
+    {
+      "id": "hearing-damage",
+      "display": "Hearing damage",
+      "aliases": [
+        "ears ringing",
+        "earplugs",
+        "forgot earplugs",
+        "ringing ears"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ambulance-called",
+      "display": "Ambulance called",
+      "aliases": ["ambulance", "medical emergency", "medical car"],
+      "pop": 4
+    },
+    {
+      "id": "hitting-the-guardrail",
+      "display": "Hitting the guardrail",
+      "aliases": [
+        "guardrail",
+        "track damage",
+        "damage bill",
+        "hit the guardrail",
+        "guard rail",
+        "tire wall",
+        "hit the tire wall",
+        "barrier",
+        "hitting the barrier"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bolt-comes-loose",
+      "display": "Bolt comes loose",
+      "aliases": ["loose bolts", "loose bolt", "loose nut"],
+      "pop": 4
+    },
+    {
+      "id": "water-pump-failure",
+      "display": "Water pump failure",
+      "aliases": ["water pump", "bad water pump"],
+      "pop": 4
+    },
+    {
+      "id": "forgot-your-gloves",
+      "display": "Forgot your gloves",
+      "aliases": [
+        "forget gloves",
+        "gloves",
+        "forgot gloves",
+        "no gloves",
+        "no race suit"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nowhere-to-park",
+      "display": "Nowhere to park",
+      "aliases": ["can't find parking", "no parking", "parking"],
+      "pop": 5
+    },
+    {
+      "id": "pad-knockback",
+      "display": "Pad knockback",
+      "aliases": ["knockback", "brake knockback", "pad knock back"],
+      "pop": 5
+    },
+    {
+      "id": "getting-lost",
+      "display": "Getting lost",
+      "aliases": ["get lost", "lost on the way"],
+      "pop": 5
+    },
+    {
+      "id": "forgot-your-license",
+      "display": "Forgot your license",
+      "aliases": [
+        "forgot license",
+        "no license",
+        "forgot drivers license",
+        "forgot wallet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "door-opens",
+      "display": "Door opens",
+      "aliases": ["door flies open", "door pops open"],
+      "pop": 5
+    },
+    {
+      "id": "hardtop-flies-off",
+      "display": "Hardtop flies off",
+      "aliases": [
+        "hard top flies off",
+        "roof",
+        "roof flies off",
+        "top flies off"
+      ],
+      "pop": 4
     }
   ]
 }
