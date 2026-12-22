@@ -202,3 +202,31 @@ deploys only when it committed something.
 
 So the owner could play right away. Only 2026-12-21 was added to each
 schedule; every later date stayed as it was. Puzzle #1 is 2026-12-21.
+
+## 2026-12-22 — Moving pixel art (owner asked for more motion)
+
+- A living scene sits above the play area for the whole game
+  (`src/components/scene/`): one small `<canvas>`, drawn from rectangles by a
+  tiny sprite renderer at about 12 frames a second and scaled up with hard
+  pixels. `road` is a mountain road at dusk (stars, two ridges, pines, guard
+  rail, an open-top car); `stage` is a night tour (skyline, sweeping stage
+  lights, a tour bus, a bobbing crowd). All of it is original art in code,
+  chosen by `theme.motif` and colored only by the theme. No image files.
+- The scene shows progress live: the strip along its top fills as the score
+  grows, and on the road the ridges sink as the car climbs. A hit sends up
+  sparks (more for a rarer tier; the rarest sets off fireworks), a miss makes
+  the vehicle stumble. On results the trip replays and ends with a flag (road)
+  or a spotlight (stage). It replaces the old `ProgressTrack`.
+- Other motion: a 3-2-1 count-in after Start (about 1.1 s, skipped with reduced
+  motion), sparks around the tier badge, a stumbling Miss badge, a score that
+  rolls up, timer blocks that jitter in the last 5 seconds (2.5 times a second),
+  a hover frame on buttons, a blinking block cursor on the home page, a mini
+  scene on each home-page card and a stamp on played archive days.
+- `prefers-reduced-motion`: the scene draws one still frame with the progress
+  in place, and every CSS animation is off. The scene also pauses while it is
+  off-screen or the tab is hidden. Nothing flashes more than 3 times a second.
+- Keyboard open (visible height under 500 px): the scene shrinks to its
+  progress strip and scrolls to the top, so prompt, timer and input stay in
+  view on a 390 × 664 phone.
+- The per-game favicon (`src/lib/icon.ts`) now draws the letter from a built-in
+  5 × 7 pixel font, so it needs no font on the visitor's machine.

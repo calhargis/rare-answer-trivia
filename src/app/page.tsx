@@ -2,6 +2,7 @@ import Link from "next/link";
 import { games } from "@/lib/games.server";
 import { SITE } from "@/lib/site";
 import { themeVars } from "@/lib/theme";
+import { Scene } from "@/components/scene/Scene";
 
 export default function Home() {
   const list = [...games().values()].map((g) => g.config);
@@ -12,7 +13,7 @@ export default function Home() {
           <h1 className="px-title text-base text-[var(--accent)] sm:text-2xl">
             {SITE.name}
           </h1>
-          <p className="mt-3 text-[var(--muted)]">{SITE.tagline}</p>
+          <p className="px-cursor mt-3 text-[var(--muted)]">{SITE.tagline}</p>
           <div className="px-rule mt-4" aria-hidden="true" />
         </header>
         {list.length === 0 ? (
@@ -30,6 +31,9 @@ export default function Home() {
                 }}
                 data-testid="game-card"
               >
+                <div className="w-full">
+                  <Scene motif={g.theme.motif} theme={g.theme} size="mini" />
+                </div>
                 <h2 className="px-title text-sm sm:text-lg">{g.name}</h2>
                 <p>{g.tagline}</p>
                 <Link

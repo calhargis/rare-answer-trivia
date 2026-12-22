@@ -140,8 +140,12 @@ canvas {
       0 calc(var(--px) * 3) 0 0 var(--px-side);
   }
 
-  .px-btn:hover {
-    filter: brightness(1.08);
+  /* Hover frame: the button lifts a notch on its block. */
+  @media (hover: hover) {
+    .px-btn:hover {
+      filter: brightness(1.08);
+      transform: translateY(calc(var(--px) * -0.5));
+    }
   }
 
   .px-btn:active {
@@ -297,6 +301,63 @@ canvas {
     shape-rendering: crispEdges;
   }
 
+  /* The animated scene: one small canvas, scaled up with hard pixels. */
+  .px-scene {
+    --px-edge: var(--line);
+    position: relative;
+    overflow: hidden;
+    margin: var(--px);
+    background: var(--bg);
+    box-shadow:
+      0 calc(var(--px) * -1) 0 0 var(--px-edge),
+      calc(var(--px) * -1) 0 0 0 var(--px-edge),
+      var(--px) 0 0 0 var(--px-edge),
+      0 var(--px) 0 0 var(--px-edge);
+  }
+
+  .px-scene > canvas {
+    display: block;
+    max-width: none;
+    image-rendering: pixelated;
+  }
+
+  /* Sparks around a reveal; they only show while they fly. */
+  .px-burst {
+    position: absolute;
+    left: 2.5rem;
+    top: 50%;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+
+  .px-burst > i {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+  }
+
+  .px-stumble {
+    display: inline-block;
+    transform-origin: left bottom;
+  }
+
+  .px-stamp {
+    transform: rotate(-12deg);
+  }
+
+  /* A block cursor after a line of text. */
+  .px-cursor::after {
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.9em;
+    margin-left: 0.25em;
+    vertical-align: -0.1em;
+    background: currentColor;
+  }
+
   @media (prefers-reduced-motion: no-preference) {
     /* The reveal snaps in, in three frames. */
     .px-pop {
@@ -334,6 +395,88 @@ canvas {
 
     .px-blink {
       animation: px-blink 1s steps(2, jump-none) infinite;
+    }
+
+    .px-cursor::after {
+      animation: px-blink 1.2s steps(2, jump-none) infinite;
+    }
+
+    .px-burst > i {
+      animation: px-spark var(--ms, 600ms) steps(6, end) both;
+    }
+
+    @keyframes px-spark {
+      from {
+        transform: translate(0, 0);
+        opacity: 1;
+      }
+      70% {
+        opacity: 1;
+      }
+      to {
+        transform: translate(var(--dx), var(--dy));
+        opacity: 0;
+      }
+    }
+
+    /* A miss trips, tilts and lands. */
+    .px-stumble {
+      animation: px-stumble 640ms steps(1, end) both;
+    }
+
+    @keyframes px-stumble {
+      0% {
+        transform: translate(0, -8px) rotate(0deg);
+      }
+      20% {
+        transform: translate(4px, 0) rotate(8deg);
+      }
+      40% {
+        transform: translate(8px, 4px) rotate(16deg);
+      }
+      60% {
+        transform: translate(4px, 0) rotate(-6deg);
+      }
+      80% {
+        transform: translate(0, -4px) rotate(0deg);
+      }
+      100% {
+        transform: none;
+      }
+    }
+
+    /* A stamp thumps down. */
+    .px-stamp {
+      animation: px-stamp 320ms steps(3, end) both;
+    }
+
+    @keyframes px-stamp {
+      from {
+        transform: rotate(-12deg) scale(2.2);
+        opacity: 0;
+      }
+      to {
+        transform: rotate(-12deg) scale(1);
+        opacity: 1;
+      }
+    }
+
+    /* The last five seconds: the lit blocks jitter, 2.5 times a second. */
+    .px-meter[data-low] > span[data-on] {
+      animation: px-jitter 400ms steps(1, end) infinite;
+    }
+
+    .px-meter[data-low] > span[data-on]:nth-child(even) {
+      animation-delay: -200ms;
+    }
+
+    @keyframes px-jitter {
+      0% {
+        transform: translateY(-2px);
+      }
+      50% {
+        transform: translateY(2px);
+      }
     }
 
     @keyframes px-blink {

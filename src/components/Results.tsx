@@ -12,7 +12,7 @@ import {
   topCommon,
 } from "@/lib/scoring";
 import type { TierColor } from "@/lib/theme";
-import { ProgressTrack } from "./ProgressTrack";
+import { useRollUp } from "@/hooks/useRollUp";
 import { ShareButton } from "./ShareButton";
 import { MissBadge, TierBadge } from "./TierBadge";
 
@@ -36,6 +36,7 @@ export function Results({
   const score = outcomes.reduce((s, o) => s + o.points, 0);
   const max = maxScore(game);
   const progress = formatProgress(score, game);
+  const rolled = useRollUp(score);
   const text = shareText(
     game,
     puzzle.puzzleNumber,
@@ -55,17 +56,16 @@ export function Results({
           className="px-title mt-3 text-5xl text-[var(--accent2)] [text-shadow:4px_4px_0_var(--panel)]"
           data-testid="total-score"
         >
-          {score}
+          {rolled}
         </p>
         <p className="mt-1 text-[var(--muted)]">of {max} points</p>
       </div>
 
-      <ProgressTrack
-        motif={game.theme.motif}
-        fraction={score / max}
-        stops={game.promptsPerDay}
-        label={`${progress} ${game.progress.label} (${Math.round(progressFor(max, game)).toLocaleString("en-US")} max)`}
-      />
+      {/* The scene above shows the trip; this says how far it went. */}
+      <p className="text-center text-xl text-[var(--muted)]">
+        {progress} {game.progress.label} (
+        {Math.round(progressFor(max, game)).toLocaleString("en-US")} max)
+      </p>
 
       {!archive && streak > 0 && (
         <p className="px-label text-center text-[var(--accent2)]">
