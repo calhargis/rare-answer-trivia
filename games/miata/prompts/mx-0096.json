@@ -1,54 +1,107 @@
 {
   "id": "mx-0096",
-  "text": "Name a part of a Miata turbo kit",
+  "text": "Name a part of a turbo kit for a Miata",
   "tags": ["power", "forced-induction"],
   "answers": [
     {
       "id": "turbo",
       "display": "Turbo",
-      "aliases": ["turbocharger"],
+      "aliases": [
+        "turbocharger",
+        "Garrett",
+        "snail",
+        "turbine",
+        "EFR",
+        "GT2560",
+        "T25",
+        "TD04",
+        "GT2860",
+        "T3"
+      ],
       "pop": 1
     },
     {
       "id": "intercooler",
       "display": "Intercooler",
-      "aliases": [],
+      "aliases": [
+        "FMIC",
+        "front mount",
+        "front mount intercooler",
+        "core",
+        "charge cooler"
+      ],
       "pop": 1
     },
     {
       "id": "wastegate",
       "display": "Wastegate",
-      "aliases": ["external wastegate", "internal wastegate"],
+      "aliases": [
+        "external wastegate",
+        "internal wastegate",
+        "gate",
+        "EWG",
+        "Tial wastegate"
+      ],
       "pop": 1
     },
     {
       "id": "blow-off-valve",
       "display": "Blow-off valve",
-      "aliases": ["BOV", "diverter valve"],
+      "aliases": [
+        "BOV",
+        "diverter valve",
+        "blow off",
+        "dump valve",
+        "BPV",
+        "valve"
+      ],
       "pop": 1
     },
     {
       "id": "exhaust-manifold",
       "display": "Exhaust manifold",
-      "aliases": ["manifold", "turbo manifold"],
+      "aliases": [
+        "manifold",
+        "turbo manifold",
+        "cast manifold",
+        "log manifold",
+        "tubular manifold",
+        "turbo header",
+        "header"
+      ],
       "pop": 2
     },
     {
       "id": "downpipe",
       "display": "Downpipe",
-      "aliases": [],
+      "aliases": ["turbo downpipe"],
       "pop": 2
     },
     {
       "id": "charge-pipes",
       "display": "Charge pipes",
-      "aliases": ["charge pipe", "intercooler piping", "boost pipes"],
+      "aliases": [
+        "charge pipe",
+        "intercooler piping",
+        "boost pipes",
+        "piping",
+        "pipes",
+        "turbo piping",
+        "charge piping",
+        "hot pipe",
+        "cold pipe",
+        "intercooler pipes",
+        "hot side piping",
+        "cold side piping",
+        "tubing",
+        "aluminum piping"
+      ],
       "pop": 2
     },
     {
       "id": "oil-feed-line",
       "display": "Oil feed line",
-      "aliases": ["oil feed", "oil line"],
+      "aliases": ["oil feed", "oil line", "oil supply line", "turbo oil line"],
       "pop": 2
     },
     {
@@ -57,86 +110,160 @@
       "aliases": [
         "electronic boost controller",
         "EBC",
-        "manual boost controller"
+        "manual boost controller",
+        "mac valve",
+        "mbc"
       ],
       "pop": 2
     },
     {
       "id": "boost-gauge",
       "display": "Boost gauge",
-      "aliases": [],
+      "aliases": ["gauge", "boost pressure gauge"],
       "pop": 2
     },
     {
       "id": "wideband",
       "display": "Wideband",
-      "aliases": ["wideband O2", "wideband gauge", "AFR gauge"],
+      "aliases": [
+        "wideband O2",
+        "wideband gauge",
+        "AFR gauge",
+        "O2 sensor",
+        "oxygen sensor",
+        "wideband sensor",
+        "air fuel gauge",
+        "sensor"
+      ],
       "pop": 2
     },
     {
       "id": "fuel-injectors",
       "display": "Fuel injectors",
-      "aliases": ["injectors", "bigger injectors"],
+      "aliases": [
+        "injectors",
+        "bigger injectors",
+        "550cc injectors",
+        "big injectors",
+        "fueling",
+        "550 injectors",
+        "750cc injectors"
+      ],
       "pop": 2
     },
     {
       "id": "fuel-pump",
       "display": "Fuel pump",
-      "aliases": [],
+      "aliases": ["walbro", "walbro 255"],
       "pop": 2
     },
     {
       "id": "ecu",
       "display": "ECU",
-      "aliases": ["standalone ECU", "tune", "Megasquirt"],
+      "aliases": [
+        "standalone ECU",
+        "tune",
+        "Megasquirt",
+        "computer",
+        "engine management",
+        "piggyback ecu",
+        "haltech",
+        "chip"
+      ],
       "pop": 2
     },
     {
       "id": "intake-filter",
       "display": "Intake filter",
-      "aliases": ["air filter", "cone filter", "filter"],
+      "aliases": [
+        "air filter",
+        "cone filter",
+        "filter",
+        "intake",
+        "cold air intake",
+        "air intake",
+        "intake pipe"
+      ],
       "pop": 2
     },
     {
       "id": "oil-return-line",
       "display": "Oil return line",
-      "aliases": ["oil return", "oil drain line"],
+      "aliases": [
+        "oil return",
+        "oil drain line",
+        "oil drain",
+        "return line",
+        "drain line"
+      ],
       "pop": 2
     },
     {
       "id": "coolant-lines",
       "display": "Coolant lines",
-      "aliases": ["water lines", "coolant line"],
+      "aliases": [
+        "water lines",
+        "coolant line",
+        "water feed line",
+        "coolant hose"
+      ],
       "pop": 2
     },
     {
       "id": "silicone-couplers",
       "display": "Silicone couplers",
-      "aliases": ["couplers", "coupler"],
+      "aliases": [
+        "couplers",
+        "coupler",
+        "silicone hose",
+        "boots",
+        "rubber coupler",
+        "hose",
+        "silicone elbow",
+        "silicone boots",
+        "tubes"
+      ],
       "pop": 2
     },
     {
       "id": "t-bolt-clamps",
       "display": "T-bolt clamps",
-      "aliases": ["clamps", "hose clamps"],
+      "aliases": [
+        "clamps",
+        "hose clamps",
+        "t bolts",
+        "worm gear clamp",
+        "spring clamp"
+      ],
       "pop": 3
     },
     {
       "id": "turbo-blanket",
       "display": "Turbo blanket",
-      "aliases": ["heat wrap"],
+      "aliases": [
+        "heat wrap",
+        "exhaust wrap",
+        "header wrap",
+        "gold tape",
+        "heat tape"
+      ],
       "pop": 2
     },
     {
       "id": "heat-shield",
       "display": "Heat shield",
-      "aliases": ["heat shields"],
+      "aliases": ["heat shields", "turbo heat shield", "shielding"],
       "pop": 2
     },
     {
       "id": "gaskets",
       "display": "Gaskets",
-      "aliases": ["turbo gasket", "manifold gasket"],
+      "aliases": [
+        "turbo gasket",
+        "manifold gasket",
+        "exhaust gasket",
+        "head gasket"
+      ],
       "pop": 2
     },
     {
@@ -148,7 +275,7 @@
     {
       "id": "map-sensor",
       "display": "MAP sensor",
-      "aliases": [],
+      "aliases": ["boost sensor", "3 bar map sensor", "pressure sensor"],
       "pop": 4
     },
     {
@@ -160,7 +287,13 @@
     {
       "id": "studs",
       "display": "Studs",
-      "aliases": ["manifold studs", "turbo studs"],
+      "aliases": [
+        "manifold studs",
+        "turbo studs",
+        "inconel studs",
+        "stud kit",
+        "exhaust studs"
+      ],
       "pop": 4
     },
     {
@@ -172,7 +305,7 @@
     {
       "id": "fuel-pressure-regulator",
       "display": "Fuel pressure regulator",
-      "aliases": ["FPR"],
+      "aliases": ["FPR", "fuel regulator"],
       "pop": 4
     },
     {
@@ -184,7 +317,14 @@
     {
       "id": "bracket",
       "display": "Bracket",
-      "aliases": ["turbo bracket", "downpipe bracket"],
+      "aliases": [
+        "turbo bracket",
+        "downpipe bracket",
+        "mounting bracket",
+        "intercooler bracket",
+        "mounts",
+        "intercooler mount"
+      ],
       "pop": 4
     },
     {
@@ -192,6 +332,481 @@
       "display": "Mid-pipe",
       "aliases": [],
       "pop": 4
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": ["exhaust system", "3 inch exhaust", "cat-back", "muffler"],
+      "pop": 2
+    },
+    {
+      "id": "compressor-wheel",
+      "display": "Compressor wheel",
+      "aliases": ["compressor", "impeller", "billet wheel"],
+      "pop": 2
+    },
+    {
+      "id": "turbine-wheel",
+      "display": "Turbine wheel",
+      "aliases": ["exhaust wheel", "blades", "fan blades"],
+      "pop": 3
+    },
+    {
+      "id": "compressor-housing",
+      "display": "Compressor housing",
+      "aliases": [
+        "compressor cover",
+        "cold side",
+        "cold side housing",
+        "housing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "turbine-housing",
+      "display": "Turbine housing",
+      "aliases": ["exhaust housing", "hot side", "hot side housing"],
+      "pop": 3
+    },
+    {
+      "id": "center-cartridge",
+      "display": "Center cartridge",
+      "aliases": ["chra", "cartridge", "center housing", "center section"],
+      "pop": 4
+    },
+    {
+      "id": "turbo-bearings",
+      "display": "Turbo bearings",
+      "aliases": ["bearings", "ball bearing", "journal bearing"],
+      "pop": 3
+    },
+    {
+      "id": "turbo-shaft",
+      "display": "Turbo shaft",
+      "aliases": ["shaft"],
+      "pop": 5
+    },
+    {
+      "id": "wastegate-actuator",
+      "display": "Wastegate actuator",
+      "aliases": ["actuator", "wastegate arm", "actuator arm"],
+      "pop": 3
+    },
+    {
+      "id": "wastegate-spring",
+      "display": "Wastegate spring",
+      "aliases": ["spring"],
+      "pop": 4
+    },
+    {
+      "id": "wastegate-dump-tube",
+      "display": "Wastegate dump tube",
+      "aliases": ["dump tube", "dump pipe", "screamer pipe"],
+      "pop": 4
+    },
+    {
+      "id": "wastegate-flapper",
+      "display": "Wastegate flapper",
+      "aliases": ["flapper", "flapper door"],
+      "pop": 5
+    },
+    {
+      "id": "v-band-clamp",
+      "display": "V-band clamp",
+      "aliases": ["v band", "v-band flange"],
+      "pop": 2
+    },
+    {
+      "id": "turbo-flange",
+      "display": "Turbo flange",
+      "aliases": ["flange", "t3 flange", "t25 flange"],
+      "pop": 4
+    },
+    {
+      "id": "bolts",
+      "display": "Bolts",
+      "aliases": [
+        "nuts",
+        "nuts and bolts",
+        "hardware",
+        "screws",
+        "fasteners",
+        "washers"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "locking-nuts",
+      "display": "Locking nuts",
+      "aliases": [
+        "stage 8",
+        "lock nuts",
+        "locking hardware",
+        "tab washers",
+        "nord lock washers"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fittings",
+      "display": "Fittings",
+      "aliases": ["banjo bolt", "adapters", "oil fittings"],
+      "pop": 3
+    },
+    {
+      "id": "oil-pan-bung",
+      "display": "Oil pan bung",
+      "aliases": [
+        "oil pan",
+        "drilled oil pan",
+        "weld on bung",
+        "bung",
+        "oil return fitting"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "oil-sandwich-plate",
+      "display": "Oil sandwich plate",
+      "aliases": [
+        "sandwich plate",
+        "oil filter adapter",
+        "oil tee",
+        "oil t fitting"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": ["oil cooler kit"],
+      "pop": 3
+    },
+    {
+      "id": "oil-catch-can",
+      "display": "Oil catch can",
+      "aliases": ["catch can", "breather"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-body",
+      "display": "Throttle body",
+      "aliases": ["bigger throttle body"],
+      "pop": 2
+    },
+    {
+      "id": "intake-manifold",
+      "display": "Intake manifold",
+      "aliases": ["inlet manifold"],
+      "pop": 3
+    },
+    {
+      "id": "spark-plugs",
+      "display": "Spark plugs",
+      "aliases": ["plugs", "colder spark plugs", "colder plugs"],
+      "pop": 3
+    },
+    {
+      "id": "coil-packs",
+      "display": "Coil packs",
+      "aliases": ["coils", "ignition coils", "cop"],
+      "pop": 3
+    },
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": ["upgraded clutch", "performance clutch", "bigger clutch"],
+      "pop": 3
+    },
+    {
+      "id": "radiator",
+      "display": "Radiator",
+      "aliases": ["bigger radiator", "aluminum radiator"],
+      "pop": 3
+    },
+    {
+      "id": "radiator-fans",
+      "display": "Radiator fans",
+      "aliases": ["fans", "fan shroud", "slim fans"],
+      "pop": 4
+    },
+    {
+      "id": "wiring-harness",
+      "display": "Wiring harness",
+      "aliases": ["wiring", "wires", "harness", "plug and play harness"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-rail",
+      "display": "Fuel rail",
+      "aliases": ["dual feed fuel rail"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-lines",
+      "display": "Fuel lines",
+      "aliases": ["fuel hose"],
+      "pop": 4
+    },
+    {
+      "id": "rising-rate-regulator",
+      "display": "Rising-rate regulator",
+      "aliases": [
+        "rrfpr",
+        "fmu",
+        "fuel management unit",
+        "rising rate fuel pressure regulator"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "injector-clips",
+      "display": "Injector clips",
+      "aliases": ["injector plugs", "injector connectors", "injector adapters"],
+      "pop": 5
+    },
+    {
+      "id": "boost-reference-line",
+      "display": "Boost reference line",
+      "aliases": ["vacuum manifold", "vacuum block", "vacuum tee"],
+      "pop": 4
+    },
+    {
+      "id": "boost-solenoid",
+      "display": "Boost solenoid",
+      "aliases": ["solenoid", "ebc solenoid"],
+      "pop": 4
+    },
+    {
+      "id": "check-valve",
+      "display": "Check valve",
+      "aliases": ["pcv valve", "pcv", "one way valve"],
+      "pop": 4
+    },
+    {
+      "id": "knock-sensor",
+      "display": "Knock sensor",
+      "aliases": ["knock detector"],
+      "pop": 4
+    },
+    {
+      "id": "egt-sensor",
+      "display": "EGT sensor",
+      "aliases": ["egt gauge", "egt probe", "pyrometer"],
+      "pop": 4
+    },
+    {
+      "id": "crank-sensor",
+      "display": "Crank sensor",
+      "aliases": ["cam sensor", "crank trigger", "trigger wheel"],
+      "pop": 5
+    },
+    {
+      "id": "oil-pressure-gauge",
+      "display": "Oil pressure gauge",
+      "aliases": ["oil temp gauge"],
+      "pop": 4
+    },
+    {
+      "id": "gauge-pod",
+      "display": "Gauge pod",
+      "aliases": ["gauge pod mount", "a pillar pod", "gauge holder"],
+      "pop": 4
+    },
+    {
+      "id": "compressor-inlet-pipe",
+      "display": "Compressor inlet pipe",
+      "aliases": [
+        "turbo inlet",
+        "inlet pipe",
+        "inlet hose",
+        "turbo inlet hose"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "heat-exchanger",
+      "display": "Heat exchanger",
+      "aliases": ["water to air intercooler", "air to water intercooler"],
+      "pop": 4
+    },
+    {
+      "id": "expansion-joint",
+      "display": "Expansion joint",
+      "aliases": ["flex pipe", "flex section", "bellows", "flex joint"],
+      "pop": 5
+    },
+    {
+      "id": "o2-bung",
+      "display": "O2 bung",
+      "aliases": ["o2 sensor bung", "wideband bung"],
+      "pop": 4
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat", "high flow cat", "test pipe"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-hanger",
+      "display": "Exhaust hanger",
+      "aliases": ["hangers"],
+      "pop": 4
+    },
+    {
+      "id": "methanol-injection",
+      "display": "Methanol injection",
+      "aliases": [
+        "water meth",
+        "meth kit",
+        "water injection",
+        "water methanol injection"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "anti-surge-housing",
+      "display": "Anti-surge housing",
+      "aliases": ["compressor surge ring", "surge port"],
+      "pop": 5
+    },
+    {
+      "id": "restrictor-pill",
+      "display": "Restrictor pill",
+      "aliases": ["vacuum restrictor", "boost pill"],
+      "pop": 5
+    },
+    {
+      "id": "coolant-reservoir",
+      "display": "Coolant reservoir",
+      "aliases": ["overflow tank", "coolant overflow", "expansion tank"],
+      "pop": 4
+    },
+    {
+      "id": "instructions",
+      "display": "Instructions",
+      "aliases": [
+        "manual",
+        "instruction manual",
+        "install guide",
+        "directions"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sticker",
+      "display": "Sticker",
+      "aliases": ["decals"],
+      "pop": 4
+    },
+    {
+      "id": "forged-rods",
+      "display": "Forged rods",
+      "aliases": [
+        "rods",
+        "forged pistons",
+        "pistons",
+        "forged internals",
+        "connecting rods"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "flex-fuel-sensor",
+      "display": "Flex fuel sensor",
+      "aliases": ["ethanol sensor", "flex fuel kit"],
+      "pop": 4
+    },
+    {
+      "id": "speed-sensor",
+      "display": "Speed sensor",
+      "aliases": ["turbo speed sensor"],
+      "pop": 5
+    },
+    {
+      "id": "block-off-plate",
+      "display": "Block-off plate",
+      "aliases": ["egr block off", "egr block-off plate"],
+      "pop": 5
+    },
+    {
+      "id": "teflon-tape",
+      "display": "Teflon tape",
+      "aliases": [
+        "thread sealant",
+        "sealant",
+        "rtv",
+        "copper rtv",
+        "gasket maker"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "braided-hose",
+      "display": "Braided hose",
+      "aliases": ["stainless braided line", "braided line"],
+      "pop": 4
+    },
+    {
+      "id": "elbow",
+      "display": "Elbow",
+      "aliases": ["90 degree elbow", "silicone reducer", "reducer"],
+      "pop": 4
+    },
+    {
+      "id": "air-horn",
+      "display": "Air horn",
+      "aliases": ["velocity stack"],
+      "pop": 5
+    },
+    {
+      "id": "idle-valve-hose",
+      "display": "Idle valve hose",
+      "aliases": ["iac hose", "idle air valve", "idle control valve"],
+      "pop": 4
+    },
+    {
+      "id": "air-bypass-hose",
+      "display": "Air bypass hose",
+      "aliases": [
+        "recirculation hose",
+        "recirc hose",
+        "bypass hose",
+        "recirculating line"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "engine-mounts",
+      "display": "Engine mounts",
+      "aliases": ["motor mounts", "stiffer mounts"],
+      "pop": 4
+    },
+    {
+      "id": "scavenge-pump",
+      "display": "Scavenge pump",
+      "aliases": ["oil scavenge pump"],
+      "pop": 5
+    },
+    {
+      "id": "turbo-timer",
+      "display": "Turbo timer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wastegate-port-hose",
+      "display": "Wastegate port hose",
+      "aliases": ["wastegate hose", "wastegate line"],
+      "pop": 4
+    },
+    {
+      "id": "turbo-seals",
+      "display": "Turbo seals",
+      "aliases": ["seal", "oil seal", "o-ring"],
+      "pop": 4
     }
-  ]
+  ],
+  "loose": true
 }

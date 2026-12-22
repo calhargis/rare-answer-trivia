@@ -60,7 +60,13 @@
     {
       "id": "jump-starter",
       "display": "Jump starter",
-      "aliases": ["jump pack", "battery pack", "jump box"],
+      "aliases": [
+        "jump pack",
+        "battery pack",
+        "jump box",
+        "noco",
+        "noco boost"
+      ],
       "pop": 3
     },
     {
@@ -90,7 +96,16 @@
     {
       "id": "hat",
       "display": "Hat",
-      "aliases": ["baseball cap", "cap", "ball cap", "bucket hat"],
+      "aliases": [
+        "baseball cap",
+        "cap",
+        "ball cap",
+        "bucket hat",
+        "driving hat",
+        "flat cap",
+        "visor",
+        "driving cap"
+      ],
       "pop": 2
     },
     {
@@ -122,14 +137,17 @@
         "car charger",
         "usb charger",
         "lightning cable",
-        "aux cord charger"
+        "aux cord charger",
+        "cable",
+        "cord",
+        "charging cord"
       ],
       "pop": 2
     },
     {
       "id": "tow-strap",
       "display": "Tow strap",
-      "aliases": ["tow rope", "recovery strap"],
+      "aliases": ["tow rope", "recovery strap", "tow hook"],
       "pop": 3
     },
     {
@@ -209,7 +227,15 @@
     {
       "id": "owner-s-manual",
       "display": "Owner's manual",
-      "aliases": ["manual", "handbook", "user manual", "book"],
+      "aliases": [
+        "manual",
+        "handbook",
+        "user manual",
+        "book",
+        "haynes",
+        "haynes manual",
+        "shop manual"
+      ],
       "pop": 2
     },
     {
@@ -237,14 +263,29 @@
         "cleaning supplies",
         "cleaning wipes",
         "detailing spray",
-        "detailing kit"
+        "detailing kit",
+        "bug remover",
+        "bug and tar remover"
       ],
       "pop": 4
     },
     {
       "id": "microfiber-towels",
       "display": "Microfiber towels",
-      "aliases": ["microfiber", "rag", "towel", "cloth", "chamois", "rags"],
+      "aliases": [
+        "microfiber",
+        "rag",
+        "towel",
+        "cloth",
+        "chamois",
+        "rags",
+        "towel for when it rains",
+        "rain towel",
+        "towels",
+        "old towel",
+        "shammy",
+        "chammy"
+      ],
       "pop": 3
     },
     {
@@ -271,7 +312,8 @@
         "hair clip",
         "hair brush",
         "comb",
-        "brush"
+        "brush",
+        "headband"
       ],
       "pop": 4
     },
@@ -382,7 +424,7 @@
     {
       "id": "wet-wipes",
       "display": "Wet wipes",
-      "aliases": ["wipes", "baby wipes", "lysol wipes"],
+      "aliases": ["wipes", "baby wipes", "lysol wipes", "leather wipes"],
       "pop": 3
     },
     {
@@ -503,7 +545,15 @@
     {
       "id": "radar-detector",
       "display": "Radar detector",
-      "aliases": ["radar", "valentine one", "uniden", "escort radar"],
+      "aliases": [
+        "radar",
+        "valentine one",
+        "uniden",
+        "escort radar",
+        "v1",
+        "valentine",
+        "escort"
+      ],
       "pop": 3
     },
     {
@@ -521,7 +571,10 @@
         "service records",
         "receipts",
         "log book",
-        "maintenance records"
+        "maintenance records",
+        "diary",
+        "journal",
+        "mileage log"
       ],
       "pop": 3
     },
@@ -563,7 +616,8 @@
         "extra key",
         "hardtop key",
         "house keys",
-        "key fob"
+        "key fob",
+        "hidden key"
       ],
       "pop": 2
     },
@@ -724,7 +778,8 @@
         "serpentine belt",
         "spare belt",
         "alternator belt",
-        "drive belt"
+        "drive belt",
+        "belt"
       ],
       "pop": 4
     },
@@ -939,7 +994,7 @@
     {
       "id": "tonneau-cover",
       "display": "Tonneau cover",
-      "aliases": ["boot cover", "top boot", "tonneau"],
+      "aliases": ["boot cover", "top boot", "tonneau", "top cover"],
       "pop": 3
     },
     {
@@ -1302,15 +1357,81 @@
       "pop": 4
     },
     {
-      "id": "condoms",
-      "display": "Condoms",
-      "aliases": ["condom"],
-      "pop": 4
-    },
-    {
       "id": "gun",
       "display": "Gun",
       "aliases": ["pistol", "firearm"],
+      "pop": 4
+    },
+    {
+      "id": "spare-o-ring",
+      "display": "Spare O-ring",
+      "aliases": [
+        "spare cas o ring",
+        "cas o ring",
+        "o ring",
+        "o rings",
+        "o-ring kit",
+        "cam angle sensor o ring"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "ipod",
+      "display": "iPod",
+      "aliases": ["mp3 player", "zune", "old ipod"],
+      "pop": 4
+    },
+    {
+      "id": "fast-food",
+      "display": "Fast food",
+      "aliases": [
+        "mcdonalds bag",
+        "fries",
+        "ketchup",
+        "ketchup packets",
+        "mcdonalds",
+        "old fries"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tripod",
+      "display": "Tripod",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "skateboard",
+      "display": "Skateboard",
+      "aliases": ["longboard"],
+      "pop": 4
+    },
+    {
+      "id": "tent",
+      "display": "Tent",
+      "aliases": ["camping gear", "sleeping bag"],
+      "pop": 5
+    },
+    {
+      "id": "club-card",
+      "display": "Club card",
+      "aliases": [
+        "miata club card",
+        "club membership card",
+        "miata club stuff"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "breaker-bar",
+      "display": "Breaker bar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fanny-pack",
+      "display": "Fanny pack",
+      "aliases": ["belt bag", "sling bag"],
       "pop": 4
     }
   ]

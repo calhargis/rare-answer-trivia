@@ -2,11 +2,23 @@
   "id": "mx-0141",
   "text": "Name a common complaint about the Miata",
   "tags": ["complaints", "ownership"],
+  "loose": true,
   "answers": [
     {
       "id": "small-trunk",
       "display": "Small trunk",
-      "aliases": ["no trunk space", "tiny trunk", "trunk space"],
+      "aliases": [
+        "no trunk space",
+        "tiny trunk",
+        "trunk space",
+        "trunk",
+        "trunk too small",
+        "cargo space",
+        "no cargo space",
+        "no luggage space",
+        "small boot",
+        "boot space"
+      ],
       "pop": 1
     },
     {
@@ -17,14 +29,51 @@
         "small cabin",
         "no room",
         "small interior",
-        "tight cabin"
+        "tight cabin",
+        "too small",
+        "small",
+        "tiny",
+        "cramped interior",
+        "not enough room",
+        "tight",
+        "not enough space",
+        "no space",
+        "claustrophobic",
+        "too tight",
+        "elbow room"
       ],
       "pop": 1
     },
     {
       "id": "not-enough-power",
       "display": "Not enough power",
-      "aliases": ["slow", "underpowered", "no power", "needs more power"],
+      "aliases": [
+        "slow",
+        "underpowered",
+        "no power",
+        "needs more power",
+        "too slow",
+        "power",
+        "horsepower",
+        "weak engine",
+        "low horsepower",
+        "gutless",
+        "needs a turbo",
+        "slow acceleration",
+        "lack of power",
+        "needs a V8",
+        "not fast enough",
+        "torque",
+        "no torque",
+        "weak",
+        "not fast",
+        "0 to 60",
+        "no hp",
+        "loses to minivans",
+        "slow in a straight line",
+        "no straight line speed",
+        "beat by minivans"
+      ],
       "pop": 1
     },
     {
@@ -35,74 +84,218 @@
         "no legroom",
         "no headroom",
         "headroom",
-        "legroom"
+        "legroom",
+        "too tall",
+        "I'm too tall",
+        "leg room",
+        "head room",
+        "knees hit the steering wheel",
+        "tall people",
+        "cant fit",
+        "doesnt fit tall people",
+        "head hits the roof",
+        "i dont fit",
+        "i cant fit",
+        "dont fit"
       ],
       "pop": 1
     },
     {
       "id": "loud-on-the-highway",
       "display": "Loud on the highway",
-      "aliases": ["noisy", "highway noise", "road noise", "loud"],
+      "aliases": [
+        "noisy",
+        "highway noise",
+        "road noise",
+        "loud",
+        "noise",
+        "cabin noise",
+        "too loud",
+        "noisy cabin",
+        "loud inside"
+      ],
       "pop": 2
     },
     {
       "id": "wind-noise",
       "display": "Wind noise",
-      "aliases": ["windy"],
+      "aliases": [
+        "windy",
+        "wind",
+        "wind buffeting",
+        "messes up your hair",
+        "hair",
+        "wind in your hair",
+        "wind blows"
+      ],
       "pop": 2
     },
     {
       "id": "only-two-seats",
       "display": "Only two seats",
-      "aliases": ["two seats", "two-seater", "no back seat"],
+      "aliases": [
+        "two seats",
+        "two-seater",
+        "no back seat",
+        "no back seats",
+        "2 seats",
+        "only 2 seats",
+        "seats two",
+        "cant bring friends",
+        "no kids",
+        "not family friendly",
+        "no rear seats",
+        "no friends",
+        "bad for families",
+        "no room for kids",
+        "kids",
+        "cant bring kids",
+        "one friend",
+        "only one friend",
+        "only one passenger"
+      ],
       "pop": 2
     },
     {
       "id": "leaky-soft-top",
       "display": "Leaky soft top",
-      "aliases": ["leaks", "leaky top", "top leaks", "leaks in the rain"],
+      "aliases": [
+        "leaks",
+        "leaky top",
+        "top leaks",
+        "leaks in the rain",
+        "leaking roof",
+        "roof leaks",
+        "water leaks",
+        "leaking top",
+        "water in the car",
+        "wet carpet",
+        "leak",
+        "leaky roof",
+        "roof leak"
+      ],
       "pop": 2
     },
     {
       "id": "rust",
       "display": "Rust",
-      "aliases": ["rusts"],
+      "aliases": [
+        "rusts",
+        "rusting",
+        "rocker rust",
+        "rusty rockers",
+        "rocker panels",
+        "corrosion",
+        "rusty",
+        "rust on frame rails",
+        "frame rail rust",
+        "frame rails"
+      ],
       "pop": 2
     },
     {
       "id": "no-storage",
       "display": "No storage",
-      "aliases": ["no storage space", "no cubbies", "nowhere to put stuff"],
+      "aliases": [
+        "no storage space",
+        "no cubbies",
+        "nowhere to put stuff",
+        "storage",
+        "no pockets",
+        "storage space",
+        "small console",
+        "no center console"
+      ],
       "pop": 2
     },
     {
       "id": "bad-cupholders",
       "display": "Bad cupholders",
-      "aliases": ["cupholders", "cupholder placement", "cup holders"],
+      "aliases": [
+        "cupholders",
+        "cupholder placement",
+        "cup holders",
+        "cup holder",
+        "no cupholders",
+        "cup holder location"
+      ],
       "pop": 2
     },
     {
       "id": "hard-to-get-in-and-out",
       "display": "Hard to get in and out",
-      "aliases": ["hard to get into", "getting in and out"],
+      "aliases": [
+        "hard to get into",
+        "getting in and out",
+        "hard to get out of",
+        "low to get into",
+        "back hurts getting out",
+        "getting in",
+        "entry and exit",
+        "hard on your back",
+        "hard on the knees"
+      ],
       "pop": 2
     },
     {
       "id": "feels-unsafe-in-traffic",
       "display": "Feels unsafe in traffic",
-      "aliases": ["trucks can't see you", "too low", "unsafe", "safety"],
+      "aliases": [
+        "trucks can't see you",
+        "unsafe",
+        "safety",
+        "dangerous",
+        "death trap",
+        "trucks don't see you",
+        "nobody sees you",
+        "not safe",
+        "scary on the highway",
+        "crash safety",
+        "invisible to trucks",
+        "SUVs",
+        "no airbags",
+        "big trucks",
+        "scary on freeway",
+        "scary on the freeway",
+        "cant see it from trucks",
+        "cant be seen by trucks",
+        "scary",
+        "scary around trucks",
+        "trucks cant see it",
+        "crash",
+        "no one sees you"
+      ],
       "pop": 2
     },
     {
       "id": "bad-in-snow",
       "display": "Bad in snow",
-      "aliases": ["useless in snow", "snow", "winter"],
+      "aliases": [
+        "useless in snow",
+        "snow",
+        "winter",
+        "cant drive in winter",
+        "no good in snow",
+        "bad winter car",
+        "ice",
+        "bad in winter",
+        "weather",
+        "rain",
+        "bad in the rain"
+      ],
       "pop": 2
     },
     {
       "id": "impractical",
       "display": "Impractical",
-      "aliases": ["not practical"],
+      "aliases": [
+        "not practical",
+        "practicality",
+        "useless",
+        "not a daily",
+        "cant haul anything",
+        "cant tow"
+      ],
       "pop": 2
     },
     {
@@ -115,7 +308,15 @@
     {
       "id": "body-roll",
       "display": "Body roll",
-      "aliases": ["rolls", "too much body roll"],
+      "aliases": [
+        "rolls",
+        "too much body roll",
+        "leans",
+        "boaty",
+        "too soft",
+        "soft suspension",
+        "handling"
+      ],
       "pop": 3
     },
     {
@@ -125,56 +326,142 @@
         "short gearing",
         "revs high on the highway",
         "buzzy",
-        "high RPM on the freeway"
+        "high RPM on the freeway",
+        "needs a sixth gear",
+        "no sixth gear",
+        "high rpm",
+        "gearing",
+        "no 6th gear",
+        "short gears",
+        "needs a 6th gear"
       ],
       "pop": 3
     },
     {
       "id": "poor-visibility-with-the-top-up",
       "display": "Poor visibility with the top up",
-      "aliases": ["blind spots", "visibility", "poor visibility"],
+      "aliases": [
+        "blind spots",
+        "visibility",
+        "poor visibility",
+        "hard to see",
+        "cant see",
+        "blindspots",
+        "cant see out the back",
+        "bad visibility",
+        "hard to see out of",
+        "hard to see out"
+      ],
       "pop": 3
     },
     {
       "id": "stiff-ride",
       "display": "Stiff ride",
-      "aliases": ["harsh ride", "bumpy ride", "rough ride"],
+      "aliases": [
+        "harsh ride",
+        "bumpy ride",
+        "rough ride",
+        "rides rough",
+        "bumpy",
+        "harsh",
+        "bouncy",
+        "ride quality",
+        "ride",
+        "rough",
+        "suspension"
+      ],
       "pop": 3
     },
     {
       "id": "uncomfortable-seats",
       "display": "Uncomfortable seats",
-      "aliases": ["bad seats", "seats"],
+      "aliases": [
+        "bad seats",
+        "seats",
+        "uncomfortable",
+        "seat comfort",
+        "no lumbar support",
+        "back pain",
+        "not comfortable",
+        "my back hurts",
+        "hurts my back"
+      ],
       "pop": 3
     },
     {
       "id": "small-gas-tank",
       "display": "Small gas tank",
-      "aliases": ["small fuel tank", "tiny gas tank"],
+      "aliases": [
+        "small fuel tank",
+        "tiny gas tank",
+        "gas tank",
+        "range",
+        "always filling up"
+      ],
       "pop": 3
     },
     {
       "id": "no-spare-tire",
       "display": "No spare tire",
-      "aliases": ["no spare"],
+      "aliases": ["no spare", "spare tire"],
       "pop": 3
     },
     {
       "id": "infotainment",
       "display": "Infotainment",
-      "aliases": ["bad infotainment", "Mazda Connect", "touchscreen"],
+      "aliases": [
+        "bad infotainment",
+        "Mazda Connect",
+        "touchscreen",
+        "screen",
+        "carplay",
+        "no carplay",
+        "touch screen",
+        "no usb",
+        "no bluetooth",
+        "laggy screen",
+        "touch screen doesnt work while driving",
+        "touchscreen locks out",
+        "screen locks while driving"
+      ],
       "pop": 3
     },
     {
       "id": "weak-stereo",
       "display": "Weak stereo",
-      "aliases": ["bad stereo", "stereo", "bad speakers"],
+      "aliases": [
+        "bad stereo",
+        "stereo",
+        "bad speakers",
+        "bad radio",
+        "radio",
+        "speakers",
+        "cant hear the radio",
+        "sound system",
+        "bad sound system",
+        "no radio"
+      ],
       "pop": 3
     },
     {
       "id": "price",
       "display": "Price",
-      "aliases": ["too expensive", "expensive", "costs too much"],
+      "aliases": [
+        "too expensive",
+        "expensive",
+        "costs too much",
+        "cost",
+        "overpriced",
+        "pricey",
+        "miata tax",
+        "used prices",
+        "prices",
+        "too cheap",
+        "cheaply made",
+        "price went up",
+        "prices went up",
+        "they got expensive"
+      ],
       "pop": 3
     },
     {
@@ -184,20 +471,44 @@
         "top can be cut",
         "easy to break into",
         "thieves",
-        "break-ins"
+        "break-ins",
+        "theft",
+        "easy to steal",
+        "slashed top",
+        "cut top",
+        "security"
       ],
       "pop": 3
     },
     {
       "id": "cloudy-plastic-rear-window",
       "display": "Cloudy plastic rear window",
-      "aliases": ["cloudy rear window", "plastic window", "foggy rear window"],
+      "aliases": [
+        "cloudy rear window",
+        "plastic window",
+        "foggy rear window",
+        "back window",
+        "rear window",
+        "cracked rear window",
+        "ripped window",
+        "yellow window",
+        "yellowed window"
+      ],
       "pop": 3
     },
     {
       "id": "cheap-interior",
       "display": "Cheap interior",
-      "aliases": ["cheap plastics", "hard plastics", "interior plastics"],
+      "aliases": [
+        "cheap plastics",
+        "hard plastics",
+        "interior plastics",
+        "plastic interior",
+        "interior",
+        "cheap feeling",
+        "interior quality",
+        "plasticky"
+      ],
       "pop": 3
     },
     {
@@ -210,6 +521,924 @@
       "id": "no-telescoping-steering-wheel",
       "display": "No telescoping steering wheel",
       "aliases": ["steering wheel doesn't telescope", "no telescope"],
+      "pop": 4
+    },
+    {
+      "id": "jokes-and-stereotypes",
+      "display": "Jokes and stereotypes",
+      "aliases": [
+        "girly",
+        "girls car",
+        "girl car",
+        "chick car",
+        "girly car",
+        "womans car",
+        "feminine",
+        "not manly",
+        "people think its a girls car",
+        "chicks car",
+        "hairdresser car",
+        "hairdressers car",
+        "hairdresser",
+        "hair dresser",
+        "the jokes",
+        "stereotype",
+        "reputation",
+        "image",
+        "made fun of",
+        "people laugh at it",
+        "stigma",
+        "its not a real sports car",
+        "not a real sports car",
+        "teasing",
+        "miata is always the answer jokes",
+        "miata jokes",
+        "people make fun of you",
+        "not masculine",
+        "for women",
+        "miata is always the answer"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "no-more-pop-up-headlights",
+      "display": "No more pop-up headlights",
+      "aliases": [
+        "no pop ups",
+        "no popups",
+        "no pop up headlights",
+        "lost the pop ups"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "pop-up-headlight-problems",
+      "display": "Pop-up headlight problems",
+      "aliases": [
+        "headlights",
+        "pop ups dont work",
+        "lazy headlight",
+        "headlight motor",
+        "dim headlights",
+        "winking headlights",
+        "headlight stuck",
+        "pop ups break",
+        "pop up motors",
+        "pop up motor",
+        "winking headlight"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "soft-top-wear",
+      "display": "Soft top wear",
+      "aliases": [
+        "soft top",
+        "ripped top",
+        "torn top",
+        "top rips",
+        "ripped soft top",
+        "torn soft top",
+        "tears in the top",
+        "convertible top",
+        "faded top",
+        "roof",
+        "soft"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hot-with-the-top-down",
+      "display": "Hot with the top down",
+      "aliases": ["hot", "sunburn", "too hot", "sun", "gets hot", "heat"],
+      "pop": 3
+    },
+    {
+      "id": "weak-air-conditioning",
+      "display": "Weak air conditioning",
+      "aliases": [
+        "AC",
+        "bad AC",
+        "AC sucks",
+        "no AC",
+        "air conditioning",
+        "AC doesnt work",
+        "weak AC",
+        "AC broken"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cold-in-winter",
+      "display": "Cold in winter",
+      "aliases": [
+        "cold",
+        "freezing",
+        "weak heater",
+        "heater",
+        "drafty",
+        "gets cold"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-leaks",
+      "display": "Oil leaks",
+      "aliases": [
+        "leaks oil",
+        "oil leak",
+        "valve cover leak",
+        "rear main seal",
+        "CAS leak"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lifter-tick",
+      "display": "Lifter tick",
+      "aliases": [
+        "tick",
+        "ticking",
+        "HLA tick",
+        "ticking noise",
+        "valve tick",
+        "lifters",
+        "ticking lifters",
+        "noisy lifters",
+        "engine tick",
+        "hla"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-gas-mileage",
+      "display": "Bad gas mileage",
+      "aliases": [
+        "mpg",
+        "gas mileage",
+        "fuel economy",
+        "bad mpg",
+        "poor mpg",
+        "gas",
+        "poor gas mileage",
+        "fuel consumption"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "requires-premium-gas",
+      "display": "Requires premium gas",
+      "aliases": ["premium gas", "premium fuel", "premium", "needs premium"],
+      "pop": 3
+    },
+    {
+      "id": "ugly",
+      "display": "Ugly",
+      "aliases": [
+        "looks",
+        "styling",
+        "too cute",
+        "looks weird",
+        "looks like a toy",
+        "cute",
+        "the face",
+        "smiley face",
+        "ugly headlights",
+        "design",
+        "smile",
+        "looks like a frog",
+        "dumb smile",
+        "goofy smile",
+        "frog face"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "everyone-has-one",
+      "display": "Everyone has one",
+      "aliases": [
+        "common",
+        "too common",
+        "too many of them",
+        "overrated",
+        "cliche",
+        "basic",
+        "overhyped",
+        "everywhere",
+        "boring"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hard-to-work-on",
+      "display": "Hard to work on",
+      "aliases": [
+        "repairs",
+        "cramped engine bay",
+        "small engine bay",
+        "tight engine bay",
+        "hard to fix",
+        "maintenance",
+        "working on it"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "things-break-on-old-ones",
+      "display": "Things break on old ones",
+      "aliases": [
+        "old",
+        "age",
+        "unreliable",
+        "reliability",
+        "breaks down",
+        "always broken",
+        "breaks",
+        "old parts"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "too-low",
+      "display": "Too low",
+      "aliases": [
+        "low",
+        "low to the ground",
+        "scrapes",
+        "scraping",
+        "speed bumps",
+        "ground clearance",
+        "sits low",
+        "bottoming out",
+        "low seating position"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "weak-stock-brakes",
+      "display": "Weak stock brakes",
+      "aliases": ["brakes", "bad brakes", "small brakes"],
+      "pop": 4
+    },
+    {
+      "id": "skinny-stock-tires",
+      "display": "Skinny stock tires",
+      "aliases": [
+        "tires",
+        "small tires",
+        "skinny tires",
+        "small wheels",
+        "wheels",
+        "ugly wheels"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "manual-only-is-a-hassle-in-traffic",
+      "display": "Manual only is a hassle in traffic",
+      "aliases": [
+        "manual",
+        "stick shift",
+        "stick",
+        "traffic",
+        "clutch in traffic",
+        "manual in traffic",
+        "cant drive stick"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "the-automatic-is-slow",
+      "display": "The automatic is slow",
+      "aliases": [
+        "automatic",
+        "automatic transmission",
+        "auto",
+        "automatics",
+        "slow automatic",
+        "comes in automatic"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "notchy-or-stiff-shifter",
+      "display": "Notchy or stiff shifter",
+      "aliases": [
+        "shifter",
+        "notchy",
+        "hard to shift",
+        "stiff shifter",
+        "cold shifting",
+        "second gear",
+        "grinding",
+        "2nd gear grind",
+        "notchy transmission"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "weak-transmission",
+      "display": "Weak transmission",
+      "aliases": [
+        "transmission",
+        "gearbox",
+        "transmission failure",
+        "ND transmission",
+        "broken transmission",
+        "5 speed is weak",
+        "weak transmission nd1",
+        "nd1 transmission",
+        "nd1 gearbox",
+        "nd1 trans",
+        "glass transmission"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "weak-differential",
+      "display": "Weak differential",
+      "aliases": [
+        "differential",
+        "open diff",
+        "no LSD",
+        "no limited slip",
+        "peg leg",
+        "diff"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutch-slave-cylinder-failure",
+      "display": "Clutch slave cylinder failure",
+      "aliases": [
+        "clutch",
+        "slave cylinder",
+        "clutch slave",
+        "slave",
+        "clutch problems",
+        "hydraulics"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "short-nose-crank-failure",
+      "display": "Short-nose crank failure",
+      "aliases": ["short nose crank", "crank", "crankshaft", "SNC"],
+      "pop": 4
+    },
+    {
+      "id": "cooling-system-trouble",
+      "display": "Cooling system trouble",
+      "aliases": [
+        "overheating",
+        "radiator",
+        "overheats",
+        "cooling",
+        "coolant leak"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "timing-belt-service",
+      "display": "Timing belt service",
+      "aliases": ["timing belt", "timing belts"],
+      "pop": 4
+    },
+    {
+      "id": "clogged-drain-holes",
+      "display": "Clogged drain holes",
+      "aliases": ["clogged drains", "drain holes", "drains", "wet floor"],
+      "pop": 4
+    },
+    {
+      "id": "fender-or-paint-chips",
+      "display": "Fender or paint chips",
+      "aliases": [
+        "paint",
+        "rock chips",
+        "thin paint",
+        "paint chips",
+        "clear coat",
+        "faded paint",
+        "clear coat peeling",
+        "paint fades"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wandering-at-speed",
+      "display": "Wandering at speed",
+      "aliases": [
+        "bad on the highway",
+        "highway",
+        "twitchy",
+        "highway driving",
+        "twitchy on highway",
+        "wind pushes it around",
+        "gets blown around",
+        "long trips",
+        "road trips",
+        "bad for road trips"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vibration",
+      "display": "Vibration",
+      "aliases": [
+        "vibrates",
+        "shakes",
+        "shaking",
+        "shimmy",
+        "rattles",
+        "rattling",
+        "squeaks",
+        "squeaks and rattles",
+        "vibrations"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rev-hang",
+      "display": "Rev hang",
+      "aliases": ["rev limiter", "redline", "low redline", "revs hang"],
+      "pop": 4
+    },
+    {
+      "id": "boring-exhaust-sound",
+      "display": "Boring exhaust sound",
+      "aliases": [
+        "exhaust",
+        "sound",
+        "quiet",
+        "exhaust note",
+        "sounds bad",
+        "sounds like a lawnmower",
+        "engine sound",
+        "no sound",
+        "doesnt sound good"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "high-insurance",
+      "display": "High insurance",
+      "aliases": ["insurance", "insurance cost"],
+      "pop": 3
+    },
+    {
+      "id": "expensive-parts",
+      "display": "Expensive parts",
+      "aliases": [
+        "parts",
+        "parts cost",
+        "hardtop price",
+        "hardtops are expensive",
+        "expensive hardtop",
+        "hard to find parts",
+        "parts availability",
+        "parts expensive",
+        "parts are expensive",
+        "money pit"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hard-to-find-a-clean-one",
+      "display": "Hard to find a clean one",
+      "aliases": [
+        "hard to find",
+        "finding a good one",
+        "clapped out ones",
+        "all beat up",
+        "beat up"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "you-need-a-second-car",
+      "display": "You need a second car",
+      "aliases": [
+        "need another car",
+        "second car",
+        "cant be your only car",
+        "only car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "windshield-too-low",
+      "display": "Windshield too low",
+      "aliases": [
+        "windshield",
+        "windshield frame",
+        "windshield height",
+        "windshield header",
+        "header",
+        "eye level",
+        "sun visors",
+        "visor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fixed-steering-wheel-in-older-cars",
+      "display": "Fixed steering wheel in older cars",
+      "aliases": [
+        "steering wheel",
+        "steering wheel position",
+        "no tilt",
+        "driving position",
+        "wheel doesnt adjust"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "poor-sound-insulation",
+      "display": "Poor sound insulation",
+      "aliases": ["insulation", "no sound deadening", "sound deadening"],
+      "pop": 4
+    },
+    {
+      "id": "passenger-footwell-bump",
+      "display": "Passenger footwell bump",
+      "aliases": [
+        "passenger footwell",
+        "passenger comfort",
+        "footwell hump",
+        "footwell",
+        "catalytic converter bump",
+        "no passenger room"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "short-drivers-cant-reach",
+      "display": "Short drivers can't reach",
+      "aliases": [
+        "too short",
+        "pedals",
+        "pedal placement",
+        "narrow footwell",
+        "pedals too close",
+        "big feet",
+        "feet dont fit",
+        "cant see over the dash",
+        "cant see over the steering wheel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "too-many-electronic-aids",
+      "display": "Too many electronic aids",
+      "aliases": [
+        "electronics",
+        "too much tech",
+        "nannies",
+        "nannies cant be turned off",
+        "too modern",
+        "electric steering",
+        "numb steering",
+        "power steering",
+        "steering"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "not-enough-tech",
+      "display": "Not enough tech",
+      "aliases": [
+        "no tech",
+        "outdated",
+        "too basic",
+        "old tech",
+        "no features",
+        "lacks features"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "never-got-a-factory-turbo-again",
+      "display": "Never got a factory turbo again",
+      "aliases": [
+        "no turbo",
+        "no factory turbo",
+        "turbo",
+        "needs turbo",
+        "mazda wont make a turbo"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "never-got-a-six-cylinder",
+      "display": "Never got a six-cylinder",
+      "aliases": [
+        "no V6",
+        "needs a V6",
+        "needs more cylinders",
+        "four cylinder",
+        "only 4 cylinders"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "too-heavy-now",
+      "display": "Too heavy now",
+      "aliases": ["heavy", "heavier", "weight", "NC too heavy"],
+      "pop": 4
+    },
+    {
+      "id": "too-expensive-to-mod",
+      "display": "Too expensive to mod",
+      "aliases": [
+        "mods",
+        "modding",
+        "mods are expensive",
+        "cant stop modding",
+        "modification costs",
+        "addictive",
+        "too many mods",
+        "mods cost money",
+        "modding addiction"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bad-owners",
+      "display": "Bad owners",
+      "aliases": [
+        "owners",
+        "miata owners",
+        "miata drivers",
+        "drivers",
+        "community",
+        "fanboys",
+        "miata people"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tailgaters",
+      "display": "Tailgaters",
+      "aliases": [
+        "people tailgate you",
+        "people cut you off",
+        "other drivers",
+        "people want to race"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "depreciation",
+      "display": "Depreciation",
+      "aliases": ["resale value", "resale"],
+      "pop": 4
+    },
+    {
+      "id": "easy-to-spin",
+      "display": "Easy to spin",
+      "aliases": [
+        "oversteer",
+        "tail happy",
+        "spins",
+        "spins out",
+        "snap oversteer",
+        "loose in the wet",
+        "slippery"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "understeer",
+      "display": "Understeer",
+      "aliases": ["pushes", "plow"],
+      "pop": 4
+    },
+    {
+      "id": "seat-belts",
+      "display": "Seat belts",
+      "aliases": [
+        "seatbelt",
+        "seat belt noise",
+        "seatbelt flapping",
+        "seatbelts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "window-rattles",
+      "display": "Window rattles",
+      "aliases": [
+        "windows",
+        "slow windows",
+        "slow power windows",
+        "window regulator",
+        "windows stick"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smells",
+      "display": "Smells",
+      "aliases": ["smell", "musty", "mold", "mildew", "moldy"],
+      "pop": 4
+    },
+    {
+      "id": "sun-in-your-eyes",
+      "display": "Sun in your eyes",
+      "aliases": ["glare", "sun glare"],
+      "pop": 4
+    },
+    {
+      "id": "bugs-in-your-face",
+      "display": "Bugs in your face",
+      "aliases": ["bugs", "birds", "dust", "bird poop", "debris"],
+      "pop": 4
+    },
+    {
+      "id": "top-is-a-hassle-to-put-up",
+      "display": "Top is a hassle to put up",
+      "aliases": [
+        "top",
+        "putting the top up",
+        "manual top",
+        "no power top",
+        "manual soft top",
+        "raising the top"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cant-carry-anything-big",
+      "display": "Can't carry anything big",
+      "aliases": [
+        "groceries",
+        "golf clubs",
+        "cant fit golf clubs",
+        "cant fit a bike",
+        "luggage",
+        "dog doesnt fit",
+        "no towing",
+        "no tow"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dead-battery",
+      "display": "Dead battery",
+      "aliases": [
+        "battery",
+        "battery dies",
+        "battery in trunk",
+        "weird battery size",
+        "battery in the trunk"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nothing",
+      "display": "Nothing",
+      "aliases": [
+        "no complaints",
+        "none",
+        "nothing wrong",
+        "perfect",
+        "its perfect",
+        "there are none"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mechanical-trouble",
+      "display": "Mechanical trouble",
+      "aliases": [
+        "engine",
+        "engine problems",
+        "spun bearing",
+        "burns oil",
+        "burning oil",
+        "oil consumption",
+        "mechanical issues"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "not-enough-grip",
+      "display": "Not enough grip",
+      "aliases": [
+        "grip",
+        "no traction",
+        "traction",
+        "rear wheel drive",
+        "RWD",
+        "no AWD"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "no-manual-hardtop-from-the-factory-anymore",
+      "display": "No manual hardtop from the factory anymore",
+      "aliases": ["no hardtop", "hardtop", "no hard top"],
+      "pop": 4
+    },
+    {
+      "id": "not-fun-with-a-passenger",
+      "display": "Not fun with a passenger",
+      "aliases": ["passenger", "wide people dont fit", "big people dont fit"],
+      "pop": 4
+    },
+    {
+      "id": "hard-to-jack-up",
+      "display": "Hard to jack up",
+      "aliases": ["jack points", "pinch welds", "crushed pinch welds"],
+      "pop": 4
+    },
+    {
+      "id": "cracked-dash",
+      "display": "Cracked dash",
+      "aliases": ["dashboard", "dash cracks", "sticky vents", "vents"],
+      "pop": 4
+    },
+    {
+      "id": "warning-lights",
+      "display": "Warning lights",
+      "aliases": [
+        "check engine light",
+        "electrical problems",
+        "electrical",
+        "electrical gremlins"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "attention-from-strangers",
+      "display": "Attention from strangers",
+      "aliases": [
+        "attention",
+        "midlife crisis",
+        "mid life crisis",
+        "old man car",
+        "old people car",
+        "miata wave",
+        "people wave",
+        "having to wave"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hard-to-park-next-to-big-cars",
+      "display": "Hard to park next to big cars",
+      "aliases": ["parking", "parking lots", "door dings"],
+      "pop": 4
+    },
+    {
+      "id": "sold-out-or-hard-to-buy",
+      "display": "Sold out or hard to buy",
+      "aliases": ["dealer markup", "markups", "dealers"],
+      "pop": 4
+    },
+    {
+      "id": "too-much-fun",
+      "display": "Too much fun",
+      "aliases": [
+        "too fun",
+        "speeding tickets",
+        "tickets",
+        "makes you speed",
+        "you want another one",
+        "you will want another"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tiny-mirrors",
+      "display": "Tiny mirrors",
+      "aliases": ["mirrors", "small mirrors"],
+      "pop": 4
+    },
+    {
+      "id": "horn",
+      "display": "Horn",
+      "aliases": ["weak horn", "horn sucks", "wimpy horn"],
+      "pop": 4
+    },
+    {
+      "id": "seat-wont-recline-far",
+      "display": "Seat won't recline far",
+      "aliases": ["seat recline", "seats dont recline", "seat adjustment"],
+      "pop": 4
+    },
+    {
+      "id": "fails-the-broomstick-test",
+      "display": "Fails the broomstick test",
+      "aliases": [
+        "broomstick test",
+        "broomstick rule",
+        "broom stick test",
+        "needs a roll bar",
+        "no roll bar",
+        "roll bar"
+      ],
       "pop": 4
     }
   ]

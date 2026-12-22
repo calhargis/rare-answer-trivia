@@ -1,12 +1,28 @@
 {
   "id": "od-0117",
   "text": "Name a Zayn song (solo, lead or featured)",
-  "tags": ["zayn-songs", "solo-zayn"],
+  "tags": ["songs-a", "zayn-songs", "solo-zayn"],
   "answers": [
     {
       "id": "dusk-till-dawn",
       "display": "Dusk Till Dawn",
-      "aliases": ["Dusk til Dawn", "Dusk"],
+      "aliases": [
+        "Dusk til Dawn",
+        "Dusk",
+        "DTD",
+        "Dawn Till Dusk",
+        "From Dusk Till Dawn",
+        "Dusk to Dawn",
+        "Dusk Until Dawn",
+        "Dusk Till Dawn Zayn",
+        "Dusk Till Dawn Sia",
+        "The Sia One",
+        "The Sia Song",
+        "Song with Sia",
+        "Dusk Til Dawn feat Sia",
+        "Dawn",
+        "Zayn Dusk Till Dawn"
+      ],
       "pop": 1,
       "note": "Zayn, Icarus Falls"
     },
@@ -19,7 +35,18 @@
         "Don't Wanna Live Forever",
         "I Don't Want to Live Forever",
         "Fifty Shades song",
-        "Fifty Shades Darker"
+        "Fifty Shades Darker",
+        "Fifty Shades",
+        "Taylor Swift Song",
+        "fifty shades of grey song",
+        "I Don't Wanna Live Forever Zayn",
+        "I Dont Wanna Live 4ever",
+        "The Taylor Swift One",
+        "Song with Taylor Swift",
+        "Taylor Swift Duet",
+        "I Don't Wanna Live Forever Taylor Swift",
+        "Wanna Live Forever",
+        "Zayn I Don't Wanna Live Forever"
       ],
       "pop": 1,
       "note": "Zayn, 2017"
@@ -27,765 +54,862 @@
     {
       "id": "pillowtalk",
       "display": "Pillowtalk",
-      "aliases": ["Pillow Talk", "Pillow"],
+      "aliases": [
+        "Pillow Talk",
+        "Pillow",
+        "Pillowtalk Zayn",
+        "Pillowtalk Song",
+        "Pillow Talking",
+        "Zayn Pillowtalk"
+      ],
       "pop": 1,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "befour",
       "display": "Befour",
-      "aliases": ["Before"],
+      "aliases": ["Before", "Befour Zayn", "Zayn Befour"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "better",
       "display": "Better",
-      "aliases": [],
+      "aliases": ["Better Than Me", "Better Zayn", "Zayn Better"],
       "pop": 2,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "entertainer",
       "display": "Entertainer",
-      "aliases": [],
+      "aliases": ["Entertainer Zayn", "Zayn Entertainer"],
       "pop": 2,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "its-you",
       "display": "It's You",
-      "aliases": [],
+      "aliases": ["It Is You", "It's You Zayn", "Zayn It's You"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "let-me",
       "display": "Let Me",
-      "aliases": [],
+      "aliases": ["Let Me Zayn", "Zayn Let Me"],
       "pop": 2,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "like-i-would",
       "display": "Like I Would",
-      "aliases": [],
+      "aliases": ["LIW", "Like I Would Zayn", "Zayn Like I Would"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "still-got-time",
       "display": "Still Got Time",
-      "aliases": ["Got Time"],
+      "aliases": [
+        "Got Time",
+        "SGT",
+        "Still Got Time Zayn",
+        "Zayn Still Got Time"
+      ],
       "pop": 2,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "vibez",
       "display": "Vibez",
-      "aliases": [],
+      "aliases": ["Vibes", "Vibez Zayn", "Zayn Vibez"],
       "pop": 2,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "wrong",
       "display": "Wrong",
-      "aliases": [],
+      "aliases": ["Wrong Zayn", "Zayn Wrong"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "whole-new-world",
       "display": "A Whole New World",
-      "aliases": ["Aladdin song", "Aladdin"],
+      "aliases": [
+        "Aladdin song",
+        "Aladdin",
+        "New World",
+        "A Whole New World Zayn",
+        "Whole New World Aladdin",
+        "The Aladdin One",
+        "Song from Aladdin",
+        "Aladdin Zayn",
+        "Zayn A Whole New World"
+      ],
       "pop": 2,
       "note": "Zayn, 2019"
     },
     {
       "id": "alienated",
       "display": "Alienated",
-      "aliases": [],
+      "aliases": ["Alienated Zayn", "Zayn Alienated"],
       "pop": 3,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "blue",
       "display": "Blue",
-      "aliases": [],
+      "aliases": ["Blue Zayn", "Zayn Blue"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "borderz",
       "display": "Borderz",
-      "aliases": ["Borders"],
+      "aliases": ["Borders", "Bordersz", "Borderz Zayn", "Zayn Borderz"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "bright",
       "display": "Bright",
-      "aliases": [],
+      "aliases": ["Bright Zayn", "Zayn Bright"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "calamity",
       "display": "Calamity",
-      "aliases": [],
+      "aliases": ["Calamity Zayn", "Zayn Calamity"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "connexion",
       "display": "Connexion",
-      "aliases": [],
+      "aliases": ["Connection", "Connexion Zayn", "Zayn Connexion"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "daydreamin",
       "display": "Daydreamin'",
-      "aliases": [],
+      "aliases": ["Daydreamin' Zayn", "Zayn Daydreamin'"],
       "pop": 3,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "die-for-me",
       "display": "Die for Me",
-      "aliases": ["Die"],
+      "aliases": ["Die", "Die for Me Zayn", "Zayn Die for Me"],
       "pop": 2,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "drunk",
       "display": "Drunk",
-      "aliases": [],
+      "aliases": ["Drunk Zayn", "Zayn Drunk"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "eyes-closed",
       "display": "Eyes Closed",
-      "aliases": [],
+      "aliases": [
+        "Eyes Shut",
+        "Eyes Closed Zayn",
+        "Jisoo Song",
+        "The Jisoo One",
+        "Zayn Eyes Closed"
+      ],
       "pop": 3,
       "note": "Zayn, 2025"
     },
     {
       "id": "fingers",
       "display": "Fingers",
-      "aliases": [],
+      "aliases": ["Finger", "Fingers Zayn", "Zayn Fingers"],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "fool-for-you",
       "display": "Fool for You",
-      "aliases": [],
+      "aliases": ["FFY", "Fool for You Zayn", "Zayn Fool for You"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "good-years",
       "display": "Good Years",
-      "aliases": [],
+      "aliases": ["Good Year", "Good Years Zayn", "Zayn Good Years"],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "intermission-flower",
       "display": "Intermission: Flower",
-      "aliases": ["Flower", "Intermission"],
+      "aliases": [
+        "Flower",
+        "Intermission",
+        "Intermission: Flower Zayn",
+        "Zayn Intermission: Flower"
+      ],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "love-like-this",
       "display": "Love Like This",
-      "aliases": ["Like This"],
+      "aliases": [
+        "Like This",
+        "LLT",
+        "Love Like This Zayn",
+        "Zayn Love Like This"
+      ],
       "pop": 2,
       "note": "Zayn, 2023"
     },
     {
       "id": "lucozade",
       "display": "Lucozade",
-      "aliases": [],
+      "aliases": ["Lucozade Zayn", "Zayn Lucozade"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "mind-of-mine-intro",
       "display": "Mind of Mine (Intro)",
-      "aliases": ["Mind of Mine", "Intro"],
+      "aliases": [
+        "Mind of Mine",
+        "Intro",
+        "Mind of Mindd",
+        "Mind of Mine Zayn",
+        "Zayn Mind of Mine"
+      ],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "no-candle-no-light",
       "display": "No Candle No Light",
-      "aliases": ["No Candle"],
+      "aliases": [
+        "No Candle",
+        "No Candles No Light",
+        "NCNL",
+        "No Light",
+        "No Candle No Light Zayn",
+        "Nicki Minaj Song",
+        "The Nicki Minaj One",
+        "Zayn No Candle No Light"
+      ],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "outside",
       "display": "Outside",
-      "aliases": [],
+      "aliases": ["Outside Zayn", "Zayn Outside"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "rainberry",
       "display": "Rainberry",
-      "aliases": [],
+      "aliases": ["Rainberry Zayn", "Zayn Rainberry"],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "rear-view",
       "display": "Rear View",
-      "aliases": [],
+      "aliases": ["Rear View Mirror", "Rear View Zayn", "Zayn Rear View"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "river-road",
       "display": "River Road",
-      "aliases": [],
+      "aliases": ["River Rd", "River Road Zayn", "Zayn River Road"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "she",
       "display": "She",
-      "aliases": [],
+      "aliases": ["She Zayn", "Zayn She"],
       "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "she-dont-love-me",
       "display": "She Don't Love Me",
-      "aliases": ["She Doesn't Love Me"],
+      "aliases": [
+        "She Doesn't Love Me",
+        "SDLM",
+        "She Don't Love Me Zayn",
+        "Zayn She Don't Love Me"
+      ],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "sideways",
       "display": "Sideways",
-      "aliases": [],
+      "aliases": ["Side Ways", "Sideways Zayn", "Zayn Sideways"],
       "pop": 3,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "sour-diesel",
       "display": "Sour Diesel",
-      "aliases": [],
+      "aliases": ["Sour D", "Diesel", "Sour Diesel Zayn", "Zayn Sour Diesel"],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "stardust",
       "display": "Stardust",
-      "aliases": [],
+      "aliases": ["Stardust Zayn", "Zayn Stardust"],
       "pop": 3,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "sweat",
       "display": "Sweat",
-      "aliases": [],
+      "aliases": ["Sweat Zayn", "Zayn Sweat"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "there-you-are",
       "display": "There You Are",
-      "aliases": [],
+      "aliases": [
+        "TYA",
+        "There U Are",
+        "There You Are Zayn",
+        "Zayn There You Are"
+      ],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "tightrope",
       "display": "Tightrope",
-      "aliases": [],
+      "aliases": ["Tight Rope", "Tightrope Zayn", "Zayn Tightrope"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "tio",
       "display": "Tio",
-      "aliases": ["Take It Off"],
+      "aliases": ["Take It Off", "Tio Zayn", "Zayn Tio"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "too-much",
       "display": "Too Much",
-      "aliases": [],
+      "aliases": ["Too Much Zayn", "Zayn Too Much"],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "truth",
       "display": "Truth",
-      "aliases": [],
+      "aliases": ["Truth Zayn", "Zayn Truth"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "what-i-am",
       "display": "What I Am",
-      "aliases": [],
+      "aliases": ["WIA", "What I Am Zayn", "Zayn What I Am"],
       "pop": 2,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "when-loves-around",
       "display": "When Love's Around",
-      "aliases": ["Love's Around"],
+      "aliases": [
+        "Love's Around",
+        "Love Is Around",
+        "When Love Is Around",
+        "When Love's Around Zayn",
+        "Zayn When Love's Around"
+      ],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "windowsill",
       "display": "Windowsill",
-      "aliases": [],
+      "aliases": ["Window Sill", "Windowsill Zayn", "Zayn Windowsill"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
     {
       "id": "5th-element",
       "display": "5th Element",
-      "aliases": ["Fifth Element"],
+      "aliases": ["Fifth Element", "5th Element Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "all-that",
       "display": "All That",
-      "aliases": [],
+      "aliases": ["All That Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "angel",
       "display": "Angel",
-      "aliases": [],
+      "aliases": ["Angels", "Angel Zayn"],
       "pop": 4,
       "note": "Zayn, 2022"
     },
     {
       "id": "back-to-life",
       "display": "Back to Life",
-      "aliases": [],
+      "aliases": ["Back to Life Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "back-to-sleep",
       "display": "Back to Sleep",
-      "aliases": [],
+      "aliases": ["Back to Sleep Remix", "Back to Sleep Zayn"],
       "pop": 4,
       "note": "Zayn, 2016"
     },
     {
       "id": "betting-folk",
       "display": "Betting Folk",
-      "aliases": [],
+      "aliases": ["Betting Folk Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "birds-on-a-cloud",
       "display": "Birds on a Cloud",
-      "aliases": ["Birds"],
+      "aliases": [
+        "Birds",
+        "Birds on Clouds",
+        "Birds in the Clouds",
+        "Birds on a Cloud Zayn"
+      ],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "blooming",
       "display": "Blooming",
-      "aliases": [],
+      "aliases": ["Blooming Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "breathe",
       "display": "Breathe",
-      "aliases": [],
+      "aliases": ["Breathe Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "common",
       "display": "Common",
-      "aliases": [],
+      "aliases": ["Common Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "concrete-kisses",
       "display": "Concrete Kisses",
-      "aliases": [],
+      "aliases": ["Concrete Kisses Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "cruel",
       "display": "Cruel",
-      "aliases": [],
+      "aliases": ["Cruel Zayn"],
       "pop": 4,
       "note": "Zayn, 2016"
     },
     {
       "id": "dreamin",
       "display": "Dreamin",
-      "aliases": ["Dreaming"],
+      "aliases": ["Dreaming", "Dreamin Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "false-starts",
       "display": "False Starts",
-      "aliases": [],
+      "aliases": ["False Starts Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "fatal",
       "display": "Fatal",
-      "aliases": [],
+      "aliases": ["Fatal Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "flames",
       "display": "Flames",
-      "aliases": [],
+      "aliases": ["Flames Zayn"],
       "pop": 4,
       "note": "Zayn"
     },
     {
       "id": "flight-of-the-stars",
       "display": "Flight of the Stars",
-      "aliases": ["Flight"],
+      "aliases": ["Flight", "Flight of Stars", "Flight of the Stars Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "freedun",
       "display": "Freedun",
-      "aliases": [],
+      "aliases": ["Freedom", "Freedun Zayn"],
       "pop": 4,
       "note": "Zayn"
     },
     {
       "id": "fresh-air",
       "display": "Fresh Air",
-      "aliases": [],
+      "aliases": ["Fresh Air Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "fuchsia-sea",
       "display": "Fuchsia Sea",
-      "aliases": [],
+      "aliases": ["Fuchsia Sea Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "gates-of-hell",
       "display": "Gates of Hell",
-      "aliases": [],
+      "aliases": ["Hell", "Gates to Hell", "Gates of Hell Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "good-guy",
       "display": "Good Guy",
-      "aliases": [],
+      "aliases": ["Good Guy Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "grateful",
       "display": "Grateful",
-      "aliases": [],
+      "aliases": ["Grateful Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "heaven-baby",
       "display": "Heaven Baby",
-      "aliases": [],
+      "aliases": ["Heaven Baby Zayn"],
       "pop": 4,
       "note": "Zayn, 2026"
     },
     {
       "id": "how-it-feels",
       "display": "How It Feels",
-      "aliases": [],
+      "aliases": ["How It Feels Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "i-dont-mind",
       "display": "I Don't Mind",
-      "aliases": [],
+      "aliases": ["Don't Mind", "I Don't Mind Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "icarus-interlude",
       "display": "Icarus Interlude",
-      "aliases": ["icarus"],
+      "aliases": ["icarus", "Interlude", "Icarus Interlude Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "if-i-got-you",
       "display": "If I Got You",
-      "aliases": [],
+      "aliases": ["I Got You", "If I Have You", "If I Got You Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "imprint",
       "display": "Imprint",
-      "aliases": [],
+      "aliases": ["Imprint Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "insomnia",
       "display": "Insomnia",
-      "aliases": [],
+      "aliases": ["Insomnia Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "like-i-have-you",
       "display": "Like I Have You",
-      "aliases": [],
+      "aliases": ["Like I Got You", "Like I Have You Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "loving-the-way-i-do",
       "display": "Loving the Way I Do",
-      "aliases": [],
+      "aliases": [
+        "Love the Way I Do",
+        "Loving the Way",
+        "Loving the Way I Do Zayn"
+      ],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "met-tonight",
       "display": "Met Tonight",
-      "aliases": [],
+      "aliases": ["Met Tonight Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "my-woman",
       "display": "My Woman",
-      "aliases": [],
+      "aliases": ["My Woman Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "natural",
       "display": "Natural",
-      "aliases": [],
+      "aliases": ["Natural Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "nusrat",
       "display": "Nusrat",
-      "aliases": [],
+      "aliases": ["Nusrat Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "prayers",
       "display": "Prayers",
-      "aliases": [],
+      "aliases": ["Prayers Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "rumors",
       "display": "Rumors",
-      "aliases": [],
+      "aliases": ["Rumours", "Rumors Zayn"],
       "pop": 4,
       "note": "Zayn, 2019"
     },
     {
       "id": "satisfaction",
       "display": "Satisfaction",
-      "aliases": [],
+      "aliases": ["Satisfaction Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "scripted",
       "display": "Scripted",
-      "aliases": [],
+      "aliases": ["Scripted Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "shoot-at-will",
       "display": "Shoot at Will",
-      "aliases": [],
+      "aliases": ["Shoot at Will Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "side-effects",
       "display": "Side Effects",
-      "aliases": [],
+      "aliases": ["Side Effects Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "something-in-the-water",
       "display": "Something in the Water",
-      "aliases": ["In the Water"],
+      "aliases": ["In the Water", "Something in the Water Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "stand-still",
       "display": "Stand Still",
-      "aliases": [],
+      "aliases": ["Stand Still Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "take-turns",
       "display": "Take Turns",
-      "aliases": [],
+      "aliases": ["Take Turns Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "talk-to-me",
       "display": "Talk to Me",
-      "aliases": [],
+      "aliases": ["Talk to Me Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "time",
       "display": "The Time",
-      "aliases": [],
+      "aliases": ["The Time Zayn"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "to-begin-again",
       "display": "To Begin Again",
-      "aliases": [],
+      "aliases": ["Begin Again", "To Begin Again Zayn"],
       "pop": 4,
       "note": "Zayn, 2021"
     },
     {
       "id": "tonight",
       "display": "Tonight",
-      "aliases": [],
+      "aliases": ["Tonight Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "trampoline",
       "display": "Trampoline",
-      "aliases": [],
+      "aliases": ["Trampoline Remix", "Trampoline Zayn"],
       "pop": 4,
       "note": "Zayn, 2019"
     },
     {
       "id": "used-to-the-blues",
       "display": "Used to the Blues",
-      "aliases": ["The Blues"],
+      "aliases": ["The Blues", "Used to the Blues Zayn"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "you-wish-you-knew",
       "display": "You Wish You Knew",
-      "aliases": ["Wish You Knew"],
+      "aliases": ["Wish You Knew", "You Wish You Knew Zayn"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "bad-for-you",
       "display": "Bad for You",
-      "aliases": [],
+      "aliases": ["Bad 4 You", "Bad for You Zayn"],
       "pop": 5,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "dont-matter",
       "display": "Don't Matter",
-      "aliases": [],
+      "aliases": ["It Don't Matter", "Doesn't Matter", "Don't Matter Zayn"],
       "pop": 5,
       "note": "Zayn, 2018"
     },
     {
       "id": "gave",
       "display": "Gave",
-      "aliases": [],
+      "aliases": ["Gave Zayn"],
       "pop": 5,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "ignorance-aint-bliss",
       "display": "Ignorance Ain't Bliss",
-      "aliases": ["Ignorance"],
+      "aliases": [
+        "Ignorance",
+        "Ignorance Isn't Bliss",
+        "Ignorance Is Bliss",
+        "Ignorance Ain't Bliss Zayn"
+      ],
       "pop": 5,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "in-the-bag",
       "display": "In the Bag",
-      "aliases": [],
+      "aliases": ["In the Bag Zayn"],
       "pop": 5,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "lied-to",
       "display": "Lied To",
-      "aliases": [],
+      "aliases": ["Lied To Zayn"],
       "pop": 5,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "raise-the-dead",
       "display": "Raise the Dead",
-      "aliases": [],
+      "aliases": ["Raise the Dead Zayn"],
       "pop": 5,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "tu-hai-kahan",
       "display": "Tu Hai Kahan",
-      "aliases": [],
+      "aliases": ["Tu Hai Kaha", "Tu Hai Kahan Zayn"],
       "pop": 5,
       "note": "Zayn, 2024"
     },
     {
       "id": "who",
       "display": "Who",
-      "aliases": [],
+      "aliases": ["Who Zayn"],
       "pop": 5,
       "note": "Zayn, Ghostbusters soundtrack, 2016"
     },
     {
       "id": "fire-inside",
       "display": "Fire Inside",
-      "aliases": [],
+      "aliases": ["Fire Inside Zayn"],
       "pop": 5,
       "note": "Yung Bleu featuring Zayn, 2022"
+    },
+    {
+      "id": "do-something-good",
+      "display": "Do Something Good",
+      "aliases": ["Something Good", "Do Something Good Zayn"],
+      "pop": 5,
+      "note": "Zayn, Mind of Mine bonus track"
+    },
+    {
+      "id": "golden",
+      "display": "Golden",
+      "aliases": ["Gold", "Golden Zayn"],
+      "pop": 5,
+      "note": "Zayn, Mind of Mine bonus track"
     }
   ]
 }

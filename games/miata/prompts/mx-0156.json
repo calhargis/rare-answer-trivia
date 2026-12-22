@@ -2,59 +2,136 @@
   "id": "mx-0156",
   "text": "Name a sound you might hear in or from a Miata",
   "tags": ["sounds"],
+  "loose": true,
   "answers": [
     {
       "id": "exhaust-note",
       "display": "Exhaust note",
-      "aliases": ["exhaust", "exhaust sound"],
+      "aliases": [
+        "exhaust",
+        "exhaust sound",
+        "loud exhaust",
+        "muffler",
+        "exhaust rumble",
+        "tailpipe"
+      ],
       "pop": 1
     },
     {
       "id": "engine-revving",
       "display": "Engine revving",
-      "aliases": ["revving", "engine", "engine noise", "revs"],
+      "aliases": [
+        "revving",
+        "engine",
+        "engine noise",
+        "revs",
+        "engine sound",
+        "rev",
+        "revving engine",
+        "motor",
+        "engine running",
+        "high RPM",
+        "high revs",
+        "RPM",
+        "revving up"
+      ],
       "pop": 1
     },
     {
       "id": "wind-noise",
       "display": "Wind noise",
-      "aliases": ["wind"],
+      "aliases": [
+        "wind",
+        "wind rushing",
+        "whistling wind",
+        "wind whistling",
+        "whoosh",
+        "air"
+      ],
       "pop": 1
     },
     {
       "id": "rattles",
       "display": "Rattles",
-      "aliases": ["rattle", "rattling"],
+      "aliases": [
+        "rattle",
+        "rattling",
+        "interior rattle",
+        "rattling interior",
+        "dash rattle",
+        "dashboard rattle",
+        "window rattle",
+        "door rattle",
+        "windows rattling"
+      ],
       "pop": 1
     },
     {
       "id": "radio",
       "display": "Radio",
-      "aliases": ["music", "stereo"],
+      "aliases": [
+        "music",
+        "stereo",
+        "song",
+        "songs",
+        "speakers",
+        "tunes",
+        "loud music"
+      ],
       "pop": 1
     },
     {
       "id": "squeaks",
       "display": "Squeaks",
-      "aliases": ["squeak", "squeaking"],
+      "aliases": [
+        "squeak",
+        "squeaking",
+        "creak",
+        "creaking",
+        "creaks",
+        "squeaky",
+        "squeaking soft top"
+      ],
       "pop": 2
     },
     {
       "id": "pop-up-headlight-motor",
       "display": "Pop-up headlight motor",
-      "aliases": ["headlights popping up", "pop-up whir", "headlight motor"],
+      "aliases": [
+        "headlights popping up",
+        "pop-up whir",
+        "headlight motor",
+        "pop up headlights",
+        "pop-ups",
+        "headlights",
+        "headlights going up and down",
+        "popups going up",
+        "pop ups going up",
+        "popups opening",
+        "lights going up"
+      ],
       "pop": 2
     },
     {
       "id": "tire-squeal",
       "display": "Tire squeal",
-      "aliases": ["squealing tires", "screeching tires"],
+      "aliases": [
+        "squealing tires",
+        "screeching tires",
+        "tires",
+        "tires screeching",
+        "tyres",
+        "screech",
+        "screeching",
+        "tire screech",
+        "squealing"
+      ],
       "pop": 2
     },
     {
       "id": "rain-on-the-soft-top",
       "display": "Rain on the soft top",
-      "aliases": ["rain on the roof", "rain"],
+      "aliases": ["rain on the roof", "rain", "raindrops", "rain drops"],
       "pop": 2
     },
     {
@@ -66,61 +143,145 @@
     {
       "id": "pops-and-bangs",
       "display": "Pops and bangs",
-      "aliases": ["backfire", "pops", "crackles", "burbles", "backfires"],
+      "aliases": [
+        "backfire",
+        "pops",
+        "crackles",
+        "burbles",
+        "backfires",
+        "pop",
+        "bang",
+        "crackle",
+        "burble",
+        "exhaust pops",
+        "gurgle",
+        "bangs"
+      ],
       "pop": 2
     },
     {
       "id": "turn-signal-clicking",
       "display": "Turn signal clicking",
-      "aliases": ["blinker", "turn signal", "clicking blinker"],
+      "aliases": [
+        "blinker",
+        "turn signal",
+        "clicking blinker",
+        "clicking",
+        "turn signals",
+        "indicator",
+        "indicators",
+        "click"
+      ],
       "pop": 2
     },
     {
       "id": "horn",
       "display": "Horn",
-      "aliases": ["beep"],
+      "aliases": [
+        "beep",
+        "honk",
+        "honking",
+        "beeping",
+        "beep beep",
+        "meep meep",
+        "beep beep horn"
+      ],
       "pop": 2
     },
     {
       "id": "rev-limiter",
       "display": "Rev limiter",
-      "aliases": ["bouncing off the limiter", "limiter"],
+      "aliases": [
+        "bouncing off the limiter",
+        "limiter",
+        "redline",
+        "hitting the rev limiter"
+      ],
       "pop": 2
     },
     {
       "id": "lifter-tick",
       "display": "Lifter tick",
-      "aliases": ["ticking", "tick", "lifter noise"],
+      "aliases": [
+        "ticking",
+        "tick",
+        "lifter noise",
+        "tapping",
+        "HLA tick",
+        "hydraulic lifter",
+        "engine tick",
+        "noisy lifters",
+        "lifters"
+      ],
       "pop": 3
     },
     {
       "id": "soft-top-flapping",
       "display": "Soft top flapping",
-      "aliases": ["top flapping", "flapping"],
+      "aliases": [
+        "top flapping",
+        "flapping",
+        "flap",
+        "flapping top",
+        "flutter",
+        "fluttering"
+      ],
       "pop": 3
     },
     {
       "id": "intake-roar",
       "display": "Intake roar",
-      "aliases": ["intake noise", "intake sound", "intake"],
+      "aliases": [
+        "intake noise",
+        "intake sound",
+        "intake",
+        "induction noise",
+        "induction"
+      ],
       "pop": 3
     },
     {
       "id": "blow-off-valve",
       "display": "Blow-off valve",
-      "aliases": ["BOV", "pssh"],
+      "aliases": [
+        "BOV",
+        "pssh",
+        "blow off",
+        "stututu",
+        "pshh",
+        "turbo flutter",
+        "stutututu",
+        "stutu",
+        "sututu",
+        "compressor surge"
+      ],
       "pop": 3
     },
     {
       "id": "gear-whine",
       "display": "Gear whine",
-      "aliases": ["transmission whine"],
+      "aliases": [
+        "transmission whine",
+        "transmission noise",
+        "transmission",
+        "gearbox whine",
+        "gearbox"
+      ],
       "pop": 3
     },
     {
       "id": "seatbelt-chime",
       "display": "Seatbelt chime",
-      "aliases": ["seatbelt warning", "chime"],
+      "aliases": [
+        "seatbelt warning",
+        "chime",
+        "seat belt beep",
+        "seatbelt beep",
+        "seat belt",
+        "ding",
+        "dinging",
+        "seatbelt"
+      ],
       "pop": 3
     },
     {
@@ -132,13 +293,29 @@
     {
       "id": "belt-squeal",
       "display": "Belt squeal",
-      "aliases": ["squealing belt", "serpentine belt squeal"],
+      "aliases": [
+        "squealing belt",
+        "serpentine belt squeal",
+        "belt",
+        "drive belt",
+        "squeaky belt",
+        "the belt noise",
+        "belt squeak"
+      ],
       "pop": 3
     },
     {
       "id": "brake-squeal",
       "display": "Brake squeal",
-      "aliases": ["squeaky brakes", "squealing brakes"],
+      "aliases": [
+        "squeaky brakes",
+        "squealing brakes",
+        "brakes",
+        "brake noise",
+        "squeaky brake",
+        "brakes squeaking",
+        "brakes squealing"
+      ],
       "pop": 3
     },
     {
@@ -150,7 +327,13 @@
     {
       "id": "roof-motor",
       "display": "Roof motor",
-      "aliases": ["RF roof motor", "PRHT motor", "retractable hardtop motor"],
+      "aliases": [
+        "RF roof motor",
+        "PRHT motor",
+        "retractable hardtop motor",
+        "roof opening",
+        "roof folding"
+      ],
       "pop": 3
     },
     {
@@ -162,7 +345,18 @@
     {
       "id": "starter-cranking",
       "display": "Starter cranking",
-      "aliases": ["starter", "cranking", "starter motor"],
+      "aliases": [
+        "starter",
+        "cranking",
+        "starter motor",
+        "engine starting",
+        "starting",
+        "starting up",
+        "cranking engine",
+        "ignition",
+        "start up",
+        "car starting"
+      ],
       "pop": 3
     },
     {
@@ -174,7 +368,13 @@
     {
       "id": "road-noise",
       "display": "Road noise",
-      "aliases": ["tire noise", "tire roar"],
+      "aliases": [
+        "tire noise",
+        "tire roar",
+        "tyre noise",
+        "road",
+        "highway noise"
+      ],
       "pop": 3
     },
     {
@@ -211,7 +411,13 @@
     {
       "id": "ac-compressor-click",
       "display": "AC compressor click",
-      "aliases": ["AC click", "compressor click"],
+      "aliases": [
+        "AC click",
+        "compressor click",
+        "AC",
+        "air conditioning",
+        "AC compressor"
+      ],
       "pop": 4
     },
     {
@@ -223,13 +429,783 @@
     {
       "id": "window-motor",
       "display": "Window motor",
-      "aliases": ["power window motor", "power windows"],
+      "aliases": [
+        "power window motor",
+        "power windows",
+        "windows",
+        "windows going down",
+        "window going down",
+        "squeaky window"
+      ],
       "pop": 4
     },
     {
       "id": "soft-top-latch-click",
       "display": "Soft top latch click",
-      "aliases": ["top latch", "latch click"],
+      "aliases": [
+        "top latch",
+        "latch click",
+        "roof latch creak",
+        "roof latch",
+        "latch creak",
+        "top creaking"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "laughter",
+      "display": "Laughter",
+      "aliases": ["laughing", "giggling", "laugh", "giggles"],
+      "pop": 2
+    },
+    {
+      "id": "vroom",
+      "display": "Vroom",
+      "aliases": [
+        "vroom vroom",
+        "zoom zoom",
+        "zoom",
+        "brum brum",
+        "brap",
+        "brap brap",
+        "brrr",
+        "vroooom"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rumble",
+      "display": "Rumble",
+      "aliases": [
+        "rumbling",
+        "growl",
+        "growling",
+        "low rumble",
+        "purring",
+        "purr",
+        "roar",
+        "roaring",
+        "hum",
+        "humming"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "door-closing",
+      "display": "Door closing",
+      "aliases": [
+        "door slam",
+        "door shutting",
+        "door slamming",
+        "doors",
+        "door",
+        "car door"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "shifting-gears",
+      "display": "Shifting gears",
+      "aliases": [
+        "shifter",
+        "gear shift",
+        "gear change",
+        "shifting",
+        "shifter click",
+        "snick",
+        "gears",
+        "changing gears"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "screaming",
+      "display": "Screaming",
+      "aliases": [
+        "scream",
+        "screams",
+        "yelling",
+        "shouting",
+        "passenger screaming"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "birds-chirping",
+      "display": "Birds chirping",
+      "aliases": ["birds", "birdsong", "nature", "seagulls"],
+      "pop": 2
+    },
+    {
+      "id": "grinding-gears",
+      "display": "Grinding gears",
+      "aliases": [
+        "grinding",
+        "gear grind",
+        "gears grinding",
+        "missed shift",
+        "crunching gears",
+        "grind"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "singing",
+      "display": "Singing",
+      "aliases": ["singing along", "karaoke"],
+      "pop": 3
+    },
+    {
+      "id": "talking",
+      "display": "Talking",
+      "aliases": [
+        "conversation",
+        "passenger talking",
+        "people talking",
+        "voices",
+        "chatter"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cheering",
+      "display": "Cheering",
+      "aliases": ["woo", "woohoo", "whoo", "wheee", "whee", "wooo", "yahoo"],
+      "pop": 3
+    },
+    {
+      "id": "other-cars-honking",
+      "display": "Other cars honking",
+      "aliases": ["traffic", "traffic noise", "other cars", "passing cars"],
+      "pop": 3
+    },
+    {
+      "id": "trucks-passing",
+      "display": "Trucks passing",
+      "aliases": [
+        "semi trucks",
+        "truck",
+        "trucks",
+        "semi truck",
+        "big trucks",
+        "air horn"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sirens",
+      "display": "Sirens",
+      "aliases": ["police siren", "siren", "police", "ambulance"],
+      "pop": 3
+    },
+    {
+      "id": "compliments",
+      "display": "Compliments",
+      "aliases": [
+        "nice car",
+        "cool car",
+        "people saying nice car",
+        "people asking about the car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clunk",
+      "display": "Clunk",
+      "aliases": [
+        "suspension clunk",
+        "clunking",
+        "clunks",
+        "suspension noise",
+        "suspension",
+        "knock over bumps",
+        "thud"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "engine-knock",
+      "display": "Engine knock",
+      "aliases": [
+        "knocking",
+        "knock",
+        "rod knock",
+        "ping",
+        "pinging",
+        "rod bearing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "scraping",
+      "display": "Scraping",
+      "aliases": [
+        "scrape",
+        "bottoming out",
+        "front lip scraping",
+        "scraping over speed bumps",
+        "scraping noise"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "supercharger-whine",
+      "display": "Supercharger whine",
+      "aliases": ["supercharger", "blower whine"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearing-hum",
+      "display": "Wheel bearing hum",
+      "aliases": ["wheel bearing", "bearing noise", "bearing"],
+      "pop": 3
+    },
+    {
+      "id": "exhaust-leak",
+      "display": "Exhaust leak",
+      "aliases": ["exhaust leak tick", "puffing", "hole in the exhaust"],
+      "pop": 3
+    },
+    {
+      "id": "vibration",
+      "display": "Vibration",
+      "aliases": ["buzz", "buzzing", "vibrating", "vibrations"],
+      "pop": 3
+    },
+    {
+      "id": "hiss",
+      "display": "Hiss",
+      "aliases": ["hissing", "vacuum leak", "air leak", "leak"],
+      "pop": 3
+    },
+    {
+      "id": "whine",
+      "display": "Whine",
+      "aliases": ["whining", "whirring", "whir", "whirr"],
+      "pop": 3
+    },
+    {
+      "id": "backing-up-beep",
+      "display": "Backing-up beep",
+      "aliases": [
+        "reverse beep",
+        "parking sensors",
+        "backup beeper",
+        "reverse"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lane-departure-warning",
+      "display": "Lane departure warning",
+      "aliases": [
+        "lane assist beep",
+        "blind spot beep",
+        "warning beep",
+        "safety alerts",
+        "alert"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "car-alarm",
+      "display": "Car alarm",
+      "aliases": [
+        "alarm",
+        "alarm chirp",
+        "lock beep",
+        "lock chirp",
+        "locking doors",
+        "car locking"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "windshield-wipers",
+      "display": "Windshield wipers",
+      "aliases": ["wipers", "wiper", "wiper squeak", "wiper blades"],
+      "pop": 3
+    },
+    {
+      "id": "burnout",
+      "display": "Burnout",
+      "aliases": [
+        "tires spinning",
+        "wheelspin",
+        "donuts",
+        "peeling out",
+        "drifting"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clicking-cv-joint",
+      "display": "Clicking CV joint",
+      "aliases": ["CV joint", "CV axle click", "axle click", "axle"],
+      "pop": 3
+    },
+    {
+      "id": "swearing",
+      "display": "Swearing",
+      "aliases": ["cursing", "cussing"],
+      "pop": 3
+    },
+    {
+      "id": "heater-blower",
+      "display": "Heater blower",
+      "aliases": [
+        "blower motor",
+        "heater",
+        "heater fan",
+        "AC blower",
+        "vents",
+        "blower fan",
+        "air vents"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "misfire",
+      "display": "Misfire",
+      "aliases": [
+        "sputtering",
+        "stuttering",
+        "rough idle",
+        "sputter",
+        "misfiring"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stalling",
+      "display": "Stalling",
+      "aliases": ["stall", "engine stalling"],
+      "pop": 3
+    },
+    {
+      "id": "idle",
+      "display": "Idle",
+      "aliases": ["idling", "engine idling", "engine idle"],
+      "pop": 3
+    },
+    {
+      "id": "zipper",
+      "display": "Zipper",
+      "aliases": ["rear window zipper", "unzipping"],
+      "pop": 3
+    },
+    {
+      "id": "water-dripping",
+      "display": "Water dripping",
+      "aliases": [
+        "dripping",
+        "leaking",
+        "drip",
+        "water sloshing",
+        "sloshing",
+        "water in the doors",
+        "drips"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dead-battery-click",
+      "display": "Dead battery click",
+      "aliases": [
+        "clicking starter",
+        "dead battery",
+        "no start click",
+        "battery",
+        "battery dying"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "timing-chain-rattle",
+      "display": "Timing chain rattle",
+      "aliases": ["timing chain", "timing belt", "chain rattle", "chain"],
+      "pop": 4
+    },
+    {
+      "id": "valve-tick",
+      "display": "Valve tick",
+      "aliases": [
+        "injector tick",
+        "injectors",
+        "valves",
+        "valve noise",
+        "valvetrain"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rotary-brap",
+      "display": "Rotary brap",
+      "aliases": ["rotary", "rotary engine"],
+      "pop": 4,
+      "note": "an engine swap sound"
+    },
+    {
+      "id": "v8-rumble",
+      "display": "V8 rumble",
+      "aliases": ["V8", "LS swap", "V8 swap"],
+      "pop": 4
+    },
+    {
+      "id": "straight-pipe",
+      "display": "Straight pipe",
+      "aliases": ["straight piped", "open header", "no muffler", "no exhaust"],
+      "pop": 4
+    },
+    {
+      "id": "bouncing-change",
+      "display": "Bouncing change",
+      "aliases": [
+        "coins",
+        "coins rattling",
+        "change",
+        "loose change",
+        "keys jingling",
+        "keys"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "glove-box-rattle",
+      "display": "Glove box rattle",
+      "aliases": ["glove box", "glovebox"],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-rattle",
+      "display": "Hardtop rattle",
+      "aliases": ["hardtop", "hardtop squeak"],
+      "pop": 4
+    },
+    {
+      "id": "roll-bar-rattle",
+      "display": "Roll bar rattle",
+      "aliases": ["roll bar"],
+      "pop": 4
+    },
+    {
+      "id": "trunk-closing",
+      "display": "Trunk closing",
+      "aliases": ["trunk", "trunk lid", "trunk slam", "boot closing"],
+      "pop": 4
+    },
+    {
+      "id": "hood-closing",
+      "display": "Hood closing",
+      "aliases": ["hood", "hood slam", "bonnet"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-hanger-knock",
+      "display": "Exhaust hanger knock",
+      "aliases": ["exhaust banging", "exhaust hanger"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-whine",
+      "display": "Power steering whine",
+      "aliases": ["power steering", "power steering pump", "steering"],
+      "pop": 4
+    },
+    {
+      "id": "parking-brake-click",
+      "display": "Parking brake click",
+      "aliases": [
+        "handbrake",
+        "hand brake",
+        "parking brake",
+        "e-brake",
+        "emergency brake",
+        "ratchet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutch-pedal-squeak",
+      "display": "Clutch pedal squeak",
+      "aliases": [
+        "clutch",
+        "clutch squeak",
+        "pedal squeak",
+        "squeaky clutch",
+        "pedal"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "throw-out-bearing-noise",
+      "display": "Throw-out bearing noise",
+      "aliases": ["release bearing", "throwout bearing"],
+      "pop": 4
+    },
+    {
+      "id": "seat-creak",
+      "display": "Seat creak",
+      "aliases": [
+        "seats",
+        "seat",
+        "squeaky seat",
+        "leather squeak",
+        "seats squeaking"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tire-thump",
+      "display": "Tire thump",
+      "aliases": [
+        "thumping",
+        "thump",
+        "thump thump",
+        "flat spot",
+        "flat tire",
+        "tyre thump"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "abs-buzz",
+      "display": "ABS buzz",
+      "aliases": ["ABS", "ABS pump"],
+      "pop": 4
+    },
+    {
+      "id": "rocks-hitting-the-car",
+      "display": "Rocks hitting the car",
+      "aliases": [
+        "gravel",
+        "rock hitting windshield",
+        "gravel pinging",
+        "pebbles",
+        "rocks"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bugs-hitting-the-windshield",
+      "display": "Bugs hitting the windshield",
+      "aliases": ["bugs", "bug splat", "insects", "crickets", "bees"],
+      "pop": 4
+    },
+    {
+      "id": "radio-static",
+      "display": "Radio static",
+      "aliases": ["static", "AM radio", "FM radio"],
+      "pop": 4
+    },
+    {
+      "id": "subwoofer",
+      "display": "Subwoofer",
+      "aliases": ["bass", "sub", "bass thumping"],
+      "pop": 4
+    },
+    {
+      "id": "cassette-tape",
+      "display": "Cassette tape",
+      "aliases": [
+        "cassette",
+        "tape deck",
+        "tape player",
+        "CD skipping",
+        "CD player",
+        "CD"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "navigation-voice",
+      "display": "Navigation voice",
+      "aliases": ["GPS", "navigation", "Google Maps", "maps voice", "siri"],
+      "pop": 4
+    },
+    {
+      "id": "phone-call",
+      "display": "Phone call",
+      "aliases": ["phone", "phone ringing", "bluetooth", "bluetooth beep"],
+      "pop": 4
+    },
+    {
+      "id": "podcast",
+      "display": "Podcast",
+      "aliases": ["audiobook", "podcasts"],
+      "pop": 4
+    },
+    {
+      "id": "heel-toe-blip",
+      "display": "Heel-toe blip",
+      "aliases": [
+        "downshift",
+        "rev match",
+        "throttle blip",
+        "blip",
+        "rev matching",
+        "downshifting"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutch-dump",
+      "display": "Clutch dump",
+      "aliases": ["tire chirp", "chirp", "chirping tires", "chirping"],
+      "pop": 4
+    },
+    {
+      "id": "hydroplaning-splash",
+      "display": "Hydroplaning splash",
+      "aliases": ["splashing", "splash", "puddle splash", "puddles"],
+      "pop": 4
+    },
+    {
+      "id": "thunder",
+      "display": "Thunder",
+      "aliases": ["storm", "lightning"],
+      "pop": 4
+    },
+    {
+      "id": "ocean-waves",
+      "display": "Ocean waves",
+      "aliases": ["waves", "ocean", "sea", "beach"],
+      "pop": 4
+    },
+    {
+      "id": "dog-barking",
+      "display": "Dog barking",
+      "aliases": ["dog", "barking", "dogs"],
+      "pop": 4
+    },
+    {
+      "id": "kids-pointing",
+      "display": "Kids pointing",
+      "aliases": ["kids yelling", "kids", "children"],
+      "pop": 4
+    },
+    {
+      "id": "hot-metal-ticking",
+      "display": "Hot metal ticking",
+      "aliases": [
+        "engine cooling down",
+        "cooling engine",
+        "ticking after shutoff",
+        "exhaust cooling"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-boiling-over",
+      "display": "Radiator boiling over",
+      "aliases": [
+        "overheating",
+        "boiling",
+        "steam",
+        "bubbling",
+        "gurgling coolant"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "gas-cap-click",
+      "display": "Gas cap click",
+      "aliases": ["fuel door", "gas cap", "fuel filler door"],
+      "pop": 4
+    },
+    {
+      "id": "paper-blowing-around",
+      "display": "Paper blowing around",
+      "aliases": ["papers flying", "trash blowing", "napkins flying"],
+      "pop": 4
+    },
+    {
+      "id": "hat-flying-off",
+      "display": "Hat flying off",
+      "aliases": ["hat"],
+      "pop": 4
+    },
+    {
+      "id": "silence",
+      "display": "Silence",
+      "aliases": ["nothing", "quiet", "peace and quiet"],
+      "pop": 4
+    },
+    {
+      "id": "sigh-of-joy",
+      "display": "Sigh of joy",
+      "aliases": ["happy sigh", "sigh", "ahh"],
+      "pop": 4
+    },
+    {
+      "id": "crying",
+      "display": "Crying",
+      "aliases": ["tears", "sobbing"],
+      "pop": 4
+    },
+    {
+      "id": "crash",
+      "display": "Crash",
+      "aliases": ["crunch", "smash", "breaking glass"],
+      "pop": 4
+    },
+    {
+      "id": "metal-on-metal",
+      "display": "Metal on metal",
+      "aliases": [
+        "scraping metal",
+        "metal grinding",
+        "worn brake pads",
+        "brake pads grinding",
+        "metal scraping"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "relay-click",
+      "display": "Relay click",
+      "aliases": ["relay clicking", "relay"],
+      "pop": 4
+    },
+    {
+      "id": "push-button-start",
+      "display": "Push button start",
+      "aliases": ["start button"],
+      "pop": 4
+    },
+    {
+      "id": "differential-clunk",
+      "display": "Differential clunk",
+      "aliases": ["diff clunk", "diff", "differential"],
+      "pop": 4
+    },
+    {
+      "id": "wastegate",
+      "display": "Wastegate",
+      "aliases": ["wastegate flutter", "wastegate chatter"],
+      "pop": 4
+    },
+    {
+      "id": "antilag",
+      "display": "Antilag",
+      "aliases": ["anti lag", "two step", "2-step", "launch control"],
+      "pop": 4
+    },
+    {
+      "id": "straight-cut-gears",
+      "display": "Straight-cut gears",
+      "aliases": ["dog box", "sequential"],
+      "pop": 4
+    },
+    {
+      "id": "cup-holder-rattle",
+      "display": "Cup holder rattle",
+      "aliases": [
+        "cup holder",
+        "cupholder",
+        "drink rattling",
+        "water bottle rolling"
+      ],
       "pop": 4
     }
   ]

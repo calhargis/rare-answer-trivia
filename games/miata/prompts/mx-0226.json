@@ -1,0 +1,1625 @@
+{
+  "id": "mx-0226",
+  "text": "Name something you'd see on a scenic drive in a Miata",
+  "tags": ["scenery", "everyday"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "mountains",
+      "display": "Mountains",
+      "aliases": [
+        "mountain",
+        "mountain range",
+        "mountain views",
+        "snowy mountains",
+        "peaks",
+        "mountain peaks",
+        "snow capped mountains",
+        "snowy peaks",
+        "mountaintop",
+        "mountain top"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "trees",
+      "display": "Trees",
+      "aliases": [
+        "tree",
+        "big trees",
+        "tall trees",
+        "pine trees",
+        "pines",
+        "evergreens"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "lake",
+      "display": "Lake",
+      "aliases": ["lakes", "mountain lake", "pond", "reservoir"],
+      "pop": 1
+    },
+    {
+      "id": "deer",
+      "display": "Deer",
+      "aliases": ["deers", "doe", "buck", "deer crossing the road"],
+      "pop": 1
+    },
+    {
+      "id": "ocean",
+      "display": "Ocean",
+      "aliases": [
+        "sea",
+        "coast",
+        "coastline",
+        "ocean view",
+        "ocean views",
+        "shoreline",
+        "waves",
+        "shore"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "cows",
+      "display": "Cows",
+      "aliases": ["cow", "cattle", "bulls", "bull", "herd of cows"],
+      "pop": 1
+    },
+    {
+      "id": "river",
+      "display": "River",
+      "aliases": ["rivers", "rapids"],
+      "pop": 2
+    },
+    {
+      "id": "waterfall",
+      "display": "Waterfall",
+      "aliases": ["waterfalls", "falls", "cascade"],
+      "pop": 2
+    },
+    {
+      "id": "beach",
+      "display": "Beach",
+      "aliases": ["beaches", "sand", "sandy beach"],
+      "pop": 2
+    },
+    {
+      "id": "forest",
+      "display": "Forest",
+      "aliases": ["forests", "woods", "woodland", "rainforest"],
+      "pop": 2
+    },
+    {
+      "id": "sunset",
+      "display": "Sunset",
+      "aliases": ["sun set", "golden hour", "sundown", "setting sun"],
+      "pop": 2
+    },
+    {
+      "id": "birds",
+      "display": "Birds",
+      "aliases": ["bird", "flock of birds"],
+      "pop": 2
+    },
+    {
+      "id": "scenic-overlook",
+      "display": "Scenic overlook",
+      "aliases": [
+        "overlook",
+        "lookout",
+        "lookout point",
+        "viewpoint",
+        "vista",
+        "view",
+        "pull off",
+        "scenic view",
+        "views",
+        "vista point",
+        "nice view",
+        "panoramic view"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "horses",
+      "display": "Horses",
+      "aliases": ["horse", "wild horses", "ponies"],
+      "pop": 2
+    },
+    {
+      "id": "motorcycles",
+      "display": "Motorcycles",
+      "aliases": [
+        "motorcycle",
+        "bikers",
+        "motorcyclist",
+        "Harley",
+        "Harleys",
+        "motorbikes",
+        "motorcycle club",
+        "biker gang"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "flowers",
+      "display": "Flowers",
+      "aliases": [
+        "flower",
+        "wildflowers",
+        "wild flowers",
+        "field of flowers",
+        "poppies",
+        "lavender"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hills",
+      "display": "Hills",
+      "aliases": ["hill", "rolling hills", "hillside", "foothills"],
+      "pop": 2
+    },
+    {
+      "id": "curves",
+      "display": "Curves",
+      "aliases": [
+        "curvy road",
+        "twisty road",
+        "winding road",
+        "curvy roads",
+        "bends",
+        "twisties",
+        "switchbacks",
+        "hairpin turns",
+        "hairpins",
+        "corners",
+        "turns",
+        "hairpin"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "other-miatas",
+      "display": "Other Miatas",
+      "aliases": ["another Miata", "Miata", "Miatas", "a Miata waving"],
+      "pop": 2
+    },
+    {
+      "id": "cyclists",
+      "display": "Cyclists",
+      "aliases": [
+        "bicycles",
+        "bicyclist",
+        "bikes",
+        "bike",
+        "bicyclists",
+        "people on bikes",
+        "spandex",
+        "lycra"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "barn",
+      "display": "Barn",
+      "aliases": ["barns", "old barn", "red barn", "barn quilt"],
+      "pop": 2
+    },
+    {
+      "id": "farm",
+      "display": "Farm",
+      "aliases": ["farms", "farmhouse", "farmland", "ranch", "farmer"],
+      "pop": 2
+    },
+    {
+      "id": "bridge",
+      "display": "Bridge",
+      "aliases": ["bridges", "old bridge", "stone bridge", "suspension bridge"],
+      "pop": 2
+    },
+    {
+      "id": "fall-leaves",
+      "display": "Fall leaves",
+      "aliases": [
+        "fall colors",
+        "autumn leaves",
+        "leaves",
+        "foliage",
+        "fall foliage",
+        "changing leaves",
+        "leaf",
+        "autumn colors",
+        "pretty leaves",
+        "leaves changing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hikers",
+      "display": "Hikers",
+      "aliases": [
+        "hiker",
+        "people hiking",
+        "hiking trail",
+        "trail",
+        "trailhead",
+        "backpackers"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cliffs",
+      "display": "Cliffs",
+      "aliases": ["cliff", "cliffside", "rocky cliffs", "bluffs", "drop off"],
+      "pop": 2
+    },
+    {
+      "id": "clouds",
+      "display": "Clouds",
+      "aliases": ["cloud", "fluffy clouds", "storm clouds"],
+      "pop": 2
+    },
+    {
+      "id": "blue-sky",
+      "display": "Blue sky",
+      "aliases": ["sky", "skies", "open sky", "big sky"],
+      "pop": 2
+    },
+    {
+      "id": "sun",
+      "display": "Sun",
+      "aliases": ["sunshine", "sunlight"],
+      "pop": 3
+    },
+    {
+      "id": "sunrise",
+      "display": "Sunrise",
+      "aliases": ["sun rise", "sunup", "dawn"],
+      "pop": 3
+    },
+    {
+      "id": "moon",
+      "display": "Moon",
+      "aliases": ["full moon", "moonlight"],
+      "pop": 3
+    },
+    {
+      "id": "stars",
+      "display": "Stars",
+      "aliases": ["night sky", "starry sky", "milky way", "shooting star"],
+      "pop": 3
+    },
+    {
+      "id": "rainbow",
+      "display": "Rainbow",
+      "aliases": ["double rainbow"],
+      "pop": 3
+    },
+    {
+      "id": "fog",
+      "display": "Fog",
+      "aliases": ["mist", "morning fog", "misty valley"],
+      "pop": 3
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": ["rain clouds"],
+      "pop": 3
+    },
+    {
+      "id": "snow",
+      "display": "Snow",
+      "aliases": ["snow caps", "snowbank"],
+      "pop": 3
+    },
+    {
+      "id": "valley",
+      "display": "Valley",
+      "aliases": ["valleys"],
+      "pop": 3
+    },
+    {
+      "id": "canyon",
+      "display": "Canyon",
+      "aliases": ["canyons", "gorge", "ravine", "grand canyon"],
+      "pop": 3
+    },
+    {
+      "id": "desert",
+      "display": "Desert",
+      "aliases": ["joshua tree", "tumbleweed"],
+      "pop": 3
+    },
+    {
+      "id": "rocks",
+      "display": "Rocks",
+      "aliases": [
+        "rock",
+        "boulders",
+        "boulder",
+        "rock formations",
+        "rock formation",
+        "red rocks",
+        "arches"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fields",
+      "display": "Fields",
+      "aliases": [
+        "field",
+        "wheat field",
+        "wheat",
+        "crops",
+        "open field",
+        "rice fields",
+        "pasture",
+        "pastures",
+        "soybeans"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "grass",
+      "display": "Grass",
+      "aliases": ["grassland", "green grass", "tall grass", "prairie"],
+      "pop": 3
+    },
+    {
+      "id": "hay-bales",
+      "display": "Hay bales",
+      "aliases": ["hay", "hay bale", "round bales", "haystack"],
+      "pop": 3
+    },
+    {
+      "id": "vineyard",
+      "display": "Vineyard",
+      "aliases": ["vineyards", "winery", "grapes", "wineries", "grapevines"],
+      "pop": 3
+    },
+    {
+      "id": "orchard",
+      "display": "Orchard",
+      "aliases": [
+        "apple orchard",
+        "apple trees",
+        "orange grove",
+        "fruit trees",
+        "pumpkin patch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tractor",
+      "display": "Tractor",
+      "aliases": ["tractors", "combine", "farm equipment", "slow tractor"],
+      "pop": 3
+    },
+    {
+      "id": "sheep",
+      "display": "Sheep",
+      "aliases": ["lambs", "lamb", "flock of sheep"],
+      "pop": 3
+    },
+    {
+      "id": "goats",
+      "display": "Goats",
+      "aliases": ["goat", "mountain goat", "mountain goats", "bighorn sheep"],
+      "pop": 3
+    },
+    {
+      "id": "bear",
+      "display": "Bear",
+      "aliases": ["bears", "black bear", "grizzly"],
+      "pop": 3
+    },
+    {
+      "id": "moose",
+      "display": "Moose",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fox",
+      "display": "Fox",
+      "aliases": ["foxes"],
+      "pop": 3
+    },
+    {
+      "id": "squirrel",
+      "display": "Squirrel",
+      "aliases": ["squirrels", "chipmunk", "chipmunks"],
+      "pop": 3
+    },
+    {
+      "id": "eagle",
+      "display": "Eagle",
+      "aliases": ["eagles", "bald eagle"],
+      "pop": 3
+    },
+    {
+      "id": "turkeys",
+      "display": "Turkeys",
+      "aliases": ["turkey", "wild turkey", "wild turkeys"],
+      "pop": 3
+    },
+    {
+      "id": "vultures",
+      "display": "Vultures",
+      "aliases": ["vulture", "buzzard", "buzzards", "crows", "crow", "ravens"],
+      "pop": 3
+    },
+    {
+      "id": "roadkill",
+      "display": "Roadkill",
+      "aliases": ["road kill", "dead deer"],
+      "pop": 3
+    },
+    {
+      "id": "dog",
+      "display": "Dog",
+      "aliases": ["dogs", "dog hanging out a window", "dog in a car"],
+      "pop": 3
+    },
+    {
+      "id": "rabbit",
+      "display": "Rabbit",
+      "aliases": ["rabbits", "bunny", "bunnies", "hare"],
+      "pop": 3
+    },
+    {
+      "id": "bison",
+      "display": "Bison",
+      "aliases": ["buffalo"],
+      "pop": 3
+    },
+    {
+      "id": "bugs",
+      "display": "Bugs",
+      "aliases": [
+        "bug",
+        "insects",
+        "bugs on the windshield",
+        "fireflies",
+        "dragonfly",
+        "ants",
+        "mosquitoes",
+        "mosquito",
+        "spider",
+        "grasshopper"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "snake",
+      "display": "Snake",
+      "aliases": ["snakes"],
+      "pop": 3
+    },
+    {
+      "id": "llamas",
+      "display": "Llamas",
+      "aliases": ["alpacas", "llama", "alpaca", "emu", "ostrich"],
+      "pop": 3
+    },
+    {
+      "id": "whales",
+      "display": "Whales",
+      "aliases": ["whale"],
+      "pop": 3
+    },
+    {
+      "id": "seagulls",
+      "display": "Seagulls",
+      "aliases": ["seagull", "gulls", "pelican", "pelicans", "heron"],
+      "pop": 3
+    },
+    {
+      "id": "wildlife",
+      "display": "Wildlife",
+      "aliases": ["animals", "wild animals", "critters"],
+      "pop": 3
+    },
+    {
+      "id": "rv",
+      "display": "RV",
+      "aliases": [
+        "RVs",
+        "motorhome",
+        "camper",
+        "campers",
+        "winnebago",
+        "slow RV",
+        "camper van",
+        "motor home",
+        "trailer",
+        "travel trailer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slow-driver",
+      "display": "Slow driver",
+      "aliases": [
+        "slow drivers",
+        "slow cars",
+        "slow car",
+        "Sunday driver",
+        "slowpoke",
+        "minivan"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "classic-cars",
+      "display": "Classic cars",
+      "aliases": [
+        "classic car",
+        "old cars",
+        "vintage cars",
+        "hot rod",
+        "hot rods",
+        "antique cars"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sports-cars",
+      "display": "Sports cars",
+      "aliases": [
+        "Porsche",
+        "Corvette",
+        "Ferrari",
+        "Mustang",
+        "exotic cars",
+        "supercars",
+        "sports car",
+        "Lamborghini",
+        "BMW"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "car-club",
+      "display": "Car club",
+      "aliases": [
+        "car clubs",
+        "car meet",
+        "group of cars",
+        "line of Miatas",
+        "Miata club"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "truck",
+      "display": "Truck",
+      "aliases": [
+        "trucks",
+        "semi truck",
+        "semi",
+        "logging truck",
+        "pickup truck",
+        "18 wheeler",
+        "big rig"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cars",
+      "display": "Cars",
+      "aliases": ["car", "other cars", "other drivers"],
+      "pop": 3
+    },
+    {
+      "id": "police-car",
+      "display": "Police car",
+      "aliases": [
+        "cop",
+        "cops",
+        "police",
+        "speed trap",
+        "state trooper",
+        "highway patrol",
+        "sheriff",
+        "police officer"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "road-signs",
+      "display": "Road signs",
+      "aliases": [
+        "sign",
+        "signs",
+        "road sign",
+        "speed limit sign",
+        "curve sign",
+        "street signs",
+        "yellow sign",
+        "winding road sign"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "deer-crossing-sign",
+      "display": "Deer crossing sign",
+      "aliases": ["deer sign", "wildlife crossing sign", "moose crossing sign"],
+      "pop": 3
+    },
+    {
+      "id": "billboard",
+      "display": "Billboard",
+      "aliases": ["billboards", "advertisement"],
+      "pop": 3
+    },
+    {
+      "id": "guardrail",
+      "display": "Guardrail",
+      "aliases": ["guard rail", "guardrails", "stone wall", "rock wall"],
+      "pop": 3
+    },
+    {
+      "id": "tunnel",
+      "display": "Tunnel",
+      "aliases": ["tunnels", "rock tunnel"],
+      "pop": 3
+    },
+    {
+      "id": "lighthouse",
+      "display": "Lighthouse",
+      "aliases": ["lighthouses", "light house"],
+      "pop": 3
+    },
+    {
+      "id": "boats",
+      "display": "Boats",
+      "aliases": [
+        "boat",
+        "sailboat",
+        "sailboats",
+        "ships",
+        "ship",
+        "fishing boat",
+        "yacht"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "surfers",
+      "display": "Surfers",
+      "aliases": ["surfer", "surfboard", "swimmers", "people swimming"],
+      "pop": 3
+    },
+    {
+      "id": "fishermen",
+      "display": "Fishermen",
+      "aliases": ["fisherman", "people fishing", "fishing", "fly fishing"],
+      "pop": 3
+    },
+    {
+      "id": "small-town",
+      "display": "Small town",
+      "aliases": [
+        "town",
+        "little town",
+        "small towns",
+        "village",
+        "main street"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "church",
+      "display": "Church",
+      "aliases": ["churches", "country church", "steeple", "chapel"],
+      "pop": 3
+    },
+    {
+      "id": "cabin",
+      "display": "Cabin",
+      "aliases": ["cabins", "log cabin", "cottage", "cottages"],
+      "pop": 3
+    },
+    {
+      "id": "diner",
+      "display": "Diner",
+      "aliases": [
+        "cafe",
+        "roadside diner",
+        "coffee shop",
+        "burger joint",
+        "ice cream shop",
+        "ice cream stand",
+        "bbq joint"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gas-station",
+      "display": "Gas station",
+      "aliases": ["gas stations", "old gas station", "gas pump"],
+      "pop": 3
+    },
+    {
+      "id": "farm-stand",
+      "display": "Farm stand",
+      "aliases": [
+        "fruit stand",
+        "farmers market",
+        "roadside stand",
+        "produce stand",
+        "lemonade stand",
+        "honey stand",
+        "farm shop"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "picnic-area",
+      "display": "Picnic area",
+      "aliases": [
+        "picnic",
+        "picnic table",
+        "picnic tables",
+        "people having a picnic",
+        "rest stop",
+        "rest area"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "campground",
+      "display": "Campground",
+      "aliases": [
+        "camp site",
+        "campsite",
+        "tents",
+        "tent",
+        "campers camping",
+        "campfire"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "park",
+      "display": "Park",
+      "aliases": [
+        "national park",
+        "state park",
+        "park ranger",
+        "ranger",
+        "ranger station"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tourists",
+      "display": "Tourists",
+      "aliases": [
+        "people taking pictures",
+        "photographers",
+        "photographer",
+        "people taking photos",
+        "people",
+        "tourist",
+        "families",
+        "selfie",
+        "pedestrians",
+        "kids",
+        "children",
+        "friends"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "windmill",
+      "display": "Windmill",
+      "aliases": ["windmills", "wind turbine", "wind turbines", "wind farm"],
+      "pop": 3
+    },
+    {
+      "id": "covered-bridge",
+      "display": "Covered bridge",
+      "aliases": ["covered bridges"],
+      "pop": 3
+    },
+    {
+      "id": "train",
+      "display": "Train",
+      "aliases": [
+        "trains",
+        "train tracks",
+        "railroad",
+        "railroad tracks",
+        "railroad crossing",
+        "steam train"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hot-air-balloon",
+      "display": "Hot air balloon",
+      "aliases": ["hot air balloons", "balloon", "balloons"],
+      "pop": 3
+    },
+    {
+      "id": "airplane",
+      "display": "Airplane",
+      "aliases": [
+        "plane",
+        "airplanes",
+        "planes",
+        "helicopter",
+        "jet",
+        "glider",
+        "hang glider",
+        "paraglider"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pothole",
+      "display": "Pothole",
+      "aliases": [
+        "potholes",
+        "cracks",
+        "gravel",
+        "gravel road",
+        "dirt road",
+        "cattle guard",
+        "debris"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "construction",
+      "display": "Construction",
+      "aliases": [
+        "road work",
+        "road construction",
+        "orange cones",
+        "cones",
+        "construction workers",
+        "flagger",
+        "road crew",
+        "flagman",
+        "road closed sign",
+        "detour"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "islands",
+      "display": "Islands",
+      "aliases": ["island", "bay", "cove", "harbor", "marina", "inlet"],
+      "pop": 3
+    },
+    {
+      "id": "dam",
+      "display": "Dam",
+      "aliases": ["dams", "hydroelectric dam"],
+      "pop": 3
+    },
+    {
+      "id": "palm-trees",
+      "display": "Palm trees",
+      "aliases": ["palm tree", "palms"],
+      "pop": 3
+    },
+    {
+      "id": "open-road",
+      "display": "Open road",
+      "aliases": [
+        "road",
+        "empty road",
+        "long road",
+        "highway",
+        "asphalt",
+        "double yellow line",
+        "yellow lines",
+        "back road"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "runners",
+      "display": "Runners",
+      "aliases": ["joggers", "jogger", "runner", "people walking", "walkers"],
+      "pop": 3
+    },
+    {
+      "id": "glacier",
+      "display": "Glacier",
+      "aliases": ["glaciers", "ice", "icebergs"],
+      "pop": 3
+    },
+    {
+      "id": "volcano",
+      "display": "Volcano",
+      "aliases": ["volcanoes", "lava", "hot springs", "geyser"],
+      "pop": 3
+    },
+    {
+      "id": "city-skyline",
+      "display": "City skyline",
+      "aliases": ["skyline", "city lights", "city", "skyscrapers"],
+      "pop": 3
+    },
+    {
+      "id": "historic-marker",
+      "display": "Historic marker",
+      "aliases": [
+        "historical marker",
+        "plaque",
+        "monument",
+        "memorial",
+        "landmark",
+        "battlefield"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "castle",
+      "display": "Castle",
+      "aliases": [
+        "castles",
+        "ruins",
+        "old ruins",
+        "fort",
+        "abandoned building",
+        "abandoned house",
+        "abandoned barn"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cemetery",
+      "display": "Cemetery",
+      "aliases": ["graveyard", "old cemetery", "roadside cross"],
+      "pop": 4
+    },
+    {
+      "id": "silo",
+      "display": "Silo",
+      "aliases": ["silos", "grain silo", "water tower", "grain elevator"],
+      "pop": 4
+    },
+    {
+      "id": "fence",
+      "display": "Fence",
+      "aliases": [
+        "fences",
+        "wooden fence",
+        "barbed wire fence",
+        "white fence",
+        "gate"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mailbox",
+      "display": "Mailbox",
+      "aliases": ["mailboxes", "row of mailboxes"],
+      "pop": 4
+    },
+    {
+      "id": "power-lines",
+      "display": "Power lines",
+      "aliases": [
+        "telephone poles",
+        "telephone pole",
+        "power line",
+        "cell tower",
+        "utility poles"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "scarecrow",
+      "display": "Scarecrow",
+      "aliases": ["scarecrows"],
+      "pop": 4
+    },
+    {
+      "id": "worlds-largest-ball-of-twine",
+      "display": "World's largest ball of twine",
+      "aliases": [
+        "giant statue",
+        "roadside attraction",
+        "roadside attractions",
+        "tourist trap",
+        "giant dinosaur",
+        "muffler man"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "antique-shop",
+      "display": "Antique shop",
+      "aliases": [
+        "antique store",
+        "gift shop",
+        "general store",
+        "country store",
+        "souvenir shop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "motel",
+      "display": "Motel",
+      "aliases": [
+        "motels",
+        "hotel",
+        "old motel",
+        "inn",
+        "bed and breakfast",
+        "lodge"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ski-lift",
+      "display": "Ski lift",
+      "aliases": ["ski resort", "ski slopes", "gondola", "chairlift"],
+      "pop": 4
+    },
+    {
+      "id": "golf-course",
+      "display": "Golf course",
+      "aliases": ["golfers", "golf carts", "golf cart"],
+      "pop": 4
+    },
+    {
+      "id": "ferry",
+      "display": "Ferry",
+      "aliases": ["ferries", "ferry boat"],
+      "pop": 4
+    },
+    {
+      "id": "chickens",
+      "display": "Chickens",
+      "aliases": ["chicken", "rooster", "roosters", "pheasant", "quail"],
+      "pop": 4
+    },
+    {
+      "id": "amish-buggy",
+      "display": "Amish buggy",
+      "aliases": ["horse and buggy", "horse drawn carriage", "amish"],
+      "pop": 4
+    },
+    {
+      "id": "kids-waving",
+      "display": "Kids waving",
+      "aliases": [
+        "people waving",
+        "kid waving",
+        "someone waving",
+        "wave",
+        "waving"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rock-climbers",
+      "display": "Rock climbers",
+      "aliases": ["climbers", "rock climber", "climber"],
+      "pop": 4
+    },
+    {
+      "id": "marsh",
+      "display": "Marsh",
+      "aliases": ["swamp", "wetlands", "bog", "mangroves"],
+      "pop": 4
+    },
+    {
+      "id": "moss",
+      "display": "Moss",
+      "aliases": ["ferns", "fern", "bushes", "shrubs", "ivy", "spanish moss"],
+      "pop": 4
+    },
+    {
+      "id": "shadows",
+      "display": "Shadows",
+      "aliases": [
+        "sun rays",
+        "sunbeams",
+        "light through the trees",
+        "tree tunnel",
+        "canopy of trees",
+        "tree canopy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "reflection-on-the-water",
+      "display": "Reflection on the water",
+      "aliases": [
+        "reflection",
+        "reflections",
+        "lily pads",
+        "sparkling water",
+        "water"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "runaway-truck-ramp",
+      "display": "Runaway truck ramp",
+      "aliases": ["truck ramp", "emergency ramp"],
+      "pop": 4
+    },
+    {
+      "id": "mile-marker",
+      "display": "Mile marker",
+      "aliases": [
+        "mile markers",
+        "elevation sign",
+        "summit sign",
+        "welcome sign",
+        "state line sign",
+        "state line"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "broken-down-car",
+      "display": "Broken down car",
+      "aliases": [
+        "broken down cars",
+        "breakdown",
+        "car on the side of the road",
+        "overheated car",
+        "tow truck",
+        "car accident",
+        "crash"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "school-bus",
+      "display": "School bus",
+      "aliases": ["bus", "tour bus", "buses", "tour buses"],
+      "pop": 4
+    },
+    {
+      "id": "flag",
+      "display": "Flag",
+      "aliases": ["flags", "american flag"],
+      "pop": 4
+    },
+    {
+      "id": "mural",
+      "display": "Mural",
+      "aliases": ["murals", "graffiti", "art"],
+      "pop": 4
+    },
+    {
+      "id": "drone",
+      "display": "Drone",
+      "aliases": ["drones", "kite", "kites"],
+      "pop": 4
+    },
+    {
+      "id": "drive-in-theater",
+      "display": "Drive-in theater",
+      "aliases": ["drive in", "drive-in", "drive in movie"],
+      "pop": 4
+    },
+    {
+      "id": "christmas-tree-farm",
+      "display": "Christmas tree farm",
+      "aliases": ["tree farm"],
+      "pop": 4
+    },
+    {
+      "id": "toll-booth",
+      "display": "Toll booth",
+      "aliases": ["toll", "park entrance", "entrance station", "gatehouse"],
+      "pop": 4
+    },
+    {
+      "id": "burned-trees",
+      "display": "Burned trees",
+      "aliases": [
+        "burn area",
+        "burnt trees",
+        "fallen tree",
+        "downed tree",
+        "tree stump",
+        "stumps",
+        "logs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "beehives",
+      "display": "Beehives",
+      "aliases": ["bee hives", "bee boxes", "bird nest", "nest"],
+      "pop": 4
+    },
+    {
+      "id": "hitchhiker",
+      "display": "Hitchhiker",
+      "aliases": ["hitchhikers", "hitch hiker"],
+      "pop": 4
+    },
+    {
+      "id": "bigfoot",
+      "display": "Bigfoot",
+      "aliases": ["sasquatch", "UFO"],
+      "pop": 4
+    },
+    {
+      "id": "wedding",
+      "display": "Wedding",
+      "aliases": ["bride", "wedding photos", "couple kissing"],
+      "pop": 4
+    },
+    {
+      "id": "speed-camera",
+      "display": "Speed camera",
+      "aliases": ["traffic camera", "camera"],
+      "pop": 4
+    },
+    {
+      "id": "litter",
+      "display": "Litter",
+      "aliases": ["trash", "garbage", "shoe", "beer cans"],
+      "pop": 4
+    },
+    {
+      "id": "my-smile",
+      "display": "My smile",
+      "aliases": [
+        "happiness",
+        "smiling driver",
+        "my reflection",
+        "my hair blowing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cornfield-maze",
+      "display": "Cornfield maze",
+      "aliases": ["corn maze"],
+      "pop": 4
+    },
+    {
+      "id": "coyote",
+      "display": "Coyote",
+      "aliases": ["coyotes"],
+      "pop": 3
+    },
+    {
+      "id": "wolf",
+      "display": "Wolf",
+      "aliases": ["wolves"],
+      "pop": 4
+    },
+    {
+      "id": "turtle",
+      "display": "Turtle",
+      "aliases": ["turtles", "tortoise"],
+      "pop": 4
+    },
+    {
+      "id": "lizard",
+      "display": "Lizard",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "geese",
+      "display": "Geese",
+      "aliases": ["goose", "canada geese"],
+      "pop": 3
+    },
+    {
+      "id": "ducks",
+      "display": "Ducks",
+      "aliases": ["duck"],
+      "pop": 3
+    },
+    {
+      "id": "elk",
+      "display": "Elk",
+      "aliases": ["elks"],
+      "pop": 3
+    },
+    {
+      "id": "butterflies",
+      "display": "Butterflies",
+      "aliases": ["butterfly"],
+      "pop": 4
+    },
+    {
+      "id": "bees",
+      "display": "Bees",
+      "aliases": ["bee"],
+      "pop": 4
+    },
+    {
+      "id": "dolphins",
+      "display": "Dolphins",
+      "aliases": ["dolphin"],
+      "pop": 4
+    },
+    {
+      "id": "skunk",
+      "display": "Skunk",
+      "aliases": ["dead skunk"],
+      "pop": 4
+    },
+    {
+      "id": "pigs",
+      "display": "Pigs",
+      "aliases": ["pig", "wild hog"],
+      "pop": 4
+    },
+    {
+      "id": "peacock",
+      "display": "Peacock",
+      "aliases": ["peacocks"],
+      "pop": 4
+    },
+    {
+      "id": "donkey",
+      "display": "Donkey",
+      "aliases": ["donkeys", "mule"],
+      "pop": 4
+    },
+    {
+      "id": "kayaks",
+      "display": "Kayaks",
+      "aliases": ["kayaker", "canoe"],
+      "pop": 4
+    },
+    {
+      "id": "creek",
+      "display": "Creek",
+      "aliases": ["stream", "brook"],
+      "pop": 3
+    },
+    {
+      "id": "pier",
+      "display": "Pier",
+      "aliases": ["fishing pier", "dock"],
+      "pop": 4
+    },
+    {
+      "id": "ghost-town",
+      "display": "Ghost town",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "alligator",
+      "display": "Alligator",
+      "aliases": ["gator"],
+      "pop": 4
+    },
+    {
+      "id": "redwoods",
+      "display": "Redwoods",
+      "aliases": ["redwood forest", "sequoias"],
+      "pop": 3
+    },
+    {
+      "id": "cactus",
+      "display": "Cactus",
+      "aliases": ["cacti", "saguaro"],
+      "pop": 3
+    },
+    {
+      "id": "sand-dunes",
+      "display": "Sand dunes",
+      "aliases": ["dunes"],
+      "pop": 4
+    },
+    {
+      "id": "sunflowers",
+      "display": "Sunflowers",
+      "aliases": ["sunflower"],
+      "pop": 4
+    },
+    {
+      "id": "corn-field",
+      "display": "Corn field",
+      "aliases": ["corn fields", "corn"],
+      "pop": 3
+    },
+    {
+      "id": "traffic",
+      "display": "Traffic",
+      "aliases": ["traffic jam", "stuck in traffic"],
+      "pop": 3
+    },
+    {
+      "id": "thunderstorm",
+      "display": "Thunderstorm",
+      "aliases": ["storm", "lightning"],
+      "pop": 3
+    },
+    {
+      "id": "seals",
+      "display": "Seals",
+      "aliases": ["sea lions"],
+      "pop": 4
+    },
+    {
+      "id": "statue",
+      "display": "Statue",
+      "aliases": ["sculpture"],
+      "pop": 4
+    },
+    {
+      "id": "restaurant",
+      "display": "Restaurant",
+      "aliases": ["restaurants"],
+      "pop": 3
+    },
+    {
+      "id": "falling-rocks",
+      "display": "Falling rocks",
+      "aliases": ["rockslide", "falling rocks sign"],
+      "pop": 4
+    },
+    {
+      "id": "convertibles",
+      "display": "Convertibles",
+      "aliases": ["convertible", "other convertibles"],
+      "pop": 3
+    },
+    {
+      "id": "houses",
+      "display": "Houses",
+      "aliases": ["house", "homes", "mansion", "mansions", "big houses"],
+      "pop": 3
+    },
+    {
+      "id": "hawk",
+      "display": "Hawk",
+      "aliases": ["hawks", "falcon", "osprey"],
+      "pop": 3
+    },
+    {
+      "id": "meadow",
+      "display": "Meadow",
+      "aliases": ["meadows"],
+      "pop": 3
+    },
+    {
+      "id": "mushrooms",
+      "display": "Mushrooms",
+      "aliases": ["mushroom"],
+      "pop": 4
+    },
+    {
+      "id": "raccoon",
+      "display": "Raccoon",
+      "aliases": ["racoons", "opossum", "possum", "possums"],
+      "pop": 4
+    },
+    {
+      "id": "armadillo",
+      "display": "Armadillo",
+      "aliases": ["armadillos"],
+      "pop": 5
+    },
+    {
+      "id": "owl",
+      "display": "Owl",
+      "aliases": ["owls"],
+      "pop": 4
+    },
+    {
+      "id": "frogs",
+      "display": "Frogs",
+      "aliases": ["frog", "toad"],
+      "pop": 5
+    },
+    {
+      "id": "swans",
+      "display": "Swans",
+      "aliases": ["swan"],
+      "pop": 4
+    },
+    {
+      "id": "pine-cones",
+      "display": "Pine cones",
+      "aliases": ["pinecones", "acorns"],
+      "pop": 4
+    },
+    {
+      "id": "traffic-light",
+      "display": "Traffic light",
+      "aliases": [
+        "stoplight",
+        "stop light",
+        "stop sign",
+        "roundabout",
+        "red light"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "parking-lot",
+      "display": "Parking lot",
+      "aliases": ["trailhead parking", "parking area", "parked cars"],
+      "pop": 4
+    },
+    {
+      "id": "bathroom",
+      "display": "Bathroom",
+      "aliases": ["porta potty", "outhouse", "restroom", "restrooms"],
+      "pop": 4
+    },
+    {
+      "id": "solar-panels",
+      "display": "Solar panels",
+      "aliases": ["solar farm"],
+      "pop": 4
+    },
+    {
+      "id": "snow-plow",
+      "display": "Snow plow",
+      "aliases": ["snowplow"],
+      "pop": 4
+    },
+    {
+      "id": "fireworks",
+      "display": "Fireworks",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jeeps",
+      "display": "Jeeps",
+      "aliases": ["jeep", "wrangler", "jeep wrangler", "subaru", "subarus"],
+      "pop": 4
+    },
+    {
+      "id": "scooter",
+      "display": "Scooter",
+      "aliases": ["moped", "mopeds", "vespa", "scooters"],
+      "pop": 4
+    },
+    {
+      "id": "ambulance",
+      "display": "Ambulance",
+      "aliases": ["fire truck", "fire engine", "forest fire", "wildfire"],
+      "pop": 4
+    },
+    {
+      "id": "mud",
+      "display": "Mud",
+      "aliases": ["puddle", "puddles", "dust", "dirt", "muddy road"],
+      "pop": 4
+    },
+    {
+      "id": "fire-lookout-tower",
+      "display": "Fire lookout tower",
+      "aliases": ["lookout tower", "fire tower"],
+      "pop": 5
+    },
+    {
+      "id": "tail-of-the-dragon",
+      "display": "Tail of the Dragon",
+      "aliases": ["the dragon", "deals gap"],
+      "pop": 4
+    },
+    {
+      "id": "tree-of-shame",
+      "display": "Tree of Shame",
+      "aliases": [],
+      "pop": 5
+    }
+  ]
+}

@@ -6,8 +6,29 @@
     {
       "id": "m-edition",
       "display": "M-Edition",
-      "aliases": ["m edition"],
-      "pop": 2,
+      "aliases": [
+        "m edition",
+        "1994 m edition",
+        "1995 m edition",
+        "1996 m edition",
+        "1997 m edition",
+        "merlot m edition",
+        "montego blue m edition",
+        "starlight blue m edition",
+        "marina green m edition",
+        "miata m",
+        "m edition 1996",
+        "m edition 1994",
+        "m edition 1995",
+        "m edition 1997",
+        "m-edition miata",
+        "starlight mica m edition",
+        "starlight mica",
+        "montego blue",
+        "merlot m",
+        "m ed"
+      ],
+      "pop": 1,
       "note": "US NA, 1994-1997"
     },
     {
@@ -15,7 +36,25 @@
       "display": "1991 British Racing Green Special Edition",
       "aliases": [
         "brg special edition",
-        "british racing green special edition"
+        "british racing green special edition",
+        "brg",
+        "brg edition",
+        "british racing green",
+        "british racing green edition",
+        "racing green edition",
+        "1991 special edition",
+        "1991 brg",
+        "91 special edition",
+        "green and tan",
+        "special edition",
+        "special edition miata",
+        "se",
+        "green miata",
+        "brg 1991",
+        "brg miata",
+        "green edition",
+        "british green",
+        "1991 british racing green special edition miata"
       ],
       "pop": 2,
       "note": "US NA"
@@ -23,457 +62,1250 @@
     {
       "id": "sunburst-yellow-edition",
       "display": "Sunburst Yellow Edition",
-      "aliases": ["sunburst edition"],
-      "pop": 3,
+      "aliases": [
+        "sunburst edition",
+        "sunburst",
+        "sunburst yellow",
+        "yellow edition",
+        "1992 sunburst yellow",
+        "sunburst miata",
+        "yellow miata",
+        "yellow special edition",
+        "sunburst yellow miata",
+        "sunburst yellow edition miata"
+      ],
+      "pop": 2,
       "note": "US NA, 1992"
     },
     {
       "id": "1993-limited-edition",
       "display": "1993 Limited Edition",
-      "aliases": ["93 limited edition"],
-      "pop": 3,
+      "aliases": [
+        "93 limited edition",
+        "limited edition",
+        "limited",
+        "le",
+        "1993 le",
+        "black and red",
+        "black limited edition",
+        "red leather edition",
+        "1993 limited edition miata"
+      ],
+      "pop": 2,
       "note": "US NA"
     },
     {
       "id": "black-miata",
       "display": "Black Miata",
-      "aliases": ["1992 black miata"],
-      "pop": 4,
+      "aliases": [
+        "1992 black miata",
+        "black edition",
+        "black and tan",
+        "1992 black",
+        "black and tan edition",
+        "tan leather edition"
+      ],
+      "pop": 2,
       "note": "US NA, 1992"
     },
     {
       "id": "special-touring-option",
       "display": "Special Touring Option",
-      "aliases": ["sto"],
+      "aliases": [
+        "sto",
+        "1997 sto",
+        "sto edition",
+        "twilight blue sto",
+        "special touring",
+        "special tour option",
+        "special touring option edition",
+        "special touring option miata"
+      ],
       "pop": 4,
       "note": "US NA, 1997"
     },
     {
       "id": "laguna-blue-and-tan",
       "display": "Laguna Blue and Tan",
-      "aliases": [],
+      "aliases": [
+        "laguna blue edition",
+        "laguna edition",
+        "laguna blue and tan edition",
+        "laguna blue and tan miata",
+        "laguna blue"
+      ],
       "pop": 5,
       "note": "US NA, 1994-1995"
     },
     {
       "id": "speedster-edition",
       "display": "Speedster Edition",
-      "aliases": [],
+      "aliases": [
+        "speedster",
+        "canadian speedster",
+        "speedster edition canada",
+        "speedster edition miata"
+      ],
       "pop": 5,
       "note": "Canada NA, 1997"
     },
     {
       "id": "j-limited",
       "display": "J-Limited",
-      "aliases": ["j limited"],
+      "aliases": ["j limited", "j ltd", "j-limited edition", "j-limited miata"],
       "pop": 4,
       "note": "Japan NA, 1991; J-Limited II 1993"
     },
     {
       "id": "v-special",
       "display": "V-Special",
-      "aliases": ["v special"],
+      "aliases": [
+        "v special",
+        "v spec",
+        "v special type ii",
+        "eunos v special",
+        "v-special edition",
+        "v-special miata"
+      ],
       "pop": 4,
       "note": "Japan NA"
     },
     {
       "id": "rs-limited",
       "display": "RS-Limited",
-      "aliases": ["rs limited"],
+      "aliases": [
+        "rs limited",
+        "rs ltd",
+        "rs-limited edition",
+        "rs-limited miata"
+      ],
       "pop": 5,
       "note": "Japan NA, 1994"
     },
     {
       "id": "m2-1001",
       "display": "M2-1001",
-      "aliases": ["cafe roadster"],
+      "aliases": [
+        "cafe roadster",
+        "m2",
+        "1001",
+        "m2-1001 edition",
+        "m2-1001 miata"
+      ],
       "pop": 4,
       "note": "Japan NA, 1991"
     },
     {
       "id": "m2-1002",
       "display": "M2-1002",
-      "aliases": ["vintage roadster"],
+      "aliases": [
+        "vintage roadster",
+        "1002",
+        "m2-1002 edition",
+        "m2-1002 miata"
+      ],
       "pop": 5,
       "note": "Japan NA, 1992"
     },
     {
       "id": "m2-1028",
       "display": "M2-1028",
-      "aliases": ["street competition roadster"],
+      "aliases": [
+        "street competition roadster",
+        "1028",
+        "m2-1028 edition",
+        "m2-1028 miata"
+      ],
       "pop": 4,
       "note": "Japan NA, 1994"
     },
     {
       "id": "10th-anniversary-edition",
       "display": "10th Anniversary Edition",
-      "aliases": ["10th anniversary", "10ae", "tenth anniversary"],
+      "aliases": [
+        "10th anniversary",
+        "10ae",
+        "tenth anniversary",
+        "10 anniversary",
+        "10am",
+        "10 year anniversary",
+        "1999 anniversary edition",
+        "10th",
+        "anniversary edition",
+        "anniversary",
+        "blue anniversary edition",
+        "1999 10th anniversary",
+        "10th anniv",
+        "10th anniversary edition miata",
+        "10th ann",
+        "blue 10th anniversary",
+        "blue anniversary",
+        "10 year",
+        "the blue 10th anniversary one",
+        "sapphire blue"
+      ],
       "pop": 1,
       "note": "NB, 1999"
     },
     {
       "id": "mazdaspeed-mx-5",
       "display": "Mazdaspeed MX-5",
-      "aliases": ["mazdaspeed miata", "mazdaspeed"],
+      "aliases": [
+        "mazdaspeed miata",
+        "mazdaspeed",
+        "msm",
+        "mazda speed",
+        "turbo",
+        "turbo miata",
+        "factory turbo",
+        "2004 mazdaspeed",
+        "2005 mazdaspeed",
+        "mazdaspeed turbo"
+      ],
       "pop": 1,
       "note": "US NB, 2004-2005"
     },
     {
       "id": "shinsen",
       "display": "Shinsen",
-      "aliases": ["shinsen version"],
-      "pop": 3,
+      "aliases": [
+        "shinsen version",
+        "sv",
+        "shinsen edition",
+        "2003 shinsen",
+        "shinsen miata"
+      ],
+      "pop": 2,
       "note": "US NB, 2003"
     },
     {
       "id": "club-sport",
       "display": "Club Sport",
-      "aliases": ["miata club sport"],
-      "pop": 4,
+      "aliases": [
+        "miata club sport",
+        "mcs",
+        "clubsport",
+        "scca club sport",
+        "club sport edition",
+        "club sport miata",
+        "Club",
+        "Club edition"
+      ],
+      "pop": 2,
       "note": "US NB, 2003"
     },
     {
       "id": "roadster-turbo",
       "display": "Roadster Turbo",
-      "aliases": [],
+      "aliases": ["mazdaspeed turbo roadster", "roadster turbo miata"],
       "pop": 4,
       "note": "Japan NB, 2004"
     },
     {
       "id": "roadster-coupe",
       "display": "Roadster Coupe",
-      "aliases": [],
+      "aliases": [
+        "nb coupe",
+        "coupe",
+        "roadster coupe miata",
+        "roadster coupe type a",
+        "type a",
+        "roadster coupe type s",
+        "roadster coupe type e"
+      ],
       "pop": 4,
       "note": "Japan NB, 2003"
     },
     {
       "id": "mazdaspeed-roadster",
       "display": "Mazdaspeed Roadster",
-      "aliases": [],
+      "aliases": ["mazdaspeed roadster miata"],
       "pop": 5,
       "note": "Japan NB, 2001"
     },
     {
       "id": "mv-limited",
       "display": "MV Limited",
-      "aliases": [],
+      "aliases": ["mv limited edition", "mv limited miata"],
       "pop": 5,
       "note": "Japan NB, 2001"
     },
     {
       "id": "mx-5-sp",
       "display": "MX-5 SP",
-      "aliases": [],
+      "aliases": ["sp", "australian turbo"],
       "pop": 4,
       "note": "Australia NB, 2002"
     },
     {
       "id": "3rd-generation-limited",
       "display": "3rd Generation Limited",
-      "aliases": ["third generation limited", "3rd gen limited"],
+      "aliases": [
+        "third generation limited",
+        "3rd gen limited",
+        "2006 limited",
+        "launch edition nc",
+        "3rd generation",
+        "third gen limited",
+        "3rd gen",
+        "3rd generation limited edition",
+        "3rd generation limited miata"
+      ],
       "pop": 2,
       "note": "NC, 2006"
     },
     {
       "id": "20th-anniversary",
       "display": "20th Anniversary",
-      "aliases": ["twentieth anniversary"],
-      "pop": 3,
+      "aliases": [
+        "twentieth anniversary",
+        "20ae",
+        "20 year anniversary",
+        "20th",
+        "20th anniv",
+        "20 Anniversary",
+        "20th anniversary edition",
+        "20th anniversary miata",
+        "20th ann",
+        "20 year"
+      ],
+      "pop": 2,
       "note": "NC, 2009-2010"
     },
     {
       "id": "25th-anniversary",
       "display": "25th Anniversary",
-      "aliases": ["25th anniversary edition"],
+      "aliases": [
+        "25th anniversary edition",
+        "25ae",
+        "25 year anniversary",
+        "25th",
+        "soul red edition",
+        "25th anniversary soul red",
+        "25th anniv",
+        "25 Anniversary",
+        "25th anniversary miata",
+        "25th ann",
+        "25 year",
+        "soul red anniversary"
+      ],
       "pop": 2,
       "note": "NC and ND, 2014-2015"
     },
     {
       "id": "black-tuned",
       "display": "Black Tuned",
-      "aliases": [],
+      "aliases": ["black tuned edition", "black tuned miata"],
       "pop": 5,
       "note": "Japan NC, 2011"
     },
     {
       "id": "blaze-edition",
       "display": "Blaze Edition",
-      "aliases": [],
+      "aliases": ["blaze", "blaze edition miata"],
       "pop": 5,
       "note": "Japan NC, 2006"
     },
     {
       "id": "prestige-edition",
       "display": "Prestige Edition",
-      "aliases": [],
+      "aliases": ["prestige", "prestige edition miata"],
       "pop": 5,
       "note": "Japan NC, 2007"
     },
     {
       "id": "senshu",
       "display": "Senshu",
-      "aliases": [],
+      "aliases": ["senshu edition", "senshu miata"],
       "pop": 5,
       "note": "Germany NC, 2012"
     },
     {
       "id": "30th-anniversary-edition",
       "display": "30th Anniversary Edition",
-      "aliases": ["30th anniversary", "30ae"],
+      "aliases": [
+        "30th anniversary",
+        "30ae",
+        "30 year anniversary",
+        "orange edition",
+        "racing orange edition",
+        "30th",
+        "orange miata",
+        "2019 30th anniversary",
+        "30th anniv",
+        "30th anniversary edition miata",
+        "30 anniversary",
+        "30th ann",
+        "30 year",
+        "racing orange",
+        "orange",
+        "orange one",
+        "orange anniversary"
+      ],
       "pop": 1,
       "note": "ND, 2019"
     },
     {
       "id": "35th-anniversary-edition",
       "display": "35th Anniversary Edition",
-      "aliases": ["35th anniversary"],
+      "aliases": [
+        "35th anniversary",
+        "35ae",
+        "35 year anniversary",
+        "35th",
+        "35th anniv",
+        "35th anniversary edition miata",
+        "35 anniversary",
+        "35th ann",
+        "35 year",
+        "artisan red"
+      ],
       "pop": 2,
       "note": "ND, 2024"
     },
     {
       "id": "100th-anniversary-edition",
       "display": "100th Anniversary Edition",
-      "aliases": ["100th anniversary", "centenary"],
-      "pop": 3,
+      "aliases": [
+        "100th anniversary",
+        "centenary",
+        "100 year anniversary",
+        "centennial edition",
+        "mazda 100th anniversary",
+        "100th",
+        "100th anniv",
+        "100th anniversary edition miata",
+        "100 anniversary",
+        "100th ann",
+        "100 year",
+        "centennial",
+        "white with red top"
+      ],
+      "pop": 2,
       "note": "ND, 2020"
     },
     {
       "id": "launch-edition",
       "display": "Launch Edition",
-      "aliases": [],
-      "pop": 3,
+      "aliases": [
+        "nd launch edition",
+        "2016 launch edition",
+        "first edition",
+        "1st edition",
+        "launch",
+        "launch edition miata"
+      ],
+      "pop": 2,
       "note": "ND, 2016"
     },
     {
       "id": "rf-launch-edition",
       "display": "RF Launch Edition",
-      "aliases": ["rf launch"],
-      "pop": 3,
+      "aliases": [
+        "rf launch",
+        "2017 rf launch edition",
+        "launch edition rf",
+        "rf launch edition miata",
+        "RF",
+        "RF edition",
+        "RF special edition"
+      ],
+      "pop": 2,
       "note": "ND, 2017"
     },
     {
       "id": "990s",
       "display": "990S",
-      "aliases": [],
+      "aliases": ["990", "990s edition", "990s miata"],
       "pop": 4,
       "note": "Japan ND"
     },
     {
       "id": "eunos-edition",
       "display": "Eunos Edition",
-      "aliases": [],
+      "aliases": ["eunos", "eunos roadster", "eunos edition miata"],
       "pop": 4,
       "note": "France ND, 2020"
     },
     {
       "id": "red-top",
       "display": "Red Top",
-      "aliases": [],
+      "aliases": ["s red top", "red top edition", "red top miata"],
       "pop": 5,
       "note": "Japan ND"
     },
     {
       "id": "navy-top",
       "display": "Navy Top",
-      "aliases": [],
+      "aliases": ["navy top edition", "blue top", "navy top miata"],
       "pop": 5,
       "note": "Japan ND"
     },
     {
       "id": "terracotta-selection",
       "display": "Terracotta Selection",
-      "aliases": ["terracotta"],
+      "aliases": [
+        "terracotta",
+        "terracotta selection edition",
+        "terracotta selection miata"
+      ],
       "pop": 5,
       "note": "Japan ND"
     },
     {
       "id": "mazda-spirit-racing-roadster-12r",
       "display": "Mazda Spirit Racing Roadster 12R",
-      "aliases": ["12r"],
+      "aliases": [
+        "12r",
+        "spirit racing 12r",
+        "msr 12r",
+        "mazda spirit racing roadster 12r miata"
+      ],
       "pop": 5,
       "note": "Japan ND"
     },
     {
       "id": "le-mans",
       "display": "Le Mans",
-      "aliases": [],
+      "aliases": ["le mans edition", "le mans miata"],
       "pop": 4,
       "note": "UK NA, 1991"
     },
     {
       "id": "bbr-turbo",
       "display": "BBR Turbo",
-      "aliases": [],
-      "pop": 4,
+      "aliases": ["bbr", "bbr turbo edition", "bbr turbo miata"],
+      "pop": 2,
       "note": "UK NA, 1991"
     },
     {
       "id": "california",
       "display": "California",
-      "aliases": [],
+      "aliases": ["california edition", "california miata"],
       "pop": 4,
       "note": "UK NA and NB"
     },
     {
       "id": "gleneagles",
       "display": "Gleneagles",
-      "aliases": [],
+      "aliases": ["gleneagles edition", "gleneagles miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "monaco",
       "display": "Monaco",
-      "aliases": [],
+      "aliases": ["monaco edition", "monaco miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "merlot",
       "display": "Merlot",
-      "aliases": [],
+      "aliases": ["merlot edition", "merlot miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "monza",
       "display": "Monza",
-      "aliases": [],
+      "aliases": ["monza edition", "monza miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "berkeley",
       "display": "Berkeley",
-      "aliases": ["berkely"],
+      "aliases": ["berkely", "berkeley edition", "berkeley miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "harvard",
       "display": "Harvard",
-      "aliases": [],
+      "aliases": ["harvard edition", "harvard miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "dakar",
       "display": "Dakar",
-      "aliases": [],
+      "aliases": ["dakar edition", "dakar miata"],
       "pop": 5,
       "note": "UK NA"
     },
     {
       "id": "icon",
       "display": "Icon",
-      "aliases": [],
+      "aliases": ["icon edition", "icon miata"],
       "pop": 4,
       "note": "UK NB, NC and ND"
     },
     {
       "id": "jasper-conran",
       "display": "Jasper Conran",
-      "aliases": [],
+      "aliases": [
+        "jasper",
+        "conran",
+        "jasper conran edition",
+        "jasper conran miata"
+      ],
       "pop": 4,
       "note": "UK NB"
     },
     {
       "id": "phoenix",
       "display": "Phoenix",
-      "aliases": [],
+      "aliases": ["phoenix edition", "phoenix miata"],
       "pop": 5,
       "note": "UK NB"
     },
     {
       "id": "arizona",
       "display": "Arizona",
-      "aliases": [],
+      "aliases": ["arizona edition", "arizona miata"],
       "pop": 5,
       "note": "UK NB"
     },
     {
       "id": "euphonic",
       "display": "Euphonic",
-      "aliases": [],
+      "aliases": ["euphonic edition", "euphonic miata"],
       "pop": 5,
       "note": "UK NB"
     },
     {
       "id": "arctic",
       "display": "Arctic",
-      "aliases": [],
+      "aliases": ["arctic edition", "arctic miata"],
       "pop": 4,
       "note": "UK NB and ND"
     },
     {
       "id": "niseko",
       "display": "Niseko",
-      "aliases": [],
+      "aliases": ["niseko edition", "niseko miata"],
       "pop": 4,
       "note": "UK and Germany NC"
     },
     {
       "id": "miyako",
       "display": "Miyako",
-      "aliases": [],
+      "aliases": ["miyako edition", "miyako miata"],
       "pop": 5,
       "note": "UK NC"
     },
     {
       "id": "kendo",
       "display": "Kendo",
-      "aliases": [],
+      "aliases": ["kendo edition", "kendo miata"],
       "pop": 5,
       "note": "UK NC"
     },
     {
       "id": "kuro",
       "display": "Kuro",
-      "aliases": [],
+      "aliases": ["kuro edition", "kuro miata"],
       "pop": 5,
       "note": "UK NC"
     },
     {
       "id": "venture",
       "display": "Venture",
-      "aliases": [],
+      "aliases": ["venture edition", "venture miata"],
       "pop": 5,
       "note": "UK NC"
     },
     {
       "id": "sport-venture",
       "display": "Sport Venture",
-      "aliases": [],
+      "aliases": ["sport venture edition", "sport venture miata"],
       "pop": 5,
       "note": "UK NC and ND"
     },
     {
       "id": "zsport",
       "display": "ZSport",
-      "aliases": [],
+      "aliases": ["z sport", "zsport edition", "zsport miata"],
       "pop": 4,
       "note": "UK NC and ND"
     },
     {
       "id": "sport-recaro",
       "display": "Sport Recaro",
-      "aliases": [],
+      "aliases": [
+        "recaro",
+        "recaro edition",
+        "sport recaro edition",
+        "sport recaro miata"
+      ],
       "pop": 5,
       "note": "UK ND"
     },
     {
       "id": "kizuna",
       "display": "Kizuna",
-      "aliases": [],
+      "aliases": ["kizuna edition", "kizuna miata"],
       "pop": 4,
       "note": "UK ND"
     },
     {
       "id": "r-sport",
       "display": "R-Sport",
-      "aliases": [],
+      "aliases": ["r-sport edition", "r-sport miata"],
       "pop": 5,
       "note": "UK ND"
+    },
+    {
+      "id": "2000-special-edition",
+      "display": "2000 Special Edition",
+      "aliases": [
+        "2000 se",
+        "mahogany special edition",
+        "mahogany edition",
+        "2000 special edition miata"
+      ],
+      "pop": 3,
+      "note": "US NB"
+    },
+    {
+      "id": "2001-special-edition",
+      "display": "2001 Special Edition",
+      "aliases": [
+        "2001 se",
+        "brg special edition 2001",
+        "2001 special edition miata"
+      ],
+      "pop": 3,
+      "note": "US NB"
+    },
+    {
+      "id": "2002-special-edition",
+      "display": "2002 Special Edition",
+      "aliases": [
+        "2002 se",
+        "titanium special edition",
+        "blazing yellow special edition",
+        "2002 special edition miata"
+      ],
+      "pop": 3,
+      "note": "US NB"
+    },
+    {
+      "id": "2003-special-edition",
+      "display": "2003 Special Edition",
+      "aliases": [
+        "2003 se",
+        "strato blue special edition",
+        "2003 special edition miata"
+      ],
+      "pop": 3,
+      "note": "US NB"
+    },
+    {
+      "id": "2008-special-edition",
+      "display": "2008 Special Edition",
+      "aliases": [
+        "2008 se",
+        "icy blue special edition",
+        "icy blue edition",
+        "2008 special edition miata"
+      ],
+      "pop": 3,
+      "note": "US NC"
+    },
+    {
+      "id": "2011-special-edition",
+      "display": "2011 Special Edition",
+      "aliases": [
+        "2011 se",
+        "dolphin gray special edition",
+        "2011 special edition miata",
+        "dolphin grey special edition"
+      ],
+      "pop": 4,
+      "note": "US NC"
+    },
+    {
+      "id": "2012-special-edition",
+      "display": "2012 Special Edition",
+      "aliases": [
+        "2012 se",
+        "prht special edition",
+        "2012 special edition miata"
+      ],
+      "pop": 4,
+      "note": "US NC"
+    },
+    {
+      "id": "mx-5-se",
+      "display": "MX-5 SE",
+      "aliases": ["australian mazdaspeed", "australian se"],
+      "pop": 4,
+      "note": "Australia NB"
+    },
+    {
+      "id": "r-package",
+      "display": "R-Package",
+      "aliases": [
+        "r package edition",
+        "r pack",
+        "r pkg",
+        "r-package edition",
+        "r-package miata",
+        "r pakage"
+      ],
+      "pop": 3,
+      "note": "US NA; Mazda sold it as a package"
+    },
+    {
+      "id": "ms-r-package",
+      "display": "MS-R Package",
+      "aliases": ["msr", "ms-r package edition", "ms-r package miata"],
+      "pop": 4,
+      "note": "US NC, 2007"
+    },
+    {
+      "id": "2012-special-version",
+      "display": "2012 Special Version",
+      "aliases": [
+        "special version",
+        "canadian special version",
+        "2012 special version edition",
+        "2012 special version miata"
+      ],
+      "pop": 4,
+      "note": "Canada NC"
+    },
+    {
+      "id": "uk-launch-edition",
+      "display": "UK Launch Edition",
+      "aliases": ["uk limited edition", "uk launch", "uk launch edition miata"],
+      "pop": 5,
+      "note": "UK NA, 1991"
+    },
+    {
+      "id": "classic",
+      "display": "Classic",
+      "aliases": ["classic edition", "classic miata"],
+      "pop": 5,
+      "note": "UK NA"
+    },
+    {
+      "id": "sport",
+      "display": "Sport",
+      "aliases": ["sport edition", "sport miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "isola",
+      "display": "Isola",
+      "aliases": ["isola edition", "isola miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "trilogy",
+      "display": "Trilogy",
+      "aliases": ["trilogy edition", "trilogy miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "montana",
+      "display": "Montana",
+      "aliases": ["montana edition", "montana miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "nevada",
+      "display": "Nevada",
+      "aliases": ["nevada edition", "nevada miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "indiana",
+      "display": "Indiana",
+      "aliases": ["indiana edition", "indiana miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "angels",
+      "display": "Angels",
+      "aliases": ["angels edition", "angels miata"],
+      "pop": 5,
+      "note": "UK NB"
+    },
+    {
+      "id": "sport-black",
+      "display": "Sport Black",
+      "aliases": ["sport black edition", "sport black miata"],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "sport-graphite",
+      "display": "Sport Graphite",
+      "aliases": ["graphite", "sport graphite edition", "sport graphite miata"],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "takuya",
+      "display": "Takuya",
+      "aliases": ["takuya edition", "takuya miata"],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "rf-sport-black",
+      "display": "RF Sport Black",
+      "aliases": ["rf black", "rf sport black edition", "rf sport black miata"],
+      "pop": 5,
+      "note": "UK ND"
+    },
+    {
+      "id": "homura",
+      "display": "Homura",
+      "aliases": ["homura edition", "homura miata"],
+      "pop": 4,
+      "note": "Europe ND"
+    },
+    {
+      "id": "kazari",
+      "display": "Kazari",
+      "aliases": ["kazari edition", "kazari miata"],
+      "pop": 4,
+      "note": "Europe ND"
+    },
+    {
+      "id": "yakudo",
+      "display": "Yakudo",
+      "aliases": ["yakudo edition", "yakudo miata"],
+      "pop": 5,
+      "note": "Europe ND"
+    },
+    {
+      "id": "yamamoto-signature",
+      "display": "Yamamoto Signature",
+      "aliases": [
+        "yamamoto",
+        "yamamoto signature edition",
+        "yamamoto signature miata"
+      ],
+      "pop": 5,
+      "note": "Italy ND, 2018"
+    },
+    {
+      "id": "mcp-25th-anniversary-edition",
+      "display": "MCP 25th Anniversary Edition",
+      "aliases": [
+        "mcp",
+        "philippines 25th anniversary",
+        "mcp 25th anniversary edition miata"
+      ],
+      "pop": 5,
+      "note": "Philippines ND"
+    },
+    {
+      "id": "flat-out-edition",
+      "display": "Flat Out Edition",
+      "aliases": ["flat out", "flat out edition miata"],
+      "pop": 5,
+      "note": "Poland ND"
+    },
+    {
+      "id": "fsw-ver-2",
+      "display": "FSW Ver.2",
+      "aliases": [
+        "fsw",
+        "fsw version 2",
+        "fsw roadster",
+        "fsw ver.2 edition",
+        "fsw ver.2 miata"
+      ],
+      "pop": 5,
+      "note": "Japan ND"
+    },
+    {
+      "id": "brown-top",
+      "display": "Brown Top",
+      "aliases": ["brown top edition", "brown top miata"],
+      "pop": 5,
+      "note": "Japan ND"
+    },
+    {
+      "id": "mazda-spirit-racing-roadster",
+      "display": "Mazda Spirit Racing Roadster",
+      "aliases": [
+        "spirit racing",
+        "spirit racing roadster",
+        "mazda spirit racing",
+        "mazda spirit racing roadster miata"
+      ],
+      "pop": 4,
+      "note": "Japan ND"
+    },
+    {
+      "id": "s-special",
+      "display": "S Special",
+      "aliases": ["s special type i", "s special edition", "s special miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "s-limited",
+      "display": "S Limited",
+      "aliases": ["s ltd", "s limited edition", "s limited miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "j-limited-ii",
+      "display": "J-Limited II",
+      "aliases": ["j limited 2", "j-limited ii edition", "j-limited ii miata"],
+      "pop": 5,
+      "note": "Japan NA, 1993"
+    },
+    {
+      "id": "g-limited",
+      "display": "G Limited",
+      "aliases": ["g ltd", "g limited edition", "g limited miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "r-limited",
+      "display": "R Limited",
+      "aliases": ["r ltd", "r limited edition", "r limited miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "vr-limited",
+      "display": "VR Limited",
+      "aliases": [
+        "vr ltd",
+        "vr limited combination a",
+        "vr limited combination b",
+        "vr limited edition",
+        "vr limited miata"
+      ],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "b2-limited",
+      "display": "B2 Limited",
+      "aliases": ["b2", "b2 limited edition", "b2 limited miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "r2-limited",
+      "display": "R2 Limited",
+      "aliases": ["r2", "r2 limited edition", "r2 limited miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "sr-limited",
+      "display": "SR Limited",
+      "aliases": ["sr ltd", "sr limited edition", "sr limited miata"],
+      "pop": 5,
+      "note": "Japan NA"
+    },
+    {
+      "id": "nr-limited",
+      "display": "NR Limited",
+      "aliases": ["nr ltd", "nr limited edition", "nr limited miata"],
+      "pop": 5,
+      "note": "Japan NB"
+    },
+    {
+      "id": "ys-limited",
+      "display": "YS Limited",
+      "aliases": ["ys ltd", "ys limited edition", "ys limited miata"],
+      "pop": 5,
+      "note": "Japan NB"
+    },
+    {
+      "id": "sg-limited",
+      "display": "SG Limited",
+      "aliases": ["sg ltd", "sg limited edition", "sg limited miata"],
+      "pop": 5,
+      "note": "Japan NB"
+    },
+    {
+      "id": "japan-car-of-the-year-commemorative-edition",
+      "display": "Japan Car of the Year Commemorative Edition",
+      "aliases": [
+        "car of the year edition",
+        "coty edition",
+        "japan car of the year commemorative edition miata"
+      ],
+      "pop": 5,
+      "note": "Japan NC, 2006"
+    },
+    {
+      "id": "heritage",
+      "display": "Heritage",
+      "aliases": ["heritage edition", "heritage miata"],
+      "pop": 5,
+      "note": "Australia NB"
+    },
+    {
+      "id": "magic",
+      "display": "Magic",
+      "aliases": ["magic edition", "magic miata"],
+      "pop": 5,
+      "note": "Europe NB"
+    },
+    {
+      "id": "miracle",
+      "display": "Miracle",
+      "aliases": ["miracle edition", "miracle miata"],
+      "pop": 5,
+      "note": "Europe NB"
+    },
+    {
+      "id": "sportive",
+      "display": "Sportive",
+      "aliases": ["sportive edition", "sportive miata"],
+      "pop": 5,
+      "note": "Germany and UK NB"
+    },
+    {
+      "id": "passion",
+      "display": "Passion",
+      "aliases": [
+        "red passion",
+        "green passion",
+        "black passion",
+        "passion edition",
+        "passion miata"
+      ],
+      "pop": 5,
+      "note": "France NB"
+    },
+    {
+      "id": "etna",
+      "display": "Etna",
+      "aliases": ["etna edition", "etna miata"],
+      "pop": 5,
+      "note": "France NB"
+    },
+    {
+      "id": "memories",
+      "display": "Memories",
+      "aliases": ["memories edition", "memories miata"],
+      "pop": 5,
+      "note": "Germany NB"
+    },
+    {
+      "id": "silver-blues",
+      "display": "Silver Blues",
+      "aliases": ["silver blues edition", "silver blues miata"],
+      "pop": 5,
+      "note": "Germany NB"
+    },
+    {
+      "id": "unplugged",
+      "display": "Unplugged",
+      "aliases": ["unplugged edition", "unplugged miata"],
+      "pop": 5,
+      "note": "Germany NB"
+    },
+    {
+      "id": "impuls",
+      "display": "Impuls",
+      "aliases": ["impuls edition", "impuls miata"],
+      "pop": 5,
+      "note": "Germany NB"
+    },
+    {
+      "id": "mithra",
+      "display": "Mithra",
+      "aliases": ["mithra edition", "mithra miata"],
+      "pop": 5,
+      "note": "Germany NC"
+    },
+    {
+      "id": "kaminari",
+      "display": "Kaminari",
+      "aliases": ["kaminari edition", "kaminari miata"],
+      "pop": 5,
+      "note": "Germany NC"
+    },
+    {
+      "id": "hamaki",
+      "display": "Hamaki",
+      "aliases": ["hamaki edition", "hamaki miata"],
+      "pop": 5,
+      "note": "Germany NC"
+    },
+    {
+      "id": "sakura",
+      "display": "Sakura",
+      "aliases": ["sakura edition", "sakura miata"],
+      "pop": 5,
+      "note": "Germany"
+    },
+    {
+      "id": "black-white",
+      "display": "Black & White",
+      "aliases": ["black and white edition", "black & white miata"],
+      "pop": 5,
+      "note": "Germany"
+    },
+    {
+      "id": "matte-and-black",
+      "display": "Matte and Black",
+      "aliases": [
+        "matte black edition",
+        "matte black",
+        "matte and black edition",
+        "matte and black miata"
+      ],
+      "pop": 5,
+      "note": "France NC"
+    },
+    {
+      "id": "bbr-gt270",
+      "display": "BBR GT270",
+      "aliases": [
+        "gt270",
+        "bbr mx-5 gt270",
+        "bbr gt270 edition",
+        "bbr gt270 miata"
+      ],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "jota-mx-5-gt",
+      "display": "Jota MX-5 GT",
+      "aliases": ["jota", "jota gt"],
+      "pop": 5,
+      "note": "UK NC"
+    },
+    {
+      "id": "nr-a",
+      "display": "NR-A",
+      "aliases": ["Roadster NR-A"],
+      "pop": 4,
+      "note": "Japan NB, NC and ND; Mazda sells it as a race-ready grade"
+    },
+    {
+      "id": "tokyo-limited",
+      "display": "Tokyo Limited",
+      "aliases": [],
+      "pop": 5,
+      "note": "Japan NA"
     }
   ]
 }

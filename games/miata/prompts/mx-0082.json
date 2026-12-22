@@ -1,157 +1,300 @@
 {
   "id": "mx-0082",
   "text": "Name a turbo or supercharger brand",
-  "tags": ["power", "forced-induction"],
+  "tags": ["brands-b", "power", "forced-induction"],
   "answers": [
     {
       "id": "garrett",
       "display": "Garrett",
-      "aliases": ["Garrett Motion", "Honeywell Garrett"],
+      "aliases": [
+        "Garrett Motion",
+        "Honeywell Garrett",
+        "Garrett turbos",
+        "AiResearch",
+        "Honeywell",
+        "Garrett GT2560",
+        "Garrett G25",
+        "GT2560",
+        "GT2860",
+        "Garrett turbo",
+        "Garrett turbo kit",
+        "Garrett supercharger",
+        "T25",
+        "GT28",
+        "Garrett T25",
+        "T3",
+        "G25"
+      ],
       "pop": 1
     },
     {
       "id": "borgwarner",
       "display": "BorgWarner",
-      "aliases": ["Borg Warner", "KKK"],
+      "aliases": [
+        "Borg Warner",
+        "KKK",
+        "Borg",
+        "BW",
+        "Borg Warner EFR",
+        "EFR",
+        "AirWerks",
+        "Schwitzer",
+        "BorgWarner turbo",
+        "BorgWarner turbo kit",
+        "BorgWarner supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "precision",
       "display": "Precision",
-      "aliases": ["Precision Turbo"],
+      "aliases": [
+        "Precision Turbo",
+        "Precision Turbo & Engine",
+        "PTE",
+        "Precision turbo kit",
+        "Precision supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "rotrex",
       "display": "Rotrex",
-      "aliases": [],
+      "aliases": [
+        "Rotrex C30",
+        "Rotrex turbo",
+        "Rotrex turbo kit",
+        "Rotrex supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "eaton",
       "display": "Eaton",
-      "aliases": [],
+      "aliases": [
+        "Eaton M45",
+        "Eaton M90",
+        "Eaton MP62",
+        "MP62",
+        "M45",
+        "MP45",
+        "Eaton turbo",
+        "Eaton turbo kit",
+        "Eaton supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "procharger",
       "display": "ProCharger",
-      "aliases": ["Pro Charger"],
-      "pop": 2
+      "aliases": [
+        "Pro Charger",
+        "ATI",
+        "ATI ProCharger",
+        "ProCharger turbo",
+        "ProCharger turbo kit",
+        "ProCharger supercharger"
+      ],
+      "pop": 1
     },
     {
       "id": "whipple",
       "display": "Whipple",
-      "aliases": [],
+      "aliases": [
+        "Whipple Superchargers",
+        "Whipple turbo",
+        "Whipple turbo kit",
+        "Whipple supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "jackson-racing",
       "display": "Jackson Racing",
-      "aliases": [],
+      "aliases": [
+        "JR",
+        "JRSC",
+        "Jackson Racing turbo",
+        "Jackson Racing turbo kit",
+        "Jackson Racing supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "greddy",
       "display": "Greddy",
-      "aliases": [],
-      "pop": 2
+      "aliases": [
+        "Trust",
+        "Greddy turbo",
+        "Greddy turbo kit",
+        "Greddy supercharger"
+      ],
+      "pop": 1
     },
     {
       "id": "hks",
       "display": "HKS",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["HKS turbo", "HKS turbo kit", "HKS supercharger"],
+      "pop": 1
     },
     {
       "id": "flyin-miata",
       "display": "Flyin' Miata",
-      "aliases": ["FM", "Flying Miata"],
+      "aliases": [
+        "FM",
+        "Flying Miata",
+        "Flyin' Miata turbo",
+        "Flyin' Miata turbo kit",
+        "Flyin' Miata supercharger"
+      ],
       "pop": 2
     },
     {
       "id": "holset",
       "display": "Holset",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Cummins",
+        "Cummins Turbo",
+        "Holset HX35",
+        "Holset turbo",
+        "Holset turbo kit",
+        "Holset supercharger"
+      ],
+      "pop": 2
     },
     {
       "id": "ihi",
       "display": "IHI",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["IHI turbo", "IHI turbo kit", "IHI supercharger"],
+      "pop": 2
     },
     {
       "id": "mitsubishi",
       "display": "Mitsubishi",
-      "aliases": ["Mitsubishi Heavy Industries", "MHI"],
-      "pop": 3
+      "aliases": [
+        "Mitsubishi Heavy Industries",
+        "MHI",
+        "Mitsu",
+        "Mitsubishi turbo",
+        "Mitsubishi turbo kit",
+        "Mitsubishi supercharger"
+      ],
+      "pop": 2
     },
     {
       "id": "vortech",
       "display": "Vortech",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Vortech turbo", "Vortech turbo kit", "Vortech supercharger"],
+      "pop": 2
     },
     {
       "id": "paxton",
       "display": "Paxton",
-      "aliases": [],
+      "aliases": [
+        "Novi",
+        "Paxton Novi",
+        "Paxton turbo",
+        "Paxton turbo kit",
+        "Paxton supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "magnuson",
       "display": "Magnuson",
-      "aliases": ["Magnacharger"],
+      "aliases": [
+        "Magnacharger",
+        "Magnuson Superchargers",
+        "Magna Charger",
+        "Magnuson turbo",
+        "Magnuson turbo kit",
+        "Magnuson supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "edelbrock",
       "display": "Edelbrock",
-      "aliases": ["E-Force"],
-      "pop": 3
+      "aliases": [
+        "E-Force",
+        "Edelbrock turbo",
+        "Edelbrock turbo kit",
+        "Edelbrock supercharger"
+      ],
+      "pop": 2
     },
     {
       "id": "kraftwerks",
       "display": "Kraftwerks",
-      "aliases": [],
+      "aliases": [
+        "Kraftwerks USA",
+        "Kraftwerks turbo",
+        "Kraftwerks turbo kit",
+        "Kraftwerks supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "turbonetics",
       "display": "Turbonetics",
-      "aliases": [],
+      "aliases": [
+        "Turbonetics turbo",
+        "Turbonetics turbo kit",
+        "Turbonetics supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "begi",
       "display": "BEGi",
-      "aliases": [],
+      "aliases": [
+        "Bell Engineering",
+        "BEGi turbo",
+        "BEGi turbo kit",
+        "BEGi supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "rev9",
       "display": "Rev9",
-      "aliases": ["Rev9 Autosport"],
+      "aliases": [
+        "Rev9 Autosport",
+        "Rev9 turbo",
+        "Rev9 turbo kit",
+        "Rev9 supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "moss-motors",
       "display": "Moss Motors",
-      "aliases": ["Moss"],
+      "aliases": [
+        "Moss",
+        "Moss Miata",
+        "Moss Motoring",
+        "Moss Motors turbo",
+        "Moss Motors turbo kit",
+        "Moss Motors supercharger"
+      ],
       "pop": 3
     },
     {
       "id": "weiand",
       "display": "Weiand",
-      "aliases": [],
+      "aliases": ["Weiand turbo", "Weiand turbo kit", "Weiand supercharger"],
       "pop": 3
     },
     {
       "id": "mazdaspeed",
       "display": "Mazdaspeed",
-      "aliases": ["Mazda Speed"],
-      "pop": 3
+      "aliases": [
+        "Mazda Speed",
+        "Mazdaspeed turbo",
+        "Mazdaspeed turbo kit",
+        "Mazdaspeed supercharger"
+      ],
+      "pop": 2
     },
     {
       "id": "xona-rotor",
@@ -162,8 +305,13 @@
     {
       "id": "pulsar",
       "display": "Pulsar",
-      "aliases": ["Pulsar Turbo"],
-      "pop": 4
+      "aliases": [
+        "Pulsar Turbo",
+        "Pulsar Turbo Systems",
+        "Pulsar turbo kit",
+        "Pulsar supercharger"
+      ],
+      "pop": 3
     },
     {
       "id": "comp-turbo",
@@ -174,13 +322,13 @@
     {
       "id": "forced-performance",
       "display": "Forced Performance",
-      "aliases": [],
+      "aliases": ["FP"],
       "pop": 4
     },
     {
       "id": "maxpeedingrods",
       "display": "Maxpeedingrods",
-      "aliases": [],
+      "aliases": ["Maxspeedingrods", "Max Speeding Rods"],
       "pop": 4
     },
     {
@@ -206,6 +354,660 @@
       "display": "Blouch",
       "aliases": [],
       "pop": 5
+    },
+    {
+      "id": "kenne-bell",
+      "display": "Kenne Bell",
+      "aliases": [
+        "Kenne Bell turbo",
+        "Kenne Bell turbo kit",
+        "Kenne Bell supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "roush",
+      "display": "Roush",
+      "aliases": ["Roush turbo", "Roush turbo kit", "Roush supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "trackspeed-engineering",
+      "display": "Trackspeed Engineering",
+      "aliases": [
+        "TSE",
+        "Trackspeed",
+        "Trackspeed Engineering turbo",
+        "Trackspeed Engineering turbo kit",
+        "Trackspeed Engineering supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bbr",
+      "display": "BBR",
+      "aliases": ["BBR GTi", "BBR turbo", "BBR turbo kit", "BBR supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "turbosmart",
+      "display": "Turbosmart",
+      "aliases": [
+        "Turbo Smart",
+        "Turbosmart turbo",
+        "Turbosmart turbo kit",
+        "Turbosmart supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tomei",
+      "display": "Tomei",
+      "aliases": [
+        "Tomei Arms",
+        "Tomei turbo",
+        "Tomei turbo kit",
+        "Tomei supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cxracing",
+      "display": "CXRacing",
+      "aliases": [
+        "CX Racing",
+        "CXRacing turbo",
+        "CXRacing turbo kit",
+        "CXRacing supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "vs-racing",
+      "display": "VS Racing",
+      "aliases": [
+        "VSR",
+        "VS Racing turbo",
+        "VS Racing turbo kit",
+        "VS Racing supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "on3-performance",
+      "display": "On3 Performance",
+      "aliases": [
+        "On3",
+        "On 3",
+        "On3 Performance turbo",
+        "On3 Performance turbo kit",
+        "On3 Performance supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "banks",
+      "display": "Banks",
+      "aliases": [
+        "Gale Banks",
+        "Banks Power",
+        "Banks turbo",
+        "Banks turbo kit",
+        "Banks supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trd",
+      "display": "TRD",
+      "aliases": [
+        "Toyota Racing Development",
+        "TRD turbo",
+        "TRD turbo kit",
+        "TRD supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mamba",
+      "display": "Mamba",
+      "aliases": ["Mamba turbo", "Mamba turbo kit", "Mamba supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "holley",
+      "display": "Holley",
+      "aliases": ["Holley turbo", "Holley turbo kit", "Holley supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "blitz",
+      "display": "Blitz",
+      "aliases": ["Blitz turbo", "Blitz turbo kit", "Blitz supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "saleen",
+      "display": "Saleen",
+      "aliases": ["Saleen turbo", "Saleen turbo kit", "Saleen supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "roots",
+      "display": "Roots",
+      "aliases": [
+        "Roots blower",
+        "Roots turbo",
+        "Roots turbo kit",
+        "Roots supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hitachi",
+      "display": "Hitachi",
+      "aliases": ["Hitachi turbo", "Hitachi turbo kit", "Hitachi supercharger"],
+      "pop": 3
+    },
+    {
+      "id": "toyota",
+      "display": "Toyota",
+      "aliases": [
+        "CT26",
+        "Toyota CT26",
+        "Toyota turbo",
+        "Toyota turbo kit",
+        "Toyota supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fab9-tuning",
+      "display": "FAB9 Tuning",
+      "aliases": ["FAB9"],
+      "pop": 4
+    },
+    {
+      "id": "cosworth",
+      "display": "Cosworth",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sprintex",
+      "display": "Sprintex",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "avo-turboworld",
+      "display": "AVO Turboworld",
+      "aliases": ["AVO"],
+      "pop": 4
+    },
+    {
+      "id": "fast-forward-superchargers",
+      "display": "Fast Forward Superchargers",
+      "aliases": ["FFS", "Fast Forward"],
+      "pop": 4
+    },
+    {
+      "id": "track-dog-racing",
+      "display": "Track Dog Racing",
+      "aliases": ["TDR", "Trackdog Racing"],
+      "pop": 4
+    },
+    {
+      "id": "mkturbo",
+      "display": "MKTurbo",
+      "aliases": ["MK Turbo"],
+      "pop": 4
+    },
+    {
+      "id": "artech",
+      "display": "ARTech",
+      "aliases": ["Artech Performance"],
+      "pop": 4
+    },
+    {
+      "id": "apexi",
+      "display": "A'PEXi",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sard",
+      "display": "SARD",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "full-race",
+      "display": "Full-Race",
+      "aliases": ["Full Race Motorsports"],
+      "pop": 4
+    },
+    {
+      "id": "treadstone",
+      "display": "Treadstone",
+      "aliases": ["Treadstone Performance"],
+      "pop": 4
+    },
+    {
+      "id": "godspeed",
+      "display": "Godspeed",
+      "aliases": ["Godspeed Project"],
+      "pop": 4
+    },
+    {
+      "id": "emusa",
+      "display": "Emusa",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "huron-speed",
+      "display": "Huron Speed",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sts-turbo",
+      "display": "STS Turbo",
+      "aliases": ["STS"],
+      "pop": 4
+    },
+    {
+      "id": "harrop",
+      "display": "Harrop",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lysholm",
+      "display": "Lysholm",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bds",
+      "display": "BDS",
+      "aliases": ["Blower Drive Service"],
+      "pop": 4
+    },
+    {
+      "id": "vmp-performance",
+      "display": "VMP Performance",
+      "aliases": ["VMP"],
+      "pop": 4
+    },
+    {
+      "id": "torqstorm",
+      "display": "TorqStorm",
+      "aliases": ["Torq Storm"],
+      "pop": 4
+    },
+    {
+      "id": "callaway",
+      "display": "Callaway",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hennessey",
+      "display": "Hennessey",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lingenfelter",
+      "display": "Lingenfelter",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "comptech",
+      "display": "Comptech",
+      "aliases": ["CT Engineering"],
+      "pop": 4
+    },
+    {
+      "id": "ess-tuning",
+      "display": "ESS Tuning",
+      "aliases": ["ESS"],
+      "pop": 4
+    },
+    {
+      "id": "vf-engineering",
+      "display": "VF Engineering",
+      "aliases": ["VF"],
+      "pop": 4
+    },
+    {
+      "id": "active-autowerke",
+      "display": "Active Autowerke",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dinan",
+      "display": "Dinan",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "apr",
+      "display": "APR",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stillen",
+      "display": "Stillen",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pure-turbos",
+      "display": "Pure Turbos",
+      "aliases": ["Pure"],
+      "pop": 4
+    },
+    {
+      "id": "the-turbo-engineers",
+      "display": "The Turbo Engineers",
+      "aliases": ["TTE"],
+      "pop": 4
+    },
+    {
+      "id": "atp-turbo",
+      "display": "ATP Turbo",
+      "aliases": ["ATP"],
+      "pop": 4
+    },
+    {
+      "id": "corksport",
+      "display": "CorkSport",
+      "aliases": ["Cork Sport"],
+      "pop": 4
+    },
+    {
+      "id": "ams-performance",
+      "display": "AMS Performance",
+      "aliases": ["AMS"],
+      "pop": 4
+    },
+    {
+      "id": "extreme-turbo-systems",
+      "display": "Extreme Turbo Systems",
+      "aliases": ["ETS"],
+      "pop": 4
+    },
+    {
+      "id": "ford-performance",
+      "display": "Ford Performance",
+      "aliases": ["Ford Racing"],
+      "pop": 4
+    },
+    {
+      "id": "continental",
+      "display": "Continental",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mahle",
+      "display": "Mahle",
+      "aliases": ["Bosch Mahle"],
+      "pop": 4
+    },
+    {
+      "id": "cardone",
+      "display": "Cardone",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "turbo-dynamics",
+      "display": "Turbo Dynamics",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "aisin",
+      "display": "Aisin",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "goodwin-racing",
+      "display": "Goodwin Racing",
+      "aliases": ["Goodwin"],
+      "pop": 4
+    },
+    {
+      "id": "mountune",
+      "display": "Mountune",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "owen-developments",
+      "display": "Owen Developments",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ogura",
+      "display": "Ogura",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "autorotor",
+      "display": "Autorotor",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "opcon",
+      "display": "Opcon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "littlefield",
+      "display": "Littlefield",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hampton-blowers",
+      "display": "Hampton Blowers",
+      "aliases": ["Hampton"],
+      "pop": 5
+    },
+    {
+      "id": "mooneyham",
+      "display": "Mooneyham",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-blower-shop",
+      "display": "The Blower Shop",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "b-and-m",
+      "display": "B&M",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "judson",
+      "display": "Judson",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "shorrock",
+      "display": "Shorrock",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mcculloch",
+      "display": "McCulloch",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "latham",
+      "display": "Latham",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wade",
+      "display": "Wade",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "powerdyne",
+      "display": "Powerdyne",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "g-power",
+      "display": "G-Power",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vargas-turbo",
+      "display": "Vargas Turbo",
+      "aliases": ["VTT"],
+      "pop": 5
+    },
+    {
+      "id": "bullseye-power",
+      "display": "Bullseye Power",
+      "aliases": ["Bullseye"],
+      "pop": 5
+    },
+    {
+      "id": "warner-ishi",
+      "display": "Warner-Ishi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rajay",
+      "display": "Rajay",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rotomaster",
+      "display": "Rotomaster",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "melett",
+      "display": "Melett",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bd-diesel",
+      "display": "BD Diesel",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fleece-performance",
+      "display": "Fleece Performance",
+      "aliases": ["Fleece"],
+      "pop": 5
+    },
+    {
+      "id": "ats-diesel",
+      "display": "ATS Diesel",
+      "aliases": ["ATS"],
+      "pop": 5
+    },
+    {
+      "id": "master-power",
+      "display": "Master Power",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "biagio",
+      "display": "Biagio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "maperformance",
+      "display": "MAPerformance",
+      "aliases": ["MAP"],
+      "pop": 5
+    },
+    {
+      "id": "boost-logic",
+      "display": "Boost Logic",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "power-enterprise",
+      "display": "Power Enterprise",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "a-and-a-corvette",
+      "display": "A&A Corvette",
+      "aliases": ["A&A"],
+      "pop": 5
+    },
+    {
+      "id": "east-coast-supercharging",
+      "display": "East Coast Supercharging",
+      "aliases": ["ECS"],
+      "pop": 5
+    },
+    {
+      "id": "ebay-turbo",
+      "display": "eBay turbo",
+      "aliases": [
+        "eBay",
+        "Chinese turbo",
+        "China turbo",
+        "ebay special",
+        "eBay turbo turbo kit",
+        "eBay turbo supercharger"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "isr-performance",
+      "display": "ISR Performance",
+      "aliases": ["ISR"],
+      "pop": 4
+    },
+    {
+      "id": "sebring",
+      "display": "Sebring",
+      "aliases": ["Sebring Supercharger"],
+      "pop": 5,
+      "note": "Early Miata supercharger kit, later sold by Jackson Racing"
     }
   ]
 }

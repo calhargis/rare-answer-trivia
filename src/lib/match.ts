@@ -55,6 +55,12 @@ export const MAX_MISS_KEY = 40;
 /** One past the largest allowance: the depth every fuzzy comparison searches to. */
 const SEARCH_DEPTH = 3;
 
+/** Edits allowed between two strings: one letter may be missing from a 5-letter word ("japn"). */
+export function editsBetween(a: string, b: string): number {
+  const [short, long] = [a.length, b.length].sort((x, y) => x - y);
+  return short === 4 && long === 5 ? 1 : allowedEdits(short);
+}
+
 /** Edits allowed for a string of this many characters. */
 export function allowedEdits(length: number): number {
   if (length <= 4) return 0;
@@ -134,10 +140,12 @@ function matchCore(
 /**
  * Match one typed input against a prompt.
  *
- * 1. Inputs under 2 or over 60 characters (trimmed) miss.
+ * 1. Inputs over 60 characters (trimmed) miss, and so do inputs under 2 unless
+ *    they are exactly a listed answer.
  * 2. An exact normalized match gives that answer; an exact reject misses.
  * 3. Otherwise fuzzy match: edits allowed by the shorter string's length
- *    (0 up to 4 chars, 1 up to 8, else 2). Digit tokens must match exactly.
+ *    (0 up to 4 chars, 1 up to 8, else 2; and 1 between 4 and 5 characters).
+ *    Digit tokens must match exactly.
  *    Exactly one answer may be in range, and it must beat the runner-up
  *    (another answer or a reject) by at least 1 edit; else it is a miss.
  *
@@ -149,6 +157,9 @@ function matchCore(
 export function matchAnswer(index: MatchIndex, input: string): MatchResult {
   const trimmed = input.trim();
   const norm = normalize(trimmed);
+  // One character counts only when it is exactly a listed answer ("X", "7").
+  const single = trimmed.length < MIN_INPUT ? index.exact.get(norm) : undefined;
+  if (single) return { kind: "hit", answerId: single, exact: true };
   if (trimmed.length < MIN_INPUT || trimmed.length > MAX_INPUT) {
     return { kind: "miss", reason: "length", normalized: norm };
   }
@@ -174,7 +185,7 @@ export function matchAnswer(index: MatchIndex, input: string): MatchResult {
   const best = new Map<string, number>();
   for (const e of index.entries) {
     if (e.digits !== inputDigits) continue;
-    const limit = allowedEdits(Math.min(norm.length, e.norm.length));
+    const limit = editsBetween(norm, e.norm);
     // Search every candidate to the same depth (one past the largest allowance),
     // so a runner-up's distance is real and never an early-stop cap.
     const d = editDistance(norm, e.norm, SEARCH_DEPTH);

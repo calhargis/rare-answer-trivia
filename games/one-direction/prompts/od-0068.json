@@ -6,479 +6,833 @@
     {
       "id": "the-o2-arena",
       "display": "The O2 Arena",
-      "aliases": ["O2 London"],
+      "aliases": [
+        "O2 London",
+        "The O2",
+        "London O2",
+        "Millennium Dome",
+        "The Dome"
+      ],
       "pop": 1,
       "note": "London"
     },
     {
-      "id": "3arena",
-      "display": "3Arena",
-      "aliases": ["O2 Dublin"],
-      "pop": 3,
-      "note": "Dublin, called The O2 in 2012-13"
-    },
-    {
       "id": "madison-square-garden",
       "display": "Madison Square Garden",
-      "aliases": ["MSG"],
+      "aliases": [
+        "MSG",
+        "Madison Square Gardens",
+        "The Garden",
+        "Madison Square"
+      ],
       "pop": 1,
       "note": "December 2012"
     },
     {
       "id": "manchester-arena",
       "display": "Manchester Arena",
-      "aliases": ["MEN Arena", "AO Arena"],
-      "pop": 2
+      "aliases": [
+        "MEN Arena",
+        "AO Arena",
+        "Manchester Evening News Arena",
+        "AO Arena Manchester",
+        "MEN"
+      ],
+      "pop": 1
     },
     {
-      "id": "sec-centre",
-      "display": "SEC Centre",
-      "aliases": ["SECC"],
-      "pop": 4,
-      "note": "Glasgow, 2013"
+      "id": "staples-center",
+      "display": "Staples Center",
+      "aliases": [
+        "Crypto.com Arena",
+        "Staples",
+        "Crypto Arena",
+        "Crypto dot com Arena",
+        "Lakers arena",
+        "Staples Arena"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "3arena",
+      "display": "3Arena",
+      "aliases": [
+        "O2 Dublin",
+        "Three Arena",
+        "The Point",
+        "Point Depot",
+        "3 Arena Dublin",
+        "Dublin Arena"
+      ],
+      "pop": 2,
+      "note": "Dublin, called The O2 in 2012-13"
     },
     {
       "id": "sse-hydro",
       "display": "SSE Hydro",
-      "aliases": ["The Hydro", "OVO Hydro"],
-      "pop": 3
-    },
-    {
-      "id": "motorpoint-arena-cardiff",
-      "display": "Motorpoint Arena Cardiff",
-      "aliases": ["Cardiff International Arena"],
-      "pop": 4
-    },
-    {
-      "id": "odyssey-arena",
-      "display": "Odyssey Arena",
-      "aliases": ["SSE Arena Belfast"],
-      "pop": 4
+      "aliases": [
+        "The Hydro",
+        "OVO Hydro",
+        "Glasgow Hydro",
+        "SEC Hydro",
+        "Hydro Arena"
+      ],
+      "pop": 2
     },
     {
       "id": "echo-arena-liverpool",
       "display": "Echo Arena Liverpool",
-      "aliases": ["Echo Arena", "M&S Bank Arena"],
-      "pop": 3
-    },
-    {
-      "id": "motorpoint-arena-sheffield",
-      "display": "Motorpoint Arena Sheffield",
-      "aliases": ["Sheffield Arena"],
-      "pop": 4
-    },
-    {
-      "id": "capital-fm-arena",
-      "display": "Capital FM Arena",
-      "aliases": ["Motorpoint Arena Nottingham"],
-      "pop": 4
+      "aliases": [
+        "Echo Arena",
+        "M&S Bank Arena",
+        "Liverpool Arena",
+        "Liverpool Echo Arena",
+        "Echo",
+        "MS Bank Arena"
+      ],
+      "pop": 2
     },
     {
       "id": "lg-arena",
       "display": "LG Arena",
-      "aliases": ["NEC Arena", "Resorts World Arena"],
-      "pop": 4
+      "aliases": [
+        "NEC Arena",
+        "Resorts World Arena",
+        "NEC",
+        "Genting Arena",
+        "Birmingham NEC",
+        "NEC Birmingham",
+        "Resorts World Arena Birmingham",
+        "BP Pulse Live",
+        "Resorts World"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "american-airlines-arena",
+      "display": "American Airlines Arena",
+      "aliases": [
+        "Kaseya Center",
+        "FTX Arena",
+        "Miami Heat arena",
+        "Miami Arena",
+        "American Airlines Arena Miami"
+      ],
+      "pop": 2,
+      "note": "Miami"
+    },
+    {
+      "id": "bridgestone-arena",
+      "display": "Bridgestone Arena",
+      "aliases": [
+        "Bridgestone",
+        "Predators arena",
+        "Nashville Arena",
+        "Sommet Center"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wells-fargo-center",
+      "display": "Wells Fargo Center",
+      "aliases": [
+        "Xfinity Mobile Arena",
+        "Wachovia Center",
+        "Flyers arena",
+        "Sixers arena",
+        "Wells Fargo",
+        "Wells Fargo Arena"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bell-centre",
+      "display": "Bell Centre",
+      "aliases": [
+        "Bell Center",
+        "Centre Bell",
+        "Molson Centre",
+        "Montreal Canadiens arena"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "air-canada-centre",
+      "display": "Air Canada Centre",
+      "aliases": [
+        "Scotiabank Arena",
+        "Scotiabank",
+        "ACC",
+        "Air Canada Center",
+        "Maple Leafs arena",
+        "Raptors arena",
+        "Toronto Scotiabank Arena"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "american-airlines-center",
+      "display": "American Airlines Center",
+      "aliases": [
+        "American Airlines",
+        "AAC",
+        "Mavericks arena",
+        "American Airlines Center Dallas",
+        "Dallas Mavericks arena"
+      ],
+      "pop": 2,
+      "note": "Dallas"
+    },
+    {
+      "id": "oracle-arena",
+      "display": "Oracle Arena",
+      "aliases": [
+        "Oakland Arena",
+        "Warriors arena",
+        "Oakland Coliseum Arena",
+        "Oracle"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rod-laver-arena",
+      "display": "Rod Laver Arena",
+      "aliases": ["Rod Laver", "RLA", "Melbourne Park Tennis Centre"],
+      "pop": 2
+    },
+    {
+      "id": "odyssey-arena",
+      "display": "Odyssey Arena",
+      "aliases": [
+        "SSE Arena Belfast",
+        "SSE Arena",
+        "Belfast Odyssey",
+        "The Odyssey",
+        "Belfast Arena"
+      ],
+      "pop": 3
     },
     {
       "id": "barclaycard-arena",
       "display": "Barclaycard Arena",
-      "aliases": ["National Indoor Arena", "NIA"],
-      "pop": 4,
+      "aliases": [
+        "National Indoor Arena",
+        "NIA",
+        "Utilita Arena Birmingham",
+        "Utilita Arena",
+        "Arena Birmingham",
+        "Birmingham Arena",
+        "NIA Birmingham",
+        "Barclaycard"
+      ],
+      "pop": 3,
       "note": "Birmingham, 2012 and 2015"
     },
     {
       "id": "metro-radio-arena",
       "display": "Metro Radio Arena",
-      "aliases": [],
-      "pop": 4,
+      "aliases": [
+        "Utilita Arena Newcastle",
+        "Newcastle Arena",
+        "Telewest Arena",
+        "Metro Arena"
+      ],
+      "pop": 3,
       "note": "Newcastle"
-    },
-    {
-      "id": "bournemouth-international-centre",
-      "display": "Bournemouth International Centre",
-      "aliases": ["BIC"],
-      "pop": 5
-    },
-    {
-      "id": "brighton-centre",
-      "display": "Brighton Centre",
-      "aliases": [],
-      "pop": 5
     },
     {
       "id": "palais-omnisports-de-paris-bercy",
       "display": "Palais Omnisports de Paris-Bercy",
-      "aliases": ["Bercy", "Accor Arena"],
-      "pop": 4
-    },
-    {
-      "id": "galaxie-amneville",
-      "display": "Galaxie Amneville",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "sportpaleis",
-      "display": "Sportpaleis",
-      "aliases": [],
-      "pop": 5
+      "aliases": [
+        "Bercy",
+        "Accor Arena",
+        "AccorHotels Arena",
+        "Paris Bercy",
+        "Bercy Arena",
+        "Palais Omnisports",
+        "POPB",
+        "Paris Arena"
+      ],
+      "pop": 3
     },
     {
       "id": "ziggo-dome",
       "display": "Ziggo Dome",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "konig-pilsener-arena",
-      "display": "Konig Pilsener Arena",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "jyske-bank-boxen",
-      "display": "Jyske Bank Boxen",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "telenor-arena",
-      "display": "Telenor Arena",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "forum-copenhagen",
-      "display": "Forum Copenhagen",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "o2-world-berlin",
-      "display": "O2 World Berlin",
-      "aliases": ["Mercedes-Benz Arena", "Uber Arena"],
-      "pop": 4
-    },
-    {
-      "id": "o2-world-hamburg",
-      "display": "O2 World Hamburg",
-      "aliases": ["Barclays Arena"],
-      "pop": 5
-    },
-    {
-      "id": "hallenstadion",
-      "display": "Hallenstadion",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "olympiahalle",
-      "display": "Olympiahalle",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "mediolanum-forum",
-      "display": "Mediolanum Forum",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "pavello-olimpic-de-badalona",
-      "display": "Pavello Olimpic de Badalona",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "palacio-vistalegre",
-      "display": "Palacio Vistalegre",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "meo-arena",
-      "display": "MEO Arena",
-      "aliases": ["Altice Arena"],
-      "pop": 4
-    },
-    {
-      "id": "bb-t-center",
-      "display": "BB&T Center",
-      "aliases": ["BankAtlantic Center"],
-      "pop": 4,
-      "note": "Sunrise, Florida"
-    },
-    {
-      "id": "american-airlines-arena",
-      "display": "American Airlines Arena",
-      "aliases": [],
-      "pop": 4,
-      "note": "Miami"
+      "aliases": ["Ziggo", "Ziggodome"],
+      "pop": 3
     },
     {
       "id": "kfc-yum-center",
       "display": "KFC Yum! Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "nationwide-arena",
-      "display": "Nationwide Arena",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "bridgestone-arena",
-      "display": "Bridgestone Arena",
-      "aliases": [],
-      "pop": 4
+      "aliases": ["Yum Center", "KFC Center", "KFC Arena", "KFC Yum"],
+      "pop": 3
     },
     {
       "id": "philips-arena",
       "display": "Philips Arena",
-      "aliases": ["State Farm Arena"],
-      "pop": 4
-    },
-    {
-      "id": "pnc-arena",
-      "display": "PNC Arena",
-      "aliases": [],
-      "pop": 5
+      "aliases": [
+        "State Farm Arena",
+        "Phillips Arena",
+        "Atlanta Hawks arena",
+        "Hawks arena"
+      ],
+      "pop": 3
     },
     {
       "id": "verizon-center",
       "display": "Verizon Center",
-      "aliases": ["Capital One Arena"],
-      "pop": 4
-    },
-    {
-      "id": "wells-fargo-center",
-      "display": "Wells Fargo Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "izod-center",
-      "display": "Izod Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "bell-centre",
-      "display": "Bell Centre",
-      "aliases": [],
-      "pop": 4
+      "aliases": [
+        "Capital One Arena",
+        "MCI Center",
+        "Washington Capitals arena",
+        "Capital One Center",
+        "Verizon Arena",
+        "Capital One"
+      ],
+      "pop": 3
     },
     {
       "id": "consol-energy-center",
       "display": "Consol Energy Center",
-      "aliases": ["PPG Paints Arena"],
-      "pop": 5
-    },
-    {
-      "id": "air-canada-centre",
-      "display": "Air Canada Centre",
-      "aliases": ["Scotiabank Arena"],
+      "aliases": [
+        "PPG Paints Arena",
+        "Penguins arena",
+        "PPG Arena",
+        "PPG Paints",
+        "Consol"
+      ],
       "pop": 3
     },
     {
       "id": "the-palace-of-auburn-hills",
       "display": "The Palace of Auburn Hills",
-      "aliases": [],
-      "pop": 5
+      "aliases": [
+        "The Palace",
+        "Auburn Hills Palace",
+        "Pistons arena",
+        "Palace Auburn Hills"
+      ],
+      "pop": 3
     },
     {
       "id": "target-center",
       "display": "Target Center",
-      "aliases": [],
-      "pop": 4
+      "aliases": ["Timberwolves arena", "Target Arena"],
+      "pop": 3
     },
     {
       "id": "sprint-center",
       "display": "Sprint Center",
-      "aliases": ["T-Mobile Center"],
-      "pop": 4
+      "aliases": [
+        "T-Mobile Center",
+        "T Mobile Center Kansas City",
+        "Sprint Arena"
+      ],
+      "pop": 3
     },
     {
       "id": "toyota-center",
       "display": "Toyota Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "american-airlines-center",
-      "display": "American Airlines Center",
-      "aliases": [],
-      "pop": 4,
-      "note": "Dallas"
+      "aliases": ["Houston Rockets arena", "Rockets arena", "Toyota Arena"],
+      "pop": 3
     },
     {
       "id": "pepsi-center",
       "display": "Pepsi Center",
-      "aliases": ["Ball Arena"],
-      "pop": 4
-    },
-    {
-      "id": "maverik-center",
-      "display": "Maverik Center",
-      "aliases": [],
-      "pop": 5
+      "aliases": [
+        "Ball Arena",
+        "Nuggets arena",
+        "Pepsi Arena",
+        "Avalanche arena"
+      ],
+      "pop": 3
     },
     {
       "id": "rogers-arena",
       "display": "Rogers Arena",
-      "aliases": [],
-      "pop": 4
+      "aliases": ["GM Place", "General Motors Place", "Canucks arena"],
+      "pop": 3
     },
     {
       "id": "sap-center",
       "display": "SAP Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "oracle-arena",
-      "display": "Oracle Arena",
-      "aliases": [],
-      "pop": 4
+      "aliases": [
+        "Shark Tank",
+        "HP Pavilion",
+        "San Jose Sharks arena",
+        "SAP",
+        "SAP Arena"
+      ],
+      "pop": 3
     },
     {
       "id": "mandalay-bay-events-center",
       "display": "Mandalay Bay Events Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "staples-center",
-      "display": "Staples Center",
-      "aliases": ["Crypto.com Arena"],
-      "pop": 3
-    },
-    {
-      "id": "adelaide-entertainment-centre",
-      "display": "Adelaide Entertainment Centre",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "perth-arena",
-      "display": "Perth Arena",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "rod-laver-arena",
-      "display": "Rod Laver Arena",
-      "aliases": [],
+      "aliases": [
+        "Mandalay Bay",
+        "Michelob Ultra Arena",
+        "Mandalay Bay Arena",
+        "Mandalay Bay Event Center"
+      ],
       "pop": 3
     },
     {
       "id": "allphones-arena",
       "display": "Allphones Arena",
-      "aliases": ["Qudos Bank Arena", "Sydney SuperDome"],
+      "aliases": [
+        "Qudos Bank Arena",
+        "Sydney SuperDome",
+        "Acer Arena",
+        "Qudos",
+        "Sydney Olympic Park Arena"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mohegan-sun-arena",
+      "display": "Mohegan Sun Arena",
+      "aliases": ["Mohegan Sun", "Mohegan Arena", "Mohegan Sun Casino"],
+      "pop": 3
+    },
+    {
+      "id": "allstate-arena",
+      "display": "Allstate Arena",
+      "aliases": ["Rosemont Horizon", "Allstate", "All State Arena"],
+      "pop": 3
+    },
+    {
+      "id": "amway-center",
+      "display": "Amway Center",
+      "aliases": [
+        "Kia Center",
+        "Orlando Magic arena",
+        "Magic arena",
+        "Amway Arena"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "time-warner-cable-arena",
+      "display": "Time Warner Cable Arena",
+      "aliases": [
+        "Spectrum Center",
+        "Hornets arena",
+        "Charlotte Bobcats Arena",
+        "Time Warner Arena",
+        "Spectrum Arena"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "keyarena",
+      "display": "KeyArena",
+      "aliases": [
+        "Key Arena",
+        "Climate Pledge Arena",
+        "Climate Pledge",
+        "KeyArena at Seattle Center",
+        "Key Arena Seattle",
+        "Seattle Center Coliseum"
+      ],
+      "pop": 3,
+      "note": "Seattle, July 2013"
+    },
+    {
+      "id": "sec-centre",
+      "display": "SEC Centre",
+      "aliases": [
+        "SECC",
+        "Scottish Exhibition and Conference Centre",
+        "SEC",
+        "SECC Glasgow",
+        "SEC Glasgow"
+      ],
+      "pop": 4,
+      "note": "Glasgow, 2013"
+    },
+    {
+      "id": "motorpoint-arena-cardiff",
+      "display": "Motorpoint Arena Cardiff",
+      "aliases": [
+        "Cardiff International Arena",
+        "Cardiff Arena",
+        "Utilita Arena Cardiff",
+        "CIA",
+        "Cardiff Motorpoint"
+      ],
       "pop": 4
     },
     {
-      "id": "cbs-canterbury-arena",
-      "display": "CBS Canterbury Arena",
-      "aliases": [],
-      "pop": 5
+      "id": "motorpoint-arena-sheffield",
+      "display": "Motorpoint Arena Sheffield",
+      "aliases": [
+        "Sheffield Arena",
+        "Motorpoint Arena",
+        "Motorpoint",
+        "Utilita Arena Sheffield",
+        "FlyDSA Arena",
+        "Hallam FM Arena"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "capital-fm-arena",
+      "display": "Capital FM Arena",
+      "aliases": [
+        "Motorpoint Arena Nottingham",
+        "Nottingham Arena",
+        "Trent FM Arena",
+        "Motorpoint Nottingham"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brighton-centre",
+      "display": "Brighton Centre",
+      "aliases": ["Brighton Arena"],
+      "pop": 4
+    },
+    {
+      "id": "sportpaleis",
+      "display": "Sportpaleis",
+      "aliases": [
+        "Antwerps Sportpaleis",
+        "Sportpaleis Antwerp",
+        "AFAS Sportpaleis",
+        "Antwerp Sports Palace"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "o2-world-berlin",
+      "display": "O2 World Berlin",
+      "aliases": [
+        "Mercedes-Benz Arena",
+        "Uber Arena",
+        "O2 Berlin",
+        "Berlin O2 World",
+        "O2 Arena Berlin",
+        "Uber Arena Berlin"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "olympiahalle",
+      "display": "Olympiahalle",
+      "aliases": [
+        "Olympiahalle Munich",
+        "Olympic Hall Munich",
+        "Munich Olympic Hall"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "meo-arena",
+      "display": "MEO Arena",
+      "aliases": [
+        "Altice Arena",
+        "Pavilhão Atlântico",
+        "Atlantic Pavilion",
+        "Lisbon Arena"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bb-t-center",
+      "display": "BB&T Center",
+      "aliases": [
+        "BankAtlantic Center",
+        "FLA Live Arena",
+        "Amerant Bank Arena",
+        "Florida Panthers arena",
+        "BBT Center",
+        "Bank Atlantic Center",
+        "Office Depot Center"
+      ],
+      "pop": 4,
+      "note": "Sunrise, Florida"
+    },
+    {
+      "id": "nationwide-arena",
+      "display": "Nationwide Arena",
+      "aliases": ["Blue Jackets arena", "Nationwide"],
+      "pop": 4
+    },
+    {
+      "id": "pnc-arena",
+      "display": "PNC Arena",
+      "aliases": ["Lenovo Center", "RBC Center", "Hurricanes arena", "PNC"],
+      "pop": 4
+    },
+    {
+      "id": "izod-center",
+      "display": "Izod Center",
+      "aliases": [
+        "Continental Airlines Arena",
+        "Meadowlands Arena",
+        "Brendan Byrne Arena",
+        "Izod"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "adelaide-entertainment-centre",
+      "display": "Adelaide Entertainment Centre",
+      "aliases": ["AEC", "Adelaide Arena", "Adelaide Entertainment Center"],
+      "pop": 4
+    },
+    {
+      "id": "perth-arena",
+      "display": "Perth Arena",
+      "aliases": ["RAC Arena", "Perth RAC Arena"],
+      "pop": 4
     },
     {
       "id": "vector-arena",
       "display": "Vector Arena",
-      "aliases": ["Spark Arena"],
+      "aliases": ["Spark Arena", "Auckland Arena", "Vector", "Spark"],
       "pop": 4
     },
     {
       "id": "brisbane-entertainment-centre",
       "display": "Brisbane Entertainment Centre",
-      "aliases": ["BEC"],
+      "aliases": [
+        "BEC",
+        "Brisbane Entertainment Center",
+        "Boondall",
+        "Boondall Entertainment Centre",
+        "Brisbane Arena"
+      ],
       "pop": 4
-    },
-    {
-      "id": "makuhari-messe",
-      "display": "Makuhari Messe",
-      "aliases": [],
-      "pop": 5
     },
     {
       "id": "saitama-super-arena",
       "display": "Saitama Super Arena",
-      "aliases": [],
+      "aliases": ["Saitama Arena", "Saitama"],
       "pop": 4
     },
     {
       "id": "asiaworld-arena",
       "display": "AsiaWorld-Arena",
-      "aliases": ["AsiaWorld-Expo"],
+      "aliases": [
+        "AsiaWorld-Expo",
+        "Asia World Arena",
+        "AsiaWorld",
+        "Asia World Expo",
+        "Hong Kong arena"
+      ],
       "pop": 4
+    },
+    {
+      "id": "friends-arena",
+      "display": "Friends Arena",
+      "aliases": ["Strawberry Arena", "Swedbank Arena", "Stockholm arena"],
+      "pop": 4,
+      "note": "Stockholm, 2013; a stadium with a closing roof"
+    },
+    {
+      "id": "honda-center",
+      "display": "Honda Center",
+      "aliases": [
+        "Anaheim Ducks arena",
+        "Arrowhead Pond",
+        "Ducks arena",
+        "Theatre at Honda Center"
+      ],
+      "pop": 4,
+      "note": "Anaheim, June 2012"
+    },
+    {
+      "id": "bournemouth-international-centre",
+      "display": "Bournemouth International Centre",
+      "aliases": ["BIC", "Bournemouth BIC", "Windsor Hall"],
+      "pop": 5
+    },
+    {
+      "id": "galaxie-amneville",
+      "display": "Galaxie Amneville",
+      "aliases": ["Le Galaxie", "Galaxie", "Zenith Amneville"],
+      "pop": 5
+    },
+    {
+      "id": "konig-pilsener-arena",
+      "display": "Konig Pilsener Arena",
+      "aliases": [
+        "König-Pilsener-Arena",
+        "Rudolf Weber Arena",
+        "Oberhausen Arena",
+        "KöPi Arena"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "jyske-bank-boxen",
+      "display": "Jyske Bank Boxen",
+      "aliases": ["Boxen", "Boxen Herning", "MCH Arena Herning"],
+      "pop": 5
+    },
+    {
+      "id": "telenor-arena",
+      "display": "Telenor Arena",
+      "aliases": ["Unity Arena", "Fornebu Arena", "Oslo arena"],
+      "pop": 5
+    },
+    {
+      "id": "forum-copenhagen",
+      "display": "Forum Copenhagen",
+      "aliases": ["Forum Kobenhavn"],
+      "pop": 5
+    },
+    {
+      "id": "o2-world-hamburg",
+      "display": "O2 World Hamburg",
+      "aliases": [
+        "Barclays Arena",
+        "Barclaycard Arena Hamburg",
+        "O2 Hamburg",
+        "Color Line Arena"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "hallenstadion",
+      "display": "Hallenstadion",
+      "aliases": ["Zurich Hallenstadion"],
+      "pop": 5
+    },
+    {
+      "id": "mediolanum-forum",
+      "display": "Mediolanum Forum",
+      "aliases": [
+        "Forum di Assago",
+        "Unipol Forum",
+        "Assago Forum",
+        "Forum Milan"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "pavello-olimpic-de-badalona",
+      "display": "Pavello Olimpic de Badalona",
+      "aliases": [
+        "Palau Olimpic",
+        "Olimpic de Badalona",
+        "Badalona Arena",
+        "Palau Olímpic de Badalona"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "palacio-vistalegre",
+      "display": "Palacio Vistalegre",
+      "aliases": [
+        "Vistalegre",
+        "Palacio de Vistalegre",
+        "Palacio Vistalegre Arena"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "maverik-center",
+      "display": "Maverik Center",
+      "aliases": ["Maverick Center", "E Center", "Utah Grizzlies arena"],
+      "pop": 5
+    },
+    {
+      "id": "cbs-canterbury-arena",
+      "display": "CBS Canterbury Arena",
+      "aliases": [
+        "Horncastle Arena",
+        "Wolfbrook Arena",
+        "Christchurch Arena",
+        "Westpac Arena",
+        "CBS Arena"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "makuhari-messe",
+      "display": "Makuhari Messe",
+      "aliases": ["Chiba Makuhari Messe"],
+      "pop": 5
     },
     {
       "id": "canadian-tire-centre",
       "display": "Canadian Tire Centre",
-      "aliases": [],
+      "aliases": [
+        "Canadian Tire Center",
+        "Scotiabank Place",
+        "Corel Centre",
+        "Senators arena",
+        "Palladium"
+      ],
       "pop": 5
     },
     {
       "id": "bok-center",
       "display": "BOK Center",
-      "aliases": [],
+      "aliases": ["Bank of Oklahoma Center", "Tulsa arena", "BOK"],
       "pop": 5
     },
     {
       "id": "hisense-arena",
       "display": "Hisense Arena",
-      "aliases": ["Melbourne Arena", "John Cain Arena"],
-      "pop": 5
-    },
-    {
-      "id": "mohegan-sun-arena",
-      "display": "Mohegan Sun Arena",
-      "aliases": [],
+      "aliases": [
+        "Melbourne Arena",
+        "John Cain Arena",
+        "Vodafone Arena",
+        "John Cain",
+        "Melbourne Park Multi Purpose Venue"
+      ],
       "pop": 5
     },
     {
       "id": "patriot-center",
       "display": "Patriot Center",
-      "aliases": ["EagleBank Arena"],
-      "pop": 5
-    },
-    {
-      "id": "allstate-arena",
-      "display": "Allstate Arena",
-      "aliases": [],
+      "aliases": [
+        "EagleBank Arena",
+        "Eagle Bank Arena",
+        "GMU arena",
+        "George Mason arena"
+      ],
       "pop": 5
     },
     {
       "id": "viejas-arena",
       "display": "Viejas Arena",
-      "aliases": [],
-      "pop": 5
-    },
-    {
-      "id": "amway-center",
-      "display": "Amway Center",
-      "aliases": [],
-      "pop": 4
-    },
-    {
-      "id": "time-warner-cable-arena",
-      "display": "Time Warner Cable Arena",
-      "aliases": ["Spectrum Center"],
+      "aliases": ["Cox Arena", "SDSU arena", "San Diego State arena"],
       "pop": 5
     },
     {
       "id": "arena-at-gwinnett-center",
       "display": "Arena at Gwinnett Center",
-      "aliases": ["Gas South Arena"],
+      "aliases": [
+        "Gas South Arena",
+        "Gwinnett Arena",
+        "Infinite Energy Arena",
+        "Gwinnett Center",
+        "Infinite Energy Center"
+      ],
       "pop": 5
     },
     {
       "id": "the-trusts-arena",
       "display": "The Trusts Arena",
-      "aliases": [],
+      "aliases": ["Trusts Stadium", "Trusts Arena Auckland", "The Trusts"],
       "pop": 5
+    },
+    {
+      "id": "event-center-arena",
+      "display": "Event Center Arena",
+      "aliases": [
+        "Event Center at San Jose State",
+        "Provident Credit Union Event Center",
+        "San Jose State Event Center",
+        "San Jose State University arena"
+      ],
+      "pop": 5,
+      "note": "San Jose, June 2012"
     }
-  ]
+  ],
+  "retired": true
 }

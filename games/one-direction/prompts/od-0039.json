@@ -1,19 +1,19 @@
 {
   "id": "od-0039",
-  "text": "Name a Harry Styles solo song",
-  "tags": ["solo-harry", "songs"],
+  "text": "Name a song Harry Styles has released or sung live as a solo artist",
+  "tags": ["songs-a", "solo-harry", "songs"],
   "answers": [
     {
       "id": "meet-me-in-the-hallway",
       "display": "Meet Me in the Hallway",
-      "aliases": [],
+      "aliases": ["Hallway"],
       "pop": 2,
       "note": "Harry Styles (2017)"
     },
     {
       "id": "sign-of-the-times",
       "display": "Sign of the Times",
-      "aliases": ["SOTT"],
+      "aliases": ["SOTT", "sign of times", "signs of the times"],
       "pop": 1,
       "note": "Harry Styles (2017)"
     },
@@ -42,14 +42,14 @@
       "id": "only-angel",
       "display": "Only Angel",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry Styles (2017)"
     },
     {
       "id": "kiwi",
       "display": "Kiwi",
       "aliases": [],
-      "pop": 2,
+      "pop": 1,
       "note": "Harry Styles (2017)"
     },
     {
@@ -63,14 +63,14 @@
       "id": "woman",
       "display": "Woman",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry Styles (2017)"
     },
     {
       "id": "from-the-dining-table",
       "display": "From the Dining Table",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Dining Table"],
+      "pop": 2,
       "note": "Harry Styles (2017)"
     },
     {
@@ -83,7 +83,7 @@
     {
       "id": "watermelon-sugar",
       "display": "Watermelon Sugar",
-      "aliases": [],
+      "aliases": ["Watermelon", "watermelon sugar high", "watermelon song"],
       "pop": 1,
       "note": "Fine Line (2019)"
     },
@@ -119,28 +119,28 @@
       "id": "to-be-so-lonely",
       "display": "To Be So Lonely",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Fine Line (2019)"
     },
     {
       "id": "she",
       "display": "She",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Fine Line (2019)"
     },
     {
       "id": "sunflower-vol-6",
       "display": "Sunflower, Vol. 6",
-      "aliases": ["Sunflower"],
-      "pop": 3,
+      "aliases": ["Sunflower", "Sunflower Volume 6"],
+      "pop": 2,
       "note": "Fine Line (2019)"
     },
     {
       "id": "canyon-moon",
       "display": "Canyon Moon",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Fine Line (2019)"
     },
     {
@@ -154,28 +154,28 @@
       "id": "fine-line",
       "display": "Fine Line",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Fine Line (2019)"
     },
     {
       "id": "music-for-a-sushi-restaurant",
       "display": "Music for a Sushi Restaurant",
-      "aliases": ["Sushi Restaurant"],
+      "aliases": ["Sushi Restaurant", "Sushi", "sushi song", "music for sushi"],
       "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
       "id": "late-night-talking",
       "display": "Late Night Talking",
-      "aliases": [],
+      "aliases": ["LNT", "late nite talking", "late night talk"],
       "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
       "id": "grapejuice",
       "display": "Grapejuice",
-      "aliases": ["Grape Juice"],
-      "pop": 3,
+      "aliases": [],
+      "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
@@ -196,7 +196,7 @@
       "id": "little-freak",
       "display": "Little Freak",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
@@ -210,7 +210,7 @@
       "id": "cinema",
       "display": "Cinema",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
@@ -224,7 +224,7 @@
       "id": "keep-driving",
       "display": "Keep Driving",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
@@ -238,21 +238,21 @@
       "id": "boyfriends",
       "display": "Boyfriends",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
       "id": "love-of-my-life",
       "display": "Love of My Life",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Harry's House (2022)"
     },
     {
       "id": "aperture",
       "display": "Aperture",
       "aliases": [],
-      "pop": 1,
+      "pop": 2,
       "note": "Kiss All the Time. Disco, Occasionally. (2026)"
     },
     {
@@ -293,7 +293,7 @@
     {
       "id": "season-2-weight-loss",
       "display": "Season 2 Weight Loss",
-      "aliases": [],
+      "aliases": ["Weight Loss"],
       "pop": 3,
       "note": "Kiss All the Time. Disco, Occasionally. (2026)"
     },
@@ -331,6 +331,258 @@
       "aliases": [],
       "pop": 3,
       "note": "Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+      "id": "what-makes-you-beautiful",
+      "display": "What Makes You Beautiful",
+      "aliases": ["WMYB"],
+      "pop": 2
+    },
+    {
+      "id": "the-chain",
+      "display": "The Chain",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "medicine",
+      "display": "Medicine",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stockholm-syndrome",
+      "display": "Stockholm Syndrome",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "story-of-my-life",
+      "display": "Story of My Life",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "if-i-could-fly",
+      "display": "If I Could Fly",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "youre-still-the-one",
+      "display": "You're Still the One",
+      "aliases": ["still the one", "still the one shania"],
+      "pop": 3
+    },
+    {
+      "id": "toxic",
+      "display": "Toxic",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "juice",
+      "display": "Juice",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "just-a-little-bit-of-your-heart",
+      "display": "Just a Little Bit of Your Heart",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "girl-crush",
+      "display": "Girl Crush",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "everybody-wants-to-rule-the-world",
+      "display": "Everybody Wants to Rule the World",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "man-i-feel-like-a-woman",
+      "display": "Man! I Feel Like a Woman!",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "landslide",
+      "display": "Landslide",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "over-the-rainbow",
+      "display": "Over the Rainbow",
+      "aliases": ["Somewhere Over the Rainbow"],
+      "pop": 3
+    },
+    {
+      "id": "happy-birthday",
+      "display": "Happy Birthday",
+      "aliases": ["Happy Birthday to You"],
+      "pop": 3
+    },
+    {
+      "id": "forever-forever",
+      "display": "Forever, Forever",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "anna",
+      "display": "Anna",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wet-dream",
+      "display": "Wet Dream",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sledgehammer",
+      "display": "Sledgehammer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "big-yellow-taxi",
+      "display": "Big Yellow Taxi",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wild-thoughts",
+      "display": "Wild Thoughts",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hopelessly-devoted-to-you",
+      "display": "Hopelessly Devoted to You",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "songbird",
+      "display": "Songbird",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-horses",
+      "display": "The Horses",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "i-will-survive",
+      "display": "I Will Survive",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stop-draggin-my-heart-around",
+      "display": "Stop Draggin' My Heart Around",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "leather-and-lace",
+      "display": "Leather and Lace",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wonderful-christmastime",
+      "display": "Wonderful Christmastime",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "isnt-she-lovely",
+      "display": "Isn't She Lovely",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ultralight-beam",
+      "display": "Ultralight Beam",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hey-ya",
+      "display": "Hey Ya!",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vossi-bop",
+      "display": "Vossi Bop",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bridge-over-troubled-water",
+      "display": "Bridge over Troubled Water",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "psycho-killer",
+      "display": "Psycho Killer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "endless-love",
+      "display": "Endless Love",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "no-hard-feelings",
+      "display": "No Hard Feelings",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hummingbird",
+      "display": "Hummingbird",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "matter-red",
+      "display": "Matter Red",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "here-comes-the-river",
+      "display": "Here Comes the River",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "las-mananitas",
+      "display": "Las Mañanitas",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tutira-mai-nga-iwi",
+      "display": "Tūtira Mai Ngā Iwi",
+      "aliases": [],
+      "pop": 5
     }
   ]
 }

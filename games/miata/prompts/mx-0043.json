@@ -2,29 +2,56 @@
   "id": "mx-0043",
   "text": "Name a factory option or package you could get on a Miata",
   "tags": ["options", "all-gens"],
+  "loose": true,
+  "rejects": ["sunroof", "moonroof", "tow hitch", "cold weather package"],
   "answers": [
     {
       "id": "removable-hardtop",
       "display": "Removable hardtop",
-      "aliases": ["hardtop", "hard top", "factory hardtop"],
+      "aliases": [
+        "hardtop",
+        "hard top",
+        "factory hardtop",
+        "detachable hardtop",
+        "removable hard top",
+        "hardtop roof",
+        "color matched hardtop",
+        "body color hardtop"
+      ],
       "pop": 1
     },
     {
       "id": "air-conditioning",
       "display": "Air conditioning",
-      "aliases": ["ac", "air con"],
+      "aliases": ["ac", "air con", "aircon"],
       "pop": 1
     },
     {
       "id": "automatic-transmission",
       "display": "Automatic transmission",
-      "aliases": ["automatic", "auto"],
+      "aliases": [
+        "automatic",
+        "auto",
+        "auto trans",
+        "automatic gearbox",
+        "auto transmission"
+      ],
       "pop": 1
     },
     {
       "id": "limited-slip-differential",
       "display": "Limited-slip differential",
-      "aliases": ["lsd", "limited slip"],
+      "aliases": [
+        "lsd",
+        "limited slip",
+        "torsen",
+        "torsen lsd",
+        "limited slip diff",
+        "torsen diff",
+        "viscous lsd",
+        "viscous limited slip",
+        "viscous diff"
+      ],
       "pop": 2
     },
     {
@@ -37,8 +64,8 @@
     {
       "id": "power-windows",
       "display": "Power windows",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["electric windows", "window switches"],
+      "pop": 1
     },
     {
       "id": "cruise-control",
@@ -49,129 +76,198 @@
     {
       "id": "leather-seats",
       "display": "Leather seats",
-      "aliases": ["leather"],
-      "pop": 2
+      "aliases": ["leather", "leather interior", "leather upholstery", "seats"],
+      "pop": 1
     },
     {
       "id": "alloy-wheels",
       "display": "Alloy wheels",
-      "aliases": ["alloys"],
+      "aliases": [
+        "alloys",
+        "alloy rims",
+        "wheels",
+        "aluminum wheels",
+        "upgraded wheels"
+      ],
       "pop": 2
     },
     {
       "id": "anti-lock-brakes",
       "display": "Anti-lock brakes",
-      "aliases": ["abs"],
-      "pop": 3
+      "aliases": ["abs", "abs brakes"],
+      "pop": 2
     },
     {
       "id": "bose-stereo",
       "display": "Bose stereo",
-      "aliases": ["bose", "bose audio", "bose sound system"],
+      "aliases": [
+        "bose",
+        "bose audio",
+        "bose sound system",
+        "bose speakers",
+        "upgraded stereo",
+        "premium stereo",
+        "premium sound",
+        "upgraded speakers",
+        "speakers",
+        "premium audio"
+      ],
       "pop": 2
     },
     {
       "id": "heated-seats",
       "display": "Heated seats",
       "aliases": [],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "navigation",
       "display": "Navigation",
-      "aliases": ["nav", "gps"],
-      "pop": 3
+      "aliases": [
+        "nav",
+        "gps",
+        "navigation system",
+        "sat nav",
+        "gps navigation"
+      ],
+      "pop": 2
     },
     {
       "id": "rear-spoiler",
       "display": "Rear spoiler",
-      "aliases": ["spoiler", "wing", "rear lip"],
-      "pop": 3
+      "aliases": [
+        "spoiler",
+        "wing",
+        "rear lip",
+        "trunk spoiler",
+        "lip spoiler",
+        "rear wing"
+      ],
+      "pop": 2
     },
     {
       "id": "fog-lights",
       "display": "Fog lights",
       "aliases": ["fogs", "fog lamps"],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "bilstein-shocks",
       "display": "Bilstein shocks",
-      "aliases": ["bilsteins", "bilstein"],
-      "pop": 3
+      "aliases": [
+        "bilsteins",
+        "bilstein",
+        "bilstein dampers",
+        "bilstein suspension"
+      ],
+      "pop": 2
     },
     {
       "id": "brembo-brakes",
       "display": "Brembo brakes",
-      "aliases": ["brembos", "brembo"],
-      "pop": 3
+      "aliases": ["brembos", "brembo", "big brakes", "brembo calipers"],
+      "pop": 2
     },
     {
       "id": "bbs-wheels",
       "display": "BBS wheels",
-      "aliases": ["bbs"],
-      "pop": 3
+      "aliases": ["bbs", "bbs rims"],
+      "pop": 2
     },
     {
       "id": "recaro-seats",
       "display": "Recaro seats",
-      "aliases": ["recaros", "recaro"],
-      "pop": 3
+      "aliases": ["recaros", "recaro", "racing seats", "sport seats"],
+      "pop": 2
     },
     {
       "id": "6-speed-manual",
       "display": "6-speed manual",
-      "aliases": ["6 speed", "6speed", "six speed"],
-      "pop": 3,
+      "aliases": [
+        "6 speed",
+        "6speed",
+        "six speed",
+        "6 speed transmission",
+        "six speed manual",
+        "6mt"
+      ],
+      "pop": 2,
       "note": "NB option"
     },
     {
       "id": "wind-blocker",
       "display": "Wind blocker",
-      "aliases": ["wind deflector", "windblocker"],
+      "aliases": [
+        "wind deflector",
+        "windblocker",
+        "windbreak",
+        "wind screen",
+        "wind stop",
+        "wind guard"
+      ],
       "pop": 3
     },
     {
       "id": "cd-player",
       "display": "CD player",
-      "aliases": ["cd"],
-      "pop": 3
+      "aliases": ["cd", "cd changer", "cd stereo"],
+      "pop": 2
     },
     {
       "id": "power-mirrors",
       "display": "Power mirrors",
-      "aliases": [],
+      "aliases": ["electric mirrors"],
       "pop": 3
     },
     {
       "id": "keyless-entry",
       "display": "Keyless entry",
-      "aliases": ["remote keyless entry"],
-      "pop": 3
+      "aliases": [
+        "remote keyless entry",
+        "key fob",
+        "smart key",
+        "advanced keyless entry"
+      ],
+      "pop": 2
     },
     {
       "id": "power-retractable-hard-top",
       "display": "Power Retractable Hard Top",
-      "aliases": ["prht", "retractable hardtop", "rht"],
+      "aliases": [
+        "prht",
+        "retractable hardtop",
+        "rht",
+        "power hardtop",
+        "folding hardtop",
+        "hardtop convertible",
+        "power top",
+        "power roof"
+      ],
       "pop": 3,
       "note": "NC"
     },
     {
       "id": "strut-tower-brace",
       "display": "Strut tower brace",
-      "aliases": ["strut bar", "front brace"],
+      "aliases": [
+        "strut bar",
+        "front brace",
+        "strut brace",
+        "shock tower brace",
+        "front strut bar"
+      ],
       "pop": 4
     },
     {
       "id": "front-air-dam",
       "display": "Front air dam",
-      "aliases": ["air dam", "front lip"],
+      "aliases": ["air dam", "front lip", "front spoiler", "front splitter"],
       "pop": 4
     },
     {
       "id": "package-a",
       "display": "Package A",
-      "aliases": ["a package"],
+      "aliases": ["a package", "option package a"],
       "pop": 4,
       "note": "NA, US"
     },
@@ -192,14 +288,14 @@
     {
       "id": "r-package",
       "display": "R Package",
-      "aliases": ["r pkg"],
+      "aliases": ["r pkg", "racing package", "r pack"],
       "pop": 4,
       "note": "NA, US"
     },
     {
       "id": "touring-package",
       "display": "Touring Package",
-      "aliases": [],
+      "aliases": ["touring"],
       "pop": 4,
       "note": "NB, US"
     },
@@ -213,21 +309,21 @@
     {
       "id": "sport-package",
       "display": "Sport Package",
-      "aliases": [],
-      "pop": 4,
+      "aliases": ["sports package", "sport pack"],
+      "pop": 2,
       "note": "US"
     },
     {
       "id": "suspension-package",
       "display": "Suspension Package",
-      "aliases": ["suspension pack"],
+      "aliases": ["suspension pack", "sport suspension", "suspension upgrade"],
       "pop": 4,
       "note": "NB and NC, US"
     },
     {
       "id": "premium-package",
       "display": "Premium Package",
-      "aliases": [],
+      "aliases": ["premium"],
       "pop": 4
     },
     {
@@ -245,7 +341,7 @@
     {
       "id": "i-activsense-package",
       "display": "i-ACTIVSENSE Package",
-      "aliases": ["iactivsense"],
+      "aliases": ["iactivsense", "safety package", "driver assist package"],
       "pop": 4,
       "note": "ND"
     },
@@ -256,10 +352,599 @@
         "bbs brembo package",
         "brembo bbs package",
         "brembo bbs recaro package",
-        "bbr package"
+        "bbr package",
+        "club package",
+        "brembo package",
+        "recaro package"
       ],
       "pop": 4,
       "note": "ND Club option"
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": [
+        "carpeted mats",
+        "floormats",
+        "all weather mats",
+        "rubber mats"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "side-skirts",
+      "display": "Side skirts",
+      "aliases": ["side sills", "side sill extensions"],
+      "pop": 3
+    },
+    {
+      "id": "rear-mud-guards",
+      "display": "Rear mud guards",
+      "aliases": ["mud flaps", "mud guards", "splash guards", "mudguards"],
+      "pop": 3
+    },
+    {
+      "id": "rear-bumper-skirt",
+      "display": "Rear bumper skirt",
+      "aliases": [
+        "rear diffuser",
+        "rear skirt",
+        "rear valance",
+        "rear underskirt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aero-kit",
+      "display": "Aero kit",
+      "aliases": [
+        "body kit",
+        "ground effects",
+        "appearance kit",
+        "aero package"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cassette-player",
+      "display": "Cassette player",
+      "aliases": ["cassette", "tape deck", "cassette deck"],
+      "pop": 3
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["stereo", "am fm radio", "factory radio"],
+      "pop": 3
+    },
+    {
+      "id": "headrest-speakers",
+      "display": "Headrest speakers",
+      "aliases": ["headrest speaker"],
+      "pop": 3
+    },
+    {
+      "id": "satellite-radio",
+      "display": "Satellite radio",
+      "aliases": ["sirius", "siriusxm", "xm radio"],
+      "pop": 3
+    },
+    {
+      "id": "apple-carplay",
+      "display": "Apple CarPlay",
+      "aliases": ["carplay", "android auto"],
+      "pop": 3
+    },
+    {
+      "id": "bluetooth",
+      "display": "Bluetooth",
+      "aliases": ["hands free phone", "bluetooth hands free"],
+      "pop": 3
+    },
+    {
+      "id": "grand-touring",
+      "display": "Grand Touring",
+      "aliases": ["gt", "gt package", "grand touring trim"],
+      "pop": 3
+    },
+    {
+      "id": "club",
+      "display": "Club",
+      "aliases": ["club trim", "club spec"],
+      "pop": 3
+    },
+    {
+      "id": "popular-equipment-package",
+      "display": "Popular Equipment Package",
+      "aliases": ["popular package", "power package"],
+      "pop": 4,
+      "note": "US"
+    },
+    {
+      "id": "tan-interior",
+      "display": "Tan interior",
+      "aliases": [
+        "tan leather",
+        "tan package",
+        "tan leather interior",
+        "tan seats"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "red-interior",
+      "display": "Red interior",
+      "aliases": ["red leather", "red leather interior"],
+      "pop": 4
+    },
+    {
+      "id": "white-leather",
+      "display": "White leather",
+      "aliases": [
+        "white interior",
+        "white leather interior",
+        "parchment leather"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nappa-leather",
+      "display": "Nappa leather",
+      "aliases": ["nappa"],
+      "pop": 4
+    },
+    {
+      "id": "alcantara-seats",
+      "display": "Alcantara seats",
+      "aliases": ["alcantara", "suede seats"],
+      "pop": 4
+    },
+    {
+      "id": "nardi-steering-wheel",
+      "display": "Nardi steering wheel",
+      "aliases": ["nardi", "wood steering wheel"],
+      "pop": 3
+    },
+    {
+      "id": "nardi-shift-knob",
+      "display": "Nardi shift knob",
+      "aliases": ["wood shift knob", "wooden shift knob"],
+      "pop": 4
+    },
+    {
+      "id": "wood-trim",
+      "display": "Wood trim",
+      "aliases": ["wood dash", "wood interior"],
+      "pop": 4
+    },
+    {
+      "id": "momo-steering-wheel",
+      "display": "MOMO steering wheel",
+      "aliases": [
+        "momo",
+        "leather steering wheel",
+        "leather wrapped steering wheel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "leather-shift-knob",
+      "display": "Leather shift knob",
+      "aliases": ["leather wrapped shift knob"],
+      "pop": 4
+    },
+    {
+      "id": "leather-parking-brake-handle",
+      "display": "Leather parking brake handle",
+      "aliases": ["leather handbrake"],
+      "pop": 4
+    },
+    {
+      "id": "power-door-locks",
+      "display": "Power door locks",
+      "aliases": ["power locks", "door locks", "central locking"],
+      "pop": 3
+    },
+    {
+      "id": "remote-start",
+      "display": "Remote start",
+      "aliases": ["remote starter", "remote engine start"],
+      "pop": 3
+    },
+    {
+      "id": "security-system",
+      "display": "Security system",
+      "aliases": ["alarm", "car alarm", "anti theft alarm", "alarm system"],
+      "pop": 3
+    },
+    {
+      "id": "power-antenna",
+      "display": "Power antenna",
+      "aliases": ["electric antenna"],
+      "pop": 4
+    },
+    {
+      "id": "shark-fin-antenna",
+      "display": "Shark fin antenna",
+      "aliases": ["short antenna", "stubby antenna"],
+      "pop": 4
+    },
+    {
+      "id": "hid-headlights",
+      "display": "HID headlights",
+      "aliases": ["xenon headlights", "hids", "xenons", "hid", "xenon"],
+      "pop": 3
+    },
+    {
+      "id": "led-headlights",
+      "display": "LED headlights",
+      "aliases": ["led lights", "leds"],
+      "pop": 4
+    },
+    {
+      "id": "adaptive-headlights",
+      "display": "Adaptive headlights",
+      "aliases": ["afs", "adaptive front lighting"],
+      "pop": 4
+    },
+    {
+      "id": "automatic-headlights",
+      "display": "Automatic headlights",
+      "aliases": ["auto headlights"],
+      "pop": 4
+    },
+    {
+      "id": "rain-sensing-wipers",
+      "display": "Rain-sensing wipers",
+      "aliases": ["auto wipers", "automatic wipers"],
+      "pop": 4
+    },
+    {
+      "id": "heated-mirrors",
+      "display": "Heated mirrors",
+      "aliases": ["heated door mirrors"],
+      "pop": 4
+    },
+    {
+      "id": "auto-dimming-mirror",
+      "display": "Auto-dimming mirror",
+      "aliases": [
+        "homelink mirror",
+        "auto dimming rear view mirror",
+        "homelink",
+        "garage door opener"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tan-soft-top",
+      "display": "Tan soft top",
+      "aliases": [
+        "tan roof",
+        "beige soft top",
+        "tan convertible top",
+        "tan top",
+        "soft top",
+        "colored soft top"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cherry-red-soft-top",
+      "display": "Cherry red soft top",
+      "aliases": ["red top", "red soft top", "dark cherry top"],
+      "pop": 4
+    },
+    {
+      "id": "blue-soft-top",
+      "display": "Blue soft top",
+      "aliases": ["blue top", "navy top"],
+      "pop": 4
+    },
+    {
+      "id": "glass-rear-window",
+      "display": "Glass rear window",
+      "aliases": ["glass window"],
+      "pop": 4
+    },
+    {
+      "id": "automatic-climate-control",
+      "display": "Automatic climate control",
+      "aliases": ["climate control", "auto climate"],
+      "pop": 4
+    },
+    {
+      "id": "dynamic-stability-control",
+      "display": "Dynamic Stability Control",
+      "aliases": ["dsc", "stability control", "traction control"],
+      "pop": 4
+    },
+    {
+      "id": "paddle-shifters",
+      "display": "Paddle shifters",
+      "aliases": ["paddles"],
+      "pop": 4
+    },
+    {
+      "id": "backup-camera",
+      "display": "Backup camera",
+      "aliases": ["rear camera", "reverse camera", "rearview camera"],
+      "pop": 3
+    },
+    {
+      "id": "parking-sensors",
+      "display": "Parking sensors",
+      "aliases": ["rear parking sensors"],
+      "pop": 4
+    },
+    {
+      "id": "blind-spot-monitoring",
+      "display": "Blind spot monitoring",
+      "aliases": ["blind spot"],
+      "pop": 4
+    },
+    {
+      "id": "lane-departure-warning",
+      "display": "Lane departure warning",
+      "aliases": ["lane assist"],
+      "pop": 4
+    },
+    {
+      "id": "airbags",
+      "display": "Airbags",
+      "aliases": ["passenger airbag", "side airbags", "dual airbags"],
+      "pop": 4
+    },
+    {
+      "id": "metallic-paint",
+      "display": "Metallic paint",
+      "aliases": ["premium paint", "mica paint", "pearl paint", "paint color"],
+      "pop": 3
+    },
+    {
+      "id": "soul-red-paint",
+      "display": "Soul Red paint",
+      "aliases": ["soul red", "soul red crystal"],
+      "pop": 3
+    },
+    {
+      "id": "black-wheels",
+      "display": "Black wheels",
+      "aliases": ["dark wheels", "black alloys", "gunmetal wheels"],
+      "pop": 4
+    },
+    {
+      "id": "17-inch-wheels",
+      "display": "17-inch wheels",
+      "aliases": ["17s", "17 inch rims", "bigger wheels"],
+      "pop": 4
+    },
+    {
+      "id": "16-inch-wheels",
+      "display": "16-inch wheels",
+      "aliases": ["16s", "16 inch alloys"],
+      "pop": 4
+    },
+    {
+      "id": "14-inch-alloy-wheels",
+      "display": "14-inch alloy wheels",
+      "aliases": ["daisy wheels", "14 inch wheels", "daisies"],
+      "pop": 4
+    },
+    {
+      "id": "steel-wheels",
+      "display": "Steel wheels",
+      "aliases": ["steelies", "hubcaps", "hub caps"],
+      "pop": 4
+    },
+    {
+      "id": "car-cover",
+      "display": "Car cover",
+      "aliases": ["cover", "car covers"],
+      "pop": 3
+    },
+    {
+      "id": "hood-bra",
+      "display": "Hood bra",
+      "aliases": ["nose mask", "front mask", "front end mask", "bra"],
+      "pop": 4
+    },
+    {
+      "id": "hardtop-headliner",
+      "display": "Hardtop headliner",
+      "aliases": ["headliner"],
+      "pop": 4
+    },
+    {
+      "id": "tonneau-cover",
+      "display": "Tonneau cover",
+      "aliases": ["boot cover", "top boot", "top cover"],
+      "pop": 4
+    },
+    {
+      "id": "luggage-rack",
+      "display": "Luggage rack",
+      "aliases": ["trunk rack", "boot rack", "deck rack"],
+      "pop": 4
+    },
+    {
+      "id": "cargo-net",
+      "display": "Cargo net",
+      "aliases": ["trunk net"],
+      "pop": 4
+    },
+    {
+      "id": "cargo-tray",
+      "display": "Cargo tray",
+      "aliases": ["trunk tray", "trunk mat", "trunk liner", "cargo mat"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-locks",
+      "display": "Wheel locks",
+      "aliases": ["locking lug nuts", "wheel lock"],
+      "pop": 4
+    },
+    {
+      "id": "sill-plates",
+      "display": "Sill plates",
+      "aliases": [
+        "scuff plates",
+        "door sill plates",
+        "door sill trim",
+        "illuminated sills"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aluminum-pedals",
+      "display": "Aluminum pedals",
+      "aliases": ["alloy pedals", "pedals", "sport pedals", "metal pedals"],
+      "pop": 4
+    },
+    {
+      "id": "center-armrest",
+      "display": "Center armrest",
+      "aliases": ["armrest"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-door",
+      "display": "Fuel door",
+      "aliases": ["aluminum fuel door", "fuel lid", "chrome fuel door"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-tips",
+      "display": "Exhaust tips",
+      "aliases": [
+        "chrome exhaust tip",
+        "exhaust tip",
+        "sport exhaust",
+        "performance exhaust"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chrome-trim",
+      "display": "Chrome trim",
+      "aliases": ["chrome headlight bezels", "chrome package"],
+      "pop": 4
+    },
+    {
+      "id": "style-bars",
+      "display": "Style bars",
+      "aliases": ["roll bar", "roll hoop trim", "roll bars", "style bar"],
+      "pop": 4
+    },
+    {
+      "id": "side-stripes",
+      "display": "Side stripes",
+      "aliases": ["racing stripes", "stripes", "stripe", "decals", "graphics"],
+      "pop": 4
+    },
+    {
+      "id": "run-flat-tires",
+      "display": "Run-flat tires",
+      "aliases": ["run flats"],
+      "pop": 4
+    },
+    {
+      "id": "block-heater",
+      "display": "Block heater",
+      "aliases": ["engine block heater"],
+      "pop": 4
+    },
+    {
+      "id": "oil-cooler",
+      "display": "Oil cooler",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ms-r-package",
+      "display": "MS-R Package",
+      "aliases": ["msr", "ms r"],
+      "pop": 4,
+      "note": "US NC, 2007"
+    },
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": ["turbocharger", "mazdaspeed turbo"],
+      "pop": 4,
+      "note": "Mazdaspeed"
+    },
+    {
+      "id": "rf-hardtop",
+      "display": "RF hardtop",
+      "aliases": ["rf", "targa top"],
+      "pop": 4
+    },
+    {
+      "id": "lowering-kit",
+      "display": "Lowering kit",
+      "aliases": [
+        "suspension lowering kit",
+        "lowering springs",
+        "mazdaspeed coilovers",
+        "mazdaspeed suspension"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "two-tone-roof",
+      "display": "Two-tone roof",
+      "aliases": ["black roof", "contrast roof"],
+      "pop": 4
+    },
+    {
+      "id": "remote-trunk-release",
+      "display": "Remote trunk release",
+      "aliases": ["trunk release"],
+      "pop": 4
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First aid kit",
+      "aliases": ["roadside kit", "emergency kit"],
+      "pop": 4
+    },
+    {
+      "id": "usb-port",
+      "display": "USB port",
+      "aliases": ["usb", "aux jack", "aux input", "aux"],
+      "pop": 4
+    },
+    {
+      "id": "interior-lighting-package",
+      "display": "Interior lighting package",
+      "aliases": ["ambient lighting", "footwell lights", "interior lights"],
+      "pop": 4
+    },
+    {
+      "id": "5-speed-manual",
+      "display": "5-speed manual",
+      "aliases": [
+        "manual transmission",
+        "manual",
+        "stick shift",
+        "5 speed",
+        "five speed"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cupholder",
+      "display": "Cupholder",
+      "aliases": ["cup holder", "cupholders", "extra cupholder"],
+      "pop": 4
+    },
+    {
+      "id": "m-edition-package",
+      "display": "M Edition package",
+      "aliases": ["M Edition", "M package", "M Edition option"],
+      "pop": 4
     }
   ]
 }

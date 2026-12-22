@@ -6,115 +6,248 @@
     {
       "id": "momo",
       "display": "Momo",
-      "aliases": [],
+      "aliases": [
+        "Momo Prototipo",
+        "Prototipo",
+        "Momo Monte Carlo",
+        "Momo steering wheel",
+        "Momo wheel",
+        "Momo shift knob",
+        "Momo knob",
+        "Momo hub"
+      ],
       "pop": 1
     },
     {
       "id": "nardi",
       "display": "Nardi",
-      "aliases": [],
+      "aliases": [
+        "Nardi wood",
+        "Nardi wood wheel",
+        "Nardi Torino",
+        "Nardi Classic",
+        "Nardi steering wheel",
+        "Nardi wheel",
+        "Nardi shift knob",
+        "Nardi knob",
+        "Nardi hub"
+      ],
       "pop": 1
     },
     {
       "id": "sparco",
       "display": "Sparco",
-      "aliases": [],
-      "pop": 2
+      "aliases": [
+        "Sparco steering wheel",
+        "Sparco wheel",
+        "Sparco shift knob",
+        "Sparco knob",
+        "Sparco hub"
+      ],
+      "pop": 1
     },
     {
       "id": "omp",
       "display": "OMP",
-      "aliases": [],
+      "aliases": [
+        "OMP steering wheel",
+        "OMP wheel",
+        "OMP shift knob",
+        "OMP knob",
+        "OMP hub"
+      ],
       "pop": 2
     },
     {
       "id": "nrg",
       "display": "NRG",
-      "aliases": ["NRG Innovations"],
-      "pop": 2
+      "aliases": [
+        "NRG Innovations",
+        "NRG quick release",
+        "NRG steering wheel",
+        "NRG wheel",
+        "NRG shift knob",
+        "NRG knob",
+        "NRG hub"
+      ],
+      "pop": 1
     },
     {
       "id": "personal",
       "display": "Personal",
-      "aliases": ["Nardi Personal"],
-      "pop": 3
+      "aliases": [
+        "Nardi Personal",
+        "Personal Neo Grinta",
+        "Neo Grinta",
+        "Personal steering wheel",
+        "Personal wheel",
+        "Personal shift knob",
+        "Personal knob",
+        "Personal hub"
+      ],
+      "pop": 2
     },
     {
       "id": "works-bell",
       "display": "Works Bell",
-      "aliases": ["Worksbell"],
-      "pop": 3
+      "aliases": [
+        "Worksbell",
+        "Rapfix",
+        "Works Bell Rapfix",
+        "Works Bell steering wheel",
+        "Works Bell wheel",
+        "Works Bell shift knob",
+        "Works Bell knob",
+        "Works Bell hub"
+      ],
+      "pop": 2
     },
     {
       "id": "grant",
       "display": "Grant",
-      "aliases": ["Grant Steering Wheels"],
-      "pop": 3
+      "aliases": [
+        "Grant Steering Wheels",
+        "Grant steering wheel",
+        "Grant wheel",
+        "Grant shift knob",
+        "Grant knob",
+        "Grant hub"
+      ],
+      "pop": 2
     },
     {
       "id": "vertex",
       "display": "Vertex",
-      "aliases": [],
+      "aliases": [
+        "Vertex Racing",
+        "Vertex steering wheel",
+        "Vertex wheel",
+        "Vertex shift knob",
+        "Vertex knob",
+        "Vertex hub"
+      ],
       "pop": 3
     },
     {
       "id": "mazdaspeed",
       "display": "Mazdaspeed",
-      "aliases": ["Mazda Speed"],
-      "pop": 3
+      "aliases": [
+        "Mazda Speed",
+        "Mazdaspeed steering wheel",
+        "Mazdaspeed wheel",
+        "Mazdaspeed shift knob",
+        "Mazdaspeed knob",
+        "Mazdaspeed hub"
+      ],
+      "pop": 2
     },
     {
       "id": "razo",
       "display": "Razo",
-      "aliases": [],
+      "aliases": [
+        "Carmate Razo",
+        "Carmate",
+        "Razo steering wheel",
+        "Razo wheel",
+        "Razo shift knob",
+        "Razo knob",
+        "Razo hub"
+      ],
       "pop": 3
     },
     {
       "id": "skunk2",
       "display": "Skunk2",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Skunk 2",
+        "Skunk2 steering wheel",
+        "Skunk2 wheel",
+        "Skunk2 shift knob",
+        "Skunk2 knob",
+        "Skunk2 hub"
+      ],
+      "pop": 2
     },
     {
       "id": "mishimoto",
       "display": "Mishimoto",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Mishimoto steering wheel",
+        "Mishimoto wheel",
+        "Mishimoto shift knob",
+        "Mishimoto knob",
+        "Mishimoto hub"
+      ],
+      "pop": 2
     },
     {
       "id": "hurst",
       "display": "Hurst",
-      "aliases": [],
-      "pop": 3
+      "aliases": [
+        "Hurst Shifters",
+        "Hurst steering wheel",
+        "Hurst wheel",
+        "Hurst shift knob",
+        "Hurst knob",
+        "Hurst hub"
+      ],
+      "pop": 2
     },
     {
       "id": "b-and-m",
       "display": "B&M",
-      "aliases": [],
+      "aliases": [
+        "B and M Racing",
+        "BM",
+        "B&M steering wheel",
+        "B&M wheel",
+        "B&M shift knob",
+        "B&M knob",
+        "B&M hub"
+      ],
       "pop": 3
     },
     {
       "id": "flyin-miata",
       "display": "Flyin' Miata",
-      "aliases": ["FM", "Flying Miata"],
+      "aliases": [
+        "FM",
+        "Flying Miata",
+        "Flyin' Miata steering wheel",
+        "Flyin' Miata wheel",
+        "Flyin' Miata shift knob",
+        "Flyin' Miata knob",
+        "Flyin' Miata hub"
+      ],
       "pop": 3
     },
     {
       "id": "mazda",
       "display": "Mazda",
-      "aliases": ["genuine Mazda"],
-      "pop": 3
+      "aliases": [
+        "genuine Mazda",
+        "OEM",
+        "OEM Mazda",
+        "Mazda OEM",
+        "stock",
+        "Mazda steering wheel",
+        "Mazda wheel",
+        "Mazda shift knob",
+        "Mazda knob",
+        "Mazda hub"
+      ],
+      "pop": 2
     },
     {
       "id": "keys-racing",
       "display": "Key's Racing",
-      "aliases": [],
+      "aliases": ["Key's"],
       "pop": 4
     },
     {
       "id": "raid",
       "display": "Raid",
-      "aliases": [],
+      "aliases": ["Raid HP"],
       "pop": 4
     },
     {
@@ -144,14 +277,27 @@
     {
       "id": "mugen",
       "display": "Mugen",
-      "aliases": [],
-      "pop": 4
+      "aliases": [
+        "Mugen steering wheel",
+        "Mugen wheel",
+        "Mugen shift knob",
+        "Mugen knob",
+        "Mugen hub"
+      ],
+      "pop": 3
     },
     {
       "id": "spoon",
       "display": "Spoon",
-      "aliases": ["Spoon Sports"],
-      "pop": 4
+      "aliases": [
+        "Spoon Sports",
+        "Spoon steering wheel",
+        "Spoon wheel",
+        "Spoon shift knob",
+        "Spoon knob",
+        "Spoon hub"
+      ],
+      "pop": 3
     },
     {
       "id": "boomba-racing",
@@ -162,13 +308,13 @@
     {
       "id": "grip-royal",
       "display": "Grip Royal",
-      "aliases": [],
+      "aliases": ["Grip Royale"],
       "pop": 4
     },
     {
       "id": "lecarra",
       "display": "Lecarra",
-      "aliases": [],
+      "aliases": ["Le Carra"],
       "pop": 4
     },
     {
@@ -188,6 +334,598 @@
       "display": "Isotta",
       "aliases": [],
       "pop": 5
+    },
+    {
+      "id": "renown",
+      "display": "Renown",
+      "aliases": [
+        "Renown USA",
+        "Renown steering wheel",
+        "Renown wheel",
+        "Renown shift knob",
+        "Renown knob",
+        "Renown hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "moto-lita",
+      "display": "Moto-Lita",
+      "aliases": [
+        "Moto-Lita steering wheel",
+        "Moto-Lita wheel",
+        "Moto-Lita shift knob",
+        "Moto-Lita knob",
+        "Moto-Lita hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blox-racing",
+      "display": "Blox Racing",
+      "aliases": [
+        "Blox",
+        "Blox Racing steering wheel",
+        "Blox Racing wheel",
+        "Blox Racing shift knob",
+        "Blox Racing knob",
+        "Blox Racing hub"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "greddy",
+      "display": "GReddy",
+      "aliases": [
+        "Trust",
+        "GReddy steering wheel",
+        "GReddy wheel",
+        "GReddy shift knob",
+        "GReddy knob",
+        "GReddy hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nismo",
+      "display": "Nismo",
+      "aliases": [
+        "Nissan Nismo",
+        "Nismo steering wheel",
+        "Nismo wheel",
+        "Nismo shift knob",
+        "Nismo knob",
+        "Nismo hub"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "trd",
+      "display": "TRD",
+      "aliases": [
+        "Toyota Racing Development",
+        "TRD steering wheel",
+        "TRD wheel",
+        "TRD shift knob",
+        "TRD knob",
+        "TRD hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sti",
+      "display": "STI",
+      "aliases": [
+        "Subaru STI",
+        "Subaru",
+        "STI steering wheel",
+        "STI wheel",
+        "STI shift knob",
+        "STI knob",
+        "STI hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fanatec",
+      "display": "Fanatec",
+      "aliases": [
+        "Fanatec steering wheel",
+        "Fanatec wheel",
+        "Fanatec shift knob",
+        "Fanatec knob",
+        "Fanatec hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "thrustmaster",
+      "display": "Thrustmaster",
+      "aliases": [
+        "Thrustmaster steering wheel",
+        "Thrustmaster wheel",
+        "Thrustmaster shift knob",
+        "Thrustmaster knob",
+        "Thrustmaster hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "logitech",
+      "display": "Logitech",
+      "aliases": [
+        "Logitech G29",
+        "G29",
+        "Logitech steering wheel",
+        "Logitech wheel",
+        "Logitech shift knob",
+        "Logitech knob",
+        "Logitech hub"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "moza",
+      "display": "Moza",
+      "aliases": [
+        "Moza Racing",
+        "Moza steering wheel",
+        "Moza wheel",
+        "Moza shift knob",
+        "Moza knob",
+        "Moza hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "voodoo",
+      "display": "Voodoo",
+      "aliases": [
+        "Voodoo knob",
+        "James Barone Racing",
+        "JBR",
+        "Voodoo steering wheel",
+        "Voodoo wheel",
+        "Voodoo shift knob",
+        "Voodoo hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "miataroadster",
+      "display": "MiataRoadster",
+      "aliases": ["Miata Roadster"],
+      "pop": 4
+    },
+    {
+      "id": "honda",
+      "display": "Honda",
+      "aliases": [
+        "Honda Type R",
+        "Type R",
+        "Honda steering wheel",
+        "Honda wheel",
+        "Honda shift knob",
+        "Honda knob",
+        "Honda hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "d1-spec",
+      "display": "D1 Spec",
+      "aliases": [
+        "D1",
+        "D1 Spec steering wheel",
+        "D1 Spec wheel",
+        "D1 Spec shift knob",
+        "D1 Spec knob",
+        "D1 Spec hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hks",
+      "display": "HKS",
+      "aliases": [
+        "HKS steering wheel",
+        "HKS wheel",
+        "HKS shift knob",
+        "HKS knob",
+        "HKS hub"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mountney",
+      "display": "Mountney",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "daikei",
+      "display": "Daikei",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hkb-sports",
+      "display": "HKB Sports",
+      "aliases": ["HKB"],
+      "pop": 4
+    },
+    {
+      "id": "spa-technique",
+      "display": "SPA Technique",
+      "aliases": ["SPA"],
+      "pop": 4
+    },
+    {
+      "id": "lifeline",
+      "display": "Lifeline",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "krontec",
+      "display": "Krontec",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mpi",
+      "display": "MPI",
+      "aliases": ["Max Papis Innovations"],
+      "pop": 4
+    },
+    {
+      "id": "joes-racing",
+      "display": "JOES Racing",
+      "aliases": ["Joes"],
+      "pop": 4
+    },
+    {
+      "id": "longacre",
+      "display": "Longacre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sweet-manufacturing",
+      "display": "Sweet Manufacturing",
+      "aliases": ["Sweet"],
+      "pop": 4
+    },
+    {
+      "id": "password-jdm",
+      "display": "Password JDM",
+      "aliases": ["Password:JDM"],
+      "pop": 4
+    },
+    {
+      "id": "acuity",
+      "display": "Acuity",
+      "aliases": ["Acuity Instruments"],
+      "pop": 4
+    },
+    {
+      "id": "k-tuned",
+      "display": "K-Tuned",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "circuit-hero",
+      "display": "Circuit Hero",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wc-lathe-werks",
+      "display": "WC Lathe Werks",
+      "aliases": ["WC Lathewerks"],
+      "pop": 4
+    },
+    {
+      "id": "black-forest-industries",
+      "display": "Black Forest Industries",
+      "aliases": ["BFI"],
+      "pop": 4
+    },
+    {
+      "id": "cobb",
+      "display": "Cobb",
+      "aliases": ["Cobb Tuning"],
+      "pop": 4
+    },
+    {
+      "id": "perrin",
+      "display": "Perrin",
+      "aliases": ["Perrin Performance"],
+      "pop": 4
+    },
+    {
+      "id": "kartboy",
+      "display": "Kartboy",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "grimmspeed",
+      "display": "GrimmSpeed",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "corksport",
+      "display": "CorkSport",
+      "aliases": ["Cork Sport"],
+      "pop": 4
+    },
+    {
+      "id": "damond-motorsports",
+      "display": "Damond Motorsports",
+      "aliases": ["Damond"],
+      "pop": 4
+    },
+    {
+      "id": "cravenspeed",
+      "display": "CravenSpeed",
+      "aliases": ["Craven Speed"],
+      "pop": 4
+    },
+    {
+      "id": "twm-performance",
+      "display": "TWM Performance",
+      "aliases": ["TWM"],
+      "pop": 4
+    },
+    {
+      "id": "speed-dawg",
+      "display": "Speed Dawg",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cusco",
+      "display": "Cusco",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ralliart",
+      "display": "Ralliart",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "autoexe",
+      "display": "AutoExe",
+      "aliases": ["Auto Exe"],
+      "pop": 4
+    },
+    {
+      "id": "il-motorsport",
+      "display": "IL Motorsport",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jass-performance",
+      "display": "Jass Performance",
+      "aliases": ["Jass"],
+      "pop": 4
+    },
+    {
+      "id": "moss-motors",
+      "display": "Moss Motors",
+      "aliases": ["Moss", "Moss Miata"],
+      "pop": 4
+    },
+    {
+      "id": "goodwin-racing",
+      "display": "Goodwin Racing",
+      "aliases": ["Goodwin"],
+      "pop": 4
+    },
+    {
+      "id": "rennline",
+      "display": "Rennline",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "js-racing",
+      "display": "J's Racing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "american-shifter",
+      "display": "American Shifter",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mr-gasket",
+      "display": "Mr. Gasket",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "forever-sharp",
+      "display": "Forever Sharp",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ididit",
+      "display": "Ididit",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "steeda",
+      "display": "Steeda",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ford-performance",
+      "display": "Ford Performance",
+      "aliases": ["Ford Racing"],
+      "pop": 4
+    },
+    {
+      "id": "roush",
+      "display": "Roush",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mgw",
+      "display": "MGW",
+      "aliases": ["MGW Shifters"],
+      "pop": 4
+    },
+    {
+      "id": "barton",
+      "display": "Barton",
+      "aliases": ["Barton Industries"],
+      "pop": 4
+    },
+    {
+      "id": "ac-schnitzer",
+      "display": "AC Schnitzer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sabelt",
+      "display": "Sabelt",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "simagic",
+      "display": "Simagic",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cube-controls",
+      "display": "Cube Controls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tomei",
+      "display": "Tomei",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "budnik",
+      "display": "Budnik",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "simoni-racing",
+      "display": "Simoni Racing",
+      "aliases": ["Simoni"],
+      "pop": 5
+    },
+    {
+      "id": "springalex",
+      "display": "Springalex",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "astrali",
+      "display": "Astrali",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "les-leston",
+      "display": "Les Leston",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "italvolanti",
+      "display": "Italvolanti",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "petri",
+      "display": "Petri",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "atiwe",
+      "display": "Atiwe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "formuling-france",
+      "display": "Formuling France",
+      "aliases": ["Formuling"],
+      "pop": 5
+    },
+    {
+      "id": "gennie-shifter",
+      "display": "Gennie Shifter",
+      "aliases": ["Gennie"],
+      "pop": 5
+    },
+    {
+      "id": "ssco",
+      "display": "SSCO",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "subtle-solutions",
+      "display": "Subtle Solutions",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ascher-racing",
+      "display": "Ascher Racing",
+      "aliases": ["Ascher"],
+      "pop": 5
+    },
+    {
+      "id": "colorado-custom",
+      "display": "Colorado Custom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "assault-industries",
+      "display": "Assault Industries",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "brabus",
+      "display": "Brabus",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "volante",
+      "display": "Volante",
+      "aliases": [],
+      "pop": 5
     }
-  ]
+  ],
+  "retired": true
 }

@@ -6,28 +6,34 @@
     {
       "id": "corkscrew",
       "display": "Corkscrew",
-      "aliases": [],
+      "aliases": ["Laguna Seca corkscrew", "Corkscrew Laguna Seca"],
       "pop": 1,
       "note": "Laguna Seca"
     },
     {
       "id": "eau-rouge",
       "display": "Eau Rouge",
-      "aliases": [],
+      "aliases": ["Eau Rouge Raidillon", "O Rouge", "Au Rouge"],
       "pop": 1,
       "note": "Spa"
     },
     {
       "id": "raidillon",
       "display": "Raidillon",
-      "aliases": [],
+      "aliases": ["Radillon"],
       "pop": 3,
       "note": "Spa"
     },
     {
       "id": "karussell",
       "display": "Karussell",
-      "aliases": ["Caracciola Karussell"],
+      "aliases": [
+        "Caracciola Karussell",
+        "Karrusel",
+        "Carousel Nurburgring",
+        "Karusell",
+        "Nurburgring carousel"
+      ],
       "pop": 2,
       "note": "Nürburgring"
     },
@@ -35,20 +41,20 @@
       "id": "carousel",
       "display": "Carousel",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Road America"
     },
     {
       "id": "parabolica",
       "display": "Parabolica",
-      "aliases": ["Curva Parabolica", "Curva Alboreto"],
-      "pop": 3,
+      "aliases": ["Curva Parabolica", "Curva Alboreto", "Alboreto"],
+      "pop": 2,
       "note": "Monza"
     },
     {
       "id": "lesmo",
       "display": "Lesmo",
-      "aliases": ["Lesmos"],
+      "aliases": ["Lesmos", "Lesmo 1", "Lesmo 2"],
       "pop": 4,
       "note": "Monza"
     },
@@ -69,56 +75,62 @@
     {
       "id": "130r",
       "display": "130R",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["130 R"],
+      "pop": 2,
       "note": "Suzuka"
     },
     {
       "id": "spoon-curve",
       "display": "Spoon Curve",
-      "aliases": ["Spoon"],
+      "aliases": ["Spoon", "Spoon Corner"],
       "pop": 3,
       "note": "Suzuka"
     },
     {
       "id": "degner",
       "display": "Degner",
-      "aliases": ["Degner Curve"],
+      "aliases": ["Degner Curve", "Degner 1", "Degner 2"],
       "pop": 4,
       "note": "Suzuka"
     },
     {
       "id": "s-curves",
       "display": "S Curves",
-      "aliases": ["esses"],
+      "aliases": ["S Curve", "Suzuka esses"],
       "pop": 4,
       "note": "Suzuka"
     },
     {
       "id": "casino-square",
       "display": "Casino Square",
-      "aliases": ["Casino"],
-      "pop": 3,
+      "aliases": ["Casino", "Casino corner"],
+      "pop": 2,
       "note": "Monaco"
     },
     {
       "id": "fairmont-hairpin",
       "display": "Fairmont Hairpin",
-      "aliases": ["Loews Hairpin", "Grand Hotel Hairpin"],
-      "pop": 3,
+      "aliases": [
+        "Loews Hairpin",
+        "Grand Hotel Hairpin",
+        "Monaco hairpin",
+        "Loews",
+        "Station Hairpin"
+      ],
+      "pop": 2,
       "note": "Monaco"
     },
     {
       "id": "swimming-pool",
       "display": "Swimming Pool",
       "aliases": ["Piscine"],
-      "pop": 4,
+      "pop": 3,
       "note": "Monaco"
     },
     {
       "id": "tabac",
       "display": "Tabac",
-      "aliases": [],
+      "aliases": ["Tobacco corner"],
       "pop": 4,
       "note": "Monaco"
     },
@@ -132,7 +144,7 @@
     {
       "id": "sainte-devote",
       "display": "Sainte Dévote",
-      "aliases": [],
+      "aliases": ["St Devote", "Saint Devote"],
       "pop": 3,
       "note": "Monaco"
     },
@@ -153,8 +165,13 @@
     {
       "id": "mulsanne-straight",
       "display": "Mulsanne Straight",
-      "aliases": ["Mulsanne", "Hunaudieres"],
-      "pop": 3,
+      "aliases": [
+        "Mulsanne",
+        "Hunaudieres",
+        "Le Mans straight",
+        "Ligne Droite des Hunaudières"
+      ],
+      "pop": 1,
       "note": "Le Mans"
     },
     {
@@ -174,7 +191,7 @@
     {
       "id": "indianapolis-le-mans",
       "display": "Indianapolis (Le Mans)",
-      "aliases": ["Indianapolis corner"],
+      "aliases": ["Indianapolis corner", "Indianapolis"],
       "pop": 5,
       "note": "Le Mans"
     },
@@ -182,13 +199,13 @@
       "id": "porsche-curves",
       "display": "Porsche Curves",
       "aliases": [],
-      "pop": 4,
+      "pop": 3,
       "note": "Le Mans"
     },
     {
       "id": "dunlop-curve",
       "display": "Dunlop Curve",
-      "aliases": ["Dunlop Chicane"],
+      "aliases": ["Dunlop Chicane", "Dunlop"],
       "pop": 4,
       "note": "Le Mans"
     },
@@ -202,28 +219,28 @@
     {
       "id": "maggotts",
       "display": "Maggotts",
-      "aliases": [],
+      "aliases": ["Maggots", "Maggotts and Becketts"],
       "pop": 4,
       "note": "Silverstone"
     },
     {
       "id": "becketts",
       "display": "Becketts",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Beckett"],
+      "pop": 2,
       "note": "Silverstone"
     },
     {
       "id": "copse",
       "display": "Copse",
-      "aliases": [],
+      "aliases": ["Copse Corner"],
       "pop": 3,
       "note": "Silverstone"
     },
     {
       "id": "stowe",
       "display": "Stowe",
-      "aliases": [],
+      "aliases": ["Stowe Corner"],
       "pop": 4,
       "note": "Silverstone"
     },
@@ -244,42 +261,42 @@
     {
       "id": "paddock-hill-bend",
       "display": "Paddock Hill Bend",
-      "aliases": ["Paddock Hill"],
+      "aliases": ["Paddock Hill", "Paddock"],
       "pop": 4,
       "note": "Brands Hatch"
     },
     {
       "id": "druids",
       "display": "Druids",
-      "aliases": [],
+      "aliases": ["Druids Hairpin"],
       "pop": 4,
       "note": "Brands Hatch"
     },
     {
       "id": "craner-curves",
       "display": "Craner Curves",
-      "aliases": [],
+      "aliases": ["Craner"],
       "pop": 4,
       "note": "Donington Park"
     },
     {
       "id": "conrod-straight",
       "display": "Conrod Straight",
-      "aliases": [],
+      "aliases": ["Conrod"],
       "pop": 4,
       "note": "Bathurst"
     },
     {
       "id": "the-chase",
       "display": "The Chase",
-      "aliases": [],
+      "aliases": ["Caltex Chase"],
       "pop": 5,
       "note": "Bathurst"
     },
     {
       "id": "skyline",
       "display": "Skyline",
-      "aliases": [],
+      "aliases": ["McPhillamy"],
       "pop": 4,
       "note": "Bathurst"
     },
@@ -322,21 +339,21 @@
       "id": "blanchimont",
       "display": "Blanchimont",
       "aliases": [],
-      "pop": 4,
+      "pop": 3,
       "note": "Spa"
     },
     {
       "id": "la-source",
       "display": "La Source",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["La Source Hairpin"],
+      "pop": 2,
       "note": "Spa"
     },
     {
       "id": "kemmel-straight",
       "display": "Kemmel Straight",
       "aliases": ["Kemmel"],
-      "pop": 4,
+      "pop": 3,
       "note": "Spa"
     },
     {
@@ -349,8 +366,8 @@
     {
       "id": "bus-stop",
       "display": "Bus Stop",
-      "aliases": ["Bus Stop chicane", "Inner Loop"],
-      "pop": 3,
+      "aliases": ["Bus Stop chicane"],
+      "pop": 2,
       "note": "Spa and Watkins Glen"
     },
     {
@@ -371,13 +388,13 @@
       "id": "flugplatz",
       "display": "Flugplatz",
       "aliases": [],
-      "pop": 4,
+      "pop": 3,
       "note": "Nürburgring"
     },
     {
       "id": "fuchsrohre",
       "display": "Fuchsröhre",
-      "aliases": [],
+      "aliases": ["Fuchsroehre", "Foxhole"],
       "pop": 4,
       "note": "Nürburgring"
     },
@@ -405,7 +422,7 @@
     {
       "id": "dottinger-hohe",
       "display": "Döttinger Höhe",
-      "aliases": [],
+      "aliases": ["Dottinger Hoehe", "Nurburgring straight"],
       "pop": 4,
       "note": "Nürburgring"
     },
@@ -441,7 +458,7 @@
       "id": "andretti-hairpin",
       "display": "Andretti Hairpin",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Laguna Seca"
     },
     {
@@ -454,7 +471,7 @@
     {
       "id": "canada-corner",
       "display": "Canada Corner",
-      "aliases": [],
+      "aliases": ["Canada"],
       "pop": 4,
       "note": "Road America"
     },
@@ -462,7 +479,7 @@
       "id": "the-kink",
       "display": "The Kink",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Road America"
     },
     {
@@ -475,14 +492,14 @@
     {
       "id": "thunder-valley",
       "display": "Thunder Valley",
-      "aliases": [],
+      "aliases": ["Thunder"],
       "pop": 5,
       "note": "Road America"
     },
     {
       "id": "oak-tree",
       "display": "Oak Tree",
-      "aliases": [],
+      "aliases": ["Oak Tree Turn", "Oak Tree Curve"],
       "pop": 4,
       "note": "VIR"
     },
@@ -496,7 +513,7 @@
     {
       "id": "hog-pen",
       "display": "Hog Pen",
-      "aliases": [],
+      "aliases": ["Hogpen"],
       "pop": 5,
       "note": "VIR"
     },
@@ -510,14 +527,14 @@
     {
       "id": "sunset-bend",
       "display": "Sunset Bend",
-      "aliases": [],
+      "aliases": ["Turn 17", "Sunset"],
       "pop": 4,
       "note": "Sebring"
     },
     {
       "id": "tamburello",
       "display": "Tamburello",
-      "aliases": [],
+      "aliases": ["Tamburelo"],
       "pop": 3,
       "note": "Imola"
     },
@@ -559,8 +576,8 @@
     {
       "id": "senna-s",
       "display": "Senna S",
-      "aliases": ["S do Senna"],
-      "pop": 3,
+      "aliases": ["S do Senna", "Senna Esses", "Senna"],
+      "pop": 2,
       "note": "Interlagos"
     },
     {
@@ -573,9 +590,1743 @@
     {
       "id": "wall-of-champions",
       "display": "Wall of Champions",
+      "aliases": ["Champions Wall"],
+      "pop": 2,
+      "note": "Montreal"
+    },
+    {
+      "id": "hairpin",
+      "display": "Hairpin",
+      "aliases": ["Hairpin turn", "Suzuka hairpin"],
+      "pop": 1,
+      "note": "Suzuka, among many"
+    },
+    {
+      "id": "turn-one",
+      "display": "Turn One",
+      "aliases": ["Turn 1", "First turn", "T1"],
+      "pop": 2,
+      "note": "Indianapolis, among many"
+    },
+    {
+      "id": "front-straight",
+      "display": "Front Straight",
+      "aliases": [
+        "Front Stretch",
+        "Main Straight",
+        "Start finish straight",
+        "Pit straight"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "back-straight",
+      "display": "Back Straight",
+      "aliases": ["Back stretch", "Backstretch", "Back straightaway"],
+      "pop": 2
+    },
+    {
+      "id": "esses",
+      "display": "Esses",
+      "aliases": ["Ess curves"],
+      "pop": 2,
+      "note": "Road Atlanta, Watkins Glen and others"
+    },
+    {
+      "id": "chicane",
+      "display": "Chicane",
+      "aliases": ["Casio Triangle", "Final chicane", "Suzuka chicane"],
+      "pop": 2,
+      "note": "Suzuka, among many"
+    },
+    {
+      "id": "tunnel",
+      "display": "Tunnel",
+      "aliases": ["Monaco tunnel", "Tunnel turn"],
+      "pop": 2,
+      "note": "Monaco and Pocono"
+    },
+    {
+      "id": "turn-8",
+      "display": "Turn 8",
+      "aliases": ["Turn Eight"],
+      "pop": 3,
+      "note": "Istanbul Park and Willow Springs"
+    },
+    {
+      "id": "tri-oval",
+      "display": "Tri-Oval",
       "aliases": [],
       "pop": 3,
+      "note": "Daytona and Talladega"
+    },
+    {
+      "id": "turn-two",
+      "display": "Turn Two",
+      "aliases": ["Turn 2"],
+      "pop": 3
+    },
+    {
+      "id": "turn-three",
+      "display": "Turn Three",
+      "aliases": ["Turn 3"],
+      "pop": 3
+    },
+    {
+      "id": "turn-four",
+      "display": "Turn Four",
+      "aliases": ["Turn 4"],
+      "pop": 3
+    },
+    {
+      "id": "turn-11",
+      "display": "Turn 11",
+      "aliases": ["Turn Eleven"],
+      "pop": 4,
+      "note": "Laguna Seca's last corner"
+    },
+    {
+      "id": "turn-12",
+      "display": "Turn 12",
+      "aliases": ["Turn Twelve"],
+      "pop": 4,
+      "note": "Road Atlanta's fast last corner"
+    },
+    {
+      "id": "keyhole",
+      "display": "Keyhole",
+      "aliases": [],
+      "pop": 3,
+      "note": "Mid-Ohio"
+    },
+    {
+      "id": "madness",
+      "display": "Madness",
+      "aliases": ["Turn 4 Madness"],
+      "pop": 4,
+      "note": "Mid-Ohio"
+    },
+    {
+      "id": "china-beach",
+      "display": "China Beach",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mid-Ohio"
+    },
+    {
+      "id": "climbing-esses",
+      "display": "Climbing Esses",
+      "aliases": ["Climbing Turn", "Uphill Esses", "The Uphill"],
+      "pop": 4,
+      "note": "VIR and Lime Rock"
+    },
+    {
+      "id": "west-bend",
+      "display": "West Bend",
+      "aliases": [],
+      "pop": 4,
+      "note": "Lime Rock"
+    },
+    {
+      "id": "the-downhill",
+      "display": "The Downhill",
+      "aliases": ["Diving Turn"],
+      "pop": 4,
+      "note": "Lime Rock"
+    },
+    {
+      "id": "no-name-straight",
+      "display": "No Name Straight",
+      "aliases": ["No Name"],
+      "pop": 4,
+      "note": "Lime Rock"
+    },
+    {
+      "id": "left-hander",
+      "display": "Left Hander",
+      "aliases": [],
+      "pop": 4,
+      "note": "Lime Rock"
+    },
+    {
+      "id": "south-bend",
+      "display": "South Bend",
+      "aliases": [],
+      "pop": 4,
+      "note": "VIR"
+    },
+    {
+      "id": "horseshoe",
+      "display": "Horseshoe",
+      "aliases": [],
+      "pop": 4,
+      "note": "VIR and Daytona"
+    },
+    {
+      "id": "nascar-bend",
+      "display": "NASCAR Bend",
+      "aliases": ["NASCAR Turn"],
+      "pop": 4,
+      "note": "VIR"
+    },
+    {
+      "id": "snake",
+      "display": "Snake",
+      "aliases": [],
+      "pop": 4,
+      "note": "VIR"
+    },
+    {
+      "id": "moraine-sweep",
+      "display": "Moraine Sweep",
+      "aliases": [],
+      "pop": 4,
+      "note": "Road America"
+    },
+    {
+      "id": "bill-mitchell-bend",
+      "display": "Bill Mitchell Bend",
+      "aliases": ["Bill Mitchell"],
+      "pop": 4,
+      "note": "Road America"
+    },
+    {
+      "id": "kettle-bottoms",
+      "display": "Kettle Bottoms",
+      "aliases": [],
+      "pop": 4,
+      "note": "Road America"
+    },
+    {
+      "id": "ulmann-straight",
+      "display": "Ulmann Straight",
+      "aliases": ["Ullman Straight"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "le-mans-curve",
+      "display": "Le Mans Curve",
+      "aliases": ["Le Mans Chicane", "Le Mans Bus Stop"],
+      "pop": 4,
+      "note": "Sebring and Daytona"
+    },
+    {
+      "id": "fangio-chicane",
+      "display": "Fangio Chicane",
+      "aliases": ["Fangio"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "cunningham-corner",
+      "display": "Cunningham Corner",
+      "aliases": ["Cunningham"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "gendebien-bend",
+      "display": "Gendebien Bend",
+      "aliases": ["Gendebien"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "bishop-bend",
+      "display": "Bishop Bend",
+      "aliases": ["Bishop"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "collier-curve",
+      "display": "Collier Curve",
+      "aliases": ["Collier"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "tower-turn",
+      "display": "Tower Turn",
+      "aliases": ["Tower"],
+      "pop": 4,
+      "note": "Sebring"
+    },
+    {
+      "id": "inner-loop",
+      "display": "Inner Loop",
+      "aliases": [],
+      "pop": 4,
+      "note": "Watkins Glen"
+    },
+    {
+      "id": "outer-loop",
+      "display": "Outer Loop",
+      "aliases": [],
+      "pop": 4,
+      "note": "Watkins Glen"
+    },
+    {
+      "id": "the-ninety",
+      "display": "The Ninety",
+      "aliases": ["The 90"],
+      "pop": 4,
+      "note": "Watkins Glen"
+    },
+    {
+      "id": "laces-of-the-boot",
+      "display": "Laces of the Boot",
+      "aliases": ["The Laces"],
+      "pop": 4,
+      "note": "Watkins Glen"
+    },
+    {
+      "id": "toe-of-the-boot",
+      "display": "Toe of the Boot",
+      "aliases": ["The Toe"],
+      "pop": 4,
+      "note": "Watkins Glen"
+    },
+    {
+      "id": "heel-of-the-boot",
+      "display": "Heel of the Boot",
+      "aliases": ["The Heel"],
+      "pop": 4,
+      "note": "Watkins Glen"
+    },
+    {
+      "id": "rahal-straight",
+      "display": "Rahal Straight",
+      "aliases": [],
+      "pop": 4,
+      "note": "Laguna Seca"
+    },
+    {
+      "id": "cyclone",
+      "display": "Cyclone",
+      "aliases": ["Turn 5 Cyclone"],
+      "pop": 4,
+      "note": "Thunderhill"
+    },
+    {
+      "id": "cotton-corners",
+      "display": "Cotton Corners",
+      "aliases": [],
+      "pop": 4,
+      "note": "Buttonwillow"
+    },
+    {
+      "id": "riverside",
+      "display": "Riverside",
+      "aliases": ["Riverside turn"],
+      "pop": 4,
+      "note": "Buttonwillow"
+    },
+    {
+      "id": "lost-hill",
+      "display": "Lost Hill",
+      "aliases": [],
+      "pop": 4,
+      "note": "Buttonwillow"
+    },
+    {
+      "id": "star-mazda",
+      "display": "Star Mazda",
+      "aliases": ["Star Mazda turn"],
+      "pop": 4,
+      "note": "Buttonwillow"
+    },
+    {
+      "id": "omega",
+      "display": "Omega",
+      "aliases": [],
+      "pop": 4,
+      "note": "Willow Springs"
+    },
+    {
+      "id": "the-rabbits-ear",
+      "display": "The Rabbit's Ear",
+      "aliases": ["Rabbit Ear"],
+      "pop": 4,
+      "note": "Willow Springs"
+    },
+    {
+      "id": "castrol-corner",
+      "display": "Castrol Corner",
+      "aliases": [],
+      "pop": 4,
+      "note": "Willow Springs"
+    },
+    {
+      "id": "monroe-ridge",
+      "display": "Monroe Ridge",
+      "aliases": [],
+      "pop": 4,
+      "note": "Willow Springs"
+    },
+    {
+      "id": "charlottes-web",
+      "display": "Charlotte's Web",
+      "aliases": [],
+      "pop": 4,
+      "note": "Barber"
+    },
+    {
+      "id": "museum-corner",
+      "display": "Museum Corner",
+      "aliases": ["Museum"],
+      "pop": 4,
+      "note": "Barber"
+    },
+    {
+      "id": "gravity-cavity",
+      "display": "Gravity Cavity",
+      "aliases": [],
+      "pop": 4,
+      "note": "Road Atlanta"
+    },
+    {
+      "id": "abbey",
+      "display": "Abbey",
+      "aliases": ["Abbey Curve"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "farm",
+      "display": "Farm",
+      "aliases": ["Farm Curve"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "village",
+      "display": "Village",
+      "aliases": ["Village Corner"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "the-loop",
+      "display": "The Loop",
+      "aliases": [],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "aintree",
+      "display": "Aintree",
+      "aliases": ["Aintree Corner"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "wellington-straight",
+      "display": "Wellington Straight",
+      "aliases": ["Wellington"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "brooklands",
+      "display": "Brooklands",
+      "aliases": ["Brooklands Corner"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "chapel",
+      "display": "Chapel",
+      "aliases": ["Chapel Curve"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "hangar-straight",
+      "display": "Hangar Straight",
+      "aliases": ["Hanger Straight", "Hangar"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "vale",
+      "display": "Vale",
+      "aliases": [],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "club",
+      "display": "Club",
+      "aliases": ["Club Corner"],
+      "pop": 4,
+      "note": "Silverstone"
+    },
+    {
+      "id": "bridge",
+      "display": "Bridge",
+      "aliases": ["Bridge Corner"],
+      "pop": 5,
+      "note": "Silverstone's old circuit"
+    },
+    {
+      "id": "graham-hill-bend",
+      "display": "Graham Hill Bend",
+      "aliases": ["Graham Hill"],
+      "pop": 4,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "surtees",
+      "display": "Surtees",
+      "aliases": ["Surtees Corner"],
+      "pop": 4,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "clearways",
+      "display": "Clearways",
+      "aliases": ["Clark Curve"],
+      "pop": 4,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "cooper-straight",
+      "display": "Cooper Straight",
+      "aliases": [],
+      "pop": 5,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "hawthorn-bend",
+      "display": "Hawthorn Bend",
+      "aliases": ["Hawthorn", "Hawthorns"],
+      "pop": 5,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "westfield-bend",
+      "display": "Westfield Bend",
+      "aliases": ["Westfield"],
+      "pop": 5,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "sheene-curve",
+      "display": "Sheene Curve",
+      "aliases": ["Sheene"],
+      "pop": 5,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "stirlings",
+      "display": "Stirlings",
+      "aliases": ["Stirlings Bend"],
+      "pop": 5,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "dingle-dell",
+      "display": "Dingle Dell",
+      "aliases": [],
+      "pop": 5,
+      "note": "Brands Hatch"
+    },
+    {
+      "id": "redgate",
+      "display": "Redgate",
+      "aliases": ["Redgate Corner"],
+      "pop": 4,
+      "note": "Donington Park"
+    },
+    {
+      "id": "old-hairpin",
+      "display": "Old Hairpin",
+      "aliases": [],
+      "pop": 5,
+      "note": "Donington Park"
+    },
+    {
+      "id": "mcleans",
+      "display": "McLeans",
+      "aliases": ["McLeans Corner"],
+      "pop": 5,
+      "note": "Donington Park"
+    },
+    {
+      "id": "coppice",
+      "display": "Coppice",
+      "aliases": ["Coppice Corner"],
+      "pop": 5,
+      "note": "Donington Park and Cadwell Park"
+    },
+    {
+      "id": "starkeys-bridge",
+      "display": "Starkey's Bridge",
+      "aliases": [],
+      "pop": 5,
+      "note": "Donington Park"
+    },
+    {
+      "id": "schwantz-curve",
+      "display": "Schwantz Curve",
+      "aliases": ["Schwantz"],
+      "pop": 5,
+      "note": "Donington Park"
+    },
+    {
+      "id": "melbourne-hairpin",
+      "display": "Melbourne Hairpin",
+      "aliases": ["Melbourne"],
+      "pop": 4,
+      "note": "Donington Park"
+    },
+    {
+      "id": "goddards",
+      "display": "Goddards",
+      "aliases": ["Goddards Hairpin"],
+      "pop": 5,
+      "note": "Donington Park"
+    },
+    {
+      "id": "gerards",
+      "display": "Gerards",
+      "aliases": ["Gerards Bend"],
+      "pop": 4,
+      "note": "Mallory Park"
+    },
+    {
+      "id": "shaws-hairpin",
+      "display": "Shaws Hairpin",
+      "aliases": ["Shaws"],
+      "pop": 5,
+      "note": "Mallory Park"
+    },
+    {
+      "id": "old-hall",
+      "display": "Old Hall",
+      "aliases": ["Old Hall Corner"],
+      "pop": 4,
+      "note": "Oulton Park"
+    },
+    {
+      "id": "cascades",
+      "display": "Cascades",
+      "aliases": ["Cascades Corner"],
+      "pop": 4,
+      "note": "Oulton Park"
+    },
+    {
+      "id": "island-bend",
+      "display": "Island Bend",
+      "aliases": ["Island"],
+      "pop": 5,
+      "note": "Oulton Park"
+    },
+    {
+      "id": "knickerbrook",
+      "display": "Knickerbrook",
+      "aliases": [],
+      "pop": 5,
+      "note": "Oulton Park"
+    },
+    {
+      "id": "clay-hill",
+      "display": "Clay Hill",
+      "aliases": [],
+      "pop": 5,
+      "note": "Oulton Park"
+    },
+    {
+      "id": "lodge",
+      "display": "Lodge",
+      "aliases": ["Lodge Corner"],
+      "pop": 5,
+      "note": "Oulton Park"
+    },
+    {
+      "id": "the-mountain",
+      "display": "The Mountain",
+      "aliases": [],
+      "pop": 4,
+      "note": "Cadwell Park"
+    },
+    {
+      "id": "hall-bends",
+      "display": "Hall Bends",
+      "aliases": [],
+      "pop": 5,
+      "note": "Cadwell Park"
+    },
+    {
+      "id": "barn",
+      "display": "Barn",
+      "aliases": ["Barn Corner"],
+      "pop": 5,
+      "note": "Cadwell Park"
+    },
+    {
+      "id": "madgwick",
+      "display": "Madgwick",
+      "aliases": ["Madgwick Corner"],
+      "pop": 4,
+      "note": "Goodwood"
+    },
+    {
+      "id": "fordwater",
+      "display": "Fordwater",
+      "aliases": [],
+      "pop": 5,
+      "note": "Goodwood"
+    },
+    {
+      "id": "st-marys",
+      "display": "St. Mary's",
+      "aliases": ["Saint Marys"],
+      "pop": 5,
+      "note": "Goodwood"
+    },
+    {
+      "id": "lavant",
+      "display": "Lavant",
+      "aliases": ["Lavant Corner"],
+      "pop": 5,
+      "note": "Goodwood"
+    },
+    {
+      "id": "lavant-straight",
+      "display": "Lavant Straight",
+      "aliases": [],
+      "pop": 5,
+      "note": "Goodwood"
+    },
+    {
+      "id": "church",
+      "display": "Church",
+      "aliases": ["Church Corner"],
+      "pop": 4,
+      "note": "Thruxton"
+    },
+    {
+      "id": "campbell-cobb-and-segrave",
+      "display": "Campbell, Cobb and Segrave",
+      "aliases": ["The Complex"],
+      "pop": 5,
+      "note": "Thruxton"
+    },
+    {
+      "id": "riches",
+      "display": "Riches",
+      "aliases": ["Riches Corner"],
+      "pop": 5,
+      "note": "Snetterton"
+    },
+    {
+      "id": "coram",
+      "display": "Coram",
+      "aliases": ["Coram Curve"],
+      "pop": 5,
+      "note": "Snetterton"
+    },
+    {
+      "id": "russell-chicane",
+      "display": "Russell Chicane",
+      "aliases": [],
+      "pop": 5,
+      "note": "Snetterton"
+    },
+    {
+      "id": "duffus-dip",
+      "display": "Duffus Dip",
+      "aliases": [],
+      "pop": 5,
+      "note": "Knockhill"
+    },
+    {
+      "id": "quarry",
+      "display": "Quarry",
+      "aliases": ["Quarry Corner"],
+      "pop": 4,
+      "note": "Castle Combe"
+    },
+    {
+      "id": "camp-corner",
+      "display": "Camp Corner",
+      "aliases": ["Camp"],
+      "pop": 5,
+      "note": "Castle Combe"
+    },
+    {
+      "id": "tarzan",
+      "display": "Tarzan",
+      "aliases": ["Tarzanbocht", "Tarzan corner"],
+      "pop": 4,
+      "note": "Zandvoort"
+    },
+    {
+      "id": "hugenholtz",
+      "display": "Hugenholtz",
+      "aliases": ["Hugenholtzbocht"],
+      "pop": 4,
+      "note": "Zandvoort"
+    },
+    {
+      "id": "scheivlak",
+      "display": "Scheivlak",
+      "aliases": [],
+      "pop": 4,
+      "note": "Zandvoort"
+    },
+    {
+      "id": "arie-luyendyk",
+      "display": "Arie Luyendyk",
+      "aliases": ["Arie Luyendykbocht"],
+      "pop": 4,
+      "note": "Zandvoort"
+    },
+    {
+      "id": "stavelot",
+      "display": "Stavelot",
+      "aliases": [],
+      "pop": 4,
+      "note": "Spa"
+    },
+    {
+      "id": "bruxelles",
+      "display": "Bruxelles",
+      "aliases": ["Rivage"],
+      "pop": 4,
+      "note": "Spa"
+    },
+    {
+      "id": "malmedy",
+      "display": "Malmedy",
+      "aliases": [],
+      "pop": 4,
+      "note": "Spa"
+    },
+    {
+      "id": "fagnes",
+      "display": "Fagnes",
+      "aliases": [],
+      "pop": 4,
+      "note": "Spa"
+    },
+    {
+      "id": "paul-frere",
+      "display": "Paul Frère",
+      "aliases": ["Courbe Paul Frere"],
+      "pop": 5,
+      "note": "Spa"
+    },
+    {
+      "id": "masta-kink",
+      "display": "Masta Kink",
+      "aliases": ["Masta", "Masta Straight"],
+      "pop": 4,
+      "note": "Old Spa"
+    },
+    {
+      "id": "burnenville",
+      "display": "Burnenville",
+      "aliases": [],
+      "pop": 5,
+      "note": "Old Spa"
+    },
+    {
+      "id": "white-house",
+      "display": "White House",
+      "aliases": ["Maison Blanche"],
+      "pop": 4,
+      "note": "Le Mans"
+    },
+    {
+      "id": "mulsanne-corner",
+      "display": "Mulsanne Corner",
+      "aliases": [],
+      "pop": 4,
+      "note": "Le Mans"
+    },
+    {
+      "id": "dunlop-bridge",
+      "display": "Dunlop Bridge",
+      "aliases": [],
+      "pop": 4,
+      "note": "Le Mans"
+    },
+    {
+      "id": "virage-karting",
+      "display": "Virage Karting",
+      "aliases": ["Karting"],
+      "pop": 5,
+      "note": "Le Mans"
+    },
+    {
+      "id": "signes",
+      "display": "Signes",
+      "aliases": [],
+      "pop": 4,
+      "note": "Paul Ricard"
+    },
+    {
+      "id": "mistral-straight",
+      "display": "Mistral Straight",
+      "aliases": ["Mistral"],
+      "pop": 4,
+      "note": "Paul Ricard"
+    },
+    {
+      "id": "le-beausset",
+      "display": "Le Beausset",
+      "aliases": ["Beausset"],
+      "pop": 5,
+      "note": "Paul Ricard"
+    },
+    {
+      "id": "adelaide",
+      "display": "Adelaide",
+      "aliases": ["Adelaide Hairpin"],
+      "pop": 4,
+      "note": "Magny-Cours"
+    },
+    {
+      "id": "estoril",
+      "display": "Estoril",
+      "aliases": ["Estoril corner"],
+      "pop": 5,
+      "note": "Magny-Cours"
+    },
+    {
+      "id": "massenet",
+      "display": "Massenet",
+      "aliases": [],
+      "pop": 4,
+      "note": "Monaco"
+    },
+    {
+      "id": "beau-rivage",
+      "display": "Beau Rivage",
+      "aliases": [],
+      "pop": 4,
+      "note": "Monaco"
+    },
+    {
+      "id": "nouvelle-chicane",
+      "display": "Nouvelle Chicane",
+      "aliases": ["Harbour Chicane"],
+      "pop": 4,
+      "note": "Monaco"
+    },
+    {
+      "id": "anthony-noghes",
+      "display": "Anthony Noghes",
+      "aliases": ["Noghes"],
+      "pop": 5,
+      "note": "Monaco"
+    },
+    {
+      "id": "louis-chiron",
+      "display": "Louis Chiron",
+      "aliases": [],
+      "pop": 4,
+      "note": "Monaco"
+    },
+    {
+      "id": "variante-del-rettifilo",
+      "display": "Variante del Rettifilo",
+      "aliases": ["Rettifilo", "First chicane", "Prima Variante"],
+      "pop": 4,
+      "note": "Monza"
+    },
+    {
+      "id": "variante-della-roggia",
+      "display": "Variante della Roggia",
+      "aliases": ["Roggia", "Second chicane"],
+      "pop": 4,
+      "note": "Monza"
+    },
+    {
+      "id": "serraglio",
+      "display": "Serraglio",
+      "aliases": [],
+      "pop": 4,
+      "note": "Monza"
+    },
+    {
+      "id": "villeneuve",
+      "display": "Villeneuve",
+      "aliases": ["Villeneuve corner", "Variante Villeneuve"],
+      "pop": 4,
+      "note": "Imola"
+    },
+    {
+      "id": "arrabbiata",
+      "display": "Arrabbiata",
+      "aliases": ["Arrabbiata 1", "Arrabbiata 2"],
+      "pop": 4,
+      "note": "Mugello"
+    },
+    {
+      "id": "casanova",
+      "display": "Casanova",
+      "aliases": ["Casanova Savelli", "Savelli"],
+      "pop": 4,
+      "note": "Mugello"
+    },
+    {
+      "id": "san-donato",
+      "display": "San Donato",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mugello"
+    },
+    {
+      "id": "correntaio",
+      "display": "Correntaio",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mugello"
+    },
+    {
+      "id": "bucine",
+      "display": "Bucine",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mugello"
+    },
+    {
+      "id": "poggio-secco",
+      "display": "Poggio Secco",
+      "aliases": [],
+      "pop": 5,
+      "note": "Mugello"
+    },
+    {
+      "id": "curvone",
+      "display": "Curvone",
+      "aliases": [],
+      "pop": 4,
+      "note": "Misano"
+    },
+    {
+      "id": "quercia",
+      "display": "Quercia",
+      "aliases": [],
+      "pop": 5,
+      "note": "Misano"
+    },
+    {
+      "id": "tramonto",
+      "display": "Tramonto",
+      "aliases": [],
+      "pop": 4,
+      "note": "Misano"
+    },
+    {
+      "id": "la-caixa",
+      "display": "La Caixa",
+      "aliases": ["Caixa"],
+      "pop": 4,
+      "note": "Barcelona"
+    },
+    {
+      "id": "campsa",
+      "display": "Campsa",
+      "aliases": [],
+      "pop": 4,
+      "note": "Barcelona"
+    },
+    {
+      "id": "repsol",
+      "display": "Repsol",
+      "aliases": [],
+      "pop": 5,
+      "note": "Barcelona"
+    },
+    {
+      "id": "elf",
+      "display": "Elf",
+      "aliases": ["Curva Elf"],
+      "pop": 5,
+      "note": "Barcelona"
+    },
+    {
+      "id": "dry-sack",
+      "display": "Dry Sack",
+      "aliases": [],
+      "pop": 4,
+      "note": "Jerez"
+    },
+    {
+      "id": "peluqui",
+      "display": "Peluqui",
+      "aliases": [],
+      "pop": 4,
+      "note": "Jerez"
+    },
+    {
+      "id": "parabolica-interior",
+      "display": "Parabólica Interior",
+      "aliases": [],
+      "pop": 5,
+      "note": "Estoril"
+    },
+    {
+      "id": "sachs-curve",
+      "display": "Sachs Curve",
+      "aliases": ["Sachs Kurve"],
+      "pop": 5,
+      "note": "Hockenheim"
+    },
+    {
+      "id": "parabolika",
+      "display": "Parabolika",
+      "aliases": [],
+      "pop": 4,
+      "note": "Hockenheim"
+    },
+    {
+      "id": "motodrom",
+      "display": "Motodrom",
+      "aliases": [],
+      "pop": 4,
+      "note": "Hockenheim"
+    },
+    {
+      "id": "spitzkehre",
+      "display": "Spitzkehre",
+      "aliases": [],
+      "pop": 4,
+      "note": "Hockenheim"
+    },
+    {
+      "id": "nordkurve",
+      "display": "Nordkurve",
+      "aliases": [],
+      "pop": 4,
+      "note": "Hockenheim"
+    },
+    {
+      "id": "mercedes-arena",
+      "display": "Mercedes Arena",
+      "aliases": ["Mercedes"],
+      "pop": 4,
+      "note": "Nürburgring GP"
+    },
+    {
+      "id": "schumacher-s",
+      "display": "Schumacher S",
+      "aliases": ["Michael Schumacher S"],
+      "pop": 5,
+      "note": "Nürburgring GP"
+    },
+    {
+      "id": "dunlop-kehre",
+      "display": "Dunlop Kehre",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring GP"
+    },
+    {
+      "id": "ngk-chicane",
+      "display": "NGK Chicane",
+      "aliases": ["Veedol Chicane"],
+      "pop": 5,
+      "note": "Nürburgring GP"
+    },
+    {
+      "id": "hocheichen",
+      "display": "Hocheichen",
+      "aliases": [],
+      "pop": 4,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "quiddelbacher-hohe",
+      "display": "Quiddelbacher Höhe",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "aremberg",
+      "display": "Aremberg",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "metzgesfeld",
+      "display": "Metzgesfeld",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "kallenhard",
+      "display": "Kallenhard",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "wehrseifen",
+      "display": "Wehrseifen",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "breidscheid",
+      "display": "Breidscheid",
+      "aliases": ["Ex-Mühle", "Ex Muhle"],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "lauda-links",
+      "display": "Lauda Links",
+      "aliases": ["Lauda Kink", "Niki Lauda"],
+      "pop": 4,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "kesselchen",
+      "display": "Kesselchen",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "klostertal",
+      "display": "Klostertal",
+      "aliases": ["Steilstrecke"],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "hedwigshohe",
+      "display": "Hedwigshöhe",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "eschbach",
+      "display": "Eschbach",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "eiskurve",
+      "display": "Eiskurve",
+      "aliases": ["Ice Curve"],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "schwalbenschwanz",
+      "display": "Schwalbenschwanz",
+      "aliases": [
+        "Swallow Tail",
+        "Swallowtail",
+        "Mini Karussell",
+        "Little Carousel"
+      ],
+      "pop": 4,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "galgenkopf",
+      "display": "Galgenkopf",
+      "aliases": [],
+      "pop": 4,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "antoniusbuche",
+      "display": "Antoniusbuche",
+      "aliases": [],
+      "pop": 4,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "tiergarten",
+      "display": "Tiergarten",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "hohenrain",
+      "display": "Hohenrain",
+      "aliases": [],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "sabine-schmitz-kurve",
+      "display": "Sabine Schmitz Kurve",
+      "aliases": ["Sabine Schmitz Corner"],
+      "pop": 5,
+      "note": "Nürburgring"
+    },
+    {
+      "id": "remus",
+      "display": "Remus",
+      "aliases": [],
+      "pop": 4,
+      "note": "Red Bull Ring"
+    },
+    {
+      "id": "rindt",
+      "display": "Rindt",
+      "aliases": ["Rindt Kurve", "Jochen Rindt"],
+      "pop": 4,
+      "note": "Red Bull Ring"
+    },
+    {
+      "id": "castrol-edge",
+      "display": "Castrol Edge",
+      "aliases": [],
+      "pop": 5,
+      "note": "Red Bull Ring"
+    },
+    {
+      "id": "schlossgold",
+      "display": "Schlossgold",
+      "aliases": [],
+      "pop": 5,
+      "note": "Red Bull Ring"
+    },
+    {
+      "id": "bosch-kurve",
+      "display": "Bosch Kurve",
+      "aliases": ["Bosch Curve"],
+      "pop": 5,
+      "note": "Österreichring"
+    },
+    {
+      "id": "hella-licht",
+      "display": "Hella Licht",
+      "aliases": ["Hella Licht chicane"],
+      "pop": 5,
+      "note": "Österreichring"
+    },
+    {
+      "id": "nippo-corner",
+      "display": "NIPPO Corner",
+      "aliases": ["Nippo"],
+      "pop": 4,
+      "note": "Suzuka"
+    },
+    {
+      "id": "100r",
+      "display": "100R",
+      "aliases": ["100 R"],
+      "pop": 4,
+      "note": "Fuji"
+    },
+    {
+      "id": "300r",
+      "display": "300R",
+      "aliases": ["300 R"],
+      "pop": 4,
+      "note": "Fuji"
+    },
+    {
+      "id": "coca-cola-corner",
+      "display": "Coca-Cola Corner",
+      "aliases": ["Coca Cola", "Coca-Cola"],
+      "pop": 4,
+      "note": "Fuji"
+    },
+    {
+      "id": "tgr-corner",
+      "display": "TGR Corner",
+      "aliases": [],
+      "pop": 4,
+      "note": "Fuji"
+    },
+    {
+      "id": "panasonic-corner",
+      "display": "Panasonic Corner",
+      "aliases": ["Panasonic"],
+      "pop": 4,
+      "note": "Fuji"
+    },
+    {
+      "id": "advan-corner",
+      "display": "Advan Corner",
+      "aliases": ["Advan"],
+      "pop": 5,
+      "note": "Fuji"
+    },
+    {
+      "id": "ferradura",
+      "display": "Ferradura",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "descida-do-lago",
+      "display": "Descida do Lago",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "curva-do-sol",
+      "display": "Curva do Sol",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "laranjinha",
+      "display": "Laranjinha",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "bico-de-pato",
+      "display": "Bico de Pato",
+      "aliases": ["Bico do Pato"],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "mergulho",
+      "display": "Mergulho",
+      "aliases": [],
+      "pop": 5,
+      "note": "Interlagos"
+    },
+    {
+      "id": "pinheirinho",
+      "display": "Pinheirinho",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "subida-dos-boxes",
+      "display": "Subida dos Boxes",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "reta-oposta",
+      "display": "Reta Oposta",
+      "aliases": [],
+      "pop": 4,
+      "note": "Interlagos"
+    },
+    {
+      "id": "lepingle",
+      "display": "L'Epingle",
+      "aliases": ["Epingle", "Montreal hairpin"],
+      "pop": 4,
       "note": "Montreal"
+    },
+    {
+      "id": "casino-straight",
+      "display": "Casino Straight",
+      "aliases": ["Droit du Casino"],
+      "pop": 4,
+      "note": "Montreal"
+    },
+    {
+      "id": "moss-corner",
+      "display": "Moss Corner",
+      "aliases": ["Moss"],
+      "pop": 4,
+      "note": "Mosport"
+    },
+    {
+      "id": "clayton-corner",
+      "display": "Clayton Corner",
+      "aliases": ["Clayton"],
+      "pop": 4,
+      "note": "Mosport"
+    },
+    {
+      "id": "quebec-corner",
+      "display": "Quebec Corner",
+      "aliases": ["Quebec"],
+      "pop": 4,
+      "note": "Mosport"
+    },
+    {
+      "id": "whites-corner",
+      "display": "White's Corner",
+      "aliases": ["Whites"],
+      "pop": 5,
+      "note": "Mosport"
+    },
+    {
+      "id": "mario-andretti-straightaway",
+      "display": "Mario Andretti Straightaway",
+      "aliases": ["Andretti Straight"],
+      "pop": 5,
+      "note": "Mosport"
+    },
+    {
+      "id": "peraltada",
+      "display": "Peraltada",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mexico City"
+    },
+    {
+      "id": "foro-sol",
+      "display": "Foro Sol",
+      "aliases": ["Stadium section", "stadium"],
+      "pop": 4,
+      "note": "Mexico City"
+    },
+    {
+      "id": "singapore-sling",
+      "display": "Singapore Sling",
+      "aliases": [],
+      "pop": 4,
+      "note": "Singapore"
+    },
+    {
+      "id": "anderson-bridge",
+      "display": "Anderson Bridge",
+      "aliases": [],
+      "pop": 4,
+      "note": "Singapore"
+    },
+    {
+      "id": "memorial-corner",
+      "display": "Memorial Corner",
+      "aliases": [],
+      "pop": 4,
+      "note": "Singapore"
+    },
+    {
+      "id": "murrays-corner",
+      "display": "Murray's Corner",
+      "aliases": ["Murrays"],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "griffins-bend",
+      "display": "Griffin's Bend",
+      "aliases": ["Griffins"],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "mountain-straight",
+      "display": "Mountain Straight",
+      "aliases": [],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "reid-park",
+      "display": "Reid Park",
+      "aliases": [],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "sulman-park",
+      "display": "Sulman Park",
+      "aliases": [],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "mcphillamy-park",
+      "display": "McPhillamy Park",
+      "aliases": [],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "frog-hollow",
+      "display": "Frog Hollow",
+      "aliases": [],
+      "pop": 4,
+      "note": "Bathurst"
+    },
+    {
+      "id": "doohan-corner",
+      "display": "Doohan Corner",
+      "aliases": ["Doohan", "Doohan Corner Phillip Island"],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "siberia",
+      "display": "Siberia",
+      "aliases": [],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "lukey-heights",
+      "display": "Lukey Heights",
+      "aliases": ["Lukey"],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "stoner-corner",
+      "display": "Stoner Corner",
+      "aliases": ["Stoner"],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "gardner-straight",
+      "display": "Gardner Straight",
+      "aliases": [],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "honda-corner",
+      "display": "Honda Corner",
+      "aliases": ["Honda"],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "mg-corner",
+      "display": "MG Corner",
+      "aliases": ["MG"],
+      "pop": 4,
+      "note": "Phillip Island"
+    },
+    {
+      "id": "brabham",
+      "display": "Brabham",
+      "aliases": ["Brabham corner"],
+      "pop": 4,
+      "note": "Albert Park"
+    },
+    {
+      "id": "jones",
+      "display": "Jones",
+      "aliases": ["Jones corner"],
+      "pop": 4,
+      "note": "Albert Park"
+    },
+    {
+      "id": "whiteford",
+      "display": "Whiteford",
+      "aliases": [],
+      "pop": 5,
+      "note": "Albert Park"
+    },
+    {
+      "id": "clark",
+      "display": "Clark",
+      "aliases": ["Clark corner"],
+      "pop": 5,
+      "note": "Albert Park"
+    },
+    {
+      "id": "crowthorne",
+      "display": "Crowthorne",
+      "aliases": [],
+      "pop": 4,
+      "note": "Kyalami"
+    },
+    {
+      "id": "jukskei-sweep",
+      "display": "Jukskei Sweep",
+      "aliases": ["Jukskei"],
+      "pop": 5,
+      "note": "Kyalami"
+    },
+    {
+      "id": "leeukop",
+      "display": "Leeukop",
+      "aliases": [],
+      "pop": 4,
+      "note": "Kyalami"
+    },
+    {
+      "id": "ramshoek",
+      "display": "Ramshoek",
+      "aliases": ["Ramshoek corner"],
+      "pop": 4,
+      "note": "Assen"
+    },
+    {
+      "id": "geert-timmer-bocht",
+      "display": "Geert Timmer Bocht",
+      "aliases": ["Geert Timmer", "GT Bocht"],
+      "pop": 4,
+      "note": "Assen"
+    },
+    {
+      "id": "strubben",
+      "display": "Strubben",
+      "aliases": [],
+      "pop": 5,
+      "note": "Assen"
+    },
+    {
+      "id": "de-bult",
+      "display": "De Bult",
+      "aliases": [],
+      "pop": 5,
+      "note": "Assen"
+    },
+    {
+      "id": "stekkenwal",
+      "display": "Stekkenwal",
+      "aliases": [],
+      "pop": 5,
+      "note": "Assen"
+    },
+    {
+      "id": "haarbocht",
+      "display": "Haarbocht",
+      "aliases": [],
+      "pop": 5,
+      "note": "Assen"
+    },
+    {
+      "id": "ossebroeken",
+      "display": "Ossebroeken",
+      "aliases": [],
+      "pop": 5,
+      "note": "Assen"
+    },
+    {
+      "id": "festival-curves",
+      "display": "Festival Curves",
+      "aliases": ["Festival Chicane", "Festival"],
+      "pop": 4,
+      "note": "Portland"
+    },
+    {
+      "id": "phil-hill",
+      "display": "Phil Hill",
+      "aliases": [],
+      "pop": 4,
+      "note": "Buttonwillow"
+    },
+    {
+      "id": "turn-10",
+      "display": "Turn 10",
+      "aliases": ["Turn Ten"],
+      "pop": 4,
+      "note": "Road Atlanta's downhill braking zone"
     }
   ]
 }

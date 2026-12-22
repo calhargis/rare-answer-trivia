@@ -2,222 +2,1830 @@
   "id": "mx-0115",
   "text": "Name a performance-driving technique or term",
   "tags": ["driving", "racing", "terms"],
+  "loose": true,
   "answers": [
     {
       "id": "heel-toe",
       "display": "Heel-toe",
-      "aliases": ["heel and toe", "heel toe downshift"],
-      "pop": 2
+      "aliases": [
+        "heel and toe",
+        "heel toe downshift",
+        "heel to toe",
+        "heel toe shifting",
+        "toe heel"
+      ],
+      "pop": 1
     },
     {
       "id": "rev-matching",
       "display": "Rev matching",
-      "aliases": ["rev match"],
+      "aliases": [
+        "rev match",
+        "rev matching downshift",
+        "blip the throttle",
+        "throttle blip",
+        "blipping",
+        "throttle blipping",
+        "blip"
+      ],
       "pop": 2
     },
     {
       "id": "trail-braking",
       "display": "Trail braking",
-      "aliases": [],
+      "aliases": ["trail brake", "trailbraking"],
       "pop": 2
     },
     {
       "id": "apex",
       "display": "Apex",
-      "aliases": [],
+      "aliases": [
+        "apexing",
+        "hitting the apex",
+        "hit the apex",
+        "clipping the apex",
+        "apex speed",
+        "clipping point",
+        "clip point"
+      ],
       "pop": 1
     },
     {
       "id": "late-apex",
       "display": "Late apex",
-      "aliases": [],
+      "aliases": ["late apexing"],
       "pop": 2
     },
     {
       "id": "racing-line",
       "display": "Racing line",
-      "aliases": ["the line"],
+      "aliases": [
+        "the line",
+        "driving line",
+        "fast line",
+        "race line",
+        "ideal line",
+        "best line",
+        "outside inside outside",
+        "out in out"
+      ],
       "pop": 1
     },
     {
       "id": "oversteer",
       "display": "Oversteer",
-      "aliases": [],
+      "aliases": ["oversteering", "loose", "tail happy"],
       "pop": 1
     },
     {
       "id": "understeer",
       "display": "Understeer",
-      "aliases": [],
+      "aliases": ["understeering", "push", "plowing", "tight", "plow"],
       "pop": 1
     },
     {
       "id": "drifting",
       "display": "Drifting",
-      "aliases": ["drift"],
+      "aliases": [
+        "drift",
+        "power drift",
+        "sideways",
+        "drift car",
+        "drifting around corners",
+        "drift around corners",
+        "tokyo drift",
+        "dorifto"
+      ],
       "pop": 1
     },
     {
       "id": "countersteer",
       "display": "Countersteer",
-      "aliases": ["opposite lock"],
+      "aliases": [
+        "opposite lock",
+        "counter steering",
+        "countersteering",
+        "steer into the skid",
+        "steering into the slide",
+        "counter steer",
+        "dab of oppo",
+        "counter"
+      ],
       "pop": 2
     },
     {
       "id": "double-clutching",
       "display": "Double clutching",
-      "aliases": ["double declutching"],
+      "aliases": [
+        "double declutching",
+        "double clutch",
+        "double clutch downshift",
+        "granny shifting"
+      ],
       "pop": 3
     },
     {
       "id": "threshold-braking",
       "display": "Threshold braking",
-      "aliases": [],
+      "aliases": [
+        "brake at the limit",
+        "limit braking",
+        "maximum braking",
+        "threshold brake"
+      ],
       "pop": 3
     },
     {
       "id": "left-foot-braking",
       "display": "Left-foot braking",
-      "aliases": [],
+      "aliases": ["left foot brake", "two foot driving"],
       "pop": 3
     },
     {
       "id": "lift-off-oversteer",
       "display": "Lift-off oversteer",
-      "aliases": ["trailing throttle oversteer"],
+      "aliases": [
+        "trailing throttle oversteer",
+        "lift off",
+        "lift oversteer",
+        "throttle lift oversteer",
+        "lifting mid corner",
+        "lift throttle",
+        "lift throttle oversteer"
+      ],
       "pop": 3
     },
     {
       "id": "scandinavian-flick",
       "display": "Scandinavian flick",
-      "aliases": ["scandi flick", "pendulum turn"],
+      "aliases": [
+        "scandi flick",
+        "pendulum turn",
+        "scandinavian",
+        "pendulum",
+        "feint",
+        "flick",
+        "feint drift",
+        "inertia drift"
+      ],
       "pop": 3
     },
     {
       "id": "weight-transfer",
       "display": "Weight transfer",
-      "aliases": [],
+      "aliases": [
+        "weight shift",
+        "load transfer",
+        "shifting weight",
+        "weight balance"
+      ],
       "pop": 2
     },
     {
       "id": "slip-angle",
       "display": "Slip angle",
-      "aliases": [],
+      "aliases": ["slip angles"],
       "pop": 4
     },
     {
       "id": "braking-point",
       "display": "Braking point",
-      "aliases": ["brake point", "braking zone"],
+      "aliases": [
+        "brake point",
+        "braking zone",
+        "braking points",
+        "brake markers",
+        "brake marker",
+        "when to brake"
+      ],
       "pop": 2
     },
     {
       "id": "turn-in",
       "display": "Turn-in",
-      "aliases": ["turn in point"],
+      "aliases": ["turn in point", "turn in", "turning in", "initial turn in"],
       "pop": 2
     },
     {
       "id": "track-out",
       "display": "Track out",
-      "aliases": ["track-out point"],
+      "aliases": [
+        "track-out point",
+        "exit",
+        "corner exit",
+        "tracking out",
+        "unwinding",
+        "exit wide",
+        "use all the track"
+      ],
       "pop": 3
     },
     {
       "id": "drafting",
       "display": "Drafting",
-      "aliases": ["slipstreaming", "slipstream"],
+      "aliases": [
+        "slipstreaming",
+        "slipstream",
+        "draft",
+        "tow",
+        "catching a draft"
+      ],
       "pop": 2
     },
     {
       "id": "downshifting",
       "display": "Downshifting",
-      "aliases": ["downshift"],
+      "aliases": [
+        "downshift",
+        "down shift",
+        "shifting down",
+        "shift down",
+        "engine braking",
+        "engine brake"
+      ],
       "pop": 2
     },
     {
       "id": "power-oversteer",
       "display": "Power oversteer",
-      "aliases": [],
+      "aliases": ["power on oversteer", "throttle oversteer", "power over"],
       "pop": 3
     },
     {
       "id": "snap-oversteer",
       "display": "Snap oversteer",
-      "aliases": [],
+      "aliases": ["snap over", "snapback", "snap"],
       "pop": 3
     },
     {
       "id": "friction-circle",
       "display": "Friction circle",
-      "aliases": ["traction circle", "kamm circle"],
+      "aliases": [
+        "traction circle",
+        "kamm circle",
+        "grip circle",
+        "circle of grip",
+        "g-g diagram",
+        "circle of friction"
+      ],
       "pop": 4
     },
     {
       "id": "eyes-up",
       "display": "Eyes up",
-      "aliases": ["look ahead", "vision"],
+      "aliases": [
+        "look ahead",
+        "vision",
+        "looking ahead",
+        "look where you want to go",
+        "look through the corner",
+        "look through the turn",
+        "eyes ahead",
+        "ocular driving",
+        "ocular",
+        "use your eyes"
+      ],
       "pop": 4
     },
     {
       "id": "smooth-inputs",
       "display": "Smooth inputs",
-      "aliases": ["smooth is fast"],
+      "aliases": [
+        "smooth is fast",
+        "smooth",
+        "smoothness",
+        "be smooth",
+        "slow is smooth smooth is fast",
+        "slow hands"
+      ],
       "pop": 4
     },
     {
       "id": "handbrake-turn",
       "display": "Handbrake turn",
-      "aliases": ["e-brake turn"],
+      "aliases": [
+        "e-brake turn",
+        "hand brake turn",
+        "emergency brake turn",
+        "e brake",
+        "handbrake",
+        "J hook",
+        "hand brake",
+        "e brake slide"
+      ],
       "pop": 2
     },
     {
       "id": "burnout",
       "display": "Burnout",
-      "aliases": [],
+      "aliases": [
+        "burn out",
+        "burning rubber",
+        "burn rubber",
+        "peel out",
+        "burnouts"
+      ],
       "pop": 2
     },
     {
       "id": "donut",
       "display": "Donut",
-      "aliases": ["doughnut"],
+      "aliases": ["doughnut", "donuts", "doing donuts", "doughnuts"],
       "pop": 2
     },
     {
       "id": "clutch-kick",
       "display": "Clutch kick",
-      "aliases": [],
+      "aliases": ["clutch kicking", "kick the clutch"],
       "pop": 3
     },
     {
       "id": "late-braking",
       "display": "Late braking",
-      "aliases": [],
+      "aliases": ["brake late", "outbraking", "braking late", "late braker"],
       "pop": 3
     },
     {
       "id": "dive-bomb",
       "display": "Dive bomb",
-      "aliases": [],
+      "aliases": ["divebomb", "dive bombing", "send it up the inside"],
       "pop": 3
     },
     {
       "id": "rolling-start",
       "display": "Rolling start",
-      "aliases": [],
+      "aliases": ["roll racing", "roll race"],
       "pop": 3
     },
     {
       "id": "standing-start",
       "display": "Standing start",
-      "aliases": [],
+      "aliases": ["dig"],
       "pop": 3
     },
     {
       "id": "car-control",
       "display": "Car control",
+      "aliases": ["controlling the car", "control", "vehicle control"],
+      "pop": 3
+    },
+    {
+      "id": "launch",
+      "display": "Launch",
+      "aliases": [
+        "launch control",
+        "launching",
+        "hard launch",
+        "take off",
+        "hole shot",
+        "holeshot",
+        "two step",
+        "2 step"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "braking",
+      "display": "Braking",
+      "aliases": [
+        "brake",
+        "brakes",
+        "hard braking",
+        "braking hard",
+        "stopping"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "slow-in-fast-out",
+      "display": "Slow in, fast out",
+      "aliases": [
+        "slow entry fast exit",
+        "brake before the turn",
+        "brake in a straight line",
+        "straight line braking",
+        "straight-line braking"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cornering",
+      "display": "Cornering",
+      "aliases": [
+        "corner",
+        "corners",
+        "taking corners",
+        "turning",
+        "turn",
+        "cornering speed",
+        "corner speed",
+        "curves"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "shifting",
+      "display": "Shifting",
+      "aliases": [
+        "shift",
+        "gear shift",
+        "changing gears",
+        "gear change",
+        "manual shifting",
+        "stick shift",
+        "speed shifting",
+        "shift gears",
+        "fast shifting",
+        "rowing gears",
+        "row the gears",
+        "rowing through the gears"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "upshifting",
+      "display": "Upshifting",
+      "aliases": ["upshift", "shift up", "short shift", "short shifting"],
+      "pop": 2
+    },
+    {
+      "id": "power-shift",
+      "display": "Power shift",
+      "aliases": [
+        "powershifting",
+        "power shifting",
+        "flat shifting",
+        "no lift shift",
+        "no-lift shift",
+        "flat foot shifting",
+        "flat shift"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "grip",
+      "display": "Grip",
+      "aliases": [
+        "traction",
+        "grip driving",
+        "mechanical grip",
+        "sticky",
+        "grip limit"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "acceleration",
+      "display": "Acceleration",
+      "aliases": [
+        "accelerate",
+        "accelerating",
+        "full throttle",
+        "floor it",
+        "flooring it",
+        "wide open throttle",
+        "WOT",
+        "pedal to the metal",
+        "flat out",
+        "gas",
+        "punch it",
+        "gun it"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "throttle-control",
+      "display": "Throttle control",
+      "aliases": [
+        "throttle",
+        "throttle steering",
+        "throttle modulation",
+        "feathering the throttle",
+        "on throttle",
+        "steering with the throttle",
+        "feather",
+        "gas pedal",
+        "feathering the gas",
+        "feather the gas",
+        "throttle steer",
+        "steer with the throttle",
+        "feather the throttle"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "early-apex",
+      "display": "Early apex",
+      "aliases": ["early apexing"],
+      "pop": 3
+    },
+    {
+      "id": "brake-fade",
+      "display": "Brake fade",
+      "aliases": ["fade", "brakes fading"],
+      "pop": 3
+    },
+    {
+      "id": "slide",
+      "display": "Slide",
+      "aliases": [
+        "sliding",
+        "power slide",
+        "powerslide",
+        "four wheel drift",
+        "4 wheel drift",
+        "four-wheel drift"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "spin",
+      "display": "Spin",
+      "aliases": [
+        "spin out",
+        "spinning out",
+        "spinout",
+        "spun",
+        "loss of control",
+        "360",
+        "spin 360"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "overtaking",
+      "display": "Overtaking",
+      "aliases": [
+        "passing",
+        "overtake",
+        "pass",
+        "overtake on the inside",
+        "undertake",
+        "overcut",
+        "undertaking"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "slalom",
+      "display": "Slalom",
+      "aliases": ["slaloming", "weaving", "zigzag"],
+      "pop": 3
+    },
+    {
+      "id": "autocross",
+      "display": "Autocross",
+      "aliases": ["autocrossing", "autoX"],
+      "pop": 3
+    },
+    {
+      "id": "steering",
+      "display": "Steering",
+      "aliases": [
+        "steering input",
+        "steering inputs",
+        "steer",
+        "hands on the wheel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hairpin",
+      "display": "Hairpin",
+      "aliases": ["hairpin turn", "tight turn", "U-turn"],
+      "pop": 3
+    },
+    {
+      "id": "hot-lap",
+      "display": "Hot lap",
+      "aliases": [
+        "lap",
+        "lap time",
+        "fast lap",
+        "hot laps",
+        "flying lap",
+        "laps"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "speed",
+      "display": "Speed",
+      "aliases": [
+        "fast",
+        "go fast",
+        "going fast",
+        "high speed",
+        "top speed",
+        "speeding"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "entry-speed",
+      "display": "Entry speed",
+      "aliases": ["corner entry", "entry", "turn entry", "entry point"],
+      "pop": 3
+    },
+    {
+      "id": "exit-speed",
+      "display": "Exit speed",
+      "aliases": ["fast exit"],
+      "pop": 3
+    },
+    {
+      "id": "mid-corner-speed",
+      "display": "Mid-corner speed",
+      "aliases": [
+        "mid corner",
+        "minimum corner speed",
+        "minimum speed",
+        "carry speed",
+        "carrying speed",
+        "vmin",
+        "momentum driving",
+        "momentum",
+        "maintain speed",
+        "conserve momentum",
+        "maintaining speed",
+        "keep momentum"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "double-apex",
+      "display": "Double apex",
+      "aliases": ["double apex corner", "two apexes"],
+      "pop": 3
+    },
+    {
+      "id": "decreasing-radius-turn",
+      "display": "Decreasing radius turn",
+      "aliases": ["decreasing radius"],
+      "pop": 3
+    },
+    {
+      "id": "off-camber-turn",
+      "display": "Off-camber turn",
+      "aliases": [
+        "off camber",
+        "camber",
+        "on camber",
+        "banking",
+        "banked turn"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "geometric-apex",
+      "display": "Geometric apex",
+      "aliases": ["mid apex", "true apex", "center apex"],
+      "pop": 3
+    },
+    {
+      "id": "neutral-steer",
+      "display": "Neutral steer",
+      "aliases": [
+        "neutral handling",
+        "neutral",
+        "balanced car",
+        "balance",
+        "neutral throttle",
+        "car balance"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "maintenance-throttle",
+      "display": "Maintenance throttle",
+      "aliases": [
+        "steady throttle",
+        "partial throttle",
+        "part throttle",
+        "balanced throttle",
+        "constant throttle"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drop-throttle",
+      "display": "Drop throttle",
+      "aliases": [
+        "lift",
+        "lifting",
+        "lift off the gas",
+        "off throttle",
+        "trailing throttle",
+        "off the gas"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pitch-roll-and-yaw",
+      "display": "Pitch, roll and yaw",
+      "aliases": [
+        "pitch",
+        "yaw",
+        "rotation",
+        "rotate",
+        "rotate the car",
+        "rotating",
+        "yaw angle",
+        "body roll",
+        "roll",
+        "pivot",
+        "car rotation"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trail-throttle",
+      "display": "Trail throttle",
       "aliases": [],
       "pop": 3
+    },
+    {
+      "id": "brake-bias",
+      "display": "Brake bias",
+      "aliases": ["brake balance", "bias"],
+      "pop": 3
+    },
+    {
+      "id": "brake-modulation",
+      "display": "Brake modulation",
+      "aliases": [
+        "modulating the brakes",
+        "modulate",
+        "pedal modulation",
+        "pedal feel",
+        "brake pressure",
+        "braking pressure"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "brake-release",
+      "display": "Brake release",
+      "aliases": [
+        "releasing the brake",
+        "coming off the brakes",
+        "easing off the brakes",
+        "off the brakes"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lockup",
+      "display": "Lockup",
+      "aliases": [
+        "locking up",
+        "lock up",
+        "brake lockup",
+        "brake lock",
+        "wheel lockup",
+        "locked brakes",
+        "skid",
+        "skidding",
+        "flat spot"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cadence-braking",
+      "display": "Cadence braking",
+      "aliases": ["pumping the brakes", "brake pumping", "pulse braking"],
+      "pop": 3
+    },
+    {
+      "id": "abs-braking",
+      "display": "ABS braking",
+      "aliases": ["ABS", "antilock brakes", "stomp the brakes"],
+      "pop": 3
+    },
+    {
+      "id": "hand-position",
+      "display": "Hand position",
+      "aliases": [
+        "nine and three",
+        "9 and 3",
+        "10 and 2",
+        "ten and two",
+        "9 and 3 hand position",
+        "hands at 9 and 3",
+        "hands at 10 and 2"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "shuffle-steering",
+      "display": "Shuffle steering",
+      "aliases": [
+        "shuffle steer",
+        "push pull steering",
+        "pull push steering",
+        "hand over hand",
+        "hand over hand steering"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "quick-hands",
+      "display": "Quick hands",
+      "aliases": [
+        "fast hands",
+        "fast steering",
+        "slow hands in fast hands out"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "j-turn",
+      "display": "J-turn",
+      "aliases": [
+        "J turn",
+        "reverse 180",
+        "rockford turn",
+        "reverse J turn",
+        "spin 180",
+        "180",
+        "reverse 180 turn",
+        "bootleg turn"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wheelspin",
+      "display": "Wheelspin",
+      "aliases": [
+        "wheel spin",
+        "spinning the tires",
+        "tire spin",
+        "one tire fire"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "clutch-drop",
+      "display": "Clutch drop",
+      "aliases": [
+        "clutch dump",
+        "dump the clutch",
+        "dumping the clutch",
+        "drop the clutch",
+        "sidestep the clutch",
+        "clutch slip",
+        "slipping the clutch",
+        "clutch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "defensive-line",
+      "display": "Defensive line",
+      "aliases": [
+        "defending",
+        "defensive driving",
+        "blocking",
+        "block",
+        "protecting the inside"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "over-under",
+      "display": "Over-under",
+      "aliases": [
+        "crossover",
+        "over under",
+        "criss cross",
+        "switchback pass",
+        "undercut",
+        "cut back",
+        "cutback",
+        "crossover move"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "threading-the-needle",
+      "display": "Threading the needle",
+      "aliases": ["squeezing through a gap", "gap"],
+      "pop": 3
+    },
+    {
+      "id": "inside-line",
+      "display": "Inside line",
+      "aliases": ["inside", "outside", "outside line", "inside pass"],
+      "pop": 3
+    },
+    {
+      "id": "rain-line",
+      "display": "Rain line",
+      "aliases": [
+        "wet line",
+        "driving in the rain",
+        "wet driving",
+        "rain driving",
+        "aquaplaning",
+        "hydroplaning",
+        "wet weather driving",
+        "rain"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "warm-up-lap",
+      "display": "Warm-up lap",
+      "aliases": [
+        "warm up",
+        "warming the tires",
+        "warm up the tires",
+        "tire warming",
+        "weaving to warm tires",
+        "outlap",
+        "out lap",
+        "heat in the tires",
+        "tire temperature"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cooldown-lap",
+      "display": "Cooldown lap",
+      "aliases": ["cool down lap", "cool down", "in lap"],
+      "pop": 3
+    },
+    {
+      "id": "tire-management",
+      "display": "Tire management",
+      "aliases": [
+        "saving tires",
+        "tire saving",
+        "tire wear",
+        "tire pressure",
+        "tires",
+        "heat cycle",
+        "heat cycles"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fuel-saving",
+      "display": "Fuel saving",
+      "aliases": [
+        "lift and coast",
+        "coasting",
+        "fuel management",
+        "coast",
+        "hypermiling"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "reference-points",
+      "display": "Reference points",
+      "aliases": [
+        "reference point",
+        "markers",
+        "visual markers",
+        "landmarks",
+        "turn in marker",
+        "marker"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "point-by",
+      "display": "Point-by",
+      "aliases": ["point by", "pass by", "point by pass"],
+      "pop": 3
+    },
+    {
+      "id": "tandem-drift",
+      "display": "Tandem drift",
+      "aliases": [
+        "tandem",
+        "tandems",
+        "drift train",
+        "door to door drifting",
+        "tandem drifting"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "manji-drift",
+      "display": "Manji drift",
+      "aliases": ["manji", "manji drifting", "swaying drift", "swinging drift"],
+      "pop": 3
+    },
+    {
+      "id": "shift-lock-drift",
+      "display": "Shift lock drift",
+      "aliases": [
+        "shift lock",
+        "compression slide",
+        "downshift drift",
+        "shift lock slide"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "braking-drift",
+      "display": "Braking drift",
+      "aliases": ["brake drift"],
+      "pop": 3
+    },
+    {
+      "id": "drift-angle",
+      "display": "Drift angle",
+      "aliases": [
+        "angle",
+        "drift initiation",
+        "initiation",
+        "linking corners",
+        "link drift",
+        "linking",
+        "transition",
+        "transitions"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gutter-run",
+      "display": "Gutter run",
+      "aliases": [
+        "gutter technique",
+        "gutter hook",
+        "hook the gutter",
+        "gutter drift",
+        "ditch drop",
+        "dirt drop",
+        "dirt drop drift"
+      ],
+      "pop": 3,
+      "note": "Street-racing slang from Japanese touge culture"
+    },
+    {
+      "id": "touge",
+      "display": "Touge",
+      "aliases": [
+        "touge run",
+        "canyon carving",
+        "canyon run",
+        "mountain run",
+        "touge driving",
+        "canyon driving",
+        "spirited driving",
+        "canyon",
+        "initial d",
+        "mountain pass"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "skidpad",
+      "display": "Skidpad",
+      "aliases": ["skid pad", "figure eight", "figure 8", "circle"],
+      "pop": 3
+    },
+    {
+      "id": "g-force",
+      "display": "G-force",
+      "aliases": [
+        "lateral G",
+        "G forces",
+        "lateral grip",
+        "Gs",
+        "cornering force",
+        "lateral acceleration"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "downforce",
+      "display": "Downforce",
+      "aliases": ["aero", "aerodynamics", "aero grip", "aero balance"],
+      "pop": 3
+    },
+    {
+      "id": "driving-at-the-limit",
+      "display": "Driving at the limit",
+      "aliases": [
+        "at the limit",
+        "on the edge",
+        "on the limit",
+        "ten tenths",
+        "10/10ths",
+        "ragged edge",
+        "limit",
+        "10 tenths",
+        "find the limit",
+        "7/10ths",
+        "8/10ths",
+        "9/10ths",
+        "7 tenths",
+        "8 tenths",
+        "9 tenths",
+        "six tenths"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "curb-hopping",
+      "display": "Curb hopping",
+      "aliases": [
+        "hitting the curbs",
+        "riding the curbs",
+        "kerbs",
+        "using the curbs",
+        "curbs",
+        "ride the kerbs",
+        "kerb riding",
+        "sausage curb",
+        "curbing",
+        "kerb hopping"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "track-limits",
+      "display": "Track limits",
+      "aliases": [
+        "off track",
+        "off course",
+        "two wheels off",
+        "going off",
+        "four wheels off"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lifting-a-wheel",
+      "display": "Lifting a wheel",
+      "aliases": [
+        "on two wheels",
+        "three wheeling",
+        "tripod",
+        "three wheel",
+        "wheel lift",
+        "3 wheeling",
+        "tripoding"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seat-time",
+      "display": "Seat time",
+      "aliases": [
+        "practice",
+        "practice makes perfect",
+        "track time",
+        "experience"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "consistency",
+      "display": "Consistency",
+      "aliases": ["consistent", "consistent laps", "repeatable laps"],
+      "pop": 3
+    },
+    {
+      "id": "focus",
+      "display": "Focus",
+      "aliases": [
+        "concentration",
+        "situational awareness",
+        "awareness",
+        "stay calm",
+        "relax",
+        "patience"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "seating-position",
+      "display": "Seating position",
+      "aliases": ["seat position", "driving position", "driver position"],
+      "pop": 3
+    },
+    {
+      "id": "clean-driving",
+      "display": "Clean driving",
+      "aliases": [
+        "clean lap",
+        "clean line",
+        "hitting your marks",
+        "hit your marks",
+        "precise",
+        "precision"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "reaction-time",
+      "display": "Reaction time",
+      "aliases": ["reaction", "reflexes", "quick reactions"],
+      "pop": 3
+    },
+    {
+      "id": "seat-of-the-pants",
+      "display": "Seat of the pants",
+      "aliases": [
+        "butt dyno",
+        "feel",
+        "feel the car",
+        "feedback",
+        "seat of your pants",
+        "road feel",
+        "steering feel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drag-racing",
+      "display": "Drag racing",
+      "aliases": [
+        "drag race",
+        "drag launch",
+        "quarter mile",
+        "brake torque",
+        "brake torquing",
+        "brake stand",
+        "brakestand",
+        "line lock",
+        "horsepower"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "taking-a-set",
+      "display": "Taking a set",
+      "aliases": [
+        "take a set",
+        "set the car",
+        "car set",
+        "loading the suspension",
+        "loading the tires",
+        "load the front"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tuck-in",
+      "display": "Tuck-in",
+      "aliases": ["throttle lift rotation", "tuck in", "lift off tuck"],
+      "pop": 4
+    },
+    {
+      "id": "unwinding-the-wheel",
+      "display": "Unwinding the wheel",
+      "aliases": [
+        "unwind the wheel",
+        "open the wheel",
+        "opening the wheel",
+        "opening up the steering",
+        "unwind"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-throttle-overlap",
+      "display": "Brake-throttle overlap",
+      "aliases": [
+        "overlap",
+        "brake and gas at the same time",
+        "overlap the pedals"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "squaring-off-the-corner",
+      "display": "Squaring off the corner",
+      "aliases": [
+        "square off",
+        "square the corner",
+        "V-line",
+        "V line",
+        "diamond the corner",
+        "point and shoot",
+        "point and squirt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "u-shaped-line",
+      "display": "U-shaped line",
+      "aliases": ["U line", "rounded line", "arc", "wide arc"],
+      "pop": 4
+    },
+    {
+      "id": "radius",
+      "display": "Radius",
+      "aliases": [
+        "constant radius",
+        "constant radius turn",
+        "increasing radius",
+        "corner radius",
+        "wide radius"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "throwaway-corner",
+      "display": "Throwaway corner",
+      "aliases": [
+        "throwaway",
+        "compromise corner",
+        "compromise",
+        "sacrifice corner",
+        "throw away corner"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "esses",
+      "display": "Esses",
+      "aliases": [
+        "S-curves",
+        "chicane",
+        "s curves",
+        "linking turns",
+        "S turns"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "crossed-up",
+      "display": "Crossed-up",
+      "aliases": ["crossed up"],
+      "pop": 4
+    },
+    {
+      "id": "tank-slapper",
+      "display": "Tank slapper",
+      "aliases": [
+        "fishtail",
+        "fishtailing",
+        "fish tail",
+        "tankslapper",
+        "pendulum effect"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cpr",
+      "display": "CPR",
+      "aliases": [
+        "correct pause recover",
+        "pause",
+        "correction",
+        "recovery",
+        "saving it",
+        "save",
+        "save a slide"
+      ],
+      "pop": 4,
+      "note": "Correction, pause, recovery"
+    },
+    {
+      "id": "both-feet-in",
+      "display": "Both feet in",
+      "aliases": [
+        "both feet in when you spin",
+        "in a spin both feet in",
+        "clutch in"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "scrubbing-speed",
+      "display": "Scrubbing speed",
+      "aliases": ["scrub", "scrub speed", "tire scrub", "scrubbing"],
+      "pop": 4
+    },
+    {
+      "id": "tire-squeal",
+      "display": "Tire squeal",
+      "aliases": [
+        "tire howl",
+        "squealing tires",
+        "screeching tires",
+        "chirp",
+        "chirping tires",
+        "chirp the tires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "contact-patch",
+      "display": "Contact patch",
+      "aliases": ["tire contact patch", "contact patches"],
+      "pop": 4
+    },
+    {
+      "id": "polar-moment",
+      "display": "Polar moment",
+      "aliases": [
+        "polar moment of inertia",
+        "inertia",
+        "moment of inertia",
+        "rotational inertia"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "center-of-gravity",
+      "display": "Center of gravity",
+      "aliases": [
+        "low center of gravity",
+        "50/50 weight distribution",
+        "weight distribution",
+        "50 50"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "squat-and-dive",
+      "display": "Squat and dive",
+      "aliases": [
+        "squat",
+        "dive",
+        "brake dive",
+        "nose dive",
+        "anti-dive",
+        "anti-squat"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "self-aligning-torque",
+      "display": "Self-aligning torque",
+      "aliases": [
+        "self steer",
+        "letting the wheel slide",
+        "caster",
+        "let go of the wheel",
+        "self-steer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "torque-steer",
+      "display": "Torque steer",
+      "aliases": ["torque", "power"],
+      "pop": 4
+    },
+    {
+      "id": "dirty-air",
+      "display": "Dirty air",
+      "aliases": ["clean air", "turbulent air"],
+      "pop": 4
+    },
+    {
+      "id": "bump-drafting",
+      "display": "Bump drafting",
+      "aliases": ["bump draft", "side draft", "side drafting", "bump and run"],
+      "pop": 4
+    },
+    {
+      "id": "marbles",
+      "display": "Marbles",
+      "aliases": [
+        "off line",
+        "dusty line",
+        "rubbered-in line",
+        "rubber on track"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "reducing-steering",
+      "display": "Reducing steering",
+      "aliases": ["reduce steering", "straighten the wheel", "less steering"],
+      "pop": 4
+    },
+    {
+      "id": "wide-entry",
+      "display": "Wide entry",
+      "aliases": ["start wide", "set up wide", "setting up wide"],
+      "pop": 4
+    },
+    {
+      "id": "skip-shift",
+      "display": "Skip shift",
+      "aliases": [
+        "skip shifting",
+        "block shifting",
+        "skipping gears",
+        "block downshift"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clutchless-shifting",
+      "display": "Clutchless shifting",
+      "aliases": [
+        "clutchless shift",
+        "floating gears",
+        "float gears",
+        "sequential shifting",
+        "paddle shifting",
+        "paddle shifters"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "money-shift",
+      "display": "Money shift",
+      "aliases": ["missed shift", "mis-shift"],
+      "pop": 4
+    },
+    {
+      "id": "granny-shift",
+      "display": "Granny shift",
+      "aliases": ["granny shifting not double clutching"],
+      "pop": 4
+    },
+    {
+      "id": "speed-trap",
+      "display": "Speed trap",
+      "aliases": ["straight-line speed", "straight", "straightaway"],
+      "pop": 4
+    },
+    {
+      "id": "data-analysis",
+      "display": "Data analysis",
+      "aliases": ["telemetry", "lap data", "data", "reviewing data"],
+      "pop": 4
+    },
+    {
+      "id": "lead-follow",
+      "display": "Lead-follow",
+      "aliases": ["lead follow", "follow the leader"],
+      "pop": 4
+    },
+    {
+      "id": "dead-pedal",
+      "display": "Dead pedal",
+      "aliases": ["bracing", "brace yourself", "bracing in the seat"],
+      "pop": 4
+    },
+    {
+      "id": "brake-turn",
+      "display": "Brake turn",
+      "aliases": ["brake turning", "rotation under braking"],
+      "pop": 4
+    },
+    {
+      "id": "rally-driving",
+      "display": "Rally driving",
+      "aliases": [
+        "rally",
+        "rally style",
+        "dirt driving",
+        "gravel driving",
+        "loose surface driving",
+        "sliding on dirt",
+        "ice driving",
+        "snow driving"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "jump",
+      "display": "Jump",
+      "aliases": ["jumping", "get air"],
+      "pop": 4
+    },
+    {
+      "id": "pace-notes",
+      "display": "Pace notes",
+      "aliases": ["co-driver", "navigator"],
+      "pop": 4
+    },
+    {
+      "id": "recce",
+      "display": "Recce",
+      "aliases": [
+        "sighting lap",
+        "reconnaissance lap",
+        "track walk",
+        "learn the track",
+        "learning the track"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "overdriving",
+      "display": "Overdriving",
+      "aliases": [
+        "overspeeding",
+        "over driving",
+        "overcooking it",
+        "too hot",
+        "going in too hot",
+        "overcook"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pit-stop",
+      "display": "Pit stop",
+      "aliases": ["pitting", "pit maneuver", "pit entry", "pit", "pits"],
+      "pop": 4
+    },
+    {
+      "id": "roll-into-the-throttle",
+      "display": "Roll into the throttle",
+      "aliases": [
+        "roll on throttle",
+        "squeeze the throttle",
+        "progressive throttle",
+        "ease onto the gas",
+        "squeeze the gas",
+        "early throttle",
+        "back to power"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rubbing-is-racing",
+      "display": "Rubbing is racing",
+      "aliases": ["rubbing", "paint trading", "trading paint"],
+      "pop": 4
+    },
+    {
+      "id": "brake-tap",
+      "display": "Brake tap",
+      "aliases": [
+        "brake stab",
+        "dab of brakes",
+        "dab the brake",
+        "tap the brakes",
+        "brush the brakes",
+        "comfort brake",
+        "confidence tap",
+        "confidence lift"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "choku-dori",
+      "display": "Choku dori",
+      "aliases": ["choku-dori"],
+      "pop": 5
+    },
+    {
+      "id": "reverse-entry",
+      "display": "Reverse entry",
+      "aliases": [
+        "backward entry",
+        "reverse entry drift",
+        "backwards entry",
+        "going in backwards"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "kansei-drift",
+      "display": "Kansei drift",
+      "aliases": ["kansei", "momentum drift"],
+      "pop": 5
+    },
+    {
+      "id": "long-slide-drift",
+      "display": "Long slide drift",
+      "aliases": ["faint", "e-brake drift", "side brake drift"],
+      "pop": 5
+    },
+    {
+      "id": "pitch-control",
+      "display": "Pitch control",
+      "aliases": ["dynamic balance", "dynamic weight transfer"],
+      "pop": 5
+    },
+    {
+      "id": "optimum-slip",
+      "display": "Optimum slip",
+      "aliases": ["optimal slip", "slip ratio", "peak grip", "slip"],
+      "pop": 5
+    },
+    {
+      "id": "hugging-the-curve",
+      "display": "Hugging the curve",
+      "aliases": [
+        "hugging the corner",
+        "hug the corner",
+        "cutting corners",
+        "cut the corner",
+        "hugging the turn"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "redline",
+      "display": "Redline",
+      "aliases": [
+        "redlining",
+        "revving",
+        "high RPM",
+        "RPM",
+        "rev limiter",
+        "keep the revs up",
+        "power band",
+        "powerband"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "zero-to-sixty",
+      "display": "Zero to sixty",
+      "aliases": ["0-60", "0 to 60"],
+      "pop": 4
+    },
+    {
+      "id": "traction-control",
+      "display": "Traction control",
+      "aliases": ["stability control", "traction control off"],
+      "pop": 3
+    },
+    {
+      "id": "handling",
+      "display": "Handling",
+      "aliases": ["handles well", "cornering ability"],
+      "pop": 3
+    },
+    {
+      "id": "lane-change",
+      "display": "Lane change",
+      "aliases": [
+        "changing lanes",
+        "swerve",
+        "swerving",
+        "emergency lane change"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hustling-the-car",
+      "display": "Hustling the car",
+      "aliases": ["hustle", "hustling", "hustle the car"],
+      "pop": 5
+    },
+    {
+      "id": "dogleg",
+      "display": "Dogleg",
+      "aliases": ["dog leg", "dog leg corner"],
+      "pop": 4
+    },
+    {
+      "id": "send-it",
+      "display": "Send it",
+      "aliases": ["full send", "sending it", "send"],
+      "pop": 3
+    },
+    {
+      "id": "brake-boosting",
+      "display": "Brake boosting",
+      "aliases": ["power braking"],
+      "pop": 5
+    },
+    {
+      "id": "hill-start",
+      "display": "Hill start",
+      "aliases": ["hill hold"],
+      "pop": 4
+    },
+    {
+      "id": "qualifying",
+      "display": "Qualifying",
+      "aliases": ["quali", "qualify"],
+      "pop": 4
+    },
+    {
+      "id": "pole-position",
+      "display": "Pole position",
+      "aliases": ["pole"],
+      "pop": 4
+    },
+    {
+      "id": "personal-best",
+      "display": "Personal best",
+      "aliases": ["pb", "lap record", "best lap", "fastest lap", "new pb"],
+      "pop": 4
+    },
+    {
+      "id": "gymkhana",
+      "display": "Gymkhana",
+      "aliases": ["hooning"],
+      "pop": 4
+    },
+    {
+      "id": "parade-lap",
+      "display": "Parade lap",
+      "aliases": ["formation lap", "pace lap"],
+      "pop": 5
     }
   ]
 }

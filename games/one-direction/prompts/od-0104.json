@@ -1,8 +1,7 @@
 {
   "id": "od-0104",
-  "text": "Name an award show or ceremony where One Direction won an award",
+  "text": "Name an award or awards show that One Direction or a member has won at",
   "tags": ["awards", "ceremonies"],
-  "rejects": ["Grammy Awards", "Grammys"],
   "answers": [
     {
       "id": "brit-awards",
@@ -14,7 +13,7 @@
     {
       "id": "mtv-video-music-awards",
       "display": "MTV Video Music Awards",
-      "aliases": ["VMAs", "VMA", "MTV VMAs"],
+      "aliases": ["VMAs", "VMA", "MTV VMAs", "MTV Awards", "mtv", "mtv award"],
       "pop": 1,
       "note": "Best New Artist, 2012"
     },
@@ -27,52 +26,75 @@
     {
       "id": "teen-choice-awards",
       "display": "Teen Choice Awards",
-      "aliases": ["Teen Choice", "TCAs"],
+      "aliases": ["Teen Choice", "TCAs", "TCA"],
       "pop": 1
     },
     {
       "id": "kids-choice-awards",
       "display": "Kids' Choice Awards",
-      "aliases": ["Nickelodeon Kids' Choice Awards", "KCAs", "KCA"],
+      "aliases": [
+        "Nickelodeon Kids' Choice Awards",
+        "KCAs",
+        "KCA",
+        "Kids Choice",
+        "Nickelodeon Awards",
+        "Nickelodeon",
+        "nickelodeon slime one",
+        "the slime one",
+        "slime awards",
+        "nick awards"
+      ],
       "pop": 1,
       "note": "Favorite Music Group, 2013"
     },
     {
       "id": "billboard-music-awards",
       "display": "Billboard Music Awards",
-      "aliases": ["BBMAs", "Billboard Awards"],
+      "aliases": ["BBMAs", "Billboard Awards", "BBMA", "Billboard"],
       "pop": 2
     },
     {
       "id": "mtv-europe-music-awards",
       "display": "MTV Europe Music Awards",
-      "aliases": ["EMAs", "MTV EMAs"],
+      "aliases": [
+        "EMAs",
+        "MTV EMAs",
+        "EMA",
+        "MTV Europe",
+        "Europe Music Awards"
+      ],
       "pop": 2
     },
     {
       "id": "peoples-choice-awards",
       "display": "People's Choice Awards",
-      "aliases": ["People's Choice"],
+      "aliases": ["People's Choice", "PCAs"],
       "pop": 2,
       "note": "Favorite Album and Favorite Song, 2013"
     },
     {
       "id": "radio-disney-music-awards",
       "display": "Radio Disney Music Awards",
-      "aliases": ["RDMAs"],
-      "pop": 3
+      "aliases": ["RDMAs", "Radio Disney", "Disney Music Awards"],
+      "pop": 2
     },
     {
       "id": "bbc-radio-1-teen-awards",
       "display": "BBC Radio 1 Teen Awards",
-      "aliases": ["Radio 1 Teen Awards", "Teen Awards"],
-      "pop": 3
+      "aliases": [
+        "Radio 1 Teen Awards",
+        "Teen Awards",
+        "bbc teen",
+        "bbc teen awards",
+        "bbc teen award"
+      ],
+      "pop": 2
     },
     {
       "id": "aria-music-awards",
       "display": "ARIA Music Awards",
       "aliases": ["ARIAs", "ARIA Awards"],
-      "pop": 3,
+      "pop": 2,
       "note": "Best International Artist, 2012"
     },
     {
@@ -84,8 +106,13 @@
     {
       "id": "muchmusic-video-awards",
       "display": "MuchMusic Video Awards",
-      "aliases": ["MMVAs", "iHeartRadio MMVAs"],
-      "pop": 4
+      "aliases": [
+        "MMVAs",
+        "iHeartRadio MMVAs",
+        "MuchMusic",
+        "Much Music Awards"
+      ],
+      "pop": 3
     },
     {
       "id": "bravo-otto",
@@ -97,7 +124,7 @@
       "id": "bambi-awards",
       "display": "Bambi Awards",
       "aliases": ["Bambi"],
-      "pop": 4
+      "pop": 3
     },
     {
       "id": "japan-gold-disc-awards",
@@ -109,14 +136,14 @@
       "id": "world-music-awards",
       "display": "World Music Awards",
       "aliases": [],
-      "pop": 4,
+      "pop": 2,
       "note": "World's Best Selling Group, 2014"
     },
     {
       "id": "nme-awards",
       "display": "NME Awards",
-      "aliases": [],
-      "pop": 4
+      "aliases": ["NME"],
+      "pop": 2
     },
     {
       "id": "meus-pr-mios-nick",
@@ -160,7 +187,12 @@
     {
       "id": "los-premios-40-principales",
       "display": "Los Premios 40 Principales",
-      "aliases": ["Premios 40 Principales", "LOS40 Music Awards"],
+      "aliases": [
+        "Premios 40 Principales",
+        "LOS40 Music Awards",
+        "Premios 40",
+        "Los 40"
+      ],
       "pop": 4
     },
     {
@@ -204,8 +236,8 @@
     {
       "id": "ifpi-global-recording-artist-of-the-year",
       "display": "IFPI Global Recording Artist of the Year",
-      "aliases": ["IFPI Award", "IFPI"],
-      "pop": 4,
+      "aliases": ["IFPI Award", "IFPI", "Global Recording Artist of the Year"],
+      "pop": 3,
       "note": "For 2013"
     },
     {
@@ -256,8 +288,331 @@
     {
       "id": "youtube-music-awards",
       "display": "YouTube Music Awards",
-      "aliases": ["YTMAs"],
+      "aliases": ["YTMAs", "YouTube Awards"],
+      "pop": 3
+    },
+    {
+      "id": "grammy-awards",
+      "display": "Grammy Awards",
+      "aliases": ["Grammys", "Grammy"],
+      "pop": 1
+    },
+    {
+      "id": "iheartradio-music-awards",
+      "display": "iHeartRadio Music Awards",
+      "aliases": [
+        "iHeart Awards",
+        "iHeartRadio Awards",
+        "iHeartRadio",
+        "iheart"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "ivor-novello-awards",
+      "display": "Ivor Novello Awards",
+      "aliases": ["Ivor Novello", "The Ivors"],
+      "pop": 2
+    },
+    {
+      "id": "global-awards",
+      "display": "Global Awards",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "juno-awards",
+      "display": "Juno Awards",
+      "aliases": ["Junos", "Juno"],
+      "pop": 3
+    },
+    {
+      "id": "gq-men-of-the-year-awards",
+      "display": "GQ Men of the Year Awards",
+      "aliases": ["GQ", "GQ Awards", "GQ Men of the Year", "British GQ Awards"],
+      "pop": 3
+    },
+    {
+      "id": "bmi-awards",
+      "display": "BMI Awards",
+      "aliases": ["BMI London Awards", "BMI Pop Awards", "BMI"],
+      "pop": 3
+    },
+    {
+      "id": "the-fashion-awards",
+      "display": "The Fashion Awards",
+      "aliases": ["British Fashion Awards"],
+      "pop": 3
+    },
+    {
+      "id": "choice-music-prize",
+      "display": "Choice Music Prize",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mtv-millennial-awards",
+      "display": "MTV Millennial Awards",
+      "aliases": ["MIAW", "MIAWs"],
+      "pop": 3
+    },
+    {
+      "id": "uk-music-video-awards",
+      "display": "UK Music Video Awards",
+      "aliases": ["UKMVAs"],
+      "pop": 3
+    },
+    {
+      "id": "silver-clef-awards",
+      "display": "Silver Clef Awards",
+      "aliases": ["Silver Clef"],
+      "pop": 3
+    },
+    {
+      "id": "tiff-tribute-awards",
+      "display": "TIFF Tribute Awards",
+      "aliases": ["TIFF", "Toronto International Film Festival"],
+      "pop": 3
+    },
+    {
+      "id": "attitude-awards",
+      "display": "Attitude Awards",
+      "aliases": ["Attitude"],
       "pop": 4
+    },
+    {
+      "id": "mtv-video-music-awards-japan",
+      "display": "MTV Video Music Awards Japan",
+      "aliases": ["MTV VMAJ", "VMAJ"],
+      "pop": 4
+    },
+    {
+      "id": "apra-music-awards",
+      "display": "APRA Music Awards",
+      "aliases": ["APRA Awards", "APRA"],
+      "pop": 4
+    },
+    {
+      "id": "webby-awards",
+      "display": "Webby Awards",
+      "aliases": ["Webbys"],
+      "pop": 4
+    },
+    {
+      "id": "clio-awards",
+      "display": "Clio Awards",
+      "aliases": ["Clios"],
+      "pop": 4
+    },
+    {
+      "id": "d-and-ad-awards",
+      "display": "D&AD Awards",
+      "aliases": ["D and AD"],
+      "pop": 4
+    },
+    {
+      "id": "pollstar-awards",
+      "display": "Pollstar Awards",
+      "aliases": ["Pollstar"],
+      "pop": 4
+    },
+    {
+      "id": "popjustice-20-music-prize",
+      "display": "Popjustice £20 Music Prize",
+      "aliases": ["Popjustice Prize", "Popjustice Music Prize"],
+      "pop": 4
+    },
+    {
+      "id": "urban-music-awards",
+      "display": "Urban Music Awards",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "variety-hitmakers-awards",
+      "display": "Variety Hitmakers Awards",
+      "aliases": ["Variety Hitmakers", "Hitmakers"],
+      "pop": 4
+    },
+    {
+      "id": "swiss-music-awards",
+      "display": "Swiss Music Awards",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "gaffa-awards",
+      "display": "Gaffa Awards",
+      "aliases": ["Gaffa"],
+      "pop": 4
+    },
+    {
+      "id": "music-week-awards",
+      "display": "Music Week Awards",
+      "aliases": ["Music Week"],
+      "pop": 4
+    },
+    {
+      "id": "music-producers-guild-awards",
+      "display": "Music Producers Guild Awards",
+      "aliases": ["MPG Awards"],
+      "pop": 4
+    },
+    {
+      "id": "iheartradio-titanium-awards",
+      "display": "iHeartRadio Titanium Awards",
+      "aliases": ["Titanium Awards"],
+      "pop": 4
+    },
+    {
+      "id": "premios-odeon",
+      "display": "Premios Odeón",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "music-video-production-awards",
+      "display": "Music Video Production Awards",
+      "aliases": ["MVPA Awards", "MVPAs"],
+      "pop": 4
+    },
+    {
+      "id": "british-arrows",
+      "display": "British Arrows",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "zebrik-music-awards",
+      "display": "Žebřík Music Awards",
+      "aliases": ["Zebrik"],
+      "pop": 5
+    },
+    {
+      "id": "hits-fm-music-awards",
+      "display": "Hits FM Music Awards",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "premios-musa",
+      "display": "Premios MUSA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "qmusic-top-40-awards",
+      "display": "Qmusic Top 40 Awards",
+      "aliases": ["Qmusic"],
+      "pop": 5
+    },
+    {
+      "id": "rthk-international-pop-poll-awards",
+      "display": "RTHK International Pop Poll Awards",
+      "aliases": ["RTHK"],
+      "pop": 5
+    },
+    {
+      "id": "album-of-the-year",
+      "display": "Album of the Year",
+      "aliases": [
+        "grammy album of the year",
+        "grammy album of year",
+        "aoty",
+        "album of year"
+      ],
+      "pop": 2,
+      "note": "Harry's House, Grammys 2023"
+    },
+    {
+      "id": "best-new-artist",
+      "display": "Best New Artist",
+      "aliases": ["best new artist vma", "new artist"],
+      "pop": 2,
+      "note": "MTV VMAs, 2012"
+    },
+    {
+      "id": "british-single-of-the-year",
+      "display": "British Single of the Year",
+      "aliases": [
+        "british single",
+        "brit award for best single",
+        "best british single"
+      ],
+      "pop": 3,
+      "note": "What Makes You Beautiful, 2012"
+    },
+    {
+      "id": "brits-global-success",
+      "display": "Brits Global Success",
+      "aliases": [
+        "brit global success award",
+        "brit global success",
+        "global success award"
+      ],
+      "pop": 3,
+      "note": "2013"
+    },
+    {
+      "id": "best-pop-vocal-album",
+      "display": "Best Pop Vocal Album",
+      "aliases": ["pop vocal album", "best pop album"],
+      "pop": 3,
+      "note": "Harry's House, Grammys 2023"
+    },
+    {
+      "id": "best-pop-solo-performance",
+      "display": "Best Pop Solo Performance",
+      "aliases": ["pop solo performance"],
+      "pop": 3,
+      "note": "Watermelon Sugar, Grammys 2021"
+    },
+    {
+      "id": "british-artist-of-the-year",
+      "display": "British Artist of the Year",
+      "aliases": ["british artist", "artist of the year brits"],
+      "pop": 4,
+      "note": "Harry, 2023"
+    },
+    {
+      "id": "british-album-of-the-year",
+      "display": "British Album of the Year",
+      "aliases": ["british album", "best british album"],
+      "pop": 4,
+      "note": "Harry's House, 2023"
+    },
+    {
+      "id": "song-of-the-year",
+      "display": "Song of the Year",
+      "aliases": ["best song", "brit song of the year"],
+      "pop": 3,
+      "note": "As It Was, Brits 2023"
+    },
+    {
+      "id": "british-video-of-the-year",
+      "display": "British Video of the Year",
+      "aliases": [
+        "best video",
+        "best british video",
+        "british artist video of the year",
+        "video of the year"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "best-pop-video",
+      "display": "Best Pop Video",
+      "aliases": ["best pop", "vma best pop"],
+      "pop": 4,
+      "note": "As It Was, VMAs 2022"
+    },
+    {
+      "id": "favorite-pop-rock-album",
+      "display": "Favorite Pop/Rock Album",
+      "aliases": ["favorite pop album", "favourite pop album"],
+      "pop": 4,
+      "note": "AMAs"
     }
-  ]
+  ],
+  "retired": true
 }

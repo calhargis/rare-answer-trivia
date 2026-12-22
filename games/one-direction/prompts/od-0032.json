@@ -6,21 +6,21 @@
     {
       "id": "taylor-swift",
       "display": "Taylor Swift",
-      "aliases": [],
+      "aliases": ["Swift", "T Swift", "Taylor", "Tay Swift"],
       "pop": 1,
       "note": "Zayn, I Don't Wanna Live Forever"
     },
     {
       "id": "sia",
       "display": "Sia",
-      "aliases": [],
+      "aliases": ["Sia Furler"],
       "pop": 1,
       "note": "Zayn, Dusk Till Dawn"
     },
     {
       "id": "quavo",
       "display": "Quavo",
-      "aliases": [],
+      "aliases": ["Migos"],
       "pop": 2,
       "note": "Liam, Strip That Down"
     },
@@ -28,7 +28,7 @@
       "id": "rita-ora",
       "display": "Rita Ora",
       "aliases": [],
-      "pop": 2,
+      "pop": 1,
       "note": "Liam, For You"
     },
     {
@@ -48,43 +48,43 @@
     {
       "id": "bebe-rexha",
       "display": "Bebe Rexha",
-      "aliases": [],
+      "aliases": ["Rexha"],
       "pop": 2,
       "note": "Louis, Back to You"
     },
     {
       "id": "steve-aoki",
       "display": "Steve Aoki",
-      "aliases": [],
+      "aliases": ["Aoki"],
       "pop": 2,
       "note": "Louis, Just Hold On"
     },
     {
       "id": "anne-marie",
       "display": "Anne-Marie",
-      "aliases": ["Anne Marie"],
+      "aliases": [],
       "pop": 2,
       "note": "Niall, Our Song"
     },
     {
       "id": "nicki-minaj",
       "display": "Nicki Minaj",
-      "aliases": [],
-      "pop": 2,
+      "aliases": ["Nicki", "Nikki Minaj"],
+      "pop": 1,
       "note": "Zayn, No Candle No Light"
     },
     {
       "id": "julia-michaels",
       "display": "Julia Michaels",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Niall, What a Time"
     },
     {
       "id": "maren-morris",
       "display": "Maren Morris",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Niall, Seeing Blind"
     },
     {
@@ -97,21 +97,21 @@
     {
       "id": "partynextdoor",
       "display": "PartyNextDoor",
-      "aliases": ["Party Next Door", "PND"],
+      "aliases": ["PND"],
       "pop": 3,
       "note": "Zayn, Still Got Time"
     },
     {
       "id": "lizzy-mcalpine",
       "display": "Lizzy McAlpine",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["McAlpine"],
+      "pop": 2,
       "note": "Niall, You Could Start a Cult"
     },
     {
       "id": "john-legend",
       "display": "John Legend",
-      "aliases": [],
+      "aliases": ["Legend"],
       "pop": 3,
       "note": "Niall, The Show (The Encore)"
     },
@@ -167,8 +167,8 @@
     {
       "id": "jisoo",
       "display": "Jisoo",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Blackpink"],
+      "pop": 2,
       "note": "Zayn, Eyes Closed"
     },
     {
@@ -196,7 +196,7 @@
       "id": "myles-smith",
       "display": "Myles Smith",
       "aliases": [],
-      "pop": 4,
+      "pop": 3,
       "note": "Niall, Drive Safe"
     },
     {
@@ -266,7 +266,7 @@
       "id": "zhavia-ward",
       "display": "Zhavia Ward",
       "aliases": ["Zhavia"],
-      "pop": 4,
+      "pop": 3,
       "note": "Zayn, A Whole New World"
     },
     {
@@ -317,6 +317,21 @@
       "aliases": ["Hendrix"],
       "pop": 4,
       "note": "Zayn, Angel"
+    },
+    {
+      "id": "lil-wayne",
+      "display": "Lil Wayne",
+      "aliases": [],
+      "pop": 3,
+      "note": "Zayn, Pillowtalk (Remix)"
+    },
+    {
+      "id": "rte-concert-orchestra",
+      "display": "RTÉ Concert Orchestra",
+      "aliases": ["RTE Orchestra"],
+      "pop": 5,
+      "note": "Niall, Flicker live album"
     }
-  ]
+  ],
+  "retired": true
 }

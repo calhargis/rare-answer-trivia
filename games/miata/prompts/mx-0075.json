@@ -6,25 +6,94 @@
     {
       "id": "coilovers",
       "display": "Coilovers",
-      "aliases": ["coilover", "coils"],
+      "aliases": [
+        "coilover",
+        "coils",
+        "coil over",
+        "coil overs",
+        "coil over kit",
+        "suspension kit",
+        "xidas",
+        "xida",
+        "ohlins",
+        "kw",
+        "tein",
+        "bc racing",
+        "fortune auto",
+        "xida coilovers",
+        "meisterr"
+      ],
       "pop": 1
     },
     {
       "id": "springs",
       "display": "Springs",
-      "aliases": ["lowering springs", "spring"],
+      "aliases": [
+        "lowering springs",
+        "spring",
+        "coil springs",
+        "lowered springs",
+        "progressive springs",
+        "stiffer springs",
+        "performance springs",
+        "racing springs",
+        "eibachs",
+        "fm springs",
+        "eibach",
+        "flyin miata springs",
+        "racing beat springs"
+      ],
       "pop": 1
     },
     {
       "id": "shocks",
       "display": "Shocks",
-      "aliases": ["shock absorbers", "dampers", "shock"],
+      "aliases": [
+        "shock absorbers",
+        "dampers",
+        "shock",
+        "damper",
+        "shock absorber",
+        "suspension",
+        "adjustable shocks",
+        "performance shocks",
+        "racing shocks",
+        "shocks and springs",
+        "struts and shocks",
+        "shocks and struts",
+        "dampeners",
+        "dampener",
+        "better shocks",
+        "new shocks",
+        "bilsteins",
+        "koni",
+        "konis",
+        "bilstein",
+        "koni yellows",
+        "koni shocks",
+        "kyb"
+      ],
       "pop": 1
     },
     {
       "id": "sway-bars",
       "display": "Sway bars",
-      "aliases": ["sway bar", "anti-roll bar", "swaybar", "stabilizer bar"],
+      "aliases": [
+        "sway bar",
+        "anti-roll bar",
+        "swaybar",
+        "stabilizer bar",
+        "front sway bar",
+        "arb",
+        "roll bar",
+        "roll bars",
+        "anti sway bar",
+        "swaybars",
+        "stiffer sway bars",
+        "thicker sway bars",
+        "racing beat sway bar",
+        "fm sway bars"
+      ],
       "pop": 1
     },
     {
@@ -36,98 +105,188 @@
     {
       "id": "end-links",
       "display": "End links",
-      "aliases": ["sway bar end links", "endlinks"],
+      "aliases": [
+        "sway bar end links",
+        "endlinks",
+        "end link",
+        "drop links",
+        "drop link",
+        "adjustable end links",
+        "sway bar links",
+        "links",
+        "adjustable links"
+      ],
       "pop": 2
     },
     {
       "id": "bushings",
       "display": "Bushings",
-      "aliases": ["poly bushings", "polyurethane bushings", "bushing"],
+      "aliases": [
+        "poly bushings",
+        "polyurethane bushings",
+        "bushing",
+        "bushes",
+        "bush",
+        "poly bushes",
+        "control arm bushings",
+        "suspension bushings",
+        "poly",
+        "rubber bushings"
+      ],
       "pop": 2
     },
     {
       "id": "strut-tower-bar",
       "display": "Strut tower bar",
-      "aliases": ["strut bar", "strut brace", "tower brace"],
+      "aliases": [
+        "strut bar",
+        "strut brace",
+        "tower brace",
+        "shock tower bar",
+        "shock tower brace",
+        "tower bar",
+        "front strut bar",
+        "front strut brace"
+      ],
       "pop": 2
     },
     {
       "id": "control-arms",
       "display": "Control arms",
-      "aliases": ["control arm", "a-arms", "upper control arms"],
+      "aliases": [
+        "control arm",
+        "a-arms",
+        "a arms",
+        "wishbones",
+        "tubular control arms",
+        "wishbone",
+        "adjustable control arms",
+        "camber arms",
+        "camber arm",
+        "v8r control arms",
+        "v8 roadsters control arms"
+      ],
       "pop": 2
     },
     {
       "id": "lowering-kit",
       "display": "Lowering kit",
-      "aliases": ["lowering"],
+      "aliases": ["lowering", "lower it", "drop kit", "lowered suspension"],
       "pop": 2
     },
     {
       "id": "frame-rails",
       "display": "Frame rails",
-      "aliases": ["frame rail", "subframe connectors"],
-      "pop": 3
+      "aliases": [
+        "frame rail",
+        "subframe connectors",
+        "frame rail braces",
+        "frame rail reinforcement",
+        "chassis rails"
+      ],
+      "pop": 2
     },
     {
       "id": "camber-plates",
       "display": "Camber plates",
-      "aliases": ["camber plate"],
+      "aliases": ["camber plate", "pillowball mounts", "pillow ball mounts"],
       "pop": 3
     },
     {
       "id": "bump-stops",
       "display": "Bump stops",
-      "aliases": ["bump stop"],
+      "aliases": ["bump stop", "bumpstops", "bump rubber"],
       "pop": 3
     },
     {
       "id": "top-mounts",
       "display": "Top mounts",
-      "aliases": ["top hats", "shock mounts"],
+      "aliases": [
+        "top hats",
+        "shock mounts",
+        "top hat",
+        "upper shock mounts",
+        "upper mounts",
+        "shock mount",
+        "strut mount",
+        "spring hats"
+      ],
       "pop": 3
     },
     {
       "id": "ball-joints",
       "display": "Ball joints",
       "aliases": ["ball joint"],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "tie-rods",
       "display": "Tie rods",
-      "aliases": ["tie rod ends", "tie rod"],
-      "pop": 3
+      "aliases": [
+        "tie rod ends",
+        "tie rod",
+        "outer tie rods",
+        "inner tie rods",
+        "steering tie rod",
+        "track rod ends"
+      ],
+      "pop": 2
     },
     {
       "id": "wheel-bearings",
       "display": "Wheel bearings",
-      "aliases": ["hub bearings", "hubs"],
+      "aliases": [
+        "hub bearings",
+        "hubs",
+        "hub",
+        "wheel hub",
+        "wheel hubs",
+        "bearings",
+        "wheel bearing"
+      ],
       "pop": 3
     },
     {
       "id": "wheel-spacers",
       "display": "Wheel spacers",
-      "aliases": ["spacers"],
-      "pop": 3
+      "aliases": ["spacers", "spacer", "hub spacers"],
+      "pop": 2
     },
     {
       "id": "air-suspension",
       "display": "Air suspension",
-      "aliases": ["air ride", "bags", "air bags"],
-      "pop": 3
+      "aliases": [
+        "air ride",
+        "bags",
+        "air bags",
+        "airbags",
+        "air bag",
+        "air bag suspension",
+        "air springs",
+        "airride",
+        "air struts"
+      ],
+      "pop": 2
     },
     {
       "id": "butterfly-brace",
       "display": "Butterfly brace",
-      "aliases": [],
+      "aliases": ["floor brace", "x brace", "underbody brace"],
       "pop": 4
     },
     {
       "id": "camber-bolts",
       "display": "Camber bolts",
-      "aliases": ["eccentric bolts", "offset bolts"],
-      "pop": 4
+      "aliases": [
+        "eccentric bolts",
+        "offset bolts",
+        "alignment bolts",
+        "camber kit",
+        "camber bolt",
+        "cam bolts",
+        "eccentric cams"
+      ],
+      "pop": 2
     },
     {
       "id": "roll-center-adjusters",
@@ -138,37 +297,55 @@
     {
       "id": "steering-rack",
       "display": "Steering rack",
-      "aliases": ["power steering rack", "manual rack"],
-      "pop": 4
+      "aliases": [
+        "power steering rack",
+        "manual rack",
+        "depowered rack",
+        "rack",
+        "rack and pinion",
+        "depowered steering rack",
+        "quick rack"
+      ],
+      "pop": 2
     },
     {
       "id": "subframe-brace",
       "display": "Subframe brace",
-      "aliases": ["subframe", "subframe bushings"],
+      "aliases": ["subframe", "subframes"],
       "pop": 4
     },
     {
       "id": "rear-toe-arms",
       "display": "Rear toe arms",
-      "aliases": ["toe arms", "toe links"],
+      "aliases": ["toe arms", "toe links", "toe arm", "toe link"],
       "pop": 4
     },
     {
       "id": "bump-steer-kit",
       "display": "Bump steer kit",
-      "aliases": ["bumpsteer"],
+      "aliases": ["bumpsteer", "bump steer spacers"],
       "pop": 5
     },
     {
       "id": "diff-mount-bushings",
       "display": "Diff mount bushings",
-      "aliases": ["diff mount", "differential mount"],
+      "aliases": [
+        "diff mount",
+        "differential mount",
+        "differential bushings",
+        "diff bushings"
+      ],
       "pop": 4
     },
     {
       "id": "ppf-bushings",
       "display": "PPF bushings",
-      "aliases": ["power plant frame bushings", "PPF"],
+      "aliases": [
+        "power plant frame bushings",
+        "PPF",
+        "ppf brace",
+        "power plant frame"
+      ],
       "pop": 4
     },
     {
@@ -180,8 +357,382 @@
     {
       "id": "coilover-sleeves",
       "display": "Coilover sleeves",
-      "aliases": ["slip-on coilovers"],
+      "aliases": ["slip-on coilovers", "sleeves"],
+      "pop": 4
+    },
+    {
+      "id": "subframe-bushings",
+      "display": "Subframe bushings",
+      "aliases": ["subframe mounts", "subframe risers"],
+      "pop": 4
+    },
+    {
+      "id": "rear-sway-bar",
+      "display": "Rear sway bar",
+      "aliases": ["rear anti-roll bar", "rear swaybar"],
+      "pop": 4
+    },
+    {
+      "id": "upper-control-arms",
+      "display": "Upper control arms",
+      "aliases": ["uca", "upper arms", "upper a arm"],
+      "pop": 4
+    },
+    {
+      "id": "lower-control-arms",
+      "display": "Lower control arms",
+      "aliases": ["lca", "lower arms", "lower a arm"],
+      "pop": 4
+    },
+    {
+      "id": "delrin-bushings",
+      "display": "Delrin bushings",
+      "aliases": ["solid bushings", "delrin"],
+      "pop": 4
+    },
+    {
+      "id": "spherical-bearings",
+      "display": "Spherical bearings",
+      "aliases": [
+        "spherical bushings",
+        "heim joints",
+        "rod ends",
+        "heim joint",
+        "monoballs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "extended-lower-ball-joints",
+      "display": "Extended lower ball joints",
+      "aliases": ["extended ball joints", "elbj"],
+      "pop": 5
+    },
+    {
+      "id": "sway-bar-bushings",
+      "display": "Sway bar bushings",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sway-bar-brackets",
+      "display": "Sway bar brackets",
+      "aliases": [
+        "sway bar mounts",
+        "sway bar mount",
+        "reinforced sway bar mounts",
+        "end link brackets"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-shock-tower-brace",
+      "display": "Rear shock tower brace",
+      "aliases": [
+        "rear strut bar",
+        "rear strut brace",
+        "rear tower brace",
+        "rear strut tower bar"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "helper-springs",
+      "display": "Helper springs",
+      "aliases": ["helper spring", "tender springs"],
+      "pop": 4
+    },
+    {
+      "id": "spring-perches",
+      "display": "Spring perches",
+      "aliases": [
+        "perches",
+        "spring perch",
+        "spring seats",
+        "lower spring perch",
+        "perch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spring-isolators",
+      "display": "Spring isolators",
+      "aliases": ["spring rubber", "spring pads", "rubber isolators"],
+      "pop": 5
+    },
+    {
+      "id": "shock-boots",
+      "display": "Shock boots",
+      "aliases": ["dust boots", "dust covers", "shock boot", "boots"],
+      "pop": 4
+    },
+    {
+      "id": "knuckles",
+      "display": "Knuckles",
+      "aliases": [
+        "knuckle",
+        "spindles",
+        "uprights",
+        "upright",
+        "steering knuckle",
+        "spindle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drop-spindles",
+      "display": "Drop spindles",
+      "aliases": ["drop knuckles"],
+      "pop": 5
+    },
+    {
+      "id": "hub-spindles",
+      "display": "Hub spindles",
+      "aliases": ["extended hubs", "billet hubs", "race hubs"],
+      "pop": 5
+    },
+    {
+      "id": "extended-studs",
+      "display": "Extended studs",
+      "aliases": ["wheel studs", "extended wheel studs", "studs", "long studs"],
+      "pop": 4
+    },
+    {
+      "id": "wheels",
+      "display": "Wheels",
+      "aliases": ["rims", "wheel", "lightweight wheels"],
+      "pop": 3
+    },
+    {
+      "id": "tires",
+      "display": "Tires",
+      "aliases": ["tyres", "tire", "sticky tires"],
+      "pop": 3
+    },
+    {
+      "id": "steering-rack-spacers",
+      "display": "Steering rack spacers",
+      "aliases": ["rack spacers"],
+      "pop": 5
+    },
+    {
+      "id": "offset-control-arm-bushings",
+      "display": "Offset control arm bushings",
+      "aliases": ["offset bushings", "camber bushings"],
+      "pop": 5
+    },
+    {
+      "id": "trailing-arms",
+      "display": "Trailing arms",
+      "aliases": ["trailing arm"],
+      "pop": 4
+    },
+    {
+      "id": "lateral-links",
+      "display": "Lateral links",
+      "aliases": [
+        "lateral link",
+        "multi link arms",
+        "rear links",
+        "suspension links",
+        "rear arms"
+      ],
+      "pop": 5,
+      "note": "NC and ND rear"
+    },
+    {
+      "id": "fender-brace",
+      "display": "Fender brace",
+      "aliases": ["fender braces", "fender bracing"],
+      "pop": 5
+    },
+    {
+      "id": "cross-brace",
+      "display": "Cross brace",
+      "aliases": [
+        "h brace",
+        "k brace",
+        "x-bar",
+        "chassis brace",
+        "chassis bracing",
+        "braces",
+        "brace",
+        "bracing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lift-kit",
+      "display": "Lift kit",
+      "aliases": ["lift springs", "lift", "lifted suspension", "offroad kit"],
+      "pop": 4
+    },
+    {
+      "id": "adjustable-dampers",
+      "display": "Adjustable dampers",
+      "aliases": ["adjustable shock knobs", "adjuster knobs"],
+      "pop": 4
+    },
+    {
+      "id": "remote-reservoir-shocks",
+      "display": "Remote reservoir shocks",
+      "aliases": [
+        "remote reservoirs",
+        "external reservoir shocks",
+        "remote reservoir"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "monotube-shocks",
+      "display": "Monotube shocks",
+      "aliases": ["monotubes", "monotube"],
+      "pop": 4
+    },
+    {
+      "id": "front-lower-brace",
+      "display": "Front lower brace",
+      "aliases": [
+        "front brace",
+        "lower tie bar",
+        "tie bar",
+        "front subframe brace"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rear-subframe-brace",
+      "display": "Rear subframe brace",
+      "aliases": ["rear brace", "rear lower brace"],
+      "pop": 5
+    },
+    {
+      "id": "big-brake-kit",
+      "display": "Big brake kit",
+      "aliases": ["brakes", "bbk", "brake kit"],
+      "pop": 4
+    },
+    {
+      "id": "air-compressor-and-tank",
+      "display": "Air compressor and tank",
+      "aliases": ["air management", "air tank", "compressor"],
+      "pop": 5
+    },
+    {
+      "id": "air-cups",
+      "display": "Air cups",
+      "aliases": ["air lift cups", "lift cups", "cup kit"],
+      "pop": 5
+    },
+    {
+      "id": "lowering-collars",
+      "display": "Lowering collars",
+      "aliases": [
+        "adjusting collars",
+        "collars",
+        "lock rings",
+        "threaded collar"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "diff-brace",
+      "display": "Diff brace",
+      "aliases": ["diff braces", "differential brace"],
+      "pop": 5
+    },
+    {
+      "id": "engine-mounts",
+      "display": "Engine mounts",
+      "aliases": ["motor mounts", "engine mount", "motor mount"],
+      "pop": 4
+    },
+    {
+      "id": "transmission-mount",
+      "display": "Transmission mount",
+      "aliases": ["trans mount"],
+      "pop": 5
+    },
+    {
+      "id": "suspension-bolts",
+      "display": "Suspension bolts",
+      "aliases": [
+        "long bolts",
+        "control arm bolts",
+        "bolts",
+        "hardware",
+        "bolt"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "alignment",
+      "display": "Alignment",
+      "aliases": ["camber", "toe", "caster", "camber adjustment"],
+      "pop": 4
+    },
+    {
+      "id": "steering-angle-kit",
+      "display": "Steering angle kit",
+      "aliases": ["angle kit", "lock spacers", "drift knuckles"],
+      "pop": 5
+    },
+    {
+      "id": "tubular-subframe",
+      "display": "Tubular subframe",
+      "aliases": ["tubular k-member", "k member", "front subframe"],
+      "pop": 5
+    },
+    {
+      "id": "strut-mount-bushings",
+      "display": "Strut mount bushings",
+      "aliases": [
+        "shock mount bushings",
+        "shock bushings",
+        "upper shock bushings"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "shock-extenders",
+      "display": "Shock extenders",
+      "aliases": [
+        "shock extensions",
+        "extended top hats",
+        "extended shock mounts"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "grease-fittings",
+      "display": "Grease fittings",
+      "aliases": ["zerk fittings", "grease zerks", "greaseable bolts"],
+      "pop": 5
+    },
+    {
+      "id": "chassis-reinforcement-plates",
+      "display": "Chassis reinforcement plates",
+      "aliases": ["seam welding", "gusset", "gussets"],
+      "pop": 5
+    },
+    {
+      "id": "steering-shaft",
+      "display": "Steering shaft",
+      "aliases": ["steering joint", "steering u joint"],
+      "pop": 5
+    },
+    {
+      "id": "door-bars",
+      "display": "Door bars",
+      "aliases": ["door bar"],
+      "pop": 4
+    },
+    {
+      "id": "roll-cage",
+      "display": "Roll cage",
+      "aliases": ["cage", "cage bars"],
       "pop": 4
     }
-  ]
+  ],
+  "loose": true
 }

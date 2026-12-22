@@ -7,6 +7,7 @@
  * - No two prompts with the same primary tag (tags[0]) on one day.
  * - At least 2 "easy" prompts (see isEasy) per day, when the day has 2+ prompts.
  * - Skips prompts that break the game's openPrompts rule (closed or thin lists).
+ * - Spreads big topics: those with most prompts waiting are placed first.
  * - Prefers prompts used least recently, so the pool cycles evenly; fills slots past
  *   the easy quota with harder prompts first.
  */
@@ -28,7 +29,7 @@ function hash(s: string): number {
 }
 
 export function schedulable(p: Prompt): boolean {
-  return !p.draft && !p.answers.some((a) => a.verify);
+  return !p.draft && !p.retired && !p.answers.some((a) => a.verify);
 }
 
 export class ScheduleError extends Error {}
@@ -70,15 +71,20 @@ export function extendSchedule(
       date = addDays(date, 1);
       continue;
     }
-    const ordered = pool
-      .filter(
-        (p) => fits(p.id, date) && !openPromptProblem(game.config, p, date),
-      )
-      .sort(
-        (a, b) =>
-          lastUseBefore(a.id, date).localeCompare(lastUseBefore(b.id, date)) ||
-          hash(`${slug}:${date}:${a.id}`) - hash(`${slug}:${date}:${b.id}`),
-      );
+    const eligible = pool.filter(
+      (p) => fits(p.id, date) && !openPromptProblem(game.config, p, date),
+    );
+    // Topics with the most prompts waiting go first; a day takes one per topic,
+    // so leaving them for later would jam the end of the cycle.
+    const waiting = new Map<string, number>();
+    for (const p of eligible)
+      waiting.set(p.tags[0], (waiting.get(p.tags[0]) ?? 0) + 1);
+    const ordered = eligible.sort(
+      (a, b) =>
+        lastUseBefore(a.id, date).localeCompare(lastUseBefore(b.id, date)) ||
+        waiting.get(b.tags[0])! - waiting.get(a.tags[0])! ||
+        hash(`${slug}:${date}:${a.id}`) - hash(`${slug}:${date}:${b.id}`),
+    );
 
     const picked: Prompt[] = [];
     const tags = new Set<string>();

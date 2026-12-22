@@ -7,6 +7,10 @@
   "promptsPerDay": 5,
   "secondsPerPrompt": 25,
   "reuseCooldownDays": 14,
+  "openPrompts": {
+    "minAnswers": 60,
+    "from": "2026-12-22"
+  },
   "tiers": [
     {
       "name": "Radio play",

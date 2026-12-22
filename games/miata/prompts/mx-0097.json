@@ -46,7 +46,21 @@
         "16mm socket",
         "19mm socket",
         "1/2 inch socket",
-        "3/8 socket"
+        "3/8 socket",
+        "12mm",
+        "12 mm",
+        "12 mil",
+        "14mm",
+        "14 mm",
+        "14 mil",
+        "17mm",
+        "17 mm",
+        "8mm",
+        "8 mm",
+        "19mm",
+        "19 mm",
+        "13mm",
+        "13 mm"
       ],
       "pop": 1
     },
@@ -78,7 +92,7 @@
     {
       "id": "hammer",
       "display": "Hammer",
-      "aliases": ["ball peen hammer", "sledgehammer", "big hammer"],
+      "aliases": ["ball peen hammer", "sledgehammer", "big hammer", "bfh"],
       "pop": 2
     },
     {
@@ -90,7 +104,14 @@
     {
       "id": "breaker-bar",
       "display": "Breaker bar",
-      "aliases": ["cheater bar", "cheater pipe", "johnson bar"],
+      "aliases": [
+        "cheater bar",
+        "cheater pipe",
+        "johnson bar",
+        "jack handle",
+        "pipe",
+        "long pipe"
+      ],
       "pop": 2
     },
     {
@@ -197,13 +218,13 @@
     {
       "id": "oil-filter-wrench",
       "display": "Oil filter wrench",
-      "aliases": [],
+      "aliases": ["oil filter tool", "filter wrench", "oil filter remover"],
       "pop": 3
     },
     {
       "id": "spark-plug-socket",
       "display": "Spark plug socket",
-      "aliases": ["plug socket"],
+      "aliases": ["plug socket", "spark plug wrench", "spark plug tool"],
       "pop": 3
     },
     {
@@ -263,7 +284,9 @@
         "razor knife",
         "stanley knife",
         "knife",
-        "exacto knife"
+        "exacto knife",
+        "razor blade",
+        "razor"
       ],
       "pop": 3
     },
@@ -449,7 +472,15 @@
     {
       "id": "10mm-socket",
       "display": "10mm socket",
-      "aliases": ["10mm", "ten millimeter"],
+      "aliases": [
+        "10mm",
+        "ten millimeter",
+        "the 10mm you always lose",
+        "10 mil",
+        "missing 10mm",
+        "lost 10mm socket",
+        "10 mm"
+      ],
       "pop": 2
     },
     {
@@ -667,7 +698,7 @@
     {
       "id": "soldering-iron",
       "display": "Soldering iron",
-      "aliases": ["solder gun", "solder"],
+      "aliases": ["solder gun", "solder", "soldering gun"],
       "pop": 3
     },
     {
@@ -919,7 +950,10 @@
         "thin wall socket",
         "lug nut socket",
         "21mm socket",
-        "impact socket set"
+        "impact socket set",
+        "21mm",
+        "21 mm",
+        "21mm wrench"
       ],
       "pop": 4
     },
@@ -1306,7 +1340,9 @@
         "shop manual",
         "workshop manual",
         "haynes manual",
-        "service manual"
+        "service manual",
+        "miata guidebook",
+        "guidebook"
       ],
       "pop": 4
     },
@@ -1344,6 +1380,85 @@
       "id": "level",
       "display": "Level",
       "aliases": ["spirit level"],
+      "pop": 4
+    },
+    {
+      "id": "paper-clip",
+      "display": "Paper clip",
+      "aliases": [
+        "paperclip",
+        "paper clip for the diagnostic port",
+        "jumper wire",
+        "diagnostic jumper",
+        "paper clip jumper"
+      ],
+      "pop": 4,
+      "note": "jumps the NA diagnostic port to read codes"
+    },
+    {
+      "id": "youtube",
+      "display": "YouTube",
+      "aliases": [
+        "youtube video",
+        "youtube tutorial",
+        "google",
+        "the forums",
+        "forum"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "phone",
+      "display": "Phone",
+      "aliases": ["cell phone", "iphone", "phone light"],
+      "pop": 4
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": ["cold beer"],
+      "pop": 4
+    },
+    {
+      "id": "wire-wheel",
+      "display": "Wire wheel",
+      "aliases": ["wire cup", "wire wheel brush"],
+      "pop": 4
+    },
+    {
+      "id": "scotch-brite-pad",
+      "display": "Scotch-Brite pad",
+      "aliases": ["scotch brite", "scotchbrite", "scuff pad"],
+      "pop": 5
+    },
+    {
+      "id": "paint-marker",
+      "display": "Paint marker",
+      "aliases": ["pen", "marker", "sharpie", "paint pen"],
+      "pop": 4
+    },
+    {
+      "id": "rolling-stool",
+      "display": "Rolling stool",
+      "aliases": ["stool", "shop stool", "mechanic stool", "rolling seat"],
+      "pop": 4
+    },
+    {
+      "id": "torque-stick",
+      "display": "Torque stick",
+      "aliases": ["torque sticks"],
+      "pop": 5
+    },
+    {
+      "id": "t-handle-wrench",
+      "display": "T-handle wrench",
+      "aliases": ["t handle", "t-handle", "t handles"],
+      "pop": 4
+    },
+    {
+      "id": "air-hose",
+      "display": "Air hose",
+      "aliases": [],
       "pop": 4
     }
   ]

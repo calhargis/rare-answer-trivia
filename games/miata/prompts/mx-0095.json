@@ -1,114 +1,138 @@
 {
   "id": "mx-0095",
-  "text": "Name a radiator, oil cooler or cooling parts brand",
-  "tags": ["cooling", "brands"],
+  "text": "Name a brand of radiator, coolant or other cooling parts",
+  "tags": ["brands-a", "cooling", "brands"],
   "answers": [
     {
       "id": "mishimoto",
       "display": "Mishimoto",
-      "aliases": [],
+      "aliases": ["Mishi", "Mishimoto radiator", "Mishimoto coolant"],
       "pop": 1
     },
     {
       "id": "koyo",
       "display": "Koyo",
-      "aliases": ["Koyorad", "Koyo Radiator"],
-      "pop": 2
+      "aliases": ["Koyorad", "Koyo Radiator", "Koyo coolant"],
+      "pop": 1
     },
     {
       "id": "csf",
       "display": "CSF",
-      "aliases": ["CSF Radiators"],
+      "aliases": ["CSF Radiators", "CSF Racing", "CSF coolant"],
       "pop": 2
     },
     {
       "id": "denso",
       "display": "Denso",
-      "aliases": [],
+      "aliases": ["Nippondenso", "Denso radiator", "Denso coolant"],
       "pop": 2
     },
     {
       "id": "fluidyne",
       "display": "Fluidyne",
-      "aliases": [],
+      "aliases": ["Fluidyne radiator", "Fluidyne coolant"],
       "pop": 3
     },
     {
       "id": "griffin",
       "display": "Griffin",
-      "aliases": ["Griffin Radiator"],
+      "aliases": ["Griffin Radiator", "Griffin Thermal", "Griffin coolant"],
       "pop": 3
     },
     {
       "id": "setrab",
       "display": "Setrab",
-      "aliases": [],
+      "aliases": ["Setrab USA", "Setrab radiator", "Setrab coolant"],
       "pop": 3
     },
     {
       "id": "mocal",
       "display": "Mocal",
-      "aliases": [],
+      "aliases": ["Mocal radiator", "Mocal coolant"],
       "pop": 3
     },
     {
       "id": "earls",
       "display": "Earl's",
-      "aliases": [],
+      "aliases": ["Earls Performance", "Earl's radiator", "Earl's coolant"],
       "pop": 3
     },
     {
       "id": "spal",
       "display": "Spal",
-      "aliases": [],
+      "aliases": ["Spal radiator", "Spal coolant", "spal fans"],
       "pop": 3
     },
     {
       "id": "derale",
       "display": "Derale",
-      "aliases": [],
+      "aliases": ["Derale radiator", "Derale coolant"],
       "pop": 3
     },
     {
       "id": "flex-a-lite",
       "display": "Flex-a-lite",
-      "aliases": [],
+      "aliases": ["Flex-a-lite radiator", "Flex-a-lite coolant"],
       "pop": 3
     },
     {
       "id": "samco",
       "display": "Samco",
-      "aliases": ["Samco Sport"],
+      "aliases": [
+        "Samco Sport",
+        "Samco hoses",
+        "Samco radiator",
+        "Samco coolant"
+      ],
       "pop": 3
     },
     {
       "id": "gates",
       "display": "Gates",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Gates hoses", "Gates radiator", "Gates coolant"],
+      "pop": 2
     },
     {
       "id": "flyin-miata",
       "display": "Flyin' Miata",
-      "aliases": ["FM", "Flying Miata"],
-      "pop": 3
+      "aliases": [
+        "FM",
+        "Flying Miata",
+        "Flyin Miata crossflow",
+        "Flyin' Miata radiator",
+        "Flyin' Miata coolant"
+      ],
+      "pop": 2
     },
     {
       "id": "mazda",
       "display": "Mazda",
-      "aliases": ["genuine Mazda"],
-      "pop": 3
+      "aliases": [
+        "genuine Mazda",
+        "OEM",
+        "stock",
+        "Mazda OEM",
+        "FL22",
+        "Mazda radiator",
+        "Mazda coolant"
+      ],
+      "pop": 2
     },
     {
       "id": "greddy",
       "display": "Greddy",
-      "aliases": [],
+      "aliases": [
+        "Trust",
+        "Greddy oil cooler",
+        "Greddy radiator",
+        "Greddy coolant"
+      ],
       "pop": 3
     },
     {
       "id": "hks",
       "display": "HKS",
-      "aliases": [],
+      "aliases": ["HKS oil cooler", "HKS radiator", "HKS coolant"],
       "pop": 3
     },
     {
@@ -138,7 +162,7 @@
     {
       "id": "champion-cooling",
       "display": "Champion Cooling",
-      "aliases": ["Champion"],
+      "aliases": ["Champion", "Champion Radiators"],
       "pop": 4
     },
     {
@@ -156,13 +180,13 @@
     {
       "id": "behr",
       "display": "Behr",
-      "aliases": [],
+      "aliases": ["Behr Hella", "Hella"],
       "pop": 4
     },
     {
       "id": "mahle",
       "display": "Mahle",
-      "aliases": [],
+      "aliases": ["Mahle Behr"],
       "pop": 4
     },
     {
@@ -193,6 +217,853 @@
       "id": "davies-craig",
       "display": "Davies Craig",
       "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "prestone",
+      "display": "Prestone",
+      "aliases": [
+        "Prestone Antifreeze",
+        "Prestone radiator",
+        "Prestone coolant"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "peak",
+      "display": "Peak",
+      "aliases": [
+        "Peak Antifreeze",
+        "Blue Sky",
+        "Peak radiator",
+        "Peak coolant"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "valvoline",
+      "display": "Valvoline",
+      "aliases": ["Valvoline radiator", "Valvoline coolant"],
+      "pop": 2
+    },
+    {
+      "id": "zerex",
+      "display": "Zerex",
+      "aliases": ["Zerex Asian", "Zerex radiator", "Zerex coolant"],
+      "pop": 2
+    },
+    {
+      "id": "evans",
+      "display": "Evans",
+      "aliases": ["Evans Waterless", "Evans Coolant", "Evans radiator"],
+      "pop": 3
+    },
+    {
+      "id": "red-line",
+      "display": "Red Line",
+      "aliases": [
+        "Water Wetter",
+        "Redline Water Wetter",
+        "Red Line radiator",
+        "Red Line coolant"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "duralast",
+      "display": "Duralast",
+      "aliases": ["AutoZone", "Duralast radiator", "Duralast coolant"],
+      "pop": 2
+    },
+    {
+      "id": "acdelco",
+      "display": "ACDelco",
+      "aliases": ["Delco", "ACDelco radiator", "ACDelco coolant"],
+      "pop": 2
+    },
+    {
+      "id": "motorcraft",
+      "display": "Motorcraft",
+      "aliases": ["Ford", "Motorcraft radiator", "Motorcraft coolant"],
+      "pop": 2
+    },
+    {
+      "id": "napa",
+      "display": "NAPA",
+      "aliases": ["NAPA radiator", "NAPA coolant"],
+      "pop": 3
+    },
+    {
+      "id": "oreilly",
+      "display": "O'Reilly",
+      "aliases": ["Murray", "O'Reilly radiator", "O'Reilly coolant"],
+      "pop": 3
+    },
+    {
+      "id": "rockauto",
+      "display": "RockAuto",
+      "aliases": ["RockAuto radiator", "RockAuto coolant"],
+      "pop": 3
+    },
+    {
+      "id": "supermiata",
+      "display": "Supermiata",
+      "aliases": [
+        "949 Racing",
+        "949",
+        "Supermiata radiator",
+        "Supermiata coolant"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "goodwin-racing",
+      "display": "Goodwin Racing",
+      "aliases": ["Goodwin"],
+      "pop": 4
+    },
+    {
+      "id": "5x-racing",
+      "display": "5X Racing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "trackspeed-engineering",
+      "display": "Trackspeed Engineering",
+      "aliases": ["Trackspeed", "TSE"],
+      "pop": 4
+    },
+    {
+      "id": "jackson-racing",
+      "display": "Jackson Racing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "racing-beat",
+      "display": "Racing Beat",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "moss-motors",
+      "display": "Moss Motors",
+      "aliases": ["Moss Miata", "Moss"],
+      "pop": 4
+    },
+    {
+      "id": "mazdaspeed",
+      "display": "Mazdaspeed",
+      "aliases": ["Mazda Motorsports"],
+      "pop": 4
+    },
+    {
+      "id": "aisin",
+      "display": "Aisin",
+      "aliases": ["Aisin radiator", "Aisin coolant"],
+      "pop": 3
+    },
+    {
+      "id": "dorman",
+      "display": "Dorman",
+      "aliases": ["Dorman radiator", "Dorman coolant"],
+      "pop": 3
+    },
+    {
+      "id": "cx-racing",
+      "display": "CX Racing",
+      "aliases": ["CX Racing radiator", "CX Racing coolant"],
+      "pop": 3
+    },
+    {
+      "id": "pwr",
+      "display": "PWR",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "candr-racing",
+      "display": "C&R Racing",
+      "aliases": ["C&R"],
+      "pop": 4
+    },
+    {
+      "id": "bell-intercoolers",
+      "display": "Bell Intercoolers",
+      "aliases": ["Bell"],
+      "pop": 5
+    },
+    {
+      "id": "garrett",
+      "display": "Garrett",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "modine",
+      "display": "Modine",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "laminova",
+      "display": "Laminova",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dewitts",
+      "display": "Dewitts",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "northern-radiator",
+      "display": "Northern Radiator",
+      "aliases": ["Northern"],
+      "pop": 4
+    },
+    {
+      "id": "speedway-motors",
+      "display": "Speedway Motors",
+      "aliases": ["Speedway"],
+      "pop": 5
+    },
+    {
+      "id": "summit-racing",
+      "display": "Summit Racing",
+      "aliases": ["Summit"],
+      "pop": 4
+    },
+    {
+      "id": "afe",
+      "display": "AFE",
+      "aliases": ["aFe Power"],
+      "pop": 4
+    },
+    {
+      "id": "wizard-cooling",
+      "display": "Wizard Cooling",
+      "aliases": ["Wizard"],
+      "pop": 5
+    },
+    {
+      "id": "cold-case",
+      "display": "Cold Case",
+      "aliases": ["Cold Case Radiators"],
+      "pop": 5
+    },
+    {
+      "id": "us-radiator",
+      "display": "US Radiator",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "saldana",
+      "display": "Saldana",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "howe",
+      "display": "Howe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "frozen-boost",
+      "display": "Frozen Boost",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vibrant",
+      "display": "Vibrant",
+      "aliases": ["Vibrant Performance"],
+      "pop": 4
+    },
+    {
+      "id": "isr-performance",
+      "display": "ISR Performance",
+      "aliases": ["ISR"],
+      "pop": 5
+    },
+    {
+      "id": "godspeed",
+      "display": "Godspeed",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "blitz",
+      "display": "Blitz",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "arc",
+      "display": "ARC",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "trd",
+      "display": "TRD",
+      "aliases": ["Toyota", "Toyota Red"],
+      "pop": 4
+    },
+    {
+      "id": "nismo",
+      "display": "Nismo",
+      "aliases": ["Nissan"],
+      "pop": 4
+    },
+    {
+      "id": "spoon",
+      "display": "Spoon",
+      "aliases": ["Honda"],
+      "pop": 4
+    },
+    {
+      "id": "aeroquip",
+      "display": "Aeroquip",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fragola",
+      "display": "Fragola",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "russell",
+      "display": "Russell",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "xrp",
+      "display": "XRP",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "goodridge",
+      "display": "Goodridge",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "improved-racing",
+      "display": "Improved Racing",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hel",
+      "display": "Hel",
+      "aliases": ["HEL Performance"],
+      "pop": 5
+    },
+    {
+      "id": "forge",
+      "display": "Forge",
+      "aliases": ["Forge Motorsport"],
+      "pop": 5
+    },
+    {
+      "id": "do88",
+      "display": "Do88",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wagner",
+      "display": "Wagner",
+      "aliases": ["Wagner Tuning"],
+      "pop": 5
+    },
+    {
+      "id": "allstar",
+      "display": "Allstar",
+      "aliases": ["Allstar Performance"],
+      "pop": 5
+    },
+    {
+      "id": "perma-cool",
+      "display": "Perma-Cool",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tru-cool",
+      "display": "Tru-Cool",
+      "aliases": ["Long"],
+      "pop": 5
+    },
+    {
+      "id": "bandm",
+      "display": "B&M",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "proform",
+      "display": "Proform",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "maradyne",
+      "display": "Maradyne",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "zirgo",
+      "display": "Zirgo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "revotec",
+      "display": "Revotec",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kenlowe",
+      "display": "Kenlowe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pacet",
+      "display": "Pacet",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hps",
+      "display": "HPS",
+      "aliases": ["HPS Performance"],
+      "pop": 5
+    },
+    {
+      "id": "continental",
+      "display": "Continental",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "goodyear",
+      "display": "Goodyear",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bando",
+      "display": "Bando",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mitsuboshi",
+      "display": "Mitsuboshi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gmb",
+      "display": "GMB",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "us-motor-works",
+      "display": "US Motor Works",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "airtex",
+      "display": "Airtex",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cardone",
+      "display": "Cardone",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bosch",
+      "display": "Bosch",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hepu",
+      "display": "Hepu",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "febi",
+      "display": "Febi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "graf",
+      "display": "Graf",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "skf",
+      "display": "SKF",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "beck-arnley",
+      "display": "Beck/Arnley",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "four-seasons",
+      "display": "Four Seasons",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "motorad",
+      "display": "MotoRad",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wahler",
+      "display": "Wahler",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "calorstat",
+      "display": "Calorstat",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fel-pro",
+      "display": "Fel-Pro",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tyc",
+      "display": "TYC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vista-pro",
+      "display": "Vista-Pro",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "transpro",
+      "display": "Transpro",
+      "aliases": ["Proliance"],
+      "pop": 5
+    },
+    {
+      "id": "apdi",
+      "display": "APDI",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "osc",
+      "display": "OSC",
+      "aliases": ["OSC Cooling"],
+      "pop": 5
+    },
+    {
+      "id": "nrf",
+      "display": "NRF",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ava",
+      "display": "AVA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "calsonic",
+      "display": "Calsonic",
+      "aliases": ["Calsonic Kansei"],
+      "pop": 5
+    },
+    {
+      "id": "marelli",
+      "display": "Marelli",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "t-rad",
+      "display": "T.Rad",
+      "aliases": ["Toyo Radiator"],
+      "pop": 5
+    },
+    {
+      "id": "hanon",
+      "display": "Hanon",
+      "aliases": ["Halla"],
+      "pop": 5
+    },
+    {
+      "id": "meziere",
+      "display": "Meziere",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stewart",
+      "display": "Stewart",
+      "aliases": ["Stewart Components"],
+      "pop": 5
+    },
+    {
+      "id": "emp",
+      "display": "EMP",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "edelbrock",
+      "display": "Edelbrock",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "flowkooler",
+      "display": "Flowkooler",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tuff-stuff",
+      "display": "Tuff Stuff",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mr-gasket",
+      "display": "Mr. Gasket",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "milodon",
+      "display": "Milodon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "canton",
+      "display": "Canton",
+      "aliases": ["Canton Racing"],
+      "pop": 5
+    },
+    {
+      "id": "vp-racing",
+      "display": "VP Racing",
+      "aliases": ["Stay Frosty"],
+      "pop": 4
+    },
+    {
+      "id": "royal-purple",
+      "display": "Royal Purple",
+      "aliases": ["Purple Ice"],
+      "pop": 4
+    },
+    {
+      "id": "liqui-moly",
+      "display": "Liqui Moly",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "motul",
+      "display": "Motul",
+      "aliases": ["Mocool"],
+      "pop": 4
+    },
+    {
+      "id": "lucas",
+      "display": "Lucas",
+      "aliases": ["Lucas Oil"],
+      "pop": 4
+    },
+    {
+      "id": "castrol",
+      "display": "Castrol",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "shell",
+      "display": "Shell",
+      "aliases": ["Rotella"],
+      "pop": 4
+    },
+    {
+      "id": "amsoil",
+      "display": "Amsoil",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ravenol",
+      "display": "Ravenol",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pentosin",
+      "display": "Pentosin",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "glysantin",
+      "display": "Glysantin",
+      "aliases": ["BASF"],
+      "pop": 5
+    },
+    {
+      "id": "comma",
+      "display": "Comma",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bars-leaks",
+      "display": "Bar's Leaks",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "k-seal",
+      "display": "K-Seal",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bluedevil",
+      "display": "BlueDevil",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "super-tech",
+      "display": "Super Tech",
+      "aliases": ["Walmart"],
+      "pop": 4
+    },
+    {
+      "id": "engine-ice",
+      "display": "Engine Ice",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "maxima",
+      "display": "Maxima",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mopar",
+      "display": "Mopar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "texaco",
+      "display": "Texaco",
+      "aliases": ["Havoline", "Chevron"],
+      "pop": 4
+    },
+    {
+      "id": "penrite",
+      "display": "Penrite",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nulon",
+      "display": "Nulon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tridon",
+      "display": "Tridon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "advance-auto-parts",
+      "display": "Advance Auto Parts",
+      "aliases": ["Advance Auto", "Advance"],
+      "pop": 5
+    },
+    {
+      "id": "subaru",
+      "display": "Subaru",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bmw",
+      "display": "BMW",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "begi",
+      "display": "BEGi",
+      "aliases": ["Bell Engineering"],
+      "pop": 4
+    },
+    {
+      "id": "m-tuned",
+      "display": "M-Tuned",
+      "aliases": ["M Tuned reroute"],
+      "pop": 4
+    },
+    {
+      "id": "mobil",
+      "display": "Mobil",
+      "aliases": ["Mobil 1", "Mobil coolant"],
+      "pop": 4
+    },
+    {
+      "id": "stp",
+      "display": "STP",
+      "aliases": ["STP coolant"],
       "pop": 4
     }
   ]

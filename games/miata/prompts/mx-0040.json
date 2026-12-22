@@ -1,60 +1,124 @@
 {
   "id": "mx-0040",
   "text": "Name a part of a Miata suspension, steering or brakes",
-  "tags": ["chassis", "parts"],
+  "tags": ["suspension", "chassis", "parts"],
+  "loose": true,
+  "rejects": [
+    "brake shoe",
+    "brake shoes",
+    "brake drum",
+    "brake drums",
+    "drums",
+    "drum brakes",
+    "leaf spring",
+    "leaf springs",
+    "pitman arm"
+  ],
   "answers": [
     {
       "id": "coil-springs",
       "display": "Coil springs",
-      "aliases": ["springs", "spring"],
+      "aliases": [
+        "springs",
+        "spring",
+        "coil spring",
+        "suspension springs",
+        "lowering springs",
+        "coils",
+        "rear springs",
+        "front springs"
+      ],
       "pop": 1
     },
     {
       "id": "shocks",
       "display": "Shocks",
-      "aliases": ["shock absorbers", "dampers", "struts"],
+      "aliases": [
+        "shock absorbers",
+        "dampers",
+        "struts",
+        "shock",
+        "damper",
+        "strut",
+        "bilsteins",
+        "bilstein shocks",
+        "shock absorber",
+        "suspension"
+      ],
       "pop": 1
     },
     {
       "id": "sway-bars",
       "display": "Sway bars",
-      "aliases": ["anti-roll bars", "sway bar", "stabilizer bar"],
+      "aliases": [
+        "anti-roll bars",
+        "sway bar",
+        "stabilizer bar",
+        "anti roll bar",
+        "arb",
+        "swaybar",
+        "anti sway bar",
+        "roll bar",
+        "torsion bar"
+      ],
       "pop": 2
     },
     {
       "id": "control-arms",
       "display": "Control arms",
-      "aliases": ["control arm", "a-arms", "wishbones"],
+      "aliases": [
+        "control arm",
+        "a-arms",
+        "wishbones",
+        "wishbone",
+        "a arm",
+        "arms",
+        "double wishbones"
+      ],
       "pop": 2
     },
     {
       "id": "upper-control-arm",
       "display": "Upper control arm",
-      "aliases": [],
+      "aliases": ["upper wishbone", "upper a arm", "uca"],
       "pop": 3
     },
     {
       "id": "lower-control-arm",
       "display": "Lower control arm",
-      "aliases": [],
+      "aliases": ["lower wishbone", "lower a arm", "lca"],
       "pop": 3
     },
     {
       "id": "ball-joints",
       "display": "Ball joints",
       "aliases": ["ball joint"],
-      "pop": 3
+      "pop": 2
     },
     {
       "id": "tie-rods",
       "display": "Tie rods",
-      "aliases": ["tie rod", "tie rod ends"],
-      "pop": 3
+      "aliases": [
+        "tie rod",
+        "tie rod ends",
+        "outer tie rod",
+        "track rod",
+        "track rod ends",
+        "tie rod end"
+      ],
+      "pop": 2
     },
     {
       "id": "steering-rack",
       "display": "Steering rack",
-      "aliases": ["rack and pinion", "rack"],
+      "aliases": [
+        "rack and pinion",
+        "rack",
+        "steering gear",
+        "steering",
+        "steering box",
+        "steering arm"
+      ],
       "pop": 2
     },
     {
@@ -66,56 +130,93 @@
     {
       "id": "steering-column",
       "display": "Steering column",
-      "aliases": [],
+      "aliases": ["steering shaft column"],
       "pop": 3
     },
     {
       "id": "power-steering-pump",
       "display": "Power steering pump",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["power steering", "ps pump"],
+      "pop": 2,
       "note": "NA, NB, NC"
     },
     {
       "id": "bushings",
       "display": "Bushings",
-      "aliases": ["bushing"],
+      "aliases": [
+        "bushing",
+        "bush",
+        "bushes",
+        "poly bushings",
+        "rubber bushings",
+        "control arm bushings"
+      ],
       "pop": 2
     },
     {
       "id": "end-links",
       "display": "End links",
-      "aliases": ["sway bar links"],
+      "aliases": [
+        "sway bar links",
+        "drop links",
+        "sway bar end links",
+        "endlink"
+      ],
       "pop": 3
     },
     {
       "id": "bump-stops",
       "display": "Bump stops",
-      "aliases": [],
+      "aliases": ["bumpstop", "bump rubber"],
       "pop": 3
     },
     {
       "id": "top-mounts",
       "display": "Top mounts",
-      "aliases": ["shock mounts", "top hats"],
+      "aliases": [
+        "shock mounts",
+        "top hats",
+        "shock mount",
+        "top hat",
+        "strut mounts",
+        "upper shock mount"
+      ],
       "pop": 4
     },
     {
       "id": "subframe",
       "display": "Subframe",
-      "aliases": ["subframes"],
-      "pop": 3
+      "aliases": [
+        "subframes",
+        "front subframe",
+        "rear subframe",
+        "crossmember",
+        "k member"
+      ],
+      "pop": 2
     },
     {
       "id": "knuckles",
       "display": "Knuckles",
-      "aliases": ["uprights", "spindles"],
+      "aliases": [
+        "uprights",
+        "spindles",
+        "steering knuckle",
+        "upright",
+        "spindle"
+      ],
       "pop": 4
     },
     {
       "id": "strut-tower-brace",
       "display": "Strut tower brace",
-      "aliases": ["strut bar", "shock tower brace"],
+      "aliases": [
+        "strut bar",
+        "shock tower brace",
+        "strut brace",
+        "strut tower bar",
+        "front strut bar"
+      ],
       "pop": 3
     },
     {
@@ -127,49 +228,80 @@
     {
       "id": "brake-rotors",
       "display": "Brake rotors",
-      "aliases": ["rotors", "discs", "brake discs"],
+      "aliases": [
+        "rotors",
+        "discs",
+        "brake discs",
+        "disc",
+        "brake disc",
+        "rotor",
+        "disks",
+        "brake disk",
+        "disc brakes"
+      ],
       "pop": 1
     },
     {
       "id": "brake-calipers",
       "display": "Brake calipers",
-      "aliases": ["calipers", "caliper"],
-      "pop": 1
+      "aliases": ["calipers", "caliper", "calliper", "brake calliper"],
+      "pop": 2
     },
     {
       "id": "brake-master-cylinder",
       "display": "Brake master cylinder",
-      "aliases": ["master cylinder"],
+      "aliases": ["master cylinder", "bmc", "master cyl"],
       "pop": 2
     },
     {
       "id": "brake-booster",
       "display": "Brake booster",
-      "aliases": [],
+      "aliases": ["booster", "brake servo", "vacuum booster"],
       "pop": 3
     },
     {
       "id": "brake-lines",
       "display": "Brake lines",
-      "aliases": ["brake hoses"],
+      "aliases": [
+        "brake hoses",
+        "brake hose",
+        "brake line",
+        "stainless brake lines",
+        "braided lines"
+      ],
       "pop": 2
     },
     {
       "id": "brake-fluid",
       "display": "Brake fluid",
-      "aliases": [],
+      "aliases": ["dot 4", "fluid"],
       "pop": 2
     },
     {
       "id": "abs-module",
       "display": "ABS module",
-      "aliases": ["abs", "abs pump"],
-      "pop": 3
+      "aliases": [
+        "abs",
+        "abs pump",
+        "anti lock brakes",
+        "antilock brakes",
+        "anti lock braking system",
+        "abs unit"
+      ],
+      "pop": 2
     },
     {
       "id": "parking-brake",
       "display": "Parking brake",
-      "aliases": ["handbrake", "e-brake", "emergency brake"],
+      "aliases": [
+        "handbrake",
+        "e-brake",
+        "emergency brake",
+        "e brake",
+        "hand brake",
+        "park brake",
+        "emergency brake lever"
+      ],
       "pop": 2
     },
     {
@@ -187,7 +319,7 @@
     {
       "id": "wheel-speed-sensors",
       "display": "Wheel speed sensors",
-      "aliases": ["abs sensors"],
+      "aliases": ["abs sensors", "speed sensor", "abs sensor", "wheel sensor"],
       "pop": 4
     },
     {
@@ -199,9 +331,396 @@
     {
       "id": "brembo-brakes",
       "display": "Brembo brakes",
-      "aliases": ["brembos", "brembo"],
+      "aliases": ["brembos", "brembo", "big brake kit", "bbk"],
       "pop": 3,
       "note": "ND option"
+    },
+    {
+      "id": "coilovers",
+      "display": "Coilovers",
+      "aliases": ["coilover", "coil overs", "coil over"],
+      "pop": 2
+    },
+    {
+      "id": "brakes",
+      "display": "Brakes",
+      "aliases": ["brake", "front brakes"],
+      "pop": 2
+    },
+    {
+      "id": "rear-brakes",
+      "display": "Rear brakes",
+      "aliases": ["rear brake", "back brakes"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["wheel bearing", "bearings", "bearing"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-hubs",
+      "display": "Wheel hubs",
+      "aliases": ["hub", "hubs", "wheel hub", "hub assembly"],
+      "pop": 3
+    },
+    {
+      "id": "wheel-studs",
+      "display": "Wheel studs",
+      "aliases": ["studs", "lug studs", "lug nuts"],
+      "pop": 4
+    },
+    {
+      "id": "caliper-pins",
+      "display": "Caliper pins",
+      "aliases": ["slide pins", "caliper slide pins", "guide pins"],
+      "pop": 4
+    },
+    {
+      "id": "caliper-pistons",
+      "display": "Caliper pistons",
+      "aliases": ["piston", "pistons", "caliper piston", "brake piston"],
+      "pop": 4
+    },
+    {
+      "id": "caliper-brackets",
+      "display": "Caliper brackets",
+      "aliases": ["caliper bracket", "caliper carrier"],
+      "pop": 4
+    },
+    {
+      "id": "caliper-bolts",
+      "display": "Caliper bolts",
+      "aliases": ["caliper bolt", "banjo bolt"],
+      "pop": 4
+    },
+    {
+      "id": "caliper-seals",
+      "display": "Caliper seals",
+      "aliases": ["piston seal", "caliper dust boot", "caliper rebuild kit"],
+      "pop": 4
+    },
+    {
+      "id": "bleeder-screw",
+      "display": "Bleeder screw",
+      "aliases": ["bleed screw", "bleeder valve", "bleed nipple", "bleeder"],
+      "pop": 4
+    },
+    {
+      "id": "brake-shims",
+      "display": "Brake shims",
+      "aliases": ["pad shims", "anti squeal shims", "shims"],
+      "pop": 4
+    },
+    {
+      "id": "brake-pad-clips",
+      "display": "Brake pad clips",
+      "aliases": ["pad clips", "anti rattle clips", "pad springs"],
+      "pop": 4
+    },
+    {
+      "id": "brake-dust-shields",
+      "display": "Brake dust shields",
+      "aliases": [
+        "dust shield",
+        "backing plate",
+        "brake shield",
+        "splash shield"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wear-indicator",
+      "display": "Wear indicator",
+      "aliases": ["brake wear indicator", "squealer"],
+      "pop": 4
+    },
+    {
+      "id": "brake-hard-lines",
+      "display": "Brake hard lines",
+      "aliases": ["hard lines", "brake pipes", "brake pipe"],
+      "pop": 4
+    },
+    {
+      "id": "proportioning-valve",
+      "display": "Proportioning valve",
+      "aliases": [
+        "prop valve",
+        "brake bias valve",
+        "brake proportioning valve"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-reservoir",
+      "display": "Brake reservoir",
+      "aliases": ["brake fluid reservoir", "reservoir"],
+      "pop": 4
+    },
+    {
+      "id": "brake-light-switch",
+      "display": "Brake light switch",
+      "aliases": ["brake switch", "brake pedal switch"],
+      "pop": 4
+    },
+    {
+      "id": "brake-pushrod",
+      "display": "Brake pushrod",
+      "aliases": ["brake pedal pushrod"],
+      "pop": 4
+    },
+    {
+      "id": "vacuum-hose",
+      "display": "Vacuum hose",
+      "aliases": ["brake booster hose", "brake vacuum line", "check valve"],
+      "pop": 4
+    },
+    {
+      "id": "parking-brake-adjuster",
+      "display": "Parking brake adjuster",
+      "aliases": ["e brake adjuster", "handbrake adjuster"],
+      "pop": 4
+    },
+    {
+      "id": "camber-bolts",
+      "display": "Camber bolts",
+      "aliases": [
+        "alignment bolts",
+        "eccentric bolts",
+        "cam bolts",
+        "adjuster bolts",
+        "alignment cams",
+        "wheel alignment",
+        "alignment",
+        "camber",
+        "toe"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "trailing-arms",
+      "display": "Trailing arms",
+      "aliases": ["trailing arm"],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "lateral-links",
+      "display": "Lateral links",
+      "aliases": ["lateral link", "rear links", "multi link", "links"],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "spring-seats",
+      "display": "Spring seats",
+      "aliases": ["spring perch", "spring perches", "spring seat"],
+      "pop": 4
+    },
+    {
+      "id": "spring-isolators",
+      "display": "Spring isolators",
+      "aliases": ["spring rubber", "spring insulator", "spring pad"],
+      "pop": 4
+    },
+    {
+      "id": "dust-boots",
+      "display": "Dust boots",
+      "aliases": [
+        "dust boot",
+        "shock boot",
+        "shock dust cover",
+        "boots",
+        "rubber boots"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "shock-oil",
+      "display": "Shock oil",
+      "aliases": ["shock fluid", "damper oil"],
+      "pop": 4
+    },
+    {
+      "id": "shock-piston-rod",
+      "display": "Shock piston rod",
+      "aliases": ["shock shaft", "piston rod"],
+      "pop": 4
+    },
+    {
+      "id": "shock-tower",
+      "display": "Shock tower",
+      "aliases": ["strut tower", "shock towers"],
+      "pop": 4
+    },
+    {
+      "id": "shock-bolts",
+      "display": "Shock bolts",
+      "aliases": [
+        "shock mount bolts",
+        "control arm bolts",
+        "suspension bolts",
+        "long bolt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sway-bar-bushings",
+      "display": "Sway bar bushings",
+      "aliases": ["sway bar bushing", "anti roll bar bushings"],
+      "pop": 4
+    },
+    {
+      "id": "sway-bar-mounts",
+      "display": "Sway bar mounts",
+      "aliases": ["sway bar bracket", "sway bar brackets", "sway bar mount"],
+      "pop": 4
+    },
+    {
+      "id": "steering-rack-boots",
+      "display": "Steering rack boots",
+      "aliases": [
+        "rack boots",
+        "rack bellows",
+        "steering boot",
+        "bellows",
+        "rack boot"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "inner-tie-rods",
+      "display": "Inner tie rods",
+      "aliases": ["inner tie rod", "rack ends"],
+      "pop": 4
+    },
+    {
+      "id": "rack-bushings",
+      "display": "Rack bushings",
+      "aliases": ["steering rack bushings", "rack mount"],
+      "pop": 4
+    },
+    {
+      "id": "steering-shaft",
+      "display": "Steering shaft",
+      "aliases": ["intermediate shaft", "steering intermediate shaft"],
+      "pop": 4
+    },
+    {
+      "id": "steering-u-joint",
+      "display": "Steering u-joint",
+      "aliases": [
+        "u joint",
+        "steering joint",
+        "universal joint",
+        "steering knuckle joint"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "steering-wheel-hub",
+      "display": "Steering wheel hub",
+      "aliases": ["hub adapter", "quick release", "horn"],
+      "pop": 4
+    },
+    {
+      "id": "clock-spring",
+      "display": "Clock spring",
+      "aliases": ["clockspring"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-lines",
+      "display": "Power steering lines",
+      "aliases": ["power steering hose", "power steering line", "ps lines"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-fluid",
+      "display": "Power steering fluid",
+      "aliases": ["steering fluid", "ps fluid"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-reservoir",
+      "display": "Power steering reservoir",
+      "aliases": ["ps reservoir"],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-cooler",
+      "display": "Power steering cooler",
+      "aliases": ["power steering cooler loop"],
+      "pop": 4
+    },
+    {
+      "id": "electric-power-steering-motor",
+      "display": "Electric power steering motor",
+      "aliases": ["electric power steering", "eps", "electric steering"],
+      "pop": 3,
+      "note": "ND"
+    },
+    {
+      "id": "steering-angle-sensor",
+      "display": "Steering angle sensor",
+      "aliases": ["steering sensor"],
+      "pop": 4
+    },
+    {
+      "id": "tie-rod-nut",
+      "display": "Tie rod nut",
+      "aliases": ["castle nut", "cotter pin", "jam nut", "lock nut"],
+      "pop": 4
+    },
+    {
+      "id": "ball-joint-boots",
+      "display": "Ball joint boots",
+      "aliases": ["ball joint boot"],
+      "pop": 4
+    },
+    {
+      "id": "butterfly-brace",
+      "display": "Butterfly brace",
+      "aliases": ["frame rails", "chassis brace", "cross brace", "braces"],
+      "pop": 4
+    },
+    {
+      "id": "rear-subframe-brace",
+      "display": "Rear subframe brace",
+      "aliases": ["rear brace", "subframe brace"],
+      "pop": 4
+    },
+    {
+      "id": "pinion-gear",
+      "display": "Pinion gear",
+      "aliases": ["steering pinion", "pinion"],
+      "pop": 4
+    },
+    {
+      "id": "tilt-lever",
+      "display": "Tilt lever",
+      "aliases": ["tilt steering", "steering tilt"],
+      "pop": 4
+    },
+    {
+      "id": "stability-control",
+      "display": "Stability control",
+      "aliases": ["dsc", "traction control", "tcs"],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "ebd",
+      "display": "EBD",
+      "aliases": ["electronic brakeforce distribution"],
+      "pop": 4
+    },
+    {
+      "id": "axle-nut",
+      "display": "Axle nut",
+      "aliases": ["hub nut"],
+      "pop": 4
     }
   ]
 }

@@ -30,7 +30,10 @@
         "one direction poster",
         "tour poster",
         "signed poster",
-        "fan art"
+        "fan art",
+        "a sgin",
+        "sing sign",
+        "bunting"
       ],
       "pop": 1
     },
@@ -65,7 +68,10 @@
         "iphone",
         "smartphone",
         "cellphone",
-        "my phone"
+        "my phone",
+        "fone",
+        "my fone",
+        "phones"
       ],
       "pop": 1
     },
@@ -131,7 +137,13 @@
     {
       "id": "zayn-malik",
       "display": "Zayn Malik",
-      "aliases": ["zayn", "zane", "zain"],
+      "aliases": [
+        "zayn",
+        "zane",
+        "zain",
+        "zayn hitting a high note",
+        "zayn high note"
+      ],
       "pop": 2
     },
     {
@@ -159,14 +171,29 @@
         "ticket stub",
         "concert ticket",
         "e-ticket",
-        "my ticket"
+        "my ticket",
+        "tix",
+        "tickts",
+        "my tix",
+        "train ticket",
+        "bus ticket"
       ],
       "pop": 2
     },
     {
       "id": "camera",
       "display": "Camera",
-      "aliases": ["digital camera", "cameras", "gopro", "video camera"],
+      "aliases": [
+        "digital camera",
+        "cameras",
+        "gopro",
+        "video camera",
+        "zoom lens",
+        "spare batteries",
+        "batteries",
+        "camcorder",
+        "my camera"
+      ],
       "pop": 2
     },
     {
@@ -255,7 +282,9 @@
         "bottle of water",
         "bottled water",
         "drink",
-        "drinks"
+        "drinks",
+        "water being poured",
+        "water bottles"
       ],
       "pop": 2
     },
@@ -269,7 +298,8 @@
         "irish flag",
         "country flag",
         "ireland flag",
-        "union jack"
+        "union jack",
+        "flags of the world"
       ],
       "pop": 2
     },
@@ -281,7 +311,10 @@
         "friendship bracelets",
         "wristband",
         "wristbands",
-        "bracelet"
+        "bracelet",
+        "xylobands",
+        "light up wristband",
+        "led wristband"
       ],
       "pop": 2
     },
@@ -300,7 +333,16 @@
     {
       "id": "screaming",
       "display": "Screaming",
-      "aliases": ["screams", "scream", "shouting", "yelling", "loud screaming"],
+      "aliases": [
+        "screams",
+        "scream",
+        "shouting",
+        "yelling",
+        "loud screaming",
+        "screaming mums",
+        "noise",
+        "loud noise"
+      ],
       "pop": 3
     },
     {
@@ -320,7 +362,13 @@
     {
       "id": "earplugs",
       "display": "Earplugs",
-      "aliases": ["ear plugs", "ear protection", "ear defenders"],
+      "aliases": [
+        "ear plugs",
+        "ear protection",
+        "ear defenders",
+        "earmuffs",
+        "ear muffs"
+      ],
       "pop": 3
     },
     {
@@ -363,7 +411,9 @@
         "jumbotron",
         "big screen",
         "led screen",
-        "video wall"
+        "video wall",
+        "tv",
+        "tv screen"
       ],
       "pop": 3
     },
@@ -439,7 +489,13 @@
         "candy",
         "pizza",
         "chips",
-        "sweets"
+        "sweets",
+        "crisps",
+        "sandwich",
+        "fries",
+        "burger",
+        "jacket potato",
+        "potato chips"
       ],
       "pop": 3
     },
@@ -478,7 +534,16 @@
     {
       "id": "face-paint",
       "display": "Face paint",
-      "aliases": ["face painting", "glitter", "face glitter", "body paint"],
+      "aliases": [
+        "face painting",
+        "glitter",
+        "face glitter",
+        "body paint",
+        "sparkles",
+        "glow in the dark paint",
+        "face gems",
+        "rhinestones"
+      ],
       "pop": 3
     },
     {
@@ -535,7 +600,15 @@
     {
       "id": "hat",
       "display": "Hat",
-      "aliases": ["beanie", "snapback", "cap", "baseball cap", "hats"],
+      "aliases": [
+        "beanie",
+        "snapback",
+        "cap",
+        "baseball cap",
+        "hats",
+        "liam's snapback",
+        "bucket hat"
+      ],
       "pop": 3
     },
     {
@@ -546,7 +619,10 @@
         "bandana",
         "headbands",
         "headscarf",
-        "harry's headscarf"
+        "harry's headscarf",
+        "harry's scarf",
+        "scarf",
+        "scarves"
       ],
       "pop": 3
     },
@@ -599,7 +675,9 @@
         "long line",
         "queues",
         "waiting in line",
-        "lines"
+        "lines",
+        "fans sleeping outside",
+        "sleeping fans"
       ],
       "pop": 3
     },
@@ -647,7 +725,7 @@
     {
       "id": "binoculars",
       "display": "Binoculars",
-      "aliases": ["opera glasses"],
+      "aliases": ["opera glasses", "telescope"],
       "pop": 5
     },
     {
@@ -682,7 +760,11 @@
         "matching outfits",
         "crop top",
         "skirt",
-        "shorts"
+        "shorts",
+        "polka dots",
+        "cat costume",
+        "neon clothes",
+        "swimming goggles"
       ],
       "pop": 4
     },
@@ -843,7 +925,8 @@
         "bows",
         "bow",
         "ribbon",
-        "hair spray"
+        "hair spray",
+        "big bows"
       ],
       "pop": 4
     },
@@ -971,7 +1054,10 @@
         "flying stage",
         "moving platform",
         "moving stage",
-        "platform"
+        "platform",
+        "crane",
+        "cherry picker",
+        "flying platform"
       ],
       "pop": 5
     },
@@ -1111,7 +1197,15 @@
     {
       "id": "harrys-hair",
       "display": "Harry's hair",
-      "aliases": ["hair", "curly hair", "curls", "long hair", "good hair"],
+      "aliases": [
+        "hair",
+        "curly hair",
+        "curls",
+        "long hair",
+        "good hair",
+        "big hair",
+        "harrys curls"
+      ],
       "pop": 4
     },
     {
@@ -1230,6 +1324,266 @@
         "thrown things",
         "objects thrown on stage"
       ],
+      "pop": 5
+    },
+    {
+      "id": "light-up-letters",
+      "display": "Light-up letters",
+      "aliases": [
+        "big light up letters",
+        "led letters",
+        "giant letters",
+        "letter lights",
+        "light board",
+        "letter sign",
+        "name in lights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "josh-devine",
+      "display": "Josh Devine",
+      "aliases": ["the drummer josh", "josh the drummer", "josh"],
+      "pop": 4
+    },
+    {
+      "id": "sandy-beales",
+      "display": "Sandy Beales",
+      "aliases": ["sandy the bassist", "sandy"],
+      "pop": 5
+    },
+    {
+      "id": "dan-richards",
+      "display": "Dan Richards",
+      "aliases": ["dan the guitarist"],
+      "pop": 5
+    },
+    {
+      "id": "jon-shone",
+      "display": "Jon Shone",
+      "aliases": ["jon the keyboard player"],
+      "pop": 5
+    },
+    {
+      "id": "bubbles",
+      "display": "Bubbles",
+      "aliases": ["bubble machine", "blowing bubbles"],
+      "pop": 4
+    },
+    {
+      "id": "lasers",
+      "display": "Lasers",
+      "aliases": ["laser", "laser lights", "laser show", "laser beams"],
+      "pop": 4
+    },
+    {
+      "id": "football",
+      "display": "Football",
+      "aliases": [
+        "soccer ball",
+        "louis kicking a football",
+        "footballs",
+        "football on stage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "football-shirt",
+      "display": "Football shirt",
+      "aliases": [
+        "jersey",
+        "sports jersey",
+        "football jersey",
+        "soccer jersey",
+        "irish football shirt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "underwear",
+      "display": "Underwear",
+      "aliases": [
+        "bra",
+        "bras",
+        "knickers",
+        "boxers",
+        "bra on stage",
+        "bras thrown on stage",
+        "pants"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "golf-balls",
+      "display": "Golf balls",
+      "aliases": ["golf ball", "golf club"],
+      "pop": 5
+    },
+    {
+      "id": "polaroid-camera",
+      "display": "Polaroid camera",
+      "aliases": ["polaroid", "polaroids", "instax"],
+      "pop": 4
+    },
+    {
+      "id": "disposable-camera",
+      "display": "Disposable camera",
+      "aliases": ["throwaway camera", "film camera"],
+      "pop": 4
+    },
+    {
+      "id": "ipad",
+      "display": "iPad",
+      "aliases": ["tablet", "ipads", "laptop"],
+      "pop": 4
+    },
+    {
+      "id": "ipod",
+      "display": "iPod",
+      "aliases": ["mp3 player", "ipod touch"],
+      "pop": 4
+    },
+    {
+      "id": "social-media-posts",
+      "display": "Social media posts",
+      "aliases": [
+        "snapchat",
+        "instagram",
+        "facetime",
+        "tiktok",
+        "livestream",
+        "live stream",
+        "facebook live",
+        "twitcam",
+        "youtube video",
+        "vine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "balcony",
+      "display": "Balcony",
+      "aliases": ["balcony seats", "upper level", "nosebleeds"],
+      "pop": 5
+    },
+    {
+      "id": "crowd-surfing",
+      "display": "Crowd surfing",
+      "aliases": ["crowd surfer", "stage diving"],
+      "pop": 5
+    },
+    {
+      "id": "lost-voice",
+      "display": "Lost voice",
+      "aliases": ["hoarse voice", "sore throat", "no voice", "losing my voice"],
+      "pop": 4
+    },
+    {
+      "id": "neon-tutu",
+      "display": "Neon tutu",
+      "aliases": ["tutu", "tutus"],
+      "pop": 5
+    },
+    {
+      "id": "police",
+      "display": "Police",
+      "aliases": ["cops", "police officer", "policeman", "police horses"],
+      "pop": 5
+    },
+    {
+      "id": "wheelchair",
+      "display": "Wheelchair",
+      "aliases": ["accessible seating", "crutches"],
+      "pop": 5
+    },
+    {
+      "id": "hands-in-the-air",
+      "display": "Hands in the air",
+      "aliases": [
+        "arms in the air",
+        "hands up",
+        "waving hands",
+        "clapping",
+        "waving"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stickers",
+      "display": "Stickers",
+      "aliases": ["sticker", "1D stickers"],
+      "pop": 4
+    },
+    {
+      "id": "cake",
+      "display": "Cake",
+      "aliases": [
+        "birthday cake",
+        "cupcakes",
+        "cookies",
+        "baked goods",
+        "donuts"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "hotel-booking",
+      "display": "Hotel booking",
+      "aliases": ["hotel", "hotel room", "map", "directions"],
+      "pop": 5
+    },
+    {
+      "id": "pillow",
+      "display": "Pillow",
+      "aliases": ["pillows", "pillowcase", "pillow case"],
+      "pop": 5
+    },
+    {
+      "id": "whistle",
+      "display": "Whistle",
+      "aliases": ["whistles", "megaphone", "air horn", "horn", "vuvuzela"],
+      "pop": 5
+    },
+    {
+      "id": "turtle",
+      "display": "Turtle",
+      "aliases": ["turtles", "toy turtle"],
+      "pop": 5
+    },
+    {
+      "id": "spoon",
+      "display": "Spoon",
+      "aliases": ["spoons", "plastic spoon"],
+      "pop": 5
+    },
+    {
+      "id": "flower-crown",
+      "display": "Flower crown",
+      "aliases": [
+        "flower crowns",
+        "flower headband",
+        "bunny ears",
+        "cat ears",
+        "tiara"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "moustache",
+      "display": "Moustache",
+      "aliases": ["fake moustache", "mustache", "fake mustache"],
+      "pop": 5
+    },
+    {
+      "id": "beach-towel",
+      "display": "Beach towel",
+      "aliases": ["towel", "towels"],
+      "pop": 5
+    },
+    {
+      "id": "trampoline",
+      "display": "Trampoline",
+      "aliases": [],
       "pop": 5
     }
   ]

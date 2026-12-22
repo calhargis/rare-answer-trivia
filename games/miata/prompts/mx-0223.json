@@ -1,0 +1,966 @@
+{
+  "id": "mx-0223",
+  "text": "Name something you might wear on a top-down drive in a Miata",
+  "tags": ["clothing", "open-top"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "sunglasses",
+      "display": "Sunglasses",
+      "aliases": ["shades", "glasses", "sunnies", "sun glasses"],
+      "pop": 1
+    },
+    {
+      "id": "hat",
+      "display": "Hat",
+      "aliases": ["hats"],
+      "pop": 1
+    },
+    {
+      "id": "baseball-cap",
+      "display": "Baseball cap",
+      "aliases": [
+        "cap",
+        "ball cap",
+        "snapback",
+        "trucker hat",
+        "baseball hat",
+        "dad hat",
+        "Mazda hat"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "jacket",
+      "display": "Jacket",
+      "aliases": ["coat", "light jacket"],
+      "pop": 1
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": [
+        "sun cream",
+        "suncream",
+        "sunblock",
+        "SPF 50",
+        "SPF",
+        "sun lotion"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "scarf",
+      "display": "Scarf",
+      "aliases": ["head scarf", "silk scarf", "headscarf", "scarves"],
+      "pop": 2
+    },
+    {
+      "id": "driving-gloves",
+      "display": "Driving gloves",
+      "aliases": ["gloves", "leather gloves", "fingerless gloves"],
+      "pop": 2
+    },
+    {
+      "id": "t-shirt",
+      "display": "T-shirt",
+      "aliases": ["tee shirt", "shirt", "tee"],
+      "pop": 2
+    },
+    {
+      "id": "shorts",
+      "display": "Shorts",
+      "aliases": ["short pants"],
+      "pop": 2
+    },
+    {
+      "id": "hoodie",
+      "display": "Hoodie",
+      "aliases": [
+        "sweatshirt",
+        "hooded sweatshirt",
+        "hoody",
+        "hoodies",
+        "zip up hoodie"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "leather-jacket",
+      "display": "Leather jacket",
+      "aliases": ["leather coat"],
+      "pop": 2
+    },
+    {
+      "id": "tank-top",
+      "display": "Tank top",
+      "aliases": ["tanktop", "sleeveless shirt", "vest top", "muscle shirt"],
+      "pop": 2
+    },
+    {
+      "id": "seatbelt",
+      "display": "Seatbelt",
+      "aliases": ["seat belt", "safety belt"],
+      "pop": 2
+    },
+    {
+      "id": "beanie",
+      "display": "Beanie",
+      "aliases": [
+        "winter hat",
+        "knit cap",
+        "wool hat",
+        "toque",
+        "bobble hat",
+        "woolly hat",
+        "beany",
+        "wool cap",
+        "winter cap",
+        "knit hat"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "driving-shoes",
+      "display": "Driving shoes",
+      "aliases": [
+        "racing shoes",
+        "Pilotis",
+        "Piloti",
+        "loafers",
+        "moccasins",
+        "driving loafers"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "sneakers",
+      "display": "Sneakers",
+      "aliases": ["shoes", "trainers", "tennis shoes", "running shoes"],
+      "pop": 2
+    },
+    {
+      "id": "jeans",
+      "display": "Jeans",
+      "aliases": ["pants", "denim", "trousers", "blue jeans"],
+      "pop": 2
+    },
+    {
+      "id": "sandals",
+      "display": "Sandals",
+      "aliases": [
+        "flip flops",
+        "flip-flops",
+        "slides",
+        "crocs",
+        "thongs",
+        "birkenstocks"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bucket-hat",
+      "display": "Bucket hat",
+      "aliases": ["fishing hat"],
+      "pop": 2
+    },
+    {
+      "id": "sweater",
+      "display": "Sweater",
+      "aliases": ["jumper", "cardigan", "pullover", "knitwear"],
+      "pop": 2
+    },
+    {
+      "id": "helmet",
+      "display": "Helmet",
+      "aliases": ["crash helmet", "racing helmet", "race helmet"],
+      "pop": 2
+    },
+    {
+      "id": "hair-tie",
+      "display": "Hair tie",
+      "aliases": [
+        "scrunchie",
+        "hair ties",
+        "hair band",
+        "hairband",
+        "hair elastic",
+        "bobble"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "goggles",
+      "display": "Goggles",
+      "aliases": ["aviator goggles", "driving goggles", "steampunk goggles"],
+      "pop": 2
+    },
+    {
+      "id": "aviators",
+      "display": "Aviators",
+      "aliases": ["aviator sunglasses", "Ray-Bans", "Ray Bans", "Ray-Ban"],
+      "pop": 2
+    },
+    {
+      "id": "hawaiian-shirt",
+      "display": "Hawaiian shirt",
+      "aliases": ["aloha shirt", "floral shirt", "tropical shirt"],
+      "pop": 3
+    },
+    {
+      "id": "flat-cap",
+      "display": "Flat cap",
+      "aliases": ["newsboy cap", "driving cap", "paperboy hat", "newsboy hat"],
+      "pop": 3
+    },
+    {
+      "id": "sun-hat",
+      "display": "Sun hat",
+      "aliases": [
+        "straw hat",
+        "floppy hat",
+        "wide brim hat",
+        "sunhat",
+        "Panama hat",
+        "beach hat",
+        "summer hat"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bandana",
+      "display": "Bandana",
+      "aliases": ["head wrap", "neckerchief"],
+      "pop": 3
+    },
+    {
+      "id": "headband",
+      "display": "Headband",
+      "aliases": [
+        "sweatband",
+        "hair clip",
+        "hair clips",
+        "barrette",
+        "bobby pins",
+        "claw clip"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "visor",
+      "display": "Visor",
+      "aliases": ["sun visor"],
+      "pop": 3
+    },
+    {
+      "id": "windbreaker",
+      "display": "Windbreaker",
+      "aliases": ["wind breaker", "anorak", "windcheater"],
+      "pop": 3
+    },
+    {
+      "id": "raincoat",
+      "display": "Raincoat",
+      "aliases": ["rain jacket", "poncho", "rain coat", "rain poncho"],
+      "pop": 3
+    },
+    {
+      "id": "dress",
+      "display": "Dress",
+      "aliases": ["sundress", "summer dress", "sun dress"],
+      "pop": 3
+    },
+    {
+      "id": "swimsuit",
+      "display": "Swimsuit",
+      "aliases": [
+        "bikini",
+        "bathing suit",
+        "swim trunks",
+        "swim shorts",
+        "swimwear",
+        "trunks"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "racing-suit",
+      "display": "Racing suit",
+      "aliases": [
+        "race suit",
+        "fire suit",
+        "jumpsuit",
+        "firesuit",
+        "racing overalls"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "polo-shirt",
+      "display": "Polo shirt",
+      "aliases": ["polo"],
+      "pop": 3
+    },
+    {
+      "id": "denim-jacket",
+      "display": "Denim jacket",
+      "aliases": ["jean jacket"],
+      "pop": 3
+    },
+    {
+      "id": "bomber-jacket",
+      "display": "Bomber jacket",
+      "aliases": ["flight jacket"],
+      "pop": 3
+    },
+    {
+      "id": "varsity-jacket",
+      "display": "Varsity jacket",
+      "aliases": ["letterman jacket", "racing jacket"],
+      "pop": 3
+    },
+    {
+      "id": "puffer-jacket",
+      "display": "Puffer jacket",
+      "aliases": [
+        "down jacket",
+        "winter coat",
+        "puffy jacket",
+        "parka",
+        "heavy coat",
+        "winter jacket"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fleece",
+      "display": "Fleece",
+      "aliases": ["fleece jacket"],
+      "pop": 3
+    },
+    {
+      "id": "flannel",
+      "display": "Flannel",
+      "aliases": ["flannel shirt", "plaid shirt"],
+      "pop": 3
+    },
+    {
+      "id": "vest",
+      "display": "Vest",
+      "aliases": [
+        "gilet",
+        "body warmer",
+        "waistcoat",
+        "puffer vest",
+        "puffy vest",
+        "down vest",
+        "fleece vest"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "long-sleeve-shirt",
+      "display": "Long sleeve shirt",
+      "aliases": [
+        "long sleeves",
+        "button up shirt",
+        "button down shirt",
+        "dress shirt",
+        "linen shirt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mazda-t-shirt",
+      "display": "Mazda T-shirt",
+      "aliases": [
+        "Miata shirt",
+        "Miata T-shirt",
+        "Mazda shirt",
+        "car shirt",
+        "car t-shirt"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "watch",
+      "display": "Watch",
+      "aliases": [
+        "wristwatch",
+        "driving watch",
+        "Rolex",
+        "smartwatch",
+        "Casio",
+        "Apple Watch"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "smile",
+      "display": "Smile",
+      "aliases": ["a grin", "big smile"],
+      "pop": 3
+    },
+    {
+      "id": "blanket",
+      "display": "Blanket",
+      "aliases": ["lap blanket"],
+      "pop": 3
+    },
+    {
+      "id": "lip-balm",
+      "display": "Lip balm",
+      "aliases": ["chapstick", "lip gloss", "lipstick", "makeup"],
+      "pop": 3
+    },
+    {
+      "id": "socks",
+      "display": "Socks",
+      "aliases": ["wool socks"],
+      "pop": 3
+    },
+    {
+      "id": "boots",
+      "display": "Boots",
+      "aliases": ["cowboy boots", "Doc Martens"],
+      "pop": 3
+    },
+    {
+      "id": "vans",
+      "display": "Vans",
+      "aliases": [
+        "Converse",
+        "Chuck Taylors",
+        "Nikes",
+        "Adidas",
+        "Pumas",
+        "Air Jordans"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cowboy-hat",
+      "display": "Cowboy hat",
+      "aliases": ["stetson"],
+      "pop": 3
+    },
+    {
+      "id": "fedora",
+      "display": "Fedora",
+      "aliases": ["trilby"],
+      "pop": 3
+    },
+    {
+      "id": "earplugs",
+      "display": "Earplugs",
+      "aliases": ["ear plugs", "ear protection", "hearing protection"],
+      "pop": 3
+    },
+    {
+      "id": "headphones",
+      "display": "Headphones",
+      "aliases": ["earbuds", "AirPods"],
+      "pop": 3
+    },
+    {
+      "id": "earmuffs",
+      "display": "Earmuffs",
+      "aliases": ["ear muffs", "ear warmers"],
+      "pop": 3
+    },
+    {
+      "id": "mittens",
+      "display": "Mittens",
+      "aliases": ["winter gloves", "warm gloves"],
+      "pop": 3
+    },
+    {
+      "id": "balaclava",
+      "display": "Balaclava",
+      "aliases": ["ski mask", "face mask", "mask"],
+      "pop": 3
+    },
+    {
+      "id": "neck-gaiter",
+      "display": "Neck gaiter",
+      "aliases": ["buff", "snood", "neck warmer"],
+      "pop": 3
+    },
+    {
+      "id": "heels",
+      "display": "Heels",
+      "aliases": ["high heels"],
+      "pop": 3
+    },
+    {
+      "id": "barefoot",
+      "display": "Barefoot",
+      "aliases": ["bare feet", "no shoes", "nothing on your feet"],
+      "pop": 3
+    },
+    {
+      "id": "necklace",
+      "display": "Necklace",
+      "aliases": ["chain", "gold chain", "pendant"],
+      "pop": 3
+    },
+    {
+      "id": "earrings",
+      "display": "Earrings",
+      "aliases": ["hoop earrings"],
+      "pop": 3
+    },
+    {
+      "id": "bracelet",
+      "display": "Bracelet",
+      "aliases": ["wristband", "bangle"],
+      "pop": 3
+    },
+    {
+      "id": "track-suit",
+      "display": "Track suit",
+      "aliases": [
+        "tracksuit",
+        "sweatpants",
+        "sweats",
+        "joggers",
+        "jogging bottoms",
+        "sweat suit"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "skirt",
+      "display": "Skirt",
+      "aliases": ["mini skirt"],
+      "pop": 3
+    },
+    {
+      "id": "leggings",
+      "display": "Leggings",
+      "aliases": ["yoga pants", "tights"],
+      "pop": 3
+    },
+    {
+      "id": "crop-top",
+      "display": "Crop top",
+      "aliases": ["tube top", "halter top"],
+      "pop": 3
+    },
+    {
+      "id": "khakis",
+      "display": "Khakis",
+      "aliases": ["chinos", "cargo pants", "slacks"],
+      "pop": 3
+    },
+    {
+      "id": "cargo-shorts",
+      "display": "Cargo shorts",
+      "aliases": ["jorts", "jean shorts", "denim shorts"],
+      "pop": 3
+    },
+    {
+      "id": "suit",
+      "display": "Suit",
+      "aliases": ["tuxedo", "suit and tie", "blazer"],
+      "pop": 3
+    },
+    {
+      "id": "nothing",
+      "display": "Nothing",
+      "aliases": ["naked", "birthday suit", "shirtless", "no shirt", "topless"],
+      "pop": 3
+    },
+    {
+      "id": "oakleys",
+      "display": "Oakleys",
+      "aliases": ["sport sunglasses", "wraparound sunglasses"],
+      "pop": 4
+    },
+    {
+      "id": "polarized-sunglasses",
+      "display": "Polarized sunglasses",
+      "aliases": ["polarized glasses", "prescription sunglasses"],
+      "pop": 4
+    },
+    {
+      "id": "heart-shaped-sunglasses",
+      "display": "Heart-shaped sunglasses",
+      "aliases": ["cat eye sunglasses"],
+      "pop": 4
+    },
+    {
+      "id": "contact-lenses",
+      "display": "Contact lenses",
+      "aliases": ["contacts"],
+      "pop": 4
+    },
+    {
+      "id": "reading-glasses",
+      "display": "Reading glasses",
+      "aliases": ["eyeglasses", "spectacles"],
+      "pop": 4
+    },
+    {
+      "id": "turtleneck",
+      "display": "Turtleneck",
+      "aliases": ["polo neck", "roll neck"],
+      "pop": 4
+    },
+    {
+      "id": "sweater-vest",
+      "display": "Sweater vest",
+      "aliases": ["argyle sweater"],
+      "pop": 4
+    },
+    {
+      "id": "cashmere-sweater",
+      "display": "Cashmere sweater",
+      "aliases": ["sweater over the shoulders"],
+      "pop": 4
+    },
+    {
+      "id": "tweed-jacket",
+      "display": "Tweed jacket",
+      "aliases": ["tweed", "sports coat", "sport coat"],
+      "pop": 4
+    },
+    {
+      "id": "trench-coat",
+      "display": "Trench coat",
+      "aliases": ["pea coat", "peacoat", "overcoat"],
+      "pop": 4
+    },
+    {
+      "id": "shearling-jacket",
+      "display": "Shearling jacket",
+      "aliases": ["sheepskin jacket", "sheepskin coat"],
+      "pop": 4
+    },
+    {
+      "id": "kimono",
+      "display": "Kimono",
+      "aliases": ["happi coat", "robe"],
+      "pop": 4
+    },
+    {
+      "id": "overalls",
+      "display": "Overalls",
+      "aliases": ["dungarees", "coveralls", "mechanic overalls"],
+      "pop": 4
+    },
+    {
+      "id": "romper",
+      "display": "Romper",
+      "aliases": ["playsuit"],
+      "pop": 4
+    },
+    {
+      "id": "jersey",
+      "display": "Jersey",
+      "aliases": [
+        "football jersey",
+        "basketball jersey",
+        "baseball jersey",
+        "sports jersey"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "thermal-underwear",
+      "display": "Thermal underwear",
+      "aliases": ["long johns", "thermals", "base layer", "long underwear"],
+      "pop": 4
+    },
+    {
+      "id": "heated-jacket",
+      "display": "Heated jacket",
+      "aliases": ["heated vest", "heated gloves"],
+      "pop": 4
+    },
+    {
+      "id": "work-gloves",
+      "display": "Work gloves",
+      "aliases": ["mechanic gloves"],
+      "pop": 4
+    },
+    {
+      "id": "nomex-gloves",
+      "display": "Nomex gloves",
+      "aliases": ["racing gloves", "racing glove"],
+      "pop": 4
+    },
+    {
+      "id": "hans-device",
+      "display": "HANS device",
+      "aliases": ["HANS", "neck brace", "neck restraint"],
+      "pop": 4
+    },
+    {
+      "id": "racing-harness",
+      "display": "Racing harness",
+      "aliases": ["harness", "5 point harness"],
+      "pop": 4
+    },
+    {
+      "id": "underwear",
+      "display": "Underwear",
+      "aliases": ["boxers", "bra", "sports bra", "briefs"],
+      "pop": 4
+    },
+    {
+      "id": "belt",
+      "display": "Belt",
+      "aliases": ["leather belt", "suspenders"],
+      "pop": 4
+    },
+    {
+      "id": "tie",
+      "display": "Tie",
+      "aliases": ["bow tie", "ascot", "cravat"],
+      "pop": 4
+    },
+    {
+      "id": "ring",
+      "display": "Ring",
+      "aliases": ["wedding ring", "rings"],
+      "pop": 4
+    },
+    {
+      "id": "backpack",
+      "display": "Backpack",
+      "aliases": ["fanny pack", "bum bag", "crossbody bag", "purse"],
+      "pop": 4
+    },
+    {
+      "id": "lanyard",
+      "display": "Lanyard",
+      "aliases": ["keychain", "key lanyard"],
+      "pop": 4
+    },
+    {
+      "id": "wig",
+      "display": "Wig",
+      "aliases": ["toupee", "hair extensions"],
+      "pop": 4
+    },
+    {
+      "id": "hair-gel",
+      "display": "Hair gel",
+      "aliases": ["hairspray", "hair spray"],
+      "pop": 4
+    },
+    {
+      "id": "ponytail",
+      "display": "Ponytail",
+      "aliases": [
+        "braids",
+        "braid",
+        "pigtails",
+        "hair bun",
+        "bun",
+        "plait",
+        "pony tail"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "beret",
+      "display": "Beret",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "top-hat",
+      "display": "Top hat",
+      "aliases": ["bowler hat"],
+      "pop": 4
+    },
+    {
+      "id": "santa-hat",
+      "display": "Santa hat",
+      "aliases": ["christmas hat"],
+      "pop": 4
+    },
+    {
+      "id": "shawl",
+      "display": "Shawl",
+      "aliases": ["pashmina", "wrap", "shrug"],
+      "pop": 4
+    },
+    {
+      "id": "leather-driving-cap",
+      "display": "Leather driving cap",
+      "aliases": [
+        "leather helmet",
+        "pilot cap",
+        "aviator hat",
+        "aviator cap",
+        "leather cap"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "costume",
+      "display": "Costume",
+      "aliases": ["halloween costume", "superhero costume", "cape"],
+      "pop": 4
+    },
+    {
+      "id": "pajamas",
+      "display": "Pajamas",
+      "aliases": ["pyjamas", "onesie", "slippers"],
+      "pop": 4
+    },
+    {
+      "id": "scrubs",
+      "display": "Scrubs",
+      "aliases": ["uniform", "work clothes"],
+      "pop": 4
+    },
+    {
+      "id": "perfume",
+      "display": "Perfume",
+      "aliases": ["cologne", "deodorant"],
+      "pop": 4
+    },
+    {
+      "id": "moisturizer",
+      "display": "Moisturizer",
+      "aliases": ["lotion", "aloe", "aloe vera"],
+      "pop": 4
+    },
+    {
+      "id": "tan",
+      "display": "Tan",
+      "aliases": ["suntan", "sunburn"],
+      "pop": 4
+    },
+    {
+      "id": "temporary-tattoo",
+      "display": "Temporary tattoo",
+      "aliases": ["tattoo", "tattoos"],
+      "pop": 4
+    },
+    {
+      "id": "name-badge",
+      "display": "Name badge",
+      "aliases": ["club badge", "Miata pin", "pin", "enamel pin"],
+      "pop": 4
+    },
+    {
+      "id": "arm-sleeves",
+      "display": "Arm sleeves",
+      "aliases": ["sun sleeves", "UV sleeves"],
+      "pop": 4
+    },
+    {
+      "id": "sun-shirt",
+      "display": "Sun shirt",
+      "aliases": ["UV shirt", "rash guard", "fishing shirt"],
+      "pop": 4
+    },
+    {
+      "id": "hiking-boots",
+      "display": "Hiking boots",
+      "aliases": ["work boots"],
+      "pop": 4
+    },
+    {
+      "id": "boat-shoes",
+      "display": "Boat shoes",
+      "aliases": ["Sperrys", "espadrilles", "deck shoes"],
+      "pop": 4
+    },
+    {
+      "id": "ballet-flats",
+      "display": "Ballet flats",
+      "aliases": ["flats"],
+      "pop": 4
+    },
+    {
+      "id": "wrestling-shoes",
+      "display": "Wrestling shoes",
+      "aliases": ["adidas sambas", "sambas", "Onitsuka Tigers"],
+      "pop": 4
+    },
+    {
+      "id": "slip-on-shoes",
+      "display": "Slip-on shoes",
+      "aliases": ["slip ons"],
+      "pop": 4
+    },
+    {
+      "id": "rain-boots",
+      "display": "Rain boots",
+      "aliases": ["wellies", "galoshes"],
+      "pop": 4
+    },
+    {
+      "id": "capri-pants",
+      "display": "Capri pants",
+      "aliases": ["capris"],
+      "pop": 4
+    },
+    {
+      "id": "linen-pants",
+      "display": "Linen pants",
+      "aliases": ["white pants", "white jeans"],
+      "pop": 4
+    },
+    {
+      "id": "corduroy",
+      "display": "Corduroy",
+      "aliases": ["cords"],
+      "pop": 4
+    },
+    {
+      "id": "bowling-shirt",
+      "display": "Bowling shirt",
+      "aliases": ["cuban collar shirt"],
+      "pop": 4
+    },
+    {
+      "id": "band-t-shirt",
+      "display": "Band T-shirt",
+      "aliases": ["band shirt", "concert t-shirt"],
+      "pop": 4
+    },
+    {
+      "id": "tie-dye-shirt",
+      "display": "Tie-dye shirt",
+      "aliases": ["tie dye"],
+      "pop": 4
+    },
+    {
+      "id": "souvenir-jacket",
+      "display": "Souvenir jacket",
+      "aliases": ["sukajan"],
+      "pop": 4
+    },
+    {
+      "id": "members-only-jacket",
+      "display": "Members Only jacket",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bluetooth-headset",
+      "display": "Bluetooth headset",
+      "aliases": ["intercom", "headset", "walkie talkie"],
+      "pop": 4
+    },
+    {
+      "id": "action-camera",
+      "display": "Action camera",
+      "aliases": ["GoPro", "body cam", "camera"],
+      "pop": 4
+    },
+    {
+      "id": "lei",
+      "display": "Lei",
+      "aliases": ["flower lei", "flower crown"],
+      "pop": 4
+    }
+  ]
+}

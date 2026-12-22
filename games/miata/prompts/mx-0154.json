@@ -1,78 +1,142 @@
 {
   "id": "mx-0154",
-  "text": "Name a kind of motorsport or driving event you could take a Miata to",
+  "text": "Name a kind of motorsport or car event you could take a Miata to",
   "tags": ["community", "motorsport"],
+  "loose": true,
   "answers": [
     {
       "id": "autocross",
       "display": "Autocross",
-      "aliases": ["Solo", "Autox"],
+      "aliases": [
+        "Solo",
+        "Autox",
+        "auto cross",
+        "autocrossing",
+        "Solo 2",
+        "SCCA autocross",
+        "cone race",
+        "cones"
+      ],
       "pop": 1
     },
     {
       "id": "track-day",
       "display": "Track day",
-      "aliases": ["HPDE", "Track days", "Lapping day"],
+      "aliases": [
+        "HPDE",
+        "Track days",
+        "Lapping day",
+        "HPDE event",
+        "open track day",
+        "lapping",
+        "track event",
+        "open lapping",
+        "racetrack",
+        "track"
+      ],
       "pop": 1
     },
     {
       "id": "drag-racing",
       "display": "Drag racing",
-      "aliases": ["Drag race", "Drag strip"],
+      "aliases": [
+        "Drag race",
+        "Drag strip",
+        "quarter mile",
+        "drag strip night",
+        "drags",
+        "1/4 mile",
+        "test and tune",
+        "drag racing at the strip"
+      ],
       "pop": 1
     },
     {
       "id": "drifting",
       "display": "Drifting",
-      "aliases": ["Drift", "Drift event"],
+      "aliases": [
+        "Drift",
+        "Drift event",
+        "drift competition",
+        "Formula Drift",
+        "drift day",
+        "drift practice"
+      ],
       "pop": 1
     },
     {
       "id": "rally",
       "display": "Rally",
-      "aliases": ["Rallying", "Stage rally"],
+      "aliases": ["Rallying", "Stage rally", "rally racing", "rallye", "WRC"],
       "pop": 1
     },
     {
       "id": "road-racing",
       "display": "Road racing",
-      "aliases": ["Circuit racing"],
+      "aliases": [
+        "Circuit racing",
+        "racing",
+        "race",
+        "circuit race",
+        "car race",
+        "club racing",
+        "road race",
+        "sprint racing on a circuit"
+      ],
       "pop": 2
     },
     {
       "id": "endurance-racing",
       "display": "Endurance racing",
-      "aliases": ["Endurance race"],
+      "aliases": ["Endurance race", "enduro", "24 hour race"],
       "pop": 2
     },
     {
       "id": "hill-climb",
       "display": "Hill climb",
-      "aliases": ["Hillclimb"],
+      "aliases": ["Hillclimb", "hill climbing", "Pikes Peak", "mountain climb"],
       "pop": 2
     },
     {
       "id": "time-attack",
       "display": "Time attack",
-      "aliases": [],
+      "aliases": [
+        "time attacks",
+        "super lap battle",
+        "global time attack",
+        "slb",
+        "world time attack"
+      ],
       "pop": 2
     },
     {
       "id": "car-show",
       "display": "Car show",
-      "aliases": ["Car meet", "Show and shine"],
+      "aliases": [
+        "Car meet",
+        "Show and shine",
+        "show",
+        "auto show",
+        "shows",
+        "car showcase"
+      ],
       "pop": 1
     },
     {
       "id": "cars-and-coffee",
       "display": "Cars and Coffee",
-      "aliases": [],
+      "aliases": [
+        "coffee",
+        "cars & coffee meet",
+        "coffee and cars",
+        "morning meet"
+      ],
       "pop": 2
     },
     {
       "id": "rallycross",
       "display": "Rallycross",
-      "aliases": [],
+      "aliases": ["rally cross", "dirt racing"],
       "pop": 2
     },
     {
@@ -90,7 +154,7 @@
     {
       "id": "ice-racing",
       "display": "Ice racing",
-      "aliases": [],
+      "aliases": ["ice race", "frozen lake racing", "ice driving"],
       "pop": 3
     },
     {
@@ -102,7 +166,7 @@
     {
       "id": "karting",
       "display": "Karting",
-      "aliases": [],
+      "aliases": ["go karts", "go karting", "kart racing"],
       "pop": 4
     },
     {
@@ -120,25 +184,38 @@
     {
       "id": "car-cruise",
       "display": "Car cruise",
-      "aliases": ["Cruise", "Cruise-in", "Canyon run", "Group drive"],
+      "aliases": [
+        "Cruise",
+        "Cruise-in",
+        "Canyon run",
+        "Group drive",
+        "cruising",
+        "cruise night",
+        "cruise in",
+        "car cruise in",
+        "Canyon carving",
+        "Sunday drive",
+        "back road drive",
+        "scenic drive"
+      ],
       "pop": 2
     },
     {
       "id": "mountain-drive",
       "display": "Mountain drive",
-      "aliases": ["Touge"],
+      "aliases": ["Touge", "canyon drive", "touge run"],
       "pop": 3
     },
     {
       "id": "24-hours-of-lemons",
       "display": "24 Hours of Lemons",
-      "aliases": ["Lemons"],
+      "aliases": ["Lemons", "Lemons race"],
       "pop": 3
     },
     {
       "id": "champcar",
       "display": "ChampCar",
-      "aliases": ["ChumpCar"],
+      "aliases": ["ChumpCar", "ChampCar Endurance"],
       "pop": 4
     },
     {
@@ -180,26 +257,490 @@
     {
       "id": "sim-racing",
       "display": "Sim racing",
-      "aliases": [],
+      "aliases": ["racing game", "simulator"],
       "pop": 4
     },
     {
       "id": "driving-school",
       "display": "Driving school",
-      "aliases": ["Performance driving school", "Driver training"],
+      "aliases": [
+        "Performance driving school",
+        "Driver training",
+        "racing school",
+        "race school",
+        "driving lessons",
+        "driver education",
+        "skid school"
+      ],
       "pop": 3
     },
     {
       "id": "skid-pad",
       "display": "Skid pad",
-      "aliases": ["Skidpad"],
+      "aliases": ["Skidpad", "drift pad"],
       "pop": 4
     },
     {
       "id": "car-club-meet",
       "display": "Car club meet",
-      "aliases": ["Club meet"],
+      "aliases": [
+        "Club meet",
+        "car club",
+        "Miata club",
+        "Miata meet",
+        "Miata club meet"
+      ],
       "pop": 2
+    },
+    {
+      "id": "street-racing",
+      "display": "Street racing",
+      "aliases": ["street race", "street races"],
+      "pop": 2
+    },
+    {
+      "id": "road-trip",
+      "display": "Road trip",
+      "aliases": ["group road trip", "club trip"],
+      "pop": 2
+    },
+    {
+      "id": "parking-lot-meet",
+      "display": "Parking lot meet",
+      "aliases": [
+        "parking lot",
+        "car meetup",
+        "meetup",
+        "meet up",
+        "night meet",
+        "car gathering"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "parade",
+      "display": "Parade",
+      "aliases": ["parades", "town parade"],
+      "pop": 2
+    },
+    {
+      "id": "burnout-contest",
+      "display": "Burnout contest",
+      "aliases": ["burnout", "burnouts", "burnout competition", "donuts"],
+      "pop": 3
+    },
+    {
+      "id": "roll-racing",
+      "display": "Roll racing",
+      "aliases": ["roll race", "rolling race", "rolling start race"],
+      "pop": 3
+    },
+    {
+      "id": "half-mile-racing",
+      "display": "Half-mile racing",
+      "aliases": [
+        "half mile",
+        "standing mile",
+        "mile run",
+        "top speed run",
+        "airstrip racing",
+        "land speed racing",
+        "Bonneville",
+        "speed week"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "dyno-day",
+      "display": "Dyno day",
+      "aliases": ["dyno", "dyno contest"],
+      "pop": 3
+    },
+    {
+      "id": "demolition-derby",
+      "display": "Demolition derby",
+      "aliases": ["demo derby", "derby"],
+      "pop": 3
+    },
+    {
+      "id": "stock-car-racing",
+      "display": "Stock car racing",
+      "aliases": ["NASCAR", "oval racing", "circle track", "oval track racing"],
+      "pop": 3
+    },
+    {
+      "id": "global-mx-5-cup",
+      "display": "Global MX-5 Cup",
+      "aliases": ["MX-5 Cup", "Mazda MX-5 Cup", "Miata Cup"],
+      "pop": 3
+    },
+    {
+      "id": "scca-runoffs",
+      "display": "SCCA Runoffs",
+      "aliases": ["SCCA", "SCCA racing", "Runoffs", "SCCA club racing"],
+      "pop": 3
+    },
+    {
+      "id": "nasa-racing",
+      "display": "NASA racing",
+      "aliases": ["NASA", "NASA HPDE", "National Auto Sport Association"],
+      "pop": 3
+    },
+    {
+      "id": "gridlife",
+      "display": "GRIDLIFE",
+      "aliases": ["grid life", "gridlife festival"],
+      "pop": 3
+    },
+    {
+      "id": "world-racing-league",
+      "display": "World Racing League",
+      "aliases": ["WRL"],
+      "pop": 4
+    },
+    {
+      "id": "american-endurance-racing",
+      "display": "American Endurance Racing",
+      "aliases": ["AER"],
+      "pop": 4
+    },
+    {
+      "id": "le-mans",
+      "display": "Le Mans",
+      "aliases": ["24 Hours of Le Mans"],
+      "pop": 3
+    },
+    {
+      "id": "figure-8-racing",
+      "display": "Figure 8 racing",
+      "aliases": ["figure 8", "figure eight"],
+      "pop": 4
+    },
+    {
+      "id": "drift-matsuri",
+      "display": "Drift matsuri",
+      "aliases": ["matsuri"],
+      "pop": 4
+    },
+    {
+      "id": "tandem-drifting",
+      "display": "Tandem drifting",
+      "aliases": ["tandem"],
+      "pop": 4
+    },
+    {
+      "id": "relay-race",
+      "display": "Relay race",
+      "aliases": ["relay"],
+      "pop": 4
+    },
+    {
+      "id": "pro-solo",
+      "display": "Pro Solo",
+      "aliases": ["ProSolo"],
+      "pop": 4
+    },
+    {
+      "id": "pursuit-racing",
+      "display": "Pursuit racing",
+      "aliases": ["pursuit race"],
+      "pop": 4
+    },
+    {
+      "id": "hot-lap-session",
+      "display": "Hot lap session",
+      "aliases": ["hot laps", "hot lapping"],
+      "pop": 4
+    },
+    {
+      "id": "practice-session",
+      "display": "Practice session",
+      "aliases": ["practice day", "practice"],
+      "pop": 4
+    },
+    {
+      "id": "regularity-rally",
+      "display": "Regularity rally",
+      "aliases": ["regularity"],
+      "pop": 4
+    },
+    {
+      "id": "scavenger-hunt",
+      "display": "Scavenger hunt",
+      "aliases": ["car scavenger hunt", "treasure hunt"],
+      "pop": 4
+    },
+    {
+      "id": "poker-run",
+      "display": "Poker run",
+      "aliases": ["poker rally"],
+      "pop": 4
+    },
+    {
+      "id": "gimmick-rally",
+      "display": "Gimmick rally",
+      "aliases": ["photo rally"],
+      "pop": 4
+    },
+    {
+      "id": "fun-run",
+      "display": "Fun run",
+      "aliases": ["fun rally", "Gumball", "Gumball 3000", "Gumball rally"],
+      "pop": 4
+    },
+    {
+      "id": "off-road-racing",
+      "display": "Off-road racing",
+      "aliases": ["off road", "off roading", "baja", "desert racing"],
+      "pop": 4
+    },
+    {
+      "id": "rally-raid",
+      "display": "Rally raid",
+      "aliases": ["Dakar", "Dakar rally"],
+      "pop": 4
+    },
+    {
+      "id": "snow-driving",
+      "display": "Snow driving",
+      "aliases": [
+        "winter driving school",
+        "snow drifting",
+        "snow drift",
+        "winter autocross"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vintage-racing",
+      "display": "Vintage racing",
+      "aliases": ["historic racing", "classic car racing", "classic race"],
+      "pop": 4
+    },
+    {
+      "id": "bracket-racing",
+      "display": "Bracket racing",
+      "aliases": ["bracket race"],
+      "pop": 4
+    },
+    {
+      "id": "slalom",
+      "display": "Slalom",
+      "aliases": ["slalom race"],
+      "pop": 4
+    },
+    {
+      "id": "spec-racing",
+      "display": "Spec racing",
+      "aliases": ["one-make racing", "one make series", "spec series"],
+      "pop": 4
+    },
+    {
+      "id": "charity-drive",
+      "display": "Charity drive",
+      "aliases": [
+        "charity event",
+        "charity cruise",
+        "fundraiser",
+        "toy drive",
+        "charity car show"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "miatas-at-the-gap",
+      "display": "Miatas at the Gap",
+      "aliases": ["MATG", "Tail of the Dragon run", "Deals Gap"],
+      "pop": 4
+    },
+    {
+      "id": "miata-reunion",
+      "display": "Miata Reunion",
+      "aliases": ["reunion", "national meet", "Miata anniversary event"],
+      "pop": 4
+    },
+    {
+      "id": "swap-meet",
+      "display": "Swap meet",
+      "aliases": ["car swap meet", "flea market", "auto jumble"],
+      "pop": 4
+    },
+    {
+      "id": "trunk-or-treat",
+      "display": "Trunk or treat",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tuner-show",
+      "display": "Tuner show",
+      "aliases": [
+        "import show",
+        "Wekfest",
+        "JDM show",
+        "stance show",
+        "Hot Import Nights",
+        "tuner meet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sema",
+      "display": "SEMA",
+      "aliases": ["SEMA show"],
+      "pop": 4
+    },
+    {
+      "id": "tokyo-auto-salon",
+      "display": "Tokyo Auto Salon",
+      "aliases": ["auto salon"],
+      "pop": 4
+    },
+    {
+      "id": "festival-of-speed",
+      "display": "Festival of Speed",
+      "aliases": ["Goodwood", "Goodwood Festival of Speed"],
+      "pop": 4
+    },
+    {
+      "id": "monterey-car-week",
+      "display": "Monterey Car Week",
+      "aliases": ["car week"],
+      "pop": 4
+    },
+    {
+      "id": "radwood",
+      "display": "Radwood",
+      "aliases": ["80s and 90s car show"],
+      "pop": 4
+    },
+    {
+      "id": "japanese-car-show",
+      "display": "Japanese car show",
+      "aliases": ["Japanese classic car show", "JCCS", "Japanese car meet"],
+      "pop": 4
+    },
+    {
+      "id": "loudest-exhaust-contest",
+      "display": "Loudest exhaust contest",
+      "aliases": [
+        "exhaust contest",
+        "loudest exhaust",
+        "rev contest",
+        "rev battle"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "limbo-contest",
+      "display": "Limbo contest",
+      "aliases": ["car limbo", "lowest car contest", "limbo"],
+      "pop": 4
+    },
+    {
+      "id": "photo-shoot",
+      "display": "Photo shoot",
+      "aliases": ["car photoshoot", "photo shoot meet"],
+      "pop": 4
+    },
+    {
+      "id": "car-wash-fundraiser",
+      "display": "Car wash fundraiser",
+      "aliases": ["car wash"],
+      "pop": 4
+    },
+    {
+      "id": "teen-driving-clinic",
+      "display": "Teen driving clinic",
+      "aliases": [
+        "Street Survival",
+        "defensive driving",
+        "defensive driving course",
+        "safety course"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "production-car-trial",
+      "display": "Production car trial",
+      "aliases": ["car trial", "trials"],
+      "pop": 4
+    },
+    {
+      "id": "autosolo",
+      "display": "Autosolo",
+      "aliases": ["auto solo"],
+      "pop": 5
+    },
+    {
+      "id": "khanacross",
+      "display": "Khanacross",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dirt-sprint",
+      "display": "Dirt sprint",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lap-record-attempt",
+      "display": "Lap record attempt",
+      "aliases": ["lap record"],
+      "pop": 5
+    },
+    {
+      "id": "mazda-corral",
+      "display": "Mazda corral",
+      "aliases": ["car corral"],
+      "pop": 5
+    },
+    {
+      "id": "tech-session",
+      "display": "Tech session",
+      "aliases": ["tech day", "wrench day", "garage day"],
+      "pop": 5
+    },
+    {
+      "id": "hypermiling-contest",
+      "display": "Hypermiling contest",
+      "aliases": ["hypermiling", "economy run"],
+      "pop": 5
+    },
+    {
+      "id": "gambler-500",
+      "display": "Gambler 500",
+      "aliases": ["gambler"],
+      "pop": 5
+    },
+    {
+      "id": "one-lap-of-america",
+      "display": "One Lap of America",
+      "aliases": ["one lap", "tire rack one lap", "cannonball"],
+      "pop": 5
+    },
+    {
+      "id": "scca-solo-nationals",
+      "display": "SCCA Solo Nationals",
+      "aliases": [
+        "solo nationals",
+        "autocross nationals",
+        "solo nats",
+        "nationals"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "targa-rally",
+      "display": "Targa rally",
+      "aliases": [
+        "targa",
+        "tarmac rally",
+        "targa newfoundland",
+        "targa tasmania"
+      ],
+      "pop": 5
     }
   ]
 }

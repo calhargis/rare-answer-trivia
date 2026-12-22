@@ -1,0 +1,1562 @@
+{
+  "id": "mx-0227",
+  "text": "Name something another driver might do or shout when they see your Miata",
+  "tags": ["reactions", "everyday"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "wave",
+      "display": "Wave",
+      "aliases": [
+        "waves",
+        "waving",
+        "wave at me",
+        "wave at you",
+        "Miata wave",
+        "wave hello",
+        "waves back",
+        "friendly wave",
+        "hand wave",
+        "wave hi"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "honk",
+      "display": "Honk",
+      "aliases": [
+        "honks",
+        "honk the horn",
+        "beep",
+        "honk their horn",
+        "toot",
+        "honking",
+        "beep beep",
+        "honk at you"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "nice-car",
+      "display": "Nice car",
+      "aliases": [
+        "sweet car",
+        "great car",
+        "cool car",
+        "nice ride",
+        "sweet ride",
+        "nice whip",
+        "nice wheels",
+        "nice miata",
+        "cool miata",
+        "love your car",
+        "I love your car",
+        "awesome car",
+        "beautiful car",
+        "dope car"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "thumbs-up",
+      "display": "Thumbs up",
+      "aliases": [
+        "thumb up",
+        "give a thumbs up",
+        "big thumbs up",
+        "two thumbs up"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "want-to-race",
+      "display": "Want to race?",
+      "aliases": [
+        "race",
+        "wanna race",
+        "race me",
+        "try to race",
+        "wants to race",
+        "race you",
+        "let's race",
+        "challenge to a race",
+        "racing"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "rev-their-engine",
+      "display": "Rev their engine",
+      "aliases": [
+        "rev",
+        "revs",
+        "rev engine",
+        "revving",
+        "rev it",
+        "revs their engine",
+        "rev it up",
+        "rev at you"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cut-me-off",
+      "display": "Cut me off",
+      "aliases": [
+        "cut you off",
+        "cuts you off",
+        "cut off",
+        "cutting you off",
+        "cut in front",
+        "pull in front of you",
+        "merge into you because they didnt see you"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "flash-their-lights",
+      "display": "Flash their lights",
+      "aliases": [
+        "flash lights",
+        "flash headlights",
+        "flashes headlights",
+        "flash their headlights",
+        "flash high beams",
+        "high beams",
+        "flash",
+        "blink lights",
+        "flashing lights"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "pop-your-headlights",
+      "display": "Pop your headlights",
+      "aliases": [
+        "pop up the lights",
+        "pop your lights",
+        "pop the lights",
+        "flip your headlights",
+        "do the headlights",
+        "pop ups",
+        "pop-ups",
+        "wink",
+        "wink at me",
+        "make it wink",
+        "show me the headlights",
+        "pop up headlights",
+        "flip up the lights",
+        "do the pop ups"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "smile",
+      "display": "Smile",
+      "aliases": ["smiles", "grin", "smiling", "smile at you", "big smile"],
+      "pop": 2
+    },
+    {
+      "id": "miata",
+      "display": "Miata!",
+      "aliases": [
+        "hey miata",
+        "it's a miata",
+        "look a miata",
+        "yell miata",
+        "yo miata"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "point",
+      "display": "Point",
+      "aliases": [
+        "points",
+        "pointing",
+        "point at it",
+        "point and smile",
+        "point at you"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "pass",
+      "display": "Pass",
+      "aliases": [
+        "passes",
+        "pass you",
+        "overtake",
+        "speed past",
+        "pass me",
+        "zoom past",
+        "fly by",
+        "speed by",
+        "blow past",
+        "drive by",
+        "drive past",
+        "leave you in the dust",
+        "smoke me",
+        "smoke you"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "tailgate",
+      "display": "Tailgate",
+      "aliases": [
+        "tailgates",
+        "tailgating",
+        "ride your bumper",
+        "follow too close",
+        "get too close"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "laugh",
+      "display": "Laugh",
+      "aliases": [
+        "laughs",
+        "laughing",
+        "laugh at you",
+        "giggle",
+        "chuckle",
+        "point and laugh"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "speed-up",
+      "display": "Speed up",
+      "aliases": [
+        "speeds up",
+        "accelerate",
+        "floor it",
+        "step on it",
+        "go faster",
+        "punch it",
+        "gun it",
+        "hit the gas",
+        "go go go"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "stare",
+      "display": "Stare",
+      "aliases": [
+        "stares",
+        "look",
+        "looks",
+        "staring",
+        "look twice",
+        "double take",
+        "gawk",
+        "check it out",
+        "turn their head",
+        "glance"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "take-a-picture",
+      "display": "Take a picture",
+      "aliases": [
+        "take a photo",
+        "take pictures",
+        "photo",
+        "picture",
+        "film it",
+        "take a video",
+        "record it",
+        "snap a pic",
+        "get their phone out",
+        "take a pic",
+        "take pics",
+        "pic",
+        "take a pic for spotted miata",
+        "spotted miata"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "is-it-fast",
+      "display": "Is it fast?",
+      "aliases": [
+        "is that fast",
+        "how fast does it go",
+        "how fast is it",
+        "how fast",
+        "is it quick",
+        "how fast can it go"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "thats-so-cute",
+      "display": "That's so cute",
+      "aliases": [
+        "cute",
+        "cute car",
+        "so cute",
+        "how cute",
+        "it's so cute",
+        "adorable",
+        "aww",
+        "what a cute car",
+        "cute little car",
+        "tell me it's cute",
+        "say it's cute",
+        "call it cute",
+        "call your car cute"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wheres-the-rest-of-it",
+      "display": "Where's the rest of it?",
+      "aliases": [
+        "where's the rest of your car",
+        "where is the other half",
+        "you forgot the rest",
+        "where's the other half"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "hello",
+      "display": "Hello",
+      "aliases": [
+        "hi",
+        "hey",
+        "hey there",
+        "yo",
+        "howdy",
+        "sup",
+        "what's up",
+        "hiya",
+        "say hi"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "nod",
+      "display": "Nod",
+      "aliases": [
+        "nods",
+        "head nod",
+        "nod their head",
+        "nodding",
+        "nod of approval"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "woo",
+      "display": "Woo!",
+      "aliases": [
+        "woohoo",
+        "whoo",
+        "yeah",
+        "wooo",
+        "yeehaw",
+        "let's go",
+        "hell yeah",
+        "whoop",
+        "cheer",
+        "yahoo",
+        "yay",
+        "yesss",
+        "heck yeah",
+        "awesome",
+        "cool",
+        "wow"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "zoom-zoom",
+      "display": "Zoom zoom",
+      "aliases": ["zoom", "vroom", "vroom vroom", "brrr", "make car noises"],
+      "pop": 3
+    },
+    {
+      "id": "put-the-top-down",
+      "display": "Put the top down",
+      "aliases": [
+        "top down",
+        "drop the top",
+        "put your top down",
+        "take the top off",
+        "why is the top up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "slow-down",
+      "display": "Slow down",
+      "aliases": [
+        "slows down",
+        "brake",
+        "hit the brakes",
+        "brake check",
+        "brakes",
+        "too fast"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "get-out-of-the-way",
+      "display": "Get out of the way",
+      "aliases": [
+        "move",
+        "move over",
+        "go",
+        "hurry up",
+        "move it",
+        "out of the way",
+        "get off the road"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "middle-finger",
+      "display": "Middle finger",
+      "aliases": [
+        "flip you off",
+        "flip the bird",
+        "the bird",
+        "flip me off",
+        "rude gesture",
+        "flips you off"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "i-used-to-have-one-of-those",
+      "display": "I used to have one of those",
+      "aliases": [
+        "I used to have one",
+        "I had one of those",
+        "had one in college",
+        "I had one",
+        "my mom had one",
+        "my dad had one",
+        "I miss mine",
+        "used to own one",
+        "I sold mine",
+        "tell me they had one",
+        "my wife had one",
+        "my aunt has one",
+        "my sister had one",
+        "my brother had one",
+        "my friend has one",
+        "my grandma had one",
+        "tell you they had one"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "i-want-one",
+      "display": "I want one",
+      "aliases": [
+        "I want that",
+        "I've always wanted one",
+        "always wanted one",
+        "I need one",
+        "jealous",
+        "envy",
+        "I wish I had one",
+        "want it"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "is-it-for-sale",
+      "display": "Is it for sale?",
+      "aliases": [
+        "for sale",
+        "want to sell it",
+        "how much",
+        "how much do you want for it",
+        "wanna sell it",
+        "I'll buy it",
+        "how much for the car",
+        "sell it to me",
+        "offer to buy it",
+        "ask to buy it",
+        "ask to trade",
+        "want to trade",
+        "trade you",
+        "offer to trade"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "what-year-is-it",
+      "display": "What year is it?",
+      "aliases": [
+        "what year",
+        "what year is that",
+        "which year",
+        "how old is it",
+        "what year miata"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "what-kind-of-car-is-that",
+      "display": "What kind of car is that?",
+      "aliases": [
+        "what car is that",
+        "what is that",
+        "what is it",
+        "is that a porsche",
+        "is that a mazda",
+        "what kind of car",
+        "who makes it",
+        "is it a mazda",
+        "ask about it",
+        "ask about the car",
+        "ask what it is",
+        "ask questions",
+        "is that a miata",
+        "is it a miata"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "can-i-have-a-ride",
+      "display": "Can I have a ride?",
+      "aliases": [
+        "give me a ride",
+        "take me for a ride",
+        "ride",
+        "can I drive it",
+        "let me drive",
+        "can I get in",
+        "let me in",
+        "can I try it"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "do-you-even-fit",
+      "display": "Do you even fit?",
+      "aliases": [
+        "how do you fit in there",
+        "do you fit in that",
+        "how do you fit",
+        "can you fit in there",
+        "are you too tall",
+        "how do you get in",
+        "you look too big for it",
+        "you're too tall",
+        "you look big in that",
+        "does your head stick out",
+        "looks cramped"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "do-a-burnout",
+      "display": "Do a burnout",
+      "aliases": [
+        "burnout",
+        "burn out",
+        "do donuts",
+        "donuts",
+        "do a donut",
+        "peel out"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ls-swap-it",
+      "display": "LS swap it",
+      "aliases": [
+        "ls swap",
+        "v8 swap it",
+        "put a v8 in it",
+        "needs a v8",
+        "needs more power",
+        "does it have a v8",
+        "has it got a v8",
+        "what engine is in it",
+        "what motor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "miata-is-always-the-answer",
+      "display": "Miata is always the answer",
+      "aliases": ["the answer", "always the answer"],
+      "pop": 3
+    },
+    {
+      "id": "nice-hardtop",
+      "display": "Nice hardtop",
+      "aliases": [
+        "where'd you get the hardtop",
+        "sell me the hardtop",
+        "nice top",
+        "is that a hardtop"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "not-see-it",
+      "display": "Not see it",
+      "aliases": [
+        "didn't see you",
+        "not see you",
+        "I didn't see you",
+        "merge into you",
+        "change lanes into you",
+        "merge into me",
+        "pull out in front of you",
+        "pull out"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "shaka",
+      "display": "Shaka",
+      "aliases": ["hang loose", "shaka sign", "hang ten", "surfer wave"],
+      "pop": 3
+    },
+    {
+      "id": "peace-sign",
+      "display": "Peace sign",
+      "aliases": ["peace", "peace signs", "two fingers up"],
+      "pop": 3
+    },
+    {
+      "id": "fist-pump",
+      "display": "Fist pump",
+      "aliases": [
+        "fist bump",
+        "raise a fist",
+        "horns up",
+        "rock on",
+        "rock on sign"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "whistle",
+      "display": "Whistle",
+      "aliases": ["whistles", "wolf whistle", "cat whistle"],
+      "pop": 3
+    },
+    {
+      "id": "scream",
+      "display": "Scream",
+      "aliases": ["screams", "screaming"],
+      "pop": 3
+    },
+    {
+      "id": "roll-down-their-window",
+      "display": "Roll down their window",
+      "aliases": [
+        "roll down window",
+        "window down",
+        "rolls down the window",
+        "lean out the window",
+        "talk to you",
+        "start a conversation",
+        "chat",
+        "lean over",
+        "look down at you",
+        "look down at me"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pull-up-beside-you",
+      "display": "Pull up beside you",
+      "aliases": [
+        "pull up next to you",
+        "drive next to you",
+        "pull alongside",
+        "pull up next to me",
+        "match your speed"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "follow-you",
+      "display": "Follow you",
+      "aliases": [
+        "follow",
+        "follows you",
+        "join you",
+        "tag along",
+        "chase you",
+        "chase",
+        "follow me",
+        "Follow you to ask about it",
+        "follow you home to ask about it"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "let-you-in",
+      "display": "Let you in",
+      "aliases": [
+        "let you merge",
+        "yield",
+        "give way",
+        "let you go",
+        "let you pass",
+        "wave you through",
+        "move aside",
+        "pull over"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nice-day-for-it",
+      "display": "Nice day for it",
+      "aliases": [
+        "beautiful day",
+        "great day for it",
+        "nice day",
+        "perfect weather",
+        "nice day for a drive",
+        "lovely day for it",
+        "enjoy the weather",
+        "enjoy the sun"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "its-going-to-rain",
+      "display": "It's going to rain",
+      "aliases": [
+        "looks like rain",
+        "hope it doesn't rain",
+        "it's raining",
+        "your top is down",
+        "put your top up",
+        "is it going to rain",
+        "aren't you cold",
+        "are you cold"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "your-lights-are-on",
+      "display": "Your lights are on",
+      "aliases": [
+        "lights are on",
+        "your headlights are up",
+        "one light is up",
+        "your headlight is broken",
+        "your lights are up"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "you-have-a-flat",
+      "display": "You have a flat",
+      "aliases": [
+        "flat tire",
+        "something is wrong",
+        "your trunk is open",
+        "your blinker is on",
+        "your tail light is out",
+        "trunk open",
+        "gas cap is open"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "go-kart",
+      "display": "Go-kart",
+      "aliases": [
+        "nice go kart",
+        "go kart",
+        "is that a go kart",
+        "toy car",
+        "nice toy",
+        "power wheels",
+        "is that a toy",
+        "hot wheels"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tiny-car",
+      "display": "Tiny car",
+      "aliases": [
+        "so tiny",
+        "small car",
+        "it's so small",
+        "it's tiny",
+        "tiny",
+        "little car",
+        "so small",
+        "that's a small car",
+        "small",
+        "lil car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "looks-fun",
+      "display": "Looks fun",
+      "aliases": [
+        "that looks fun",
+        "fun car",
+        "fun",
+        "looks like fun",
+        "is it fun",
+        "have fun",
+        "looks like a blast"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drive-safe",
+      "display": "Drive safe",
+      "aliases": [
+        "be careful",
+        "be safe",
+        "stay safe",
+        "safe travels",
+        "watch out",
+        "careful"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nice-color",
+      "display": "Nice color",
+      "aliases": [
+        "love the color",
+        "great color",
+        "I love the color",
+        "nice paint",
+        "love the red",
+        "nice blue"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nice-rims",
+      "display": "Nice rims",
+      "aliases": [
+        "love the rims",
+        "nice exhaust",
+        "sounds good",
+        "what exhaust is that",
+        "love the wheels"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "is-it-a-stick",
+      "display": "Is it a stick?",
+      "aliases": [
+        "is it manual",
+        "manual",
+        "stick shift",
+        "is that a stick",
+        "is it a manual",
+        "can you drive stick",
+        "manual or automatic"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "how-many-miles",
+      "display": "How many miles?",
+      "aliases": [
+        "how many miles on it",
+        "mileage",
+        "miles",
+        "does it run good",
+        "is it reliable",
+        "how's the gas mileage"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "midlife-crisis",
+      "display": "Midlife crisis?",
+      "aliases": [
+        "mid life crisis",
+        "nice midlife crisis",
+        "having a midlife crisis"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tell-their-passenger",
+      "display": "Tell their passenger",
+      "aliases": [
+        "tell their friend",
+        "punch buggy",
+        "nudge passenger",
+        "show their kids",
+        "look honey a miata",
+        "hey look",
+        "slug bug",
+        "punch buggy no punch backs",
+        "call it out"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kids-press-on-the-window",
+      "display": "Kids press on the window",
+      "aliases": [
+        "kids wave",
+        "kids waving",
+        "kid waves",
+        "kids point",
+        "kids smile",
+        "make a face",
+        "stick their tongue out",
+        "funny face"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tell-a-story",
+      "display": "Tell a story",
+      "aliases": [
+        "tell you about theirs",
+        "tell you about their miata",
+        "story",
+        "talk about their old one",
+        "tell you their life story"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pop-up-their-own-headlights",
+      "display": "Pop up their own headlights",
+      "aliases": [
+        "flip up their headlights",
+        "wink back",
+        "flash pop ups",
+        "pop their headlights",
+        "pop their lights",
+        "wink their headlights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "applaud",
+      "display": "Applaud",
+      "aliases": ["clap", "claps", "clapping", "standing ovation", "cheers"],
+      "pop": 4
+    },
+    {
+      "id": "dance",
+      "display": "Dance",
+      "aliases": [
+        "sing",
+        "sing along",
+        "bob their head",
+        "head bang",
+        "turn up the music",
+        "turn up their radio",
+        "blast music",
+        "air guitar"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "salute",
+      "display": "Salute",
+      "aliases": ["salutes", "tip their hat", "hat tip", "bow", "tip hat"],
+      "pop": 4
+    },
+    {
+      "id": "blow-a-kiss",
+      "display": "Blow a kiss",
+      "aliases": [
+        "kiss",
+        "blow kisses",
+        "kisses",
+        "heart hands",
+        "make a heart"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drool",
+      "display": "Drool",
+      "aliases": [
+        "drools",
+        "jaw drop",
+        "mouth open",
+        "gasp",
+        "faint",
+        "scream with joy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roll-their-eyes",
+      "display": "Roll their eyes",
+      "aliases": [
+        "eye roll",
+        "rolls eyes",
+        "shake their head",
+        "sigh",
+        "frown",
+        "scoff",
+        "facepalm",
+        "head shake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "panic",
+      "display": "Panic",
+      "aliases": [
+        "swerve away",
+        "scared",
+        "get nervous",
+        "move away",
+        "flinch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "roll-coal",
+      "display": "Roll coal",
+      "aliases": ["rolling coal", "blow smoke", "black smoke"],
+      "pop": 4
+    },
+    {
+      "id": "block-you",
+      "display": "Block you",
+      "aliases": [
+        "won't let you in",
+        "not let you merge",
+        "block",
+        "boxed in",
+        "sit in the left lane"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drive-slower",
+      "display": "Drive slower",
+      "aliases": [
+        "slow in front of you",
+        "go slow",
+        "hold you up",
+        "drive slow"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "park-next-to-you",
+      "display": "Park next to you",
+      "aliases": [
+        "park next to me",
+        "park beside you",
+        "park by you",
+        "park too close",
+        "park with you"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "leave-a-note",
+      "display": "Leave a note",
+      "aliases": [
+        "note on the windshield",
+        "leave a duck",
+        "leave a note on it",
+        "duck",
+        "rubber duck"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "join-the-club",
+      "display": "Join the club",
+      "aliases": [
+        "are you in the club",
+        "join our club",
+        "come to the meet",
+        "see you at the meet",
+        "see you at cars and coffee",
+        "are you in a miata club"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "whats-your-instagram",
+      "display": "What's your Instagram?",
+      "aliases": [
+        "instagram",
+        "whats your insta",
+        "follow me on instagram",
+        "can I post it"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "what-mods-do-you-have",
+      "display": "What mods do you have?",
+      "aliases": [
+        "what mods",
+        "any mods",
+        "what's done to it",
+        "what have you done to it",
+        "is it lowered",
+        "is it stock",
+        "stock",
+        "what suspension"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "na-gang",
+      "display": "NA gang",
+      "aliases": [
+        "nb gang",
+        "which generation",
+        "is that an na",
+        "first gen",
+        "is that an original",
+        "original owner",
+        "nice na"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clean-car",
+      "display": "Clean car",
+      "aliases": [
+        "so clean",
+        "clean",
+        "clean miata",
+        "that's clean",
+        "super clean",
+        "looks brand new",
+        "good condition",
+        "mint",
+        "shiny",
+        "looks good",
+        "looking good",
+        "looks great"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "classic",
+      "display": "Classic",
+      "aliases": [
+        "that's a classic",
+        "what a classic",
+        "old school",
+        "retro",
+        "90s car",
+        "throwback",
+        "vintage",
+        "takes me back",
+        "nostalgia"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "youre-living-the-dream",
+      "display": "You're living the dream",
+      "aliases": [
+        "living the dream",
+        "living the life",
+        "lucky",
+        "you lucky dog",
+        "good for you",
+        "must be nice",
+        "you're so lucky"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nice-hair",
+      "display": "Nice hair",
+      "aliases": [
+        "nice hat",
+        "love your hair",
+        "nice sunglasses",
+        "nice shades",
+        "nice scarf",
+        "looking cool"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hey-james-bond",
+      "display": "Hey James Bond",
+      "aliases": [
+        "james bond",
+        "hey speed racer",
+        "speed racer",
+        "hey hot shot",
+        "hey hotshot",
+        "show off",
+        "showoff",
+        "hey speedy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "my-other-car-is-one-too",
+      "display": "My other car is one too",
+      "aliases": [
+        "I have one too",
+        "I have one at home",
+        "me too",
+        "same car",
+        "I have one",
+        "I've got one",
+        "twins",
+        "twinsies",
+        "we match",
+        "nice taste",
+        "good choice",
+        "great choice"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "best-car-ever",
+      "display": "Best car ever",
+      "aliases": [
+        "best car",
+        "the best",
+        "best car ever made",
+        "greatest car ever",
+        "love miatas",
+        "I love miatas",
+        "I love it",
+        "love it",
+        "love"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "can-i-park-it",
+      "display": "Can I park it?",
+      "aliases": ["valet", "I'll park it for you"],
+      "pop": 4
+    },
+    {
+      "id": "can-i-sit-in-it",
+      "display": "Can I sit in it?",
+      "aliases": [
+        "sit in it",
+        "let me sit in it",
+        "can my kid sit in it",
+        "can I see inside",
+        "peek inside",
+        "look inside",
+        "look under the hood",
+        "pop the hood"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spill-their-coffee",
+      "display": "Spill their coffee",
+      "aliases": ["drop their phone", "put down their phone", "stop texting"],
+      "pop": 4
+    },
+    {
+      "id": "ask-directions",
+      "display": "Ask directions",
+      "aliases": [
+        "where are you going",
+        "where you headed",
+        "where to",
+        "where you going",
+        "are you lost",
+        "going far"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "can-you-fit-groceries",
+      "display": "Can you fit groceries?",
+      "aliases": [
+        "does it have a trunk",
+        "where do you put your stuff",
+        "how big is the trunk",
+        "is there a back seat",
+        "no back seat",
+        "where do the kids go"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "youre-brave",
+      "display": "You're brave",
+      "aliases": [
+        "you're crazy",
+        "is it safe",
+        "is that safe",
+        "be careful in that thing",
+        "I'd be scared",
+        "brave",
+        "crazy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buy-a-real-car",
+      "display": "Buy a real car",
+      "aliases": [
+        "get a real car",
+        "get a bigger car",
+        "real car",
+        "my truck could run you over",
+        "my truck is bigger",
+        "nice shoe",
+        "roller skate",
+        "nice roller skate"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "try-to-keep-up",
+      "display": "Try to keep up",
+      "aliases": [
+        "keep up",
+        "race to the next light",
+        "launch at the light",
+        "race you to the light",
+        "beat you off the line",
+        "burnout at the light",
+        "take off fast"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drive-around-you-twice",
+      "display": "Drive around you twice",
+      "aliases": [
+        "circle back",
+        "turn around to look",
+        "u-turn",
+        "turn around",
+        "crane their neck",
+        "rubberneck",
+        "look back",
+        "look in the mirror"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "give-you-space",
+      "display": "Give you space",
+      "aliases": [
+        "give you room",
+        "back off",
+        "stay back",
+        "keep distance",
+        "change lanes",
+        "switch lanes",
+        "move over for you"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buy-you-gas",
+      "display": "Buy you gas",
+      "aliases": [
+        "pay for your coffee",
+        "buy you a coffee",
+        "buy you a beer",
+        "offer you a beer",
+        "compliment you",
+        "compliment",
+        "compliment the car",
+        "give a compliment"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nothing-beats-a-convertible",
+      "display": "Nothing beats a convertible",
+      "aliases": [
+        "nice convertible",
+        "convertible",
+        "love convertibles",
+        "I love convertibles",
+        "wish I had a convertible",
+        "ragtop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ignore-you",
+      "display": "Ignore you",
+      "aliases": [
+        "ignore",
+        "ignore it",
+        "nothing",
+        "keep driving",
+        "not notice"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drift",
+      "display": "Drift",
+      "aliases": ["do a drift", "drift it", "skrrt"],
+      "pop": 3
+    },
+    {
+      "id": "is-it-turbo",
+      "display": "Is it turbo?",
+      "aliases": ["needs a turbo", "turbo it", "you should turbo it"],
+      "pop": 3
+    },
+    {
+      "id": "almost-hit-you",
+      "display": "Almost hit you",
+      "aliases": ["almost hit me", "hit you", "swerve"],
+      "pop": 3
+    },
+    {
+      "id": "high-five",
+      "display": "High five",
+      "aliases": ["air five"],
+      "pop": 3
+    },
+    {
+      "id": "yell",
+      "display": "Yell",
+      "aliases": ["yelling", "shout", "shouts", "holler"],
+      "pop": 3
+    },
+    {
+      "id": "dodge-you",
+      "display": "Dodge you",
+      "aliases": ["stop", "stop suddenly", "slam on the brakes"],
+      "pop": 4
+    },
+    {
+      "id": "cry",
+      "display": "Cry",
+      "aliases": ["cries", "weep"],
+      "pop": 4
+    },
+    {
+      "id": "crash",
+      "display": "Crash",
+      "aliases": [
+        "crash into something",
+        "back into you",
+        "hit a curb",
+        "rear end you",
+        "run you over"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "swear",
+      "display": "Swear",
+      "aliases": [
+        "curse",
+        "cuss",
+        "swear at you",
+        "insult you",
+        "make fun of it"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "love-the-music",
+      "display": "Love the music",
+      "aliases": [
+        "turn it up",
+        "nice song",
+        "good song",
+        "turn it down",
+        "loud",
+        "too loud",
+        "turn that down"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "boo",
+      "display": "Boo",
+      "aliases": ["thumbs down", "hiss"],
+      "pop": 4
+    },
+    {
+      "id": "is-that-a-ferrari",
+      "display": "Is that a Ferrari?",
+      "aliases": ["poor mans porsche", "nice ferrari", "nice porsche"],
+      "pop": 4
+    },
+    {
+      "id": "do-a-flip",
+      "display": "Do a flip",
+      "aliases": ["jump it", "do a wheelie", "wheelie", "do a trick"],
+      "pop": 4
+    },
+    {
+      "id": "save-the-manuals",
+      "display": "Save the manuals",
+      "aliases": ["respect", "respect the stick"],
+      "pop": 4
+    },
+    {
+      "id": "nice-headlights",
+      "display": "Nice headlights",
+      "aliases": [
+        "nice lights",
+        "nice eyes",
+        "it looks like a frog",
+        "looks like a frog",
+        "frog",
+        "it's smiling"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "blip-the-throttle",
+      "display": "Blip the throttle",
+      "aliases": ["rev their engine back", "throttle blip"],
+      "pop": 5
+    },
+    {
+      "id": "send-it",
+      "display": "Send it",
+      "aliases": ["shout send it"],
+      "pop": 4
+    },
+    {
+      "id": "ask-if-its-a-1-6-or-a-1-8",
+      "display": "Ask if it's a 1.6 or a 1.8",
+      "aliases": ["is that a 1.6", "is that a 1.8", "ask what engine it has"],
+      "pop": 5
+    },
+    {
+      "id": "ask-if-its-an-mg",
+      "display": "Ask if it's an MG",
+      "aliases": ["is that an mg", "think its an mg"],
+      "pop": 5
+    },
+    {
+      "id": "say-nice-roll-bar",
+      "display": "Say nice roll bar",
+      "aliases": ["nice roll bar"],
+      "pop": 5
+    }
+  ]
+}

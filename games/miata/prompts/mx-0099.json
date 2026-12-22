@@ -6,79 +6,161 @@
     {
       "id": "motor-oil",
       "display": "Motor oil",
-      "aliases": ["oil", "engine oil"],
+      "aliases": [
+        "oil",
+        "engine oil",
+        "5w30",
+        "5w20",
+        "10w30",
+        "0w20",
+        "new oil",
+        "mobil 1",
+        "castrol",
+        "synthetic oil",
+        "fresh oil",
+        "valvoline",
+        "oil bottle",
+        "4 quarts of oil",
+        "rotella",
+        "shell rotella",
+        "full synthetic"
+      ],
       "pop": 1
     },
     {
       "id": "oil-filter",
       "display": "Oil filter",
-      "aliases": [],
+      "aliases": [
+        "filter",
+        "new filter",
+        "new oil filter",
+        "wix filter",
+        "k&n filter"
+      ],
       "pop": 1
     },
     {
       "id": "drain-pan",
       "display": "Drain pan",
-      "aliases": ["oil drain pan"],
+      "aliases": [
+        "oil drain pan",
+        "pan",
+        "oil pan",
+        "catch pan",
+        "oil catch pan",
+        "drip pan",
+        "tray",
+        "tub",
+        "bowl",
+        "aluminum pan",
+        "baking pan"
+      ],
       "pop": 1
     },
     {
       "id": "wrench",
       "display": "Wrench",
-      "aliases": ["spanner"],
+      "aliases": [
+        "spanner",
+        "box wrench",
+        "combination wrench",
+        "box end wrench",
+        "crescent wrench",
+        "adjustable wrench"
+      ],
       "pop": 1
     },
     {
       "id": "ratchet",
       "display": "Ratchet",
-      "aliases": ["socket"],
+      "aliases": ["ratchet wrench", "socket wrench"],
       "pop": 2
     },
     {
       "id": "funnel",
       "display": "Funnel",
-      "aliases": [],
+      "aliases": ["long funnel", "oil funnel"],
       "pop": 1
     },
     {
       "id": "oil-filter-wrench",
       "display": "Oil filter wrench",
-      "aliases": ["filter wrench", "oil filter pliers"],
+      "aliases": [
+        "filter wrench",
+        "oil filter pliers",
+        "strap wrench",
+        "filter socket",
+        "oil filter socket",
+        "filter pliers",
+        "filter remover",
+        "oil filter remover"
+      ],
       "pop": 2
     },
     {
       "id": "jack",
       "display": "Jack",
-      "aliases": ["floor jack"],
+      "aliases": [
+        "floor jack",
+        "car jack",
+        "hydraulic jack",
+        "trolley jack",
+        "low profile jack"
+      ],
       "pop": 2
     },
     {
       "id": "jack-stands",
       "display": "Jack stands",
-      "aliases": ["axle stands"],
+      "aliases": ["axle stands", "stands"],
       "pop": 2
     },
     {
       "id": "ramps",
       "display": "Ramps",
-      "aliases": ["car ramps"],
+      "aliases": ["car ramps", "rhino ramps", "race ramps"],
       "pop": 2
     },
     {
       "id": "crush-washer",
       "display": "Crush washer",
-      "aliases": ["drain plug washer", "drain plug gasket"],
+      "aliases": [
+        "drain plug washer",
+        "drain plug gasket",
+        "washer",
+        "new washer",
+        "copper washer",
+        "gasket",
+        "new gasket",
+        "aluminum washer"
+      ],
       "pop": 3
     },
     {
       "id": "gloves",
       "display": "Gloves",
-      "aliases": ["nitrile gloves", "rubber gloves"],
+      "aliases": [
+        "nitrile gloves",
+        "rubber gloves",
+        "latex gloves",
+        "disposable gloves"
+      ],
       "pop": 2
     },
     {
       "id": "rags",
       "display": "Rags",
-      "aliases": ["shop towels", "paper towels"],
+      "aliases": [
+        "shop towels",
+        "paper towels",
+        "towel",
+        "shop rag",
+        "old t shirt",
+        "cloth",
+        "microfiber",
+        "t-shirt",
+        "old shirt"
+      ],
       "pop": 2
     },
     {
@@ -90,7 +172,7 @@
     {
       "id": "creeper",
       "display": "Creeper",
-      "aliases": [],
+      "aliases": ["roller board"],
       "pop": 3
     },
     {
@@ -102,7 +184,14 @@
     {
       "id": "flashlight",
       "display": "Flashlight",
-      "aliases": ["torch"],
+      "aliases": [
+        "torch",
+        "light",
+        "headlamp",
+        "work light",
+        "trouble light",
+        "shop light"
+      ],
       "pop": 3
     },
     {
@@ -114,25 +203,38 @@
     {
       "id": "kitty-litter",
       "display": "Kitty litter",
-      "aliases": ["cat litter"],
+      "aliases": ["cat litter", "oil dry", "oil absorbent", "sawdust"],
       "pop": 4
     },
     {
       "id": "empty-oil-jug",
       "display": "Empty oil jug",
-      "aliases": ["recycling container", "oil container"],
+      "aliases": [
+        "recycling container",
+        "oil container",
+        "container",
+        "jug",
+        "milk jug",
+        "empty bottle",
+        "waste oil container",
+        "old oil bottle",
+        "bottle",
+        "tupperware",
+        "empty jug",
+        "old milk jug"
+      ],
       "pop": 3
     },
     {
       "id": "safety-glasses",
       "display": "Safety glasses",
-      "aliases": ["goggles"],
+      "aliases": ["goggles", "glasses", "eye protection", "safety goggles"],
       "pop": 4
     },
     {
       "id": "brake-cleaner",
       "display": "Brake cleaner",
-      "aliases": [],
+      "aliases": ["degreaser", "cleaner", "simple green", "brake clean"],
       "pop": 4
     },
     {
@@ -144,7 +246,13 @@
     {
       "id": "hand-cleaner",
       "display": "Hand cleaner",
-      "aliases": ["gojo"],
+      "aliases": [
+        "gojo",
+        "soap",
+        "hand soap",
+        "dish soap",
+        "orange hand cleaner"
+      ],
       "pop": 4
     },
     {
@@ -168,7 +276,15 @@
     {
       "id": "service-manual",
       "display": "Service manual",
-      "aliases": ["shop manual", "factory service manual"],
+      "aliases": [
+        "shop manual",
+        "factory service manual",
+        "owner's manual",
+        "manual",
+        "haynes manual",
+        "instructions",
+        "repair manual"
+      ],
       "pop": 4
     },
     {
@@ -182,6 +298,445 @@
       "display": "Oil change sticker",
       "aliases": ["reminder sticker"],
       "pop": 4
+    },
+    {
+      "id": "socket-set",
+      "display": "Socket set",
+      "aliases": ["sockets", "19mm socket", "19mm", "3/4 socket"],
+      "pop": 2
+    },
+    {
+      "id": "car-lift",
+      "display": "Car lift",
+      "aliases": ["lift", "hoist", "quickjack", "two post lift", "lift points"],
+      "pop": 2
+    },
+    {
+      "id": "drain-plug",
+      "display": "Drain plug",
+      "aliases": [
+        "oil drain plug",
+        "bolt",
+        "plug",
+        "new drain plug",
+        "oil plug",
+        "drain bolt"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "screwdriver",
+      "display": "Screwdriver",
+      "aliases": ["screwdriver through the filter", "flathead screwdriver"],
+      "pop": 3
+    },
+    {
+      "id": "hands",
+      "display": "Hands",
+      "aliases": [
+        "your hands",
+        "my hands",
+        "fingers",
+        "arms",
+        "muscle",
+        "elbow grease",
+        "strength",
+        "small hands",
+        "tiny hands",
+        "skinny arms"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mechanic",
+      "display": "Mechanic",
+      "aliases": [
+        "dad",
+        "friend",
+        "my dad",
+        "a shop",
+        "jiffy lube",
+        "dealership",
+        "professional",
+        "buddy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "money",
+      "display": "Money",
+      "aliases": ["cash", "credit card", "wallet", "coupon"],
+      "pop": 3
+    },
+    {
+      "id": "bucket",
+      "display": "Bucket",
+      "aliases": ["pail"],
+      "pop": 3
+    },
+    {
+      "id": "newspaper",
+      "display": "Newspaper",
+      "aliases": ["paper", "old newspaper"],
+      "pop": 3
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": ["drink", "coffee", "soda"],
+      "pop": 3
+    },
+    {
+      "id": "phone",
+      "display": "Phone",
+      "aliases": [
+        "youtube",
+        "youtube video",
+        "google",
+        "tutorial",
+        "video",
+        "internet",
+        "ipad"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "old-clothes",
+      "display": "Old clothes",
+      "aliases": [
+        "coveralls",
+        "overalls",
+        "work clothes",
+        "mechanic suit",
+        "apron",
+        "dirty clothes",
+        "shop coat"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "socket-extension",
+      "display": "Socket extension",
+      "aliases": [
+        "extension",
+        "ratchet extension",
+        "extension bar",
+        "wobble extension",
+        "swivel",
+        "universal joint"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hammer",
+      "display": "Hammer",
+      "aliases": ["mallet", "rubber mallet"],
+      "pop": 3
+    },
+    {
+      "id": "trash-bag",
+      "display": "Trash bag",
+      "aliases": [
+        "garbage bag",
+        "plastic bag",
+        "ziploc bag",
+        "grocery bag",
+        "bag"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fumoto-valve",
+      "display": "Fumoto valve",
+      "aliases": [
+        "oil drain valve",
+        "quick drain valve",
+        "fumoto",
+        "easy drain valve"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-extractor",
+      "display": "Oil extractor",
+      "aliases": [
+        "pump",
+        "fluid extractor",
+        "vacuum pump",
+        "oil pump",
+        "topside extractor"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tarp",
+      "display": "Tarp",
+      "aliases": [
+        "plastic sheet",
+        "drop cloth",
+        "mat",
+        "floor mat",
+        "drip mat",
+        "sheet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-filler-cap",
+      "display": "Oil filler cap",
+      "aliases": ["oil cap", "fill cap", "cap"],
+      "pop": 3
+    },
+    {
+      "id": "impact-wrench",
+      "display": "Impact wrench",
+      "aliases": [
+        "impact gun",
+        "impact",
+        "power tools",
+        "electric ratchet",
+        "impact driver"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pry-bar",
+      "display": "Pry bar",
+      "aliases": ["cheater pipe", "pipe", "pry tool"],
+      "pop": 4
+    },
+    {
+      "id": "allen-key",
+      "display": "Allen key",
+      "aliases": ["hex key", "allen wrench", "hex bit"],
+      "pop": 4
+    },
+    {
+      "id": "trim-tool",
+      "display": "Trim tool",
+      "aliases": ["clip remover", "undertray clips"],
+      "pop": 5
+    },
+    {
+      "id": "undertray",
+      "display": "Undertray",
+      "aliases": ["splash shield", "skid plate", "access panel"],
+      "pop": 4
+    },
+    {
+      "id": "garage",
+      "display": "Garage",
+      "aliases": [
+        "driveway",
+        "flat ground",
+        "level ground",
+        "parking lot",
+        "flat surface"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hood-prop",
+      "display": "Hood prop",
+      "aliases": ["hood latch", "prop rod", "hood release", "hood"],
+      "pop": 4
+    },
+    {
+      "id": "stool",
+      "display": "Stool",
+      "aliases": ["seat", "chair", "knee pad", "kneeling pad"],
+      "pop": 4
+    },
+    {
+      "id": "magnet",
+      "display": "Magnet",
+      "aliases": [
+        "magnetic tray",
+        "magnetic dish",
+        "pickup tool",
+        "parts tray"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tools",
+      "display": "Tools",
+      "aliases": ["tool box", "tool kit", "hand tools"],
+      "pop": 3
+    },
+    {
+      "id": "oil-additive",
+      "display": "Oil additive",
+      "aliases": ["additive", "engine flush", "seafoam", "lucas additive"],
+      "pop": 4
+    },
+    {
+      "id": "measuring-cup",
+      "display": "Measuring cup",
+      "aliases": ["measuring jug", "pitcher", "graduated jug", "cup"],
+      "pop": 5
+    },
+    {
+      "id": "oil-analysis-kit",
+      "display": "Oil analysis kit",
+      "aliases": [
+        "blackstone kit",
+        "oil sample",
+        "sample bottle",
+        "blackstone"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "aluminum-foil",
+      "display": "Aluminum foil",
+      "aliases": ["tin foil", "foil", "filter deflector"],
+      "pop": 5
+    },
+    {
+      "id": "punch",
+      "display": "Punch",
+      "aliases": ["awl", "chisel", "nail"],
+      "pop": 5
+    },
+    {
+      "id": "sandpaper",
+      "display": "Sandpaper",
+      "aliases": ["wire brush", "brush", "scraper"],
+      "pop": 4
+    },
+    {
+      "id": "air-compressor",
+      "display": "Air compressor",
+      "aliases": ["compressed air", "air hose"],
+      "pop": 4
+    },
+    {
+      "id": "car-keys",
+      "display": "Car keys",
+      "aliases": ["key", "ignition key", "warm engine"],
+      "pop": 4
+    },
+    {
+      "id": "pen",
+      "display": "Pen",
+      "aliases": ["marker", "sharpie", "notebook", "log book", "notepad"],
+      "pop": 4
+    },
+    {
+      "id": "maintenance-log",
+      "display": "Maintenance log",
+      "aliases": ["maintenance record"],
+      "pop": 5
+    },
+    {
+      "id": "timer",
+      "display": "Timer",
+      "aliases": ["clock", "watch", "patience", "time"],
+      "pop": 5
+    },
+    {
+      "id": "hockey-puck",
+      "display": "Hockey puck",
+      "aliases": [
+        "jack pad",
+        "wood block",
+        "block of wood",
+        "jack pad adapter",
+        "wood",
+        "2x4"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "gasket-scraper",
+      "display": "Gasket scraper",
+      "aliases": ["razor blade", "knife", "utility knife", "box cutter"],
+      "pop": 5
+    },
+    {
+      "id": "hair-tie",
+      "display": "Hair tie",
+      "aliases": ["hat", "beanie", "cap for hair"],
+      "pop": 5
+    },
+    {
+      "id": "music",
+      "display": "Music",
+      "aliases": ["radio", "speaker", "playlist"],
+      "pop": 4
+    },
+    {
+      "id": "ladder",
+      "display": "Ladder",
+      "aliases": ["step stool"],
+      "pop": 4
+    },
+    {
+      "id": "used-oil-bin",
+      "display": "Used oil bin",
+      "aliases": [
+        "recycling center",
+        "autozone recycling",
+        "oil recycling",
+        "disposal tank"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "zip-ties",
+      "display": "Zip ties",
+      "aliases": ["tape", "duct tape"],
+      "pop": 4
+    },
+    {
+      "id": "wd-40",
+      "display": "WD-40",
+      "aliases": ["penetrating oil", "pb blaster"],
+      "pop": 4
+    },
+    {
+      "id": "hose",
+      "display": "Hose",
+      "aliases": ["tube", "tubing", "siphon hose", "rubber hose"],
+      "pop": 4
+    },
+    {
+      "id": "mirror",
+      "display": "Mirror",
+      "aliases": ["inspection mirror", "borescope"],
+      "pop": 5
+    },
+    {
+      "id": "oil-spout",
+      "display": "Oil spout",
+      "aliases": ["spout", "pour spout", "funnel with cap"],
+      "pop": 4
+    },
+    {
+      "id": "baby-wipes",
+      "display": "Baby wipes",
+      "aliases": ["wipes", "wet wipes", "hand wipes"],
+      "pop": 4
+    },
+    {
+      "id": "vise-grips",
+      "display": "Vise grips",
+      "aliases": ["locking pliers", "channel locks", "plumber's pliers"],
+      "pop": 4
+    },
+    {
+      "id": "thread-sealant",
+      "display": "Thread sealant",
+      "aliases": ["teflon tape", "sealant", "rtv"],
+      "pop": 4
+    },
+    {
+      "id": "oil-filter-magnet",
+      "display": "Oil filter magnet",
+      "aliases": [],
+      "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

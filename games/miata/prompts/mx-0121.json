@@ -167,7 +167,14 @@
     {
       "id": "transfagarasan",
       "display": "Transfăgărășan",
-      "aliases": ["Transfagarasan Highway", "DN7C", "Transfagarasan Hwy"],
+      "aliases": [
+        "Transfagarasan Highway",
+        "DN7C",
+        "Transfagarasan Hwy",
+        "that romania road",
+        "romania road",
+        "romania"
+      ],
       "pop": 3
     },
     {
@@ -966,7 +973,13 @@
     {
       "id": "diamondback",
       "display": "Diamondback",
-      "aliases": ["NC 226A", "Diamondback 226A", "226A"],
+      "aliases": [
+        "NC 226A",
+        "Diamondback 226A",
+        "226A",
+        "nc 226a diamondback",
+        "nc 226a the diamondback"
+      ],
       "pop": 4
     },
     {
@@ -2015,6 +2028,12 @@
       "display": "Las Vegas Strip",
       "aliases": ["Las Vegas Boulevard", "Vegas Strip", "Las Vegas Blvd"],
       "pop": 3
+    },
+    {
+      "id": "snake-river-canyon",
+      "display": "Snake River Canyon",
+      "aliases": ["Snake River Canyon Wyoming", "US 89 Wyoming"],
+      "pop": 5
     }
   ]
 }

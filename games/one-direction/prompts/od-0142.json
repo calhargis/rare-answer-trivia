@@ -21,7 +21,13 @@
         "hot boys",
         "hot guys",
         "fine",
-        "sizzling"
+        "sizzling",
+        "hott",
+        "hawtt",
+        "foxy",
+        "lush",
+        "fanciable",
+        "smokin"
       ],
       "pop": 1
     },
@@ -80,7 +86,13 @@
     {
       "id": "perfect",
       "display": "Perfect",
-      "aliases": ["perfection", "flawless", "so perfect"],
+      "aliases": [
+        "perfection",
+        "flawless",
+        "so perfect",
+        "perfect human beings",
+        "perfect humans"
+      ],
       "pop": 2
     },
     {
@@ -140,7 +152,13 @@
     {
       "id": "dreamy",
       "display": "Dreamy",
-      "aliases": ["dreamboats", "dreamboat", "dreams", "mcdreamy"],
+      "aliases": [
+        "dreamboats",
+        "dreamboat",
+        "dreams",
+        "mcdreamy",
+        "dream boys"
+      ],
       "pop": 2
     },
     {
@@ -176,7 +194,15 @@
     {
       "id": "incredible",
       "display": "Incredible",
-      "aliases": ["unbelievable"],
+      "aliases": [
+        "unbelievable",
+        "unreal",
+        "surreal",
+        "astounding",
+        "astonishing",
+        "mind blowing",
+        "stupendous"
+      ],
       "pop": 2
     },
     {
@@ -211,7 +237,14 @@
         "dorky",
         "dorks",
         "dork",
-        "cheesy"
+        "cheesy",
+        "clumsy",
+        "immature",
+        "childish",
+        "random",
+        "meme",
+        "memes",
+        "dimwits"
       ],
       "pop": 2
     },
@@ -232,14 +265,31 @@
         "my loves",
         "loves",
         "loving",
-        "beloved"
+        "beloved",
+        "luv them",
+        "luv",
+        "love them",
+        "love 1d",
+        "luv 1d"
       ],
       "pop": 2
     },
     {
       "id": "kind",
       "display": "Kind",
-      "aliases": ["kindness", "kind hearted", "kindhearted", "nice", "caring"],
+      "aliases": [
+        "kindness",
+        "kind hearted",
+        "kindhearted",
+        "nice",
+        "caring",
+        "gentle",
+        "tender",
+        "thoughtful",
+        "considerate",
+        "patient",
+        "sympathetic"
+      ],
       "pop": 3
     },
     {
@@ -280,13 +330,35 @@
     {
       "id": "cool",
       "display": "Cool",
-      "aliases": ["cool guys", "sick", "dope"],
+      "aliases": [
+        "cool guys",
+        "sick",
+        "dope",
+        "rad",
+        "groovy",
+        "funky",
+        "neat",
+        "wicked",
+        "class",
+        "fetch",
+        "ace",
+        "sick band"
+      ],
       "pop": 3
     },
     {
       "id": "crazy",
       "display": "Crazy",
-      "aliases": ["wild", "insane", "chaotic", "chaos", "mad"],
+      "aliases": [
+        "wild",
+        "insane",
+        "chaotic",
+        "chaos",
+        "mad",
+        "messy",
+        "unhinged",
+        "feral"
+      ],
       "pop": 3
     },
     {
@@ -303,7 +375,12 @@
         "childhood",
         "my childhood",
         "throwback",
-        "memories"
+        "memories",
+        "retro",
+        "vintage",
+        "old school",
+        "throwbacks",
+        "bittersweet"
       ],
       "pop": 3
     },
@@ -341,7 +418,10 @@
         "joyous",
         "smiley",
         "cheerful",
-        "jolly"
+        "jolly",
+        "smile",
+        "smiles",
+        "nice smile"
       ],
       "pop": 3
     },
@@ -373,7 +453,19 @@
     {
       "id": "down-to-earth",
       "display": "Down to earth",
-      "aliases": ["humble", "real", "genuine", "authentic", "grounded"],
+      "aliases": [
+        "humble",
+        "real",
+        "genuine",
+        "authentic",
+        "grounded",
+        "honest",
+        "sincere",
+        "open",
+        "vulnerable",
+        "raw",
+        "approachable"
+      ],
       "pop": 3
     },
     {
@@ -508,7 +600,8 @@
         "babies",
         "baby",
         "smol",
-        "cherished"
+        "cherished",
+        "precious babies"
       ],
       "pop": 3
     },
@@ -535,7 +628,12 @@
         "future husband",
         "husband material",
         "boyfriend material",
-        "my husbands"
+        "my husbands",
+        "bae",
+        "baes",
+        "babes",
+        "my man",
+        "my men"
       ],
       "pop": 3
     },
@@ -674,7 +772,7 @@
     {
       "id": "romantic",
       "display": "Romantic",
-      "aliases": ["romance", "lovers", "hopeless romantics"],
+      "aliases": ["romance", "lovers", "hopeless romantics", "sentimental"],
       "pop": 4
     },
     {
@@ -776,13 +874,13 @@
     {
       "id": "fire",
       "display": "Fire",
-      "aliases": ["lit", "flames"],
+      "aliases": ["lit", "flames", "banging", "fire band", "bops", "bangers"],
       "pop": 4
     },
     {
       "id": "artists",
       "display": "Artists",
-      "aliases": ["artistic", "artist"],
+      "aliases": ["artistic", "artist", "musical geniuses"],
       "pop": 4
     },
     {
@@ -869,7 +967,19 @@
     {
       "id": "missed",
       "display": "Missed",
-      "aliases": ["miss them", "i miss them", "come back", "reunion", "hiatus"],
+      "aliases": [
+        "miss them",
+        "i miss them",
+        "come back",
+        "reunion",
+        "hiatus",
+        "gone",
+        "over",
+        "split up",
+        "separated",
+        "broken up",
+        "disbanded"
+      ],
       "pop": 4
     },
     {
@@ -899,7 +1009,7 @@
     {
       "id": "delightful",
       "display": "Delightful",
-      "aliases": ["delight"],
+      "aliases": ["delight", "splendid", "exquisite"],
       "pop": 5
     },
     {
@@ -997,6 +1107,157 @@
       "display": "Flirty",
       "aliases": ["flirtatious", "flirts", "flirt"],
       "pop": 4
+    },
+    {
+      "id": "fierce",
+      "display": "Fierce",
+      "aliases": ["savage", "queens", "fiercely good"],
+      "pop": 4
+    },
+    {
+      "id": "adventurous",
+      "display": "Adventurous",
+      "aliases": ["daring", "spontaneous", "thrill seekers"],
+      "pop": 4
+    },
+    {
+      "id": "rebellious",
+      "display": "Rebellious",
+      "aliases": ["rebels", "rebel", "edgy", "bad boys", "trouble"],
+      "pop": 4
+    },
+    {
+      "id": "cuddly",
+      "display": "Cuddly",
+      "aliases": [
+        "huggable",
+        "squishy",
+        "snuggly",
+        "cozy",
+        "cosy",
+        "soft",
+        "hugs",
+        "teddy bears",
+        "softies"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "yummy",
+      "display": "Yummy",
+      "aliases": [
+        "delicious",
+        "tasty",
+        "snack",
+        "snacks",
+        "scrummy",
+        "delectable"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mint",
+      "display": "Mint",
+      "aliases": ["peng", "buff", "leng", "smashing", "cracking", "bangin"],
+      "pop": 5
+    },
+    {
+      "id": "radiant",
+      "display": "Radiant",
+      "aliases": ["glittering", "sparkly", "glam", "glamorous", "glitzy"],
+      "pop": 5
+    },
+    {
+      "id": "underdogs",
+      "display": "Underdogs",
+      "aliases": ["underdog", "rags to riches"],
+      "pop": 5
+    },
+    {
+      "id": "viral",
+      "display": "Viral",
+      "aliases": ["trending"],
+      "pop": 5
+    },
+    {
+      "id": "mainstream",
+      "display": "Mainstream",
+      "aliases": ["commercial"],
+      "pop": 5
+    },
+    {
+      "id": "tuneful",
+      "display": "Tuneful",
+      "aliases": ["harmonious", "in tune", "melodious band"],
+      "pop": 5
+    },
+    {
+      "id": "five",
+      "display": "Five",
+      "aliases": [
+        "five boys",
+        "quintet",
+        "four",
+        "fivesome",
+        "five piece",
+        "five lads"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "squad",
+      "display": "Squad",
+      "aliases": ["crew", "gang", "group of friends", "dream team"],
+      "pop": 5
+    },
+    {
+      "id": "golden",
+      "display": "Golden",
+      "aliases": ["golden boys", "gold"],
+      "pop": 4
+    },
+    {
+      "id": "classy",
+      "display": "Classy",
+      "aliases": ["elegant", "posh", "sophisticated"],
+      "pop": 4
+    },
+    {
+      "id": "rugged",
+      "display": "Rugged",
+      "aliases": ["muscular", "toned", "manly", "strong arms"],
+      "pop": 5
+    },
+    {
+      "id": "dimples",
+      "display": "Dimples",
+      "aliases": [
+        "dimply",
+        "blue eyes",
+        "green eyes",
+        "blue eyed",
+        "green eyed",
+        "nice eyes"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "peak",
+      "display": "Peak",
+      "aliases": ["prime", "in their prime", "peak boyband"],
+      "pop": 5
+    },
+    {
+      "id": "extra",
+      "display": "Extra",
+      "aliases": ["over the top", "too much"],
+      "pop": 5
+    },
+    {
+      "id": "speechless",
+      "display": "Speechless",
+      "aliases": ["crying", "fangirling", "screaming", "makes me cry"],
+      "pop": 5
     }
   ]
 }

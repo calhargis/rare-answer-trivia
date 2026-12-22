@@ -108,6 +108,8 @@ export const promptSchema = z.object({
   smallSet: z.boolean().optional(),
   strictSpelling: z.boolean().optional(),
   loose: z.boolean().optional(),
+  /** Kept for the days that used it; never scheduled again. */
+  retired: z.boolean().optional(),
   rejects: z.array(z.string().min(1).max(60)).optional(),
   draft: z.boolean().optional(),
 });

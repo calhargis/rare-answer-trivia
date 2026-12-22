@@ -1,0 +1,1014 @@
+{
+  "id": "od-0150",
+  "text": "Name a word you'd use to describe a great pop song",
+  "tags": ["song-descriptions"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "catchy",
+      "display": "Catchy",
+      "aliases": ["catchiest", "sticky"],
+      "pop": 1
+    },
+    {
+      "id": "fun",
+      "display": "Fun",
+      "aliases": ["funny", "so much fun"],
+      "pop": 1
+    },
+    {
+      "id": "upbeat",
+      "display": "Upbeat",
+      "aliases": ["up beat", "up tempo", "uptempo"],
+      "pop": 1
+    },
+    {
+      "id": "happy",
+      "display": "Happy",
+      "aliases": ["joyful", "joyous", "cheerful", "cheery", "happiness"],
+      "pop": 2
+    },
+    {
+      "id": "banger",
+      "display": "Banger",
+      "aliases": [
+        "bop",
+        "bangin",
+        "banging",
+        "absolute banger",
+        "bangs",
+        "it bangs"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "amazing",
+      "display": "Amazing",
+      "aliases": ["incredible", "unbelievable", "mind blowing"],
+      "pop": 2
+    },
+    {
+      "id": "danceable",
+      "display": "Danceable",
+      "aliases": ["dancey", "dance", "dancy", "dancing", "makes you dance"],
+      "pop": 2
+    },
+    {
+      "id": "iconic",
+      "display": "Iconic",
+      "aliases": ["icon"],
+      "pop": 2
+    },
+    {
+      "id": "good",
+      "display": "Good",
+      "aliases": [
+        "really good",
+        "very good",
+        "so good",
+        "solid",
+        "decent",
+        "interesting"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "memorable",
+      "display": "Memorable",
+      "aliases": ["unforgettable", "remembered", "you remember it"],
+      "pop": 2
+    },
+    {
+      "id": "energetic",
+      "display": "Energetic",
+      "aliases": ["high energy", "energy", "energised", "lively", "energizing"],
+      "pop": 2
+    },
+    {
+      "id": "emotional",
+      "display": "Emotional",
+      "aliases": [
+        "emotion",
+        "full of emotion",
+        "feelings",
+        "moving",
+        "touching"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "awesome",
+      "display": "Awesome",
+      "aliases": ["epic"],
+      "pop": 2
+    },
+    {
+      "id": "great",
+      "display": "Great",
+      "aliases": ["greatest"],
+      "pop": 2
+    },
+    {
+      "id": "classic",
+      "display": "Classic",
+      "aliases": ["timeless", "all time classic"],
+      "pop": 2
+    },
+    {
+      "id": "beautiful",
+      "display": "Beautiful",
+      "aliases": ["gorgeous", "lovely", "pretty"],
+      "pop": 2
+    },
+    {
+      "id": "fire",
+      "display": "Fire",
+      "aliases": ["lit", "flames", "on fire"],
+      "pop": 2
+    },
+    {
+      "id": "loud",
+      "display": "Loud",
+      "aliases": ["noisy", "blasting"],
+      "pop": 2
+    },
+    {
+      "id": "relatable",
+      "display": "Relatable",
+      "aliases": ["relateable", "true", "you can relate to it"],
+      "pop": 2
+    },
+    {
+      "id": "cool",
+      "display": "Cool",
+      "aliases": ["coolest", "ice cool", "swaggy", "swag", "suave"],
+      "pop": 3
+    },
+    {
+      "id": "sweet",
+      "display": "Sweet",
+      "aliases": ["cute", "adorable"],
+      "pop": 3
+    },
+    {
+      "id": "romantic",
+      "display": "Romantic",
+      "aliases": ["loving", "love", "lovey dovey", "romance"],
+      "pop": 3
+    },
+    {
+      "id": "groovy",
+      "display": "Groovy",
+      "aliases": ["groove", "funky", "funk"],
+      "pop": 3
+    },
+    {
+      "id": "popular",
+      "display": "Popular",
+      "aliases": [
+        "famous",
+        "well known",
+        "hit",
+        "chart topping",
+        "smash hit",
+        "number one",
+        "chart topper",
+        "top 40"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "exciting",
+      "display": "Exciting",
+      "aliases": ["thrilling", "excited", "excitement", "exhilarating"],
+      "pop": 3
+    },
+    {
+      "id": "perfect",
+      "display": "Perfect",
+      "aliases": ["flawless", "perfection"],
+      "pop": 3
+    },
+    {
+      "id": "slaps",
+      "display": "Slaps",
+      "aliases": ["slap", "a slapper", "slapping"],
+      "pop": 3
+    },
+    {
+      "id": "fantastic",
+      "display": "Fantastic",
+      "aliases": [
+        "fab",
+        "fabulous",
+        "brilliant",
+        "wonderful",
+        "excellent",
+        "superb",
+        "marvellous",
+        "marvelous",
+        "terrific",
+        "splendid"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "best",
+      "display": "Best",
+      "aliases": ["best ever"],
+      "pop": 3
+    },
+    {
+      "id": "addictive",
+      "display": "Addictive",
+      "aliases": ["addicting", "obsessed", "habit forming"],
+      "pop": 3
+    },
+    {
+      "id": "singable",
+      "display": "Singable",
+      "aliases": ["sing along", "singalong", "easy to sing", "hummable"],
+      "pop": 3
+    },
+    {
+      "id": "infectious",
+      "display": "Infectious",
+      "aliases": ["contagious"],
+      "pop": 3
+    },
+    {
+      "id": "earworm",
+      "display": "Earworm",
+      "aliases": [
+        "ear worm",
+        "stuck in your head",
+        "stays in your head",
+        "gets stuck in your head",
+        "ear candy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "feel-good",
+      "display": "Feel-good",
+      "aliases": ["feel good", "feels good"],
+      "pop": 3
+    },
+    {
+      "id": "uplifting",
+      "display": "Uplifting",
+      "aliases": [
+        "inspiring",
+        "inspirational",
+        "motivating",
+        "empowering",
+        "encouraging",
+        "motivational"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "anthemic",
+      "display": "Anthemic",
+      "aliases": ["anthem", "stadium filler"],
+      "pop": 3
+    },
+    {
+      "id": "melodic",
+      "display": "Melodic",
+      "aliases": [
+        "tuneful",
+        "melodious",
+        "melody",
+        "musical",
+        "harmonious",
+        "good melody"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sad",
+      "display": "Sad",
+      "aliases": [
+        "heartbreaking",
+        "tearjerker",
+        "tragic",
+        "depressing",
+        "heart breaking",
+        "tear jerking",
+        "makes you cry"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fresh",
+      "display": "Fresh",
+      "aliases": ["new", "modern", "current"],
+      "pop": 3
+    },
+    {
+      "id": "sexy",
+      "display": "Sexy",
+      "aliases": ["sensual", "hot", "seductive", "sultry", "steamy", "flirty"],
+      "pop": 3
+    },
+    {
+      "id": "heartfelt",
+      "display": "Heartfelt",
+      "aliases": [
+        "sincere",
+        "honest",
+        "genuine",
+        "authentic",
+        "from the heart",
+        "soulful",
+        "raw"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "poppy",
+      "display": "Poppy",
+      "aliases": ["pop", "bubblegum", "bubble gum", "bubbly"],
+      "pop": 3
+    },
+    {
+      "id": "unique",
+      "display": "Unique",
+      "aliases": ["different", "one of a kind", "distinctive", "special"],
+      "pop": 3
+    },
+    {
+      "id": "nostalgic",
+      "display": "Nostalgic",
+      "aliases": ["nostalgia", "throwback", "brings back memories"],
+      "pop": 3
+    },
+    {
+      "id": "rhythmic",
+      "display": "Rhythmic",
+      "aliases": [
+        "rhythm",
+        "good beat",
+        "beat",
+        "great beat",
+        "good rhythm",
+        "rhythmical"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fast",
+      "display": "Fast",
+      "aliases": ["quick", "pacy", "speedy", "fast paced"],
+      "pop": 3
+    },
+    {
+      "id": "simple",
+      "display": "Simple",
+      "aliases": ["easy", "uncomplicated", "basic", "straightforward"],
+      "pop": 4
+    },
+    {
+      "id": "short",
+      "display": "Short",
+      "aliases": ["short and sweet", "concise", "three minutes"],
+      "pop": 4
+    },
+    {
+      "id": "repetitive",
+      "display": "Repetitive",
+      "aliases": ["repeated", "repeating"],
+      "pop": 4
+    },
+    {
+      "id": "hooky",
+      "display": "Hooky",
+      "aliases": ["hook", "big hook", "good hook", "big chorus", "chorus"],
+      "pop": 4
+    },
+    {
+      "id": "bright",
+      "display": "Bright",
+      "aliases": [
+        "sunny",
+        "sunshine",
+        "shiny",
+        "sparkly",
+        "sparkling",
+        "glittery",
+        "colourful",
+        "colorful",
+        "radiant",
+        "glowing",
+        "luminous"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "summery",
+      "display": "Summery",
+      "aliases": ["summer", "beachy"],
+      "pop": 4
+    },
+    {
+      "id": "bouncy",
+      "display": "Bouncy",
+      "aliases": ["bounce", "boppy", "peppy", "perky", "jumpy", "springy"],
+      "pop": 4
+    },
+    {
+      "id": "electric",
+      "display": "Electric",
+      "aliases": ["electrifying", "electronic"],
+      "pop": 4
+    },
+    {
+      "id": "powerful",
+      "display": "Powerful",
+      "aliases": ["strong", "power", "big", "massive", "huge", "mighty"],
+      "pop": 4
+    },
+    {
+      "id": "magical",
+      "display": "Magical",
+      "aliases": [
+        "magic",
+        "enchanting",
+        "spellbinding",
+        "dreamy",
+        "otherworldly"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "legendary",
+      "display": "Legendary",
+      "aliases": ["legend", "goated", "goat"],
+      "pop": 4
+    },
+    {
+      "id": "original",
+      "display": "Original",
+      "aliases": ["creative", "innovative", "clever", "inventive"],
+      "pop": 4
+    },
+    {
+      "id": "meaningful",
+      "display": "Meaningful",
+      "aliases": ["deep", "meaning", "profound", "poetic"],
+      "pop": 4
+    },
+    {
+      "id": "smooth",
+      "display": "Smooth",
+      "aliases": ["silky", "slick"],
+      "pop": 4
+    },
+    {
+      "id": "soft",
+      "display": "Soft",
+      "aliases": ["gentle", "tender", "mellow", "quiet", "delicate"],
+      "pop": 4
+    },
+    {
+      "id": "slow",
+      "display": "Slow",
+      "aliases": ["slow burn", "slow tempo"],
+      "pop": 4
+    },
+    {
+      "id": "chill",
+      "display": "Chill",
+      "aliases": [
+        "relaxing",
+        "calm",
+        "chilled",
+        "laid back",
+        "soothing",
+        "calming",
+        "relaxed",
+        "easy listening"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "hype",
+      "display": "Hype",
+      "aliases": ["hyped", "gets you hyped", "pumped"],
+      "pop": 4
+    },
+    {
+      "id": "rocking",
+      "display": "Rocking",
+      "aliases": ["rock", "rocky", "rockin", "rock and roll"],
+      "pop": 4
+    },
+    {
+      "id": "punchy",
+      "display": "Punchy",
+      "aliases": ["snappy", "impactful", "hard hitting", "bold"],
+      "pop": 4
+    },
+    {
+      "id": "playful",
+      "display": "Playful",
+      "aliases": ["cheeky", "silly", "quirky", "goofy"],
+      "pop": 4
+    },
+    {
+      "id": "youthful",
+      "display": "Youthful",
+      "aliases": ["young", "teenage", "fresh faced"],
+      "pop": 4
+    },
+    {
+      "id": "polished",
+      "display": "Polished",
+      "aliases": [
+        "well produced",
+        "produced",
+        "slick production",
+        "clean",
+        "crisp",
+        "tight",
+        "glossy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radio-friendly",
+      "display": "Radio-friendly",
+      "aliases": ["radio", "mainstream", "commercial", "radio ready"],
+      "pop": 4
+    },
+    {
+      "id": "universal",
+      "display": "Universal",
+      "aliases": ["for everyone", "crowd pleaser", "crowd pleasing"],
+      "pop": 4
+    },
+    {
+      "id": "dramatic",
+      "display": "Dramatic",
+      "aliases": ["theatrical", "over the top", "cinematic"],
+      "pop": 4
+    },
+    {
+      "id": "passionate",
+      "display": "Passionate",
+      "aliases": ["passion", "intense", "fiery"],
+      "pop": 4
+    },
+    {
+      "id": "euphoric",
+      "display": "Euphoric",
+      "aliases": ["ecstatic", "blissful", "heavenly", "euphoria"],
+      "pop": 4
+    },
+    {
+      "id": "vibey",
+      "display": "Vibey",
+      "aliases": [
+        "vibe",
+        "vibes",
+        "good vibes",
+        "vibrant",
+        "whole vibe",
+        "vibing",
+        "vibes well"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "camp",
+      "display": "Camp",
+      "aliases": ["campy", "extra"],
+      "pop": 4
+    },
+    {
+      "id": "cheesy",
+      "display": "Cheesy",
+      "aliases": ["corny", "cringe"],
+      "pop": 4
+    },
+    {
+      "id": "guilty-pleasure",
+      "display": "Guilty pleasure",
+      "aliases": ["guilty", "secret favourite"],
+      "pop": 4
+    },
+    {
+      "id": "replayable",
+      "display": "Replayable",
+      "aliases": [
+        "on repeat",
+        "repeatable",
+        "listenable",
+        "re-listenable",
+        "never gets old",
+        "play it again"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stylish",
+      "display": "Stylish",
+      "aliases": ["fashionable", "trendy", "classy", "elegant", "chic"],
+      "pop": 4
+    },
+    {
+      "id": "fierce",
+      "display": "Fierce",
+      "aliases": ["sassy", "sass", "badass", "slay", "serving"],
+      "pop": 4
+    },
+    {
+      "id": "wild",
+      "display": "Wild",
+      "aliases": ["crazy", "insane", "mad", "sick", "nuts"],
+      "pop": 4
+    },
+    {
+      "id": "rad",
+      "display": "Rad",
+      "aliases": [
+        "radical",
+        "wicked",
+        "ace",
+        "mint",
+        "mega",
+        "tubular",
+        "dope",
+        "gnarly",
+        "class"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tingly",
+      "display": "Tingly",
+      "aliases": [
+        "goosebumps",
+        "spine tingling",
+        "gives you chills",
+        "gives me chills"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "layered",
+      "display": "Layered",
+      "aliases": ["rich", "complex", "lush", "textured", "intricate"],
+      "pop": 4
+    },
+    {
+      "id": "hopeful",
+      "display": "Hopeful",
+      "aliases": ["optimistic", "positive", "hope"],
+      "pop": 4
+    },
+    {
+      "id": "warm",
+      "display": "Warm",
+      "aliases": [
+        "cosy",
+        "cozy",
+        "comforting",
+        "heartwarming",
+        "heart warming"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "edgy",
+      "display": "Edgy",
+      "aliases": ["gritty", "dark", "rebellious", "naughty"],
+      "pop": 5
+    },
+    {
+      "id": "retro",
+      "display": "Retro",
+      "aliases": ["vintage", "old school", "disco", "80s", "90s"],
+      "pop": 5
+    },
+    {
+      "id": "quotable",
+      "display": "Quotable",
+      "aliases": [
+        "well written",
+        "good words",
+        "great words",
+        "great storytelling"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "cathartic",
+      "display": "Cathartic",
+      "aliases": ["therapeutic", "healing", "liberating", "freeing"],
+      "pop": 5
+    },
+    {
+      "id": "tune",
+      "display": "Tune",
+      "aliases": ["choon", "jam", "what a tune"],
+      "pop": 5
+    },
+    {
+      "id": "toe-tapping",
+      "display": "Toe-tapping",
+      "aliases": [
+        "toe tapper",
+        "foot tapping",
+        "finger snapping",
+        "head bobbing"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "viral",
+      "display": "Viral",
+      "aliases": ["tiktok", "trending"],
+      "pop": 5
+    },
+    {
+      "id": "bittersweet",
+      "display": "Bittersweet",
+      "aliases": [
+        "bitter sweet",
+        "melancholy",
+        "melancholic",
+        "wistful",
+        "haunting"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "explosive",
+      "display": "Explosive",
+      "aliases": ["dynamic", "explosion", "dynamite", "killer"],
+      "pop": 5
+    },
+    {
+      "id": "stunning",
+      "display": "Stunning",
+      "aliases": [
+        "breathtaking",
+        "captivating",
+        "mesmerising",
+        "mesmerizing",
+        "hypnotic",
+        "hypnotizing",
+        "striking"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "nice",
+      "display": "Nice",
+      "aliases": [
+        "pleasant",
+        "enjoyable",
+        "entertaining",
+        "pleasing",
+        "likeable"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "irresistible",
+      "display": "Irresistible",
+      "aliases": ["undeniable", "unstoppable", "compelling"],
+      "pop": 5
+    },
+    {
+      "id": "fizzy",
+      "display": "Fizzy",
+      "aliases": ["zingy", "zesty", "effervescent", "tangy"],
+      "pop": 5
+    },
+    {
+      "id": "tasty",
+      "display": "Tasty",
+      "aliases": ["delicious", "juicy", "yummy", "sugary", "sweet as sugar"],
+      "pop": 5
+    },
+    {
+      "id": "karaoke-worthy",
+      "display": "Karaoke-worthy",
+      "aliases": ["karaoke worthy", "karaoke"],
+      "pop": 5
+    },
+    {
+      "id": "personal",
+      "display": "Personal",
+      "aliases": ["intimate", "vulnerable", "confessional"],
+      "pop": 5
+    },
+    {
+      "id": "swoony",
+      "display": "Swoony",
+      "aliases": ["swoon worthy", "swoonworthy", "heart melting"],
+      "pop": 5
+    },
+    {
+      "id": "triumphant",
+      "display": "Triumphant",
+      "aliases": ["victorious", "glorious", "celebratory", "celebration"],
+      "pop": 5
+    },
+    {
+      "id": "bombastic",
+      "display": "Bombastic",
+      "aliases": ["big sounding", "larger than life", "grand", "majestic"],
+      "pop": 5
+    },
+    {
+      "id": "ethereal",
+      "display": "Ethereal",
+      "aliases": ["floaty", "airy", "atmospheric", "spacey"],
+      "pop": 5
+    },
+    {
+      "id": "snazzy",
+      "display": "Snazzy",
+      "aliases": ["jazzy", "swinging", "swing"],
+      "pop": 5
+    },
+    {
+      "id": "jaunty",
+      "display": "Jaunty",
+      "aliases": [
+        "breezy",
+        "carefree",
+        "light",
+        "lighthearted",
+        "jolly",
+        "merry"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "slinky",
+      "display": "Slinky",
+      "aliases": ["smoky", "moody"],
+      "pop": 5
+    },
+    {
+      "id": "driving",
+      "display": "Driving",
+      "aliases": [
+        "propulsive",
+        "pulsing",
+        "pounding",
+        "thumping",
+        "pumping",
+        "bumping",
+        "throbbing"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "outstanding",
+      "display": "Outstanding",
+      "aliases": [
+        "exceptional",
+        "remarkable",
+        "phenomenal",
+        "sensational",
+        "extraordinary",
+        "out of this world",
+        "stellar",
+        "top tier"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "masterpiece",
+      "display": "Masterpiece",
+      "aliases": ["genius", "art", "work of art", "artistic"],
+      "pop": 5
+    },
+    {
+      "id": "underrated",
+      "display": "Underrated",
+      "aliases": ["slept on", "hidden gem", "a gem"],
+      "pop": 5
+    },
+    {
+      "id": "overplayed",
+      "display": "Overplayed",
+      "aliases": ["overrated", "played out"],
+      "pop": 5
+    },
+    {
+      "id": "harmonic",
+      "display": "Harmonic",
+      "aliases": ["harmonies", "harmony"],
+      "pop": 5
+    },
+    {
+      "id": "flashy",
+      "display": "Flashy",
+      "aliases": ["glamorous", "glam", "glitzy"],
+      "pop": 5
+    },
+    {
+      "id": "heavy",
+      "display": "Heavy",
+      "aliases": ["bass heavy", "bassy", "bass"],
+      "pop": 5
+    },
+    {
+      "id": "shoutable",
+      "display": "Shoutable",
+      "aliases": ["scream it", "screamable", "shouty", "belter", "belting"],
+      "pop": 5
+    },
+    {
+      "id": "bewitching",
+      "display": "Bewitching",
+      "aliases": ["alluring", "charming", "charismatic"],
+      "pop": 5
+    },
+    {
+      "id": "versatile",
+      "display": "Versatile",
+      "aliases": ["genre bending", "eclectic", "experimental"],
+      "pop": 5
+    },
+    {
+      "id": "effortless",
+      "display": "Effortless",
+      "aliases": ["natural", "easygoing"],
+      "pop": 5
+    },
+    {
+      "id": "refreshing",
+      "display": "Refreshing",
+      "aliases": ["breath of fresh air"],
+      "pop": 5
+    },
+    {
+      "id": "satisfying",
+      "display": "Satisfying",
+      "aliases": ["fulfilling"],
+      "pop": 5
+    },
+    {
+      "id": "surprising",
+      "display": "Surprising",
+      "aliases": ["unexpected", "shocking", "unpredictable"],
+      "pop": 5
+    },
+    {
+      "id": "predictable",
+      "display": "Predictable",
+      "aliases": ["formulaic", "familiar"],
+      "pop": 5
+    },
+    {
+      "id": "successful",
+      "display": "Successful",
+      "aliases": ["award winning", "platinum", "best selling"],
+      "pop": 5
+    },
+    {
+      "id": "tubthumping",
+      "display": "Tubthumping",
+      "aliases": ["rousing", "stirring", "stomping", "a stomper"],
+      "pop": 5
+    },
+    {
+      "id": "witty",
+      "display": "Witty",
+      "aliases": ["smart", "intelligent", "tongue in cheek", "sharp"],
+      "pop": 5
+    },
+    {
+      "id": "zippy",
+      "display": "Zippy",
+      "aliases": ["zany"],
+      "pop": 5
+    },
+    {
+      "id": "shimmering",
+      "display": "Shimmering",
+      "aliases": [
+        "shimmery",
+        "glittering",
+        "twinkly",
+        "twinkling",
+        "glistening"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "soaring",
+      "display": "Soaring",
+      "aliases": ["sky high", "lifting", "transcendent", "rising"],
+      "pop": 4
+    }
+  ]
+}

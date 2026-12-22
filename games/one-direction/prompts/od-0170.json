@@ -1,0 +1,3768 @@
+{
+  "id": "od-0170",
+  "text": "Name a famous concert venue: an arena, stadium, theater or club",
+  "tags": ["famous-venues", "live"],
+  "answers": [
+    {
+      "id": "madison-square-garden",
+      "display": "Madison Square Garden",
+      "aliases": [
+        "MSG",
+        "The Garden",
+        "madison sq garden",
+        "madison square",
+        "madison square gardens"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "wembley-stadium",
+      "display": "Wembley Stadium",
+      "aliases": ["Wembley"],
+      "pop": 1
+    },
+    {
+      "id": "the-o2-arena",
+      "display": "The O2 Arena",
+      "aliases": ["O2", "o2 london", "02 arena", "02"],
+      "pop": 1
+    },
+    {
+      "id": "red-rocks-amphitheatre",
+      "display": "Red Rocks Amphitheatre",
+      "aliases": ["Red Rocks", "red rocks colorado"],
+      "pop": 1
+    },
+    {
+      "id": "hollywood-bowl",
+      "display": "Hollywood Bowl",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "wembley-arena",
+      "display": "Wembley Arena",
+      "aliases": ["OVO Arena Wembley", "SSE Arena Wembley"],
+      "pop": 2
+    },
+    {
+      "id": "royal-albert-hall",
+      "display": "Royal Albert Hall",
+      "aliases": ["Albert Hall"],
+      "pop": 2
+    },
+    {
+      "id": "radio-city-music-hall",
+      "display": "Radio City Music Hall",
+      "aliases": ["Radio City"],
+      "pop": 2
+    },
+    {
+      "id": "carnegie-hall",
+      "display": "Carnegie Hall",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "sphere",
+      "display": "Sphere",
+      "aliases": [
+        "Las Vegas Sphere",
+        "MSG Sphere",
+        "sphere vegas",
+        "the vegas sphere",
+        "sphere las vegas"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "staples-center",
+      "display": "Staples Center",
+      "aliases": ["Crypto.com Arena", "Crypto Arena"],
+      "pop": 2
+    },
+    {
+      "id": "the-forum",
+      "display": "The Forum",
+      "aliases": ["Kia Forum", "LA Forum", "Inglewood Forum"],
+      "pop": 2
+    },
+    {
+      "id": "sofi-stadium",
+      "display": "SoFi Stadium",
+      "aliases": ["SoFi"],
+      "pop": 2
+    },
+    {
+      "id": "rose-bowl",
+      "display": "Rose Bowl",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "barclays-center",
+      "display": "Barclays Center",
+      "aliases": ["Barclays"],
+      "pop": 2
+    },
+    {
+      "id": "metlife-stadium",
+      "display": "MetLife Stadium",
+      "aliases": ["MetLife"],
+      "pop": 2
+    },
+    {
+      "id": "yankee-stadium",
+      "display": "Yankee Stadium",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "sydney-opera-house",
+      "display": "Sydney Opera House",
+      "aliases": ["Opera House"],
+      "pop": 2
+    },
+    {
+      "id": "grand-ole-opry",
+      "display": "Grand Ole Opry",
+      "aliases": ["The Opry"],
+      "pop": 2
+    },
+    {
+      "id": "ryman-auditorium",
+      "display": "Ryman Auditorium",
+      "aliases": ["The Ryman"],
+      "pop": 2
+    },
+    {
+      "id": "the-fillmore",
+      "display": "The Fillmore",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "house-of-blues",
+      "display": "House of Blues",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "croke-park",
+      "display": "Croke Park",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "gillette-stadium",
+      "display": "Gillette Stadium",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "soldier-field",
+      "display": "Soldier Field",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fenway-park",
+      "display": "Fenway Park",
+      "aliases": ["Fenway"],
+      "pop": 2
+    },
+    {
+      "id": "t-mobile-arena",
+      "display": "T-Mobile Arena",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "apollo-theater",
+      "display": "Apollo Theater",
+      "aliases": ["The Apollo"],
+      "pop": 2
+    },
+    {
+      "id": "manchester-arena",
+      "display": "Manchester Arena",
+      "aliases": ["AO Arena", "MEN Arena"],
+      "pop": 3
+    },
+    {
+      "id": "co-op-live",
+      "display": "Co-op Live",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "etihad-stadium",
+      "display": "Etihad Stadium",
+      "aliases": ["Etihad", "City of Manchester Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "old-trafford",
+      "display": "Old Trafford",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hampden-park",
+      "display": "Hampden Park",
+      "aliases": ["Hampden"],
+      "pop": 3
+    },
+    {
+      "id": "ovo-hydro",
+      "display": "OVO Hydro",
+      "aliases": ["SSE Hydro", "The Hydro"],
+      "pop": 3
+    },
+    {
+      "id": "barrowland-ballroom",
+      "display": "Barrowland Ballroom",
+      "aliases": ["Barrowlands"],
+      "pop": 3
+    },
+    {
+      "id": "principality-stadium",
+      "display": "Principality Stadium",
+      "aliases": ["Millennium Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "3arena",
+      "display": "3Arena",
+      "aliases": ["The Point", "O2 Dublin"],
+      "pop": 3
+    },
+    {
+      "id": "aviva-stadium",
+      "display": "Aviva Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "slane-castle",
+      "display": "Slane Castle",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sse-arena-belfast",
+      "display": "SSE Arena Belfast",
+      "aliases": ["Odyssey Arena"],
+      "pop": 3
+    },
+    {
+      "id": "utilita-arena-birmingham",
+      "display": "Utilita Arena Birmingham",
+      "aliases": ["NIA", "Arena Birmingham"],
+      "pop": 3
+    },
+    {
+      "id": "resorts-world-arena",
+      "display": "Resorts World Arena",
+      "aliases": ["NEC Arena", "NEC", "Genting Arena"],
+      "pop": 3
+    },
+    {
+      "id": "sheffield-arena",
+      "display": "Sheffield Arena",
+      "aliases": ["Utilita Arena Sheffield"],
+      "pop": 3
+    },
+    {
+      "id": "first-direct-arena",
+      "display": "First Direct Arena",
+      "aliases": ["Leeds Arena"],
+      "pop": 3
+    },
+    {
+      "id": "motorpoint-arena-nottingham",
+      "display": "Motorpoint Arena Nottingham",
+      "aliases": ["Nottingham Arena"],
+      "pop": 3
+    },
+    {
+      "id": "newcastle-arena",
+      "display": "Newcastle Arena",
+      "aliases": ["Utilita Arena Newcastle"],
+      "pop": 3
+    },
+    {
+      "id": "m-and-s-bank-arena",
+      "display": "M&S Bank Arena",
+      "aliases": ["Liverpool Echo Arena", "Liverpool Arena"],
+      "pop": 3
+    },
+    {
+      "id": "o2-academy-brixton",
+      "display": "O2 Academy Brixton",
+      "aliases": ["Brixton Academy", "Brixton"],
+      "pop": 3
+    },
+    {
+      "id": "hammersmith-apollo",
+      "display": "Hammersmith Apollo",
+      "aliases": ["Eventim Apollo"],
+      "pop": 3
+    },
+    {
+      "id": "alexandra-palace",
+      "display": "Alexandra Palace",
+      "aliases": ["Ally Pally"],
+      "pop": 3
+    },
+    {
+      "id": "roundhouse",
+      "display": "Roundhouse",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "koko",
+      "display": "KOKO",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "o2-shepherds-bush-empire",
+      "display": "O2 Shepherd's Bush Empire",
+      "aliases": ["Shepherd's Bush Empire"],
+      "pop": 3
+    },
+    {
+      "id": "hyde-park",
+      "display": "Hyde Park",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "earls-court",
+      "display": "Earls Court",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "london-palladium",
+      "display": "London Palladium",
+      "aliases": ["Palladium"],
+      "pop": 3
+    },
+    {
+      "id": "twickenham-stadium",
+      "display": "Twickenham Stadium",
+      "aliases": ["Twickenham"],
+      "pop": 3
+    },
+    {
+      "id": "emirates-stadium",
+      "display": "Emirates Stadium",
+      "aliases": ["Emirates"],
+      "pop": 3
+    },
+    {
+      "id": "tottenham-hotspur-stadium",
+      "display": "Tottenham Hotspur Stadium",
+      "aliases": ["Tottenham Stadium", "Spurs Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "london-stadium",
+      "display": "London Stadium",
+      "aliases": ["Olympic Stadium London"],
+      "pop": 3
+    },
+    {
+      "id": "cavern-club",
+      "display": "Cavern Club",
+      "aliases": ["The Cavern"],
+      "pop": 3
+    },
+    {
+      "id": "ronnie-scotts",
+      "display": "Ronnie Scott's",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "100-club",
+      "display": "100 Club",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "troubadour",
+      "display": "Troubadour",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "whisky-a-go-go",
+      "display": "Whisky a Go Go",
+      "aliases": ["The Whisky"],
+      "pop": 3
+    },
+    {
+      "id": "the-roxy",
+      "display": "The Roxy",
+      "aliases": ["Roxy Theatre"],
+      "pop": 3
+    },
+    {
+      "id": "the-viper-room",
+      "display": "The Viper Room",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hollywood-palladium",
+      "display": "Hollywood Palladium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-wiltern",
+      "display": "The Wiltern",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "greek-theatre",
+      "display": "Greek Theatre",
+      "aliases": ["The Greek"],
+      "pop": 3
+    },
+    {
+      "id": "dodger-stadium",
+      "display": "Dodger Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "honda-center",
+      "display": "Honda Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "oracle-arena",
+      "display": "Oracle Arena",
+      "aliases": ["Oakland Arena"],
+      "pop": 3
+    },
+    {
+      "id": "chase-center",
+      "display": "Chase Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "levis-stadium",
+      "display": "Levi's Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sap-center",
+      "display": "SAP Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shoreline-amphitheatre",
+      "display": "Shoreline Amphitheatre",
+      "aliases": ["Shoreline"],
+      "pop": 3
+    },
+    {
+      "id": "the-gorge-amphitheatre",
+      "display": "The Gorge Amphitheatre",
+      "aliases": ["The Gorge"],
+      "pop": 3
+    },
+    {
+      "id": "climate-pledge-arena",
+      "display": "Climate Pledge Arena",
+      "aliases": ["KeyArena"],
+      "pop": 3
+    },
+    {
+      "id": "united-center",
+      "display": "United Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wrigley-field",
+      "display": "Wrigley Field",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "allstate-arena",
+      "display": "Allstate Arena",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "td-garden",
+      "display": "TD Garden",
+      "aliases": ["Boston Garden"],
+      "pop": 3
+    },
+    {
+      "id": "wells-fargo-center",
+      "display": "Wells Fargo Center",
+      "aliases": ["Xfinity Mobile Arena"],
+      "pop": 3
+    },
+    {
+      "id": "lincoln-financial-field",
+      "display": "Lincoln Financial Field",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "capital-one-arena",
+      "display": "Capital One Arena",
+      "aliases": ["Verizon Center"],
+      "pop": 3
+    },
+    {
+      "id": "state-farm-arena",
+      "display": "State Farm Arena",
+      "aliases": ["Philips Arena"],
+      "pop": 3
+    },
+    {
+      "id": "mercedes-benz-stadium",
+      "display": "Mercedes-Benz Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bridgestone-arena",
+      "display": "Bridgestone Arena",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "nissan-stadium",
+      "display": "Nissan Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "american-airlines-center",
+      "display": "American Airlines Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "at-and-t-stadium",
+      "display": "AT&T Stadium",
+      "aliases": ["ATT Stadium", "Cowboys Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "toyota-center",
+      "display": "Toyota Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "nrg-stadium",
+      "display": "NRG Stadium",
+      "aliases": ["Reliant Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "astrodome",
+      "display": "Astrodome",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "superdome",
+      "display": "Superdome",
+      "aliases": ["Caesars Superdome"],
+      "pop": 3
+    },
+    {
+      "id": "amway-center",
+      "display": "Amway Center",
+      "aliases": ["Kia Center"],
+      "pop": 3
+    },
+    {
+      "id": "amalie-arena",
+      "display": "Amalie Arena",
+      "aliases": ["Benchmark International Arena"],
+      "pop": 3
+    },
+    {
+      "id": "hard-rock-stadium",
+      "display": "Hard Rock Stadium",
+      "aliases": ["Sun Life Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "kaseya-center",
+      "display": "Kaseya Center",
+      "aliases": ["American Airlines Arena", "FTX Arena"],
+      "pop": 3
+    },
+    {
+      "id": "allegiant-stadium",
+      "display": "Allegiant Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mgm-grand-garden-arena",
+      "display": "MGM Grand Garden Arena",
+      "aliases": ["MGM Grand"],
+      "pop": 3
+    },
+    {
+      "id": "caesars-palace",
+      "display": "Caesars Palace",
+      "aliases": ["The Colosseum at Caesars Palace"],
+      "pop": 3
+    },
+    {
+      "id": "little-caesars-arena",
+      "display": "Little Caesars Arena",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ford-field",
+      "display": "Ford Field",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "fox-theatre",
+      "display": "Fox Theatre",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "target-center",
+      "display": "Target Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "first-avenue",
+      "display": "First Avenue",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ball-arena",
+      "display": "Ball Arena",
+      "aliases": ["Pepsi Center"],
+      "pop": 3
+    },
+    {
+      "id": "empower-field-at-mile-high",
+      "display": "Empower Field at Mile High",
+      "aliases": ["Mile High Stadium"],
+      "pop": 3
+    },
+    {
+      "id": "nassau-coliseum",
+      "display": "Nassau Coliseum",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "ubs-arena",
+      "display": "UBS Arena",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "prudential-center",
+      "display": "Prudential Center",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "beacon-theatre",
+      "display": "Beacon Theatre",
+      "aliases": ["The Beacon"],
+      "pop": 3
+    },
+    {
+      "id": "bowery-ballroom",
+      "display": "Bowery Ballroom",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "webster-hall",
+      "display": "Webster Hall",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hammerstein-ballroom",
+      "display": "Hammerstein Ballroom",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "irving-plaza",
+      "display": "Irving Plaza",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cbgb",
+      "display": "CBGB",
+      "aliases": ["CBGBs"],
+      "pop": 3
+    },
+    {
+      "id": "blue-note",
+      "display": "Blue Note",
+      "aliases": ["Blue Note Jazz Club"],
+      "pop": 3
+    },
+    {
+      "id": "village-vanguard",
+      "display": "Village Vanguard",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "forest-hills-stadium",
+      "display": "Forest Hills Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "citi-field",
+      "display": "Citi Field",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shea-stadium",
+      "display": "Shea Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "giants-stadium",
+      "display": "Giants Stadium",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "scotiabank-arena",
+      "display": "Scotiabank Arena",
+      "aliases": ["Air Canada Centre"],
+      "pop": 3
+    },
+    {
+      "id": "rogers-centre",
+      "display": "Rogers Centre",
+      "aliases": ["SkyDome"],
+      "pop": 3
+    },
+    {
+      "id": "massey-hall",
+      "display": "Massey Hall",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bell-centre",
+      "display": "Bell Centre",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "rogers-arena",
+      "display": "Rogers Arena",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "accor-arena",
+      "display": "Accor Arena",
+      "aliases": ["Bercy", "AccorHotels Arena"],
+      "pop": 3
+    },
+    {
+      "id": "stade-de-france",
+      "display": "Stade de France",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lolympia",
+      "display": "L'Olympia",
+      "aliases": [
+        "Olympia",
+        "paris olympia",
+        "olympia paris",
+        "l'olympia paris"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ziggo-dome",
+      "display": "Ziggo Dome",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "johan-cruyff-arena",
+      "display": "Johan Cruyff Arena",
+      "aliases": ["Amsterdam Arena"],
+      "pop": 3
+    },
+    {
+      "id": "paradiso",
+      "display": "Paradiso",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "afas-live",
+      "display": "AFAS Live",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "camp-nou",
+      "display": "Camp Nou",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "santiago-bernabeu",
+      "display": "Santiago Bernabéu",
+      "aliases": ["Bernabeu"],
+      "pop": 3
+    },
+    {
+      "id": "san-siro",
+      "display": "San Siro",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "budokan",
+      "display": "Budokan",
+      "aliases": ["Nippon Budokan"],
+      "pop": 3
+    },
+    {
+      "id": "tokyo-dome",
+      "display": "Tokyo Dome",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "accor-stadium",
+      "display": "Accor Stadium",
+      "aliases": ["ANZ Stadium", "Stadium Australia"],
+      "pop": 3
+    },
+    {
+      "id": "qudos-bank-arena",
+      "display": "Qudos Bank Arena",
+      "aliases": ["Allphones Arena"],
+      "pop": 3
+    },
+    {
+      "id": "rod-laver-arena",
+      "display": "Rod Laver Arena",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "marvel-stadium",
+      "display": "Marvel Stadium",
+      "aliases": ["Etihad Stadium Melbourne"],
+      "pop": 3
+    },
+    {
+      "id": "melbourne-cricket-ground",
+      "display": "Melbourne Cricket Ground",
+      "aliases": ["MCG"],
+      "pop": 3
+    },
+    {
+      "id": "foro-sol",
+      "display": "Foro Sol",
+      "aliases": ["Estadio GNP Seguros"],
+      "pop": 3
+    },
+    {
+      "id": "maracana",
+      "display": "Maracanã",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "murrayfield-stadium",
+      "display": "Murrayfield Stadium",
+      "aliases": ["Murrayfield"],
+      "pop": 4
+    },
+    {
+      "id": "celtic-park",
+      "display": "Celtic Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ibrox",
+      "display": "Ibrox",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "usher-hall",
+      "display": "Usher Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "edinburgh-playhouse",
+      "display": "Edinburgh Playhouse",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "king-tuts-wah-wah-hut",
+      "display": "King Tut's Wah Wah Hut",
+      "aliases": ["King Tut's"],
+      "pop": 4
+    },
+    {
+      "id": "glasgow-armadillo",
+      "display": "Glasgow Armadillo",
+      "aliases": ["SEC Armadillo", "Clyde Auditorium"],
+      "pop": 4
+    },
+    {
+      "id": "o2-academy-glasgow",
+      "display": "O2 Academy Glasgow",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "p-and-j-live",
+      "display": "P&J Live",
+      "aliases": ["AECC"],
+      "pop": 4
+    },
+    {
+      "id": "utilita-arena-cardiff",
+      "display": "Utilita Arena Cardiff",
+      "aliases": ["Cardiff International Arena", "Motorpoint Arena Cardiff"],
+      "pop": 4
+    },
+    {
+      "id": "cardiff-castle",
+      "display": "Cardiff Castle",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "villa-park",
+      "display": "Villa Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "st-james-park",
+      "display": "St James' Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stadium-of-light",
+      "display": "Stadium of Light",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "anfield",
+      "display": "Anfield",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bramall-lane",
+      "display": "Bramall Lane",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "elland-road",
+      "display": "Elland Road",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ricoh-arena",
+      "display": "Ricoh Arena",
+      "aliases": ["Coventry Building Society Arena"],
+      "pop": 4
+    },
+    {
+      "id": "st-marys-stadium",
+      "display": "St Mary's Stadium",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ashton-gate",
+      "display": "Ashton Gate",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bournemouth-international-centre",
+      "display": "Bournemouth International Centre",
+      "aliases": ["BIC"],
+      "pop": 4
+    },
+    {
+      "id": "brighton-centre",
+      "display": "Brighton Centre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "brighton-dome",
+      "display": "Brighton Dome",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "plymouth-pavilions",
+      "display": "Plymouth Pavilions",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "o2-academy-birmingham",
+      "display": "O2 Academy Birmingham",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "symphony-hall-birmingham",
+      "display": "Symphony Hall Birmingham",
+      "aliases": ["Symphony Hall"],
+      "pop": 4
+    },
+    {
+      "id": "rock-city",
+      "display": "Rock City",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "o2-academy-leeds",
+      "display": "O2 Academy Leeds",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "o2-apollo-manchester",
+      "display": "O2 Apollo Manchester",
+      "aliases": ["Manchester Apollo"],
+      "pop": 4
+    },
+    {
+      "id": "albert-hall-manchester",
+      "display": "Albert Hall Manchester",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "manchester-academy",
+      "display": "Manchester Academy",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "band-on-the-wall",
+      "display": "Band on the Wall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-hacienda",
+      "display": "The Haçienda",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "free-trade-hall",
+      "display": "Free Trade Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bridgewater-hall",
+      "display": "Bridgewater Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "heaton-park",
+      "display": "Heaton Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "philharmonic-hall",
+      "display": "Philharmonic Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "liverpool-empire",
+      "display": "Liverpool Empire",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "de-montfort-hall",
+      "display": "De Montfort Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "doncaster-dome",
+      "display": "Doncaster Dome",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hull-arena",
+      "display": "Hull Arena",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "blackpool-winter-gardens",
+      "display": "Blackpool Winter Gardens",
+      "aliases": ["Winter Gardens"],
+      "pop": 4
+    },
+    {
+      "id": "blackpool-tower-ballroom",
+      "display": "Blackpool Tower Ballroom",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "scarborough-open-air-theatre",
+      "display": "Scarborough Open Air Theatre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "york-barbican",
+      "display": "York Barbican",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "barbican",
+      "display": "Barbican",
+      "aliases": ["Barbican Centre"],
+      "pop": 4
+    },
+    {
+      "id": "royal-festival-hall",
+      "display": "Royal Festival Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "southbank-centre",
+      "display": "Southbank Centre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cadogan-hall",
+      "display": "Cadogan Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wigmore-hall",
+      "display": "Wigmore Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "union-chapel",
+      "display": "Union Chapel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "electric-ballroom",
+      "display": "Electric Ballroom",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "electric-brixton",
+      "display": "Electric Brixton",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "scala",
+      "display": "Scala",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "heaven",
+      "display": "Heaven",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fabric",
+      "display": "Fabric",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ministry-of-sound",
+      "display": "Ministry of Sound",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "printworks",
+      "display": "Printworks",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dingwalls",
+      "display": "Dingwalls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-garage",
+      "display": "The Garage",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-underworld",
+      "display": "The Underworld",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jazz-cafe",
+      "display": "Jazz Cafe",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "o2-forum-kentish-town",
+      "display": "O2 Forum Kentish Town",
+      "aliases": ["Kentish Town Forum"],
+      "pop": 4
+    },
+    {
+      "id": "islington-assembly-hall",
+      "display": "Islington Assembly Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "o2-academy-islington",
+      "display": "O2 Academy Islington",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "omeara",
+      "display": "Omeara",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bush-hall",
+      "display": "Bush Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "outernet",
+      "display": "Outernet",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "troxy",
+      "display": "Troxy",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-lexington",
+      "display": "The Lexington",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-dublin-castle",
+      "display": "The Dublin Castle",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hope-and-anchor",
+      "display": "Hope & Anchor",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-half-moon",
+      "display": "The Half Moon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-marquee-club",
+      "display": "The Marquee Club",
+      "aliases": ["Marquee"],
+      "pop": 4
+    },
+    {
+      "id": "ufo-club",
+      "display": "UFO Club",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rainbow-theatre",
+      "display": "Rainbow Theatre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lyceum-theatre",
+      "display": "Lyceum Theatre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "london-coliseum",
+      "display": "London Coliseum",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "crystal-palace-bowl",
+      "display": "Crystal Palace Bowl",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "finsbury-park",
+      "display": "Finsbury Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "victoria-park",
+      "display": "Victoria Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "milton-keynes-bowl",
+      "display": "Milton Keynes Bowl",
+      "aliases": ["National Bowl"],
+      "pop": 4
+    },
+    {
+      "id": "knebworth-house",
+      "display": "Knebworth House",
+      "aliases": ["Knebworth"],
+      "pop": 4
+    },
+    {
+      "id": "stadium-mk",
+      "display": "Stadium MK",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "selhurst-park",
+      "display": "Selhurst Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-valley",
+      "display": "The Valley",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "olympia-theatre-dublin",
+      "display": "Olympia Theatre Dublin",
+      "aliases": ["3Olympia Theatre"],
+      "pop": 4
+    },
+    {
+      "id": "vicar-street",
+      "display": "Vicar Street",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "whelans",
+      "display": "Whelan's",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "marlay-park",
+      "display": "Marlay Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pairc-ui-chaoimh",
+      "display": "Páirc Uí Chaoimh",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rds-arena",
+      "display": "RDS Arena",
+      "aliases": ["RDS"],
+      "pop": 4
+    },
+    {
+      "id": "phoenix-park",
+      "display": "Phoenix Park",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "national-concert-hall",
+      "display": "National Concert Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bord-gais-energy-theatre",
+      "display": "Bord Gáis Energy Theatre",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ulster-hall",
+      "display": "Ulster Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "waterfront-hall",
+      "display": "Waterfront Hall",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "killarney-inec",
+      "display": "Killarney INEC",
+      "aliases": ["INEC"],
+      "pop": 4
+    },
+    {
+      "id": "greek-theatre-berkeley",
+      "display": "Greek Theatre Berkeley",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fox-theater-oakland",
+      "display": "Fox Theater Oakland",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-warfield",
+      "display": "The Warfield",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "great-american-music-hall",
+      "display": "Great American Music Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bill-graham-civic-auditorium",
+      "display": "Bill Graham Civic Auditorium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-independent",
+      "display": "The Independent",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "winterland-ballroom",
+      "display": "Winterland Ballroom",
+      "aliases": ["Winterland"],
+      "pop": 5
+    },
+    {
+      "id": "cow-palace",
+      "display": "Cow Palace",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "candlestick-park",
+      "display": "Candlestick Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "oracle-park",
+      "display": "Oracle Park",
+      "aliases": ["AT&T Park"],
+      "pop": 5
+    },
+    {
+      "id": "golden-1-center",
+      "display": "Golden 1 Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "arco-arena",
+      "display": "ARCO Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "toyota-pavilion-at-concord",
+      "display": "Toyota Pavilion at Concord",
+      "aliases": ["Concord Pavilion"],
+      "pop": 5
+    },
+    {
+      "id": "santa-barbara-bowl",
+      "display": "Santa Barbara Bowl",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pechanga-arena",
+      "display": "Pechanga Arena",
+      "aliases": ["San Diego Sports Arena"],
+      "pop": 5
+    },
+    {
+      "id": "petco-park",
+      "display": "Petco Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "snapdragon-stadium",
+      "display": "Snapdragon Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "viejas-arena",
+      "display": "Viejas Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "house-of-blues-san-diego",
+      "display": "House of Blues San Diego",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "belly-up",
+      "display": "Belly Up",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "acrisure-arena",
+      "display": "Acrisure Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "los-angeles-memorial-coliseum",
+      "display": "Los Angeles Memorial Coliseum",
+      "aliases": ["LA Coliseum"],
+      "pop": 5
+    },
+    {
+      "id": "bmo-stadium",
+      "display": "BMO Stadium",
+      "aliases": ["Banc of California Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "intuit-dome",
+      "display": "Intuit Dome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "youtube-theater",
+      "display": "YouTube Theater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dolby-theatre",
+      "display": "Dolby Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "peacock-theater",
+      "display": "Peacock Theater",
+      "aliases": ["Microsoft Theater", "Nokia Theatre LA"],
+      "pop": 5
+    },
+    {
+      "id": "shrine-auditorium",
+      "display": "Shrine Auditorium",
+      "aliases": ["The Shrine"],
+      "pop": 5
+    },
+    {
+      "id": "el-rey-theatre",
+      "display": "El Rey Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-echo",
+      "display": "The Echo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-hotel-cafe",
+      "display": "The Hotel Café",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "largo",
+      "display": "Largo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "orpheum-theatre",
+      "display": "Orpheum Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pantages-theatre",
+      "display": "Pantages Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ford-theatres",
+      "display": "Ford Theatres",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "five-point-amphitheatre",
+      "display": "Five Point Amphitheatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "glen-helen-amphitheater",
+      "display": "Glen Helen Amphitheater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "angel-stadium",
+      "display": "Angel Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "footprint-center",
+      "display": "Footprint Center",
+      "aliases": ["US Airways Center", "Mortgage Matchup Center", "PHX Arena"],
+      "pop": 5
+    },
+    {
+      "id": "state-farm-stadium",
+      "display": "State Farm Stadium",
+      "aliases": ["University of Phoenix Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "ak-chin-pavilion",
+      "display": "Ak-Chin Pavilion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "delta-center",
+      "display": "Delta Center",
+      "aliases": ["Vivint Arena"],
+      "pop": 5
+    },
+    {
+      "id": "kilby-court",
+      "display": "Kilby Court",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-moda-center",
+      "display": "The Moda Center",
+      "aliases": ["Rose Garden Arena"],
+      "pop": 5
+    },
+    {
+      "id": "crystal-ballroom",
+      "display": "Crystal Ballroom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "edgefield",
+      "display": "Edgefield",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tacoma-dome",
+      "display": "Tacoma Dome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lumen-field",
+      "display": "Lumen Field",
+      "aliases": ["CenturyLink Field"],
+      "pop": 5
+    },
+    {
+      "id": "the-showbox",
+      "display": "The Showbox",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "paramount-theatre",
+      "display": "Paramount Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "neumos",
+      "display": "Neumos",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "white-river-amphitheatre",
+      "display": "White River Amphitheatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fiddlers-green-amphitheatre",
+      "display": "Fiddler's Green Amphitheatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ogden-theatre",
+      "display": "Ogden Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bluebird-theater",
+      "display": "Bluebird Theater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mission-ballroom",
+      "display": "Mission Ballroom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "isleta-amphitheater",
+      "display": "Isleta Amphitheater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "moody-center",
+      "display": "Moody Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "acl-live-at-the-moody-theater",
+      "display": "ACL Live at the Moody Theater",
+      "aliases": ["Moody Theater"],
+      "pop": 5
+    },
+    {
+      "id": "stubbs",
+      "display": "Stubb's",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "antones",
+      "display": "Antone's",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "continental-club",
+      "display": "Continental Club",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "frank-erwin-center",
+      "display": "Frank Erwin Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gruene-hall",
+      "display": "Gruene Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "billy-bobs-texas",
+      "display": "Billy Bob's Texas",
+      "aliases": ["Billy Bob's"],
+      "pop": 5
+    },
+    {
+      "id": "globe-life-field",
+      "display": "Globe Life Field",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dickies-arena",
+      "display": "Dickies Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "alamodome",
+      "display": "Alamodome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "frost-bank-center",
+      "display": "Frost Bank Center",
+      "aliases": ["AT&T Center"],
+      "pop": 5
+    },
+    {
+      "id": "minute-maid-park",
+      "display": "Minute Maid Park",
+      "aliases": ["Daikin Park"],
+      "pop": 5
+    },
+    {
+      "id": "cynthia-woods-mitchell-pavilion",
+      "display": "Cynthia Woods Mitchell Pavilion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "smoothie-king-center",
+      "display": "Smoothie King Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tipitinas",
+      "display": "Tipitina's",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "preservation-hall",
+      "display": "Preservation Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "house-of-blues-new-orleans",
+      "display": "House of Blues New Orleans",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fedexforum",
+      "display": "FedExForum",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "orpheum-memphis",
+      "display": "Orpheum Memphis",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bok-center",
+      "display": "BOK Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cains-ballroom",
+      "display": "Cain's Ballroom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "paycom-center",
+      "display": "Paycom Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "t-mobile-center",
+      "display": "T-Mobile Center",
+      "aliases": ["Sprint Center"],
+      "pop": 5
+    },
+    {
+      "id": "arrowhead-stadium",
+      "display": "Arrowhead Stadium",
+      "aliases": ["GEHA Field at Arrowhead"],
+      "pop": 5
+    },
+    {
+      "id": "starlight-theatre",
+      "display": "Starlight Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "enterprise-center",
+      "display": "Enterprise Center",
+      "aliases": ["Scottrade Center"],
+      "pop": 5
+    },
+    {
+      "id": "busch-stadium",
+      "display": "Busch Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hollywood-casino-amphitheatre",
+      "display": "Hollywood Casino Amphitheatre",
+      "aliases": ["Tinley Park"],
+      "pop": 5
+    },
+    {
+      "id": "the-pageant",
+      "display": "The Pageant",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "aragon-ballroom",
+      "display": "Aragon Ballroom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "riviera-theatre",
+      "display": "Riviera Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-metro",
+      "display": "The Metro",
+      "aliases": ["Metro Chicago"],
+      "pop": 5
+    },
+    {
+      "id": "chicago-theatre",
+      "display": "Chicago Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "auditorium-theatre",
+      "display": "Auditorium Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ravinia",
+      "display": "Ravinia",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kingston-mines",
+      "display": "Kingston Mines",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "huntington-bank-pavilion",
+      "display": "Huntington Bank Pavilion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "house-of-blues-chicago",
+      "display": "House of Blues Chicago",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fiserv-forum",
+      "display": "Fiserv Forum",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "american-family-insurance-amphitheater",
+      "display": "American Family Insurance Amphitheater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "alpine-valley-music-theatre",
+      "display": "Alpine Valley Music Theatre",
+      "aliases": ["Alpine Valley"],
+      "pop": 5
+    },
+    {
+      "id": "lambeau-field",
+      "display": "Lambeau Field",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "u-s-bank-stadium",
+      "display": "U.S. Bank Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "xcel-energy-center",
+      "display": "Xcel Energy Center",
+      "aliases": ["Grand Casino Arena"],
+      "pop": 5
+    },
+    {
+      "id": "surf-ballroom",
+      "display": "Surf Ballroom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ruoff-music-center",
+      "display": "Ruoff Music Center",
+      "aliases": ["Deer Creek"],
+      "pop": 5
+    },
+    {
+      "id": "gainbridge-fieldhouse",
+      "display": "Gainbridge Fieldhouse",
+      "aliases": ["Bankers Life Fieldhouse"],
+      "pop": 5
+    },
+    {
+      "id": "lucas-oil-stadium",
+      "display": "Lucas Oil Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pine-knob-music-theatre",
+      "display": "Pine Knob Music Theatre",
+      "aliases": ["DTE Energy Music Theatre"],
+      "pop": 5
+    },
+    {
+      "id": "comerica-park",
+      "display": "Comerica Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-palace-of-auburn-hills",
+      "display": "The Palace of Auburn Hills",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "joe-louis-arena",
+      "display": "Joe Louis Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cobo-hall",
+      "display": "Cobo Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "michigan-stadium",
+      "display": "Michigan Stadium",
+      "aliases": ["The Big House"],
+      "pop": 5
+    },
+    {
+      "id": "rocket-arena",
+      "display": "Rocket Arena",
+      "aliases": ["Quicken Loans Arena", "Rocket Mortgage FieldHouse"],
+      "pop": 5
+    },
+    {
+      "id": "huntington-bank-field",
+      "display": "Huntington Bank Field",
+      "aliases": ["FirstEnergy Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "blossom-music-center",
+      "display": "Blossom Music Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nationwide-arena",
+      "display": "Nationwide Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ohio-stadium",
+      "display": "Ohio Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "riverbend-music-center",
+      "display": "Riverbend Music Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "heritage-bank-center",
+      "display": "Heritage Bank Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "paycor-stadium",
+      "display": "Paycor Stadium",
+      "aliases": ["Paul Brown Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "kfc-yum-center",
+      "display": "KFC Yum! Center",
+      "aliases": ["Yum Center"],
+      "pop": 5
+    },
+    {
+      "id": "rupp-arena",
+      "display": "Rupp Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "geodis-park",
+      "display": "GEODIS Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bluebird-cafe",
+      "display": "Bluebird Cafe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "exit-in",
+      "display": "Exit/In",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tootsies-orchid-lounge",
+      "display": "Tootsie's Orchid Lounge",
+      "aliases": ["Tootsie's"],
+      "pop": 5
+    },
+    {
+      "id": "marathon-music-works",
+      "display": "Marathon Music Works",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ascend-amphitheater",
+      "display": "Ascend Amphitheater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "thompson-boling-arena",
+      "display": "Thompson-Boling Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "neyland-stadium",
+      "display": "Neyland Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spectrum-center",
+      "display": "Spectrum Center",
+      "aliases": ["Time Warner Cable Arena"],
+      "pop": 5
+    },
+    {
+      "id": "bank-of-america-stadium",
+      "display": "Bank of America Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pnc-arena",
+      "display": "PNC Arena",
+      "aliases": ["Lenovo Center"],
+      "pop": 5
+    },
+    {
+      "id": "red-hat-amphitheater",
+      "display": "Red Hat Amphitheater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-orange-peel",
+      "display": "The Orange Peel",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "colonial-life-arena",
+      "display": "Colonial Life Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tabernacle",
+      "display": "Tabernacle",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "truist-park",
+      "display": "Truist Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gas-south-arena",
+      "display": "Gas South Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lakewood-amphitheatre",
+      "display": "Lakewood Amphitheatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "chastain-park",
+      "display": "Chastain Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-masquerade",
+      "display": "The Masquerade",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "legacy-arena",
+      "display": "Legacy Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bryant-denny-stadium",
+      "display": "Bryant-Denny Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "camping-world-stadium",
+      "display": "Camping World Stadium",
+      "aliases": ["Citrus Bowl"],
+      "pop": 5
+    },
+    {
+      "id": "raymond-james-stadium",
+      "display": "Raymond James Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tropicana-field",
+      "display": "Tropicana Field",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "midflorida-credit-union-amphitheatre",
+      "display": "MidFlorida Credit Union Amphitheatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ithink-financial-amphitheatre",
+      "display": "iTHINK Financial Amphitheatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "amerant-bank-arena",
+      "display": "Amerant Bank Arena",
+      "aliases": ["BB&T Center", "FLA Live Arena"],
+      "pop": 5
+    },
+    {
+      "id": "the-fillmore-miami-beach",
+      "display": "The Fillmore Miami Beach",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dailys-place",
+      "display": "Daily's Place",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vystar-veterans-memorial-arena",
+      "display": "VyStar Veterans Memorial Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hard-rock-live",
+      "display": "Hard Rock Live",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fedexfield",
+      "display": "FedExField",
+      "aliases": ["Northwest Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "nationals-park",
+      "display": "Nationals Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "9-30-club",
+      "display": "9:30 Club",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-anthem",
+      "display": "The Anthem",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kennedy-center",
+      "display": "Kennedy Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wolf-trap",
+      "display": "Wolf Trap",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "merriweather-post-pavilion",
+      "display": "Merriweather Post Pavilion",
+      "aliases": ["Merriweather"],
+      "pop": 5
+    },
+    {
+      "id": "jiffy-lube-live",
+      "display": "Jiffy Lube Live",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "constitution-hall",
+      "display": "Constitution Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "black-cat",
+      "display": "Black Cat",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cfg-bank-arena",
+      "display": "CFG Bank Arena",
+      "aliases": ["Royal Farms Arena"],
+      "pop": 5
+    },
+    {
+      "id": "m-and-t-bank-stadium",
+      "display": "M&T Bank Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "citizens-bank-park",
+      "display": "Citizens Bank Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mann-center",
+      "display": "Mann Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "union-transfer",
+      "display": "Union Transfer",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "electric-factory",
+      "display": "Electric Factory",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spectrum",
+      "display": "Spectrum",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tower-theater",
+      "display": "Tower Theater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "freedom-mortgage-pavilion",
+      "display": "Freedom Mortgage Pavilion",
+      "aliases": ["BB&T Pavilion"],
+      "pop": 5
+    },
+    {
+      "id": "hersheypark-stadium",
+      "display": "Hersheypark Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "giant-center",
+      "display": "Giant Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ppg-paints-arena",
+      "display": "PPG Paints Arena",
+      "aliases": ["Consol Energy Center"],
+      "pop": 5
+    },
+    {
+      "id": "heinz-field",
+      "display": "Heinz Field",
+      "aliases": ["Acrisure Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "stage-ae",
+      "display": "Stage AE",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "jones-beach-theater",
+      "display": "Jones Beach Theater",
+      "aliases": ["Jones Beach"],
+      "pop": 5
+    },
+    {
+      "id": "bethel-woods",
+      "display": "Bethel Woods",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "saratoga-performing-arts-center",
+      "display": "Saratoga Performing Arts Center",
+      "aliases": ["SPAC"],
+      "pop": 5
+    },
+    {
+      "id": "darien-lake",
+      "display": "Darien Lake",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "keybank-center",
+      "display": "KeyBank Center",
+      "aliases": ["First Niagara Center"],
+      "pop": 5
+    },
+    {
+      "id": "highmark-stadium",
+      "display": "Highmark Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mvp-arena",
+      "display": "MVP Arena",
+      "aliases": ["Times Union Center"],
+      "pop": 5
+    },
+    {
+      "id": "brooklyn-steel",
+      "display": "Brooklyn Steel",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "brooklyn-paramount",
+      "display": "Brooklyn Paramount",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kings-theatre",
+      "display": "Kings Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "music-hall-of-williamsburg",
+      "display": "Music Hall of Williamsburg",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "terminal-5",
+      "display": "Terminal 5",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mercury-lounge",
+      "display": "Mercury Lounge",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "arlenes-grocery",
+      "display": "Arlene's Grocery",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-bitter-end",
+      "display": "The Bitter End",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cafe-wha",
+      "display": "Cafe Wha?",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "joes-pub",
+      "display": "Joe's Pub",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "birdland",
+      "display": "Birdland",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cotton-club",
+      "display": "Cotton Club",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "studio-54",
+      "display": "Studio 54",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "maxs-kansas-city",
+      "display": "Max's Kansas City",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fillmore-east",
+      "display": "Fillmore East",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lincoln-center",
+      "display": "Lincoln Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "metropolitan-opera-house",
+      "display": "Metropolitan Opera House",
+      "aliases": ["Met Opera"],
+      "pop": 5
+    },
+    {
+      "id": "town-hall",
+      "display": "Town Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hulu-theater",
+      "display": "Hulu Theater",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "palladium-times-square",
+      "display": "Palladium Times Square",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rooftop-at-pier-17",
+      "display": "Rooftop at Pier 17",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "randalls-island",
+      "display": "Randall's Island",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stone-pony",
+      "display": "Stone Pony",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pnc-bank-arts-center",
+      "display": "PNC Bank Arts Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "boardwalk-hall",
+      "display": "Boardwalk Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "xfinity-theatre",
+      "display": "Xfinity Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mohegan-sun-arena",
+      "display": "Mohegan Sun Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "foxwoods",
+      "display": "Foxwoods",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "toads-place",
+      "display": "Toad's Place",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "house-of-blues-boston",
+      "display": "House of Blues Boston",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "paradise-rock-club",
+      "display": "Paradise Rock Club",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mgm-music-hall-at-fenway",
+      "display": "MGM Music Hall at Fenway",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "orpheum-boston",
+      "display": "Orpheum Boston",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "xfinity-center",
+      "display": "Xfinity Center",
+      "aliases": ["Great Woods"],
+      "pop": 5
+    },
+    {
+      "id": "leader-bank-pavilion",
+      "display": "Leader Bank Pavilion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-middle-east",
+      "display": "The Middle East",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dcu-center",
+      "display": "DCU Center",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "amica-mutual-pavilion",
+      "display": "Amica Mutual Pavilion",
+      "aliases": ["Dunkin' Donuts Center"],
+      "pop": 5
+    },
+    {
+      "id": "lupos",
+      "display": "Lupo's",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "budweiser-stage",
+      "display": "Budweiser Stage",
+      "aliases": ["Molson Amphitheatre", "RBC Amphitheatre"],
+      "pop": 5
+    },
+    {
+      "id": "danforth-music-hall",
+      "display": "Danforth Music Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "horseshoe-tavern",
+      "display": "Horseshoe Tavern",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rogers-stadium",
+      "display": "Rogers Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "canadian-tire-centre",
+      "display": "Canadian Tire Centre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "commodore-ballroom",
+      "display": "Commodore Ballroom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bc-place",
+      "display": "BC Place",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pacific-coliseum",
+      "display": "Pacific Coliseum",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rogers-place",
+      "display": "Rogers Place",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "commonwealth-stadium",
+      "display": "Commonwealth Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "scotiabank-saddledome",
+      "display": "Scotiabank Saddledome",
+      "aliases": ["Saddledome"],
+      "pop": 5
+    },
+    {
+      "id": "mcmahon-stadium",
+      "display": "McMahon Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "canada-life-centre",
+      "display": "Canada Life Centre",
+      "aliases": ["MTS Centre"],
+      "pop": 5
+    },
+    {
+      "id": "videotron-centre",
+      "display": "Videotron Centre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "plains-of-abraham",
+      "display": "Plains of Abraham",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "olympic-stadium-montreal",
+      "display": "Olympic Stadium Montreal",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "estadio-azteca",
+      "display": "Estadio Azteca",
+      "aliases": ["Azteca"],
+      "pop": 5
+    },
+    {
+      "id": "palacio-de-los-deportes",
+      "display": "Palacio de los Deportes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "auditorio-nacional",
+      "display": "Auditorio Nacional",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "arena-cdmx",
+      "display": "Arena CDMX",
+      "aliases": ["Arena Ciudad de México"],
+      "pop": 5
+    },
+    {
+      "id": "arena-monterrey",
+      "display": "Arena Monterrey",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "coliseo-de-puerto-rico",
+      "display": "Coliseo de Puerto Rico",
+      "aliases": ["El Choli"],
+      "pop": 5
+    },
+    {
+      "id": "river-plate-stadium",
+      "display": "River Plate Stadium",
+      "aliases": ["Monumental", "Estadio River Plate"],
+      "pop": 5
+    },
+    {
+      "id": "velez-sarsfield-stadium",
+      "display": "Vélez Sarsfield Stadium",
+      "aliases": ["Velez"],
+      "pop": 5
+    },
+    {
+      "id": "luna-park",
+      "display": "Luna Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "la-bombonera",
+      "display": "La Bombonera",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "movistar-arena",
+      "display": "Movistar Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "estadio-nacional",
+      "display": "Estadio Nacional",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "allianz-parque",
+      "display": "Allianz Parque",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "morumbi",
+      "display": "Morumbi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "engenhao",
+      "display": "Engenhão",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "el-campin",
+      "display": "El Campín",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "foro-italico",
+      "display": "Foro Italico",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stadio-olimpico",
+      "display": "Stadio Olimpico",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "verona-arena",
+      "display": "Verona Arena",
+      "aliases": ["Arena di Verona"],
+      "pop": 5
+    },
+    {
+      "id": "la-scala",
+      "display": "La Scala",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "unipol-forum",
+      "display": "Unipol Forum",
+      "aliases": ["Mediolanum Forum", "Assago Forum"],
+      "pop": 5
+    },
+    {
+      "id": "rcf-arena",
+      "display": "RCF Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pompeii",
+      "display": "Pompeii",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "palau-sant-jordi",
+      "display": "Palau Sant Jordi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "estadi-olimpic-lluis-companys",
+      "display": "Estadi Olímpic Lluís Companys",
+      "aliases": ["Olympic Stadium Barcelona"],
+      "pop": 5
+    },
+    {
+      "id": "wizink-center",
+      "display": "WiZink Center",
+      "aliases": ["Movistar Arena Madrid", "Palacio de Deportes"],
+      "pop": 5
+    },
+    {
+      "id": "vicente-calderon",
+      "display": "Vicente Calderón",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wanda-metropolitano",
+      "display": "Wanda Metropolitano",
+      "aliases": ["Metropolitano", "Riyadh Air Metropolitano"],
+      "pop": 5
+    },
+    {
+      "id": "altice-arena",
+      "display": "Altice Arena",
+      "aliases": ["MEO Arena"],
+      "pop": 5
+    },
+    {
+      "id": "estadio-da-luz",
+      "display": "Estádio da Luz",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "estadio-do-dragao",
+      "display": "Estádio do Dragão",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "le-zenith",
+      "display": "Le Zénith",
+      "aliases": ["Zénith Paris"],
+      "pop": 5
+    },
+    {
+      "id": "bataclan",
+      "display": "Bataclan",
+      "aliases": ["Le Bataclan"],
+      "pop": 5
+    },
+    {
+      "id": "moulin-rouge",
+      "display": "Moulin Rouge",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "la-defense-arena",
+      "display": "La Défense Arena",
+      "aliases": ["Paris La Défense Arena"],
+      "pop": 5
+    },
+    {
+      "id": "parc-des-princes",
+      "display": "Parc des Princes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stade-velodrome",
+      "display": "Stade Vélodrome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "groupama-stadium",
+      "display": "Groupama Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sportpaleis",
+      "display": "Sportpaleis",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ancienne-belgique",
+      "display": "Ancienne Belgique",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "king-baudouin-stadium",
+      "display": "King Baudouin Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "forest-national",
+      "display": "Forest National",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "de-kuip",
+      "display": "De Kuip",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rotterdam-ahoy",
+      "display": "Rotterdam Ahoy",
+      "aliases": ["Ahoy"],
+      "pop": 5
+    },
+    {
+      "id": "gelredome",
+      "display": "GelreDome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "melkweg",
+      "display": "Melkweg",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tivolivredenburg",
+      "display": "TivoliVredenburg",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "uber-arena",
+      "display": "Uber Arena",
+      "aliases": ["Mercedes-Benz Arena Berlin", "O2 World Berlin"],
+      "pop": 5
+    },
+    {
+      "id": "olympiastadion",
+      "display": "Olympiastadion",
+      "aliases": ["Olympiastadion Berlin"],
+      "pop": 5
+    },
+    {
+      "id": "waldbuhne",
+      "display": "Waldbühne",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "berghain",
+      "display": "Berghain",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "so36",
+      "display": "SO36",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tempodrom",
+      "display": "Tempodrom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lanxess-arena",
+      "display": "Lanxess Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "olympiahalle",
+      "display": "Olympiahalle",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "olympiastadion-munich",
+      "display": "Olympiastadion Munich",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "allianz-arena",
+      "display": "Allianz Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "barclays-arena-hamburg",
+      "display": "Barclays Arena Hamburg",
+      "aliases": ["Barclaycard Arena"],
+      "pop": 5
+    },
+    {
+      "id": "elbphilharmonie",
+      "display": "Elbphilharmonie",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "merkur-spiel-arena",
+      "display": "Merkur Spiel-Arena",
+      "aliases": ["Esprit Arena"],
+      "pop": 5
+    },
+    {
+      "id": "westfalenhalle",
+      "display": "Westfalenhalle",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "veltins-arena",
+      "display": "Veltins-Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "festhalle-frankfurt",
+      "display": "Festhalle Frankfurt",
+      "aliases": ["Festhalle"],
+      "pop": 5
+    },
+    {
+      "id": "hallenstadion",
+      "display": "Hallenstadion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "letzigrund",
+      "display": "Letzigrund",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wiener-stadthalle",
+      "display": "Wiener Stadthalle",
+      "aliases": ["Stadthalle"],
+      "pop": 5
+    },
+    {
+      "id": "ernst-happel-stadium",
+      "display": "Ernst Happel Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "musikverein",
+      "display": "Musikverein",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vienna-state-opera",
+      "display": "Vienna State Opera",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "o2-arena-prague",
+      "display": "O2 Arena Prague",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pge-narodowy",
+      "display": "PGE Narodowy",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tauron-arena",
+      "display": "Tauron Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "laszlo-papp-budapest-sports-arena",
+      "display": "László Papp Budapest Sports Arena",
+      "aliases": ["Papp Laszlo Arena"],
+      "pop": 5
+    },
+    {
+      "id": "royal-arena",
+      "display": "Royal Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "parken",
+      "display": "Parken",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "avicii-arena",
+      "display": "Avicii Arena",
+      "aliases": ["Ericsson Globe", "Globen"],
+      "pop": 5
+    },
+    {
+      "id": "friends-arena",
+      "display": "Friends Arena",
+      "aliases": ["Strawberry Arena"],
+      "pop": 5
+    },
+    {
+      "id": "tele2-arena",
+      "display": "Tele2 Arena",
+      "aliases": ["3Arena Stockholm"],
+      "pop": 5
+    },
+    {
+      "id": "ullevi",
+      "display": "Ullevi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "oslo-spektrum",
+      "display": "Oslo Spektrum",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "telenor-arena",
+      "display": "Telenor Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ullevaal-stadion",
+      "display": "Ullevaal Stadion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "helsinki-olympic-stadium",
+      "display": "Helsinki Olympic Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "odeon-of-herodes-atticus",
+      "display": "Odeon of Herodes Atticus",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "coca-cola-arena",
+      "display": "Coca-Cola Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "etihad-arena",
+      "display": "Etihad Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fnb-stadium",
+      "display": "FNB Stadium",
+      "aliases": ["Soccer City"],
+      "pop": 5
+    },
+    {
+      "id": "dhl-stadium",
+      "display": "DHL Stadium",
+      "aliases": ["Cape Town Stadium"],
+      "pop": 5
+    },
+    {
+      "id": "saitama-super-arena",
+      "display": "Saitama Super Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kyocera-dome",
+      "display": "Kyocera Dome",
+      "aliases": ["Osaka Dome"],
+      "pop": 5
+    },
+    {
+      "id": "yokohama-arena",
+      "display": "Yokohama Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "makuhari-messe",
+      "display": "Makuhari Messe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ajinomoto-stadium",
+      "display": "Ajinomoto Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kspo-dome",
+      "display": "KSPO Dome",
+      "aliases": ["Olympic Gymnastics Arena"],
+      "pop": 5
+    },
+    {
+      "id": "gocheok-sky-dome",
+      "display": "Gocheok Sky Dome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "seoul-olympic-stadium",
+      "display": "Seoul Olympic Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "singapore-national-stadium",
+      "display": "Singapore National Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "singapore-indoor-stadium",
+      "display": "Singapore Indoor Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "philippine-arena",
+      "display": "Philippine Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mall-of-asia-arena",
+      "display": "Mall of Asia Arena",
+      "aliases": ["MOA Arena"],
+      "pop": 5
+    },
+    {
+      "id": "smart-araneta-coliseum",
+      "display": "Smart Araneta Coliseum",
+      "aliases": ["Araneta"],
+      "pop": 5
+    },
+    {
+      "id": "rajamangala-stadium",
+      "display": "Rajamangala Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "impact-arena",
+      "display": "Impact Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "axiata-arena",
+      "display": "Axiata Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bukit-jalil-national-stadium",
+      "display": "Bukit Jalil National Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gelora-bung-karno",
+      "display": "Gelora Bung Karno",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "asiaworld-expo",
+      "display": "AsiaWorld-Expo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hong-kong-coliseum",
+      "display": "Hong Kong Coliseum",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kai-tak-stadium",
+      "display": "Kai Tak Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "taipei-dome",
+      "display": "Taipei Dome",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "taipei-arena",
+      "display": "Taipei Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dy-patil-stadium",
+      "display": "DY Patil Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wankhede-stadium",
+      "display": "Wankhede Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "enmore-theatre",
+      "display": "Enmore Theatre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hordern-pavilion",
+      "display": "Hordern Pavilion",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sydney-cricket-ground",
+      "display": "Sydney Cricket Ground",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "allianz-stadium",
+      "display": "Allianz Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "state-theatre-sydney",
+      "display": "State Theatre Sydney",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "brisbane-entertainment-centre",
+      "display": "Brisbane Entertainment Centre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "suncorp-stadium",
+      "display": "Suncorp Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-tivoli",
+      "display": "The Tivoli",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "riverstage",
+      "display": "Riverstage",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "margaret-court-arena",
+      "display": "Margaret Court Arena",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "aami-park",
+      "display": "AAMI Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sidney-myer-music-bowl",
+      "display": "Sidney Myer Music Bowl",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "festival-hall",
+      "display": "Festival Hall",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-forum-melbourne",
+      "display": "The Forum Melbourne",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hanging-rock",
+      "display": "Hanging Rock",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-corner-hotel",
+      "display": "The Corner Hotel",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "adelaide-entertainment-centre",
+      "display": "Adelaide Entertainment Centre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "adelaide-oval",
+      "display": "Adelaide Oval",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rac-arena",
+      "display": "RAC Arena",
+      "aliases": ["Perth Arena"],
+      "pop": 5
+    },
+    {
+      "id": "optus-stadium",
+      "display": "Optus Stadium",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spark-arena",
+      "display": "Spark Arena",
+      "aliases": ["Vector Arena"],
+      "pop": 5
+    },
+    {
+      "id": "eden-park",
+      "display": "Eden Park",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "western-springs",
+      "display": "Western Springs",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sky-stadium",
+      "display": "Sky Stadium",
+      "aliases": ["Westpac Stadium"],
+      "pop": 5
+    }
+  ]
+}

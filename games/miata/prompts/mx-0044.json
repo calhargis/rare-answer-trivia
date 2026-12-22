@@ -2,29 +2,54 @@
   "id": "mx-0044",
   "text": "Name a comfort, convenience or tech feature on a Miata",
   "tags": ["features", "all-gens"],
+  "loose": true,
+  "rejects": [
+    "heads up display",
+    "hud",
+    "head up display",
+    "sunroof",
+    "moonroof",
+    "power seats",
+    "massage seats",
+    "cooled seats",
+    "ventilated seats",
+    "wireless charging"
+  ],
   "answers": [
     {
       "id": "air-conditioning",
       "display": "Air conditioning",
-      "aliases": ["ac", "air con"],
+      "aliases": [
+        "ac",
+        "air con",
+        "aircon",
+        "cold air",
+        "air conditioner",
+        "cold ac"
+      ],
       "pop": 1
     },
     {
       "id": "cruise-control",
       "display": "Cruise control",
-      "aliases": ["cruise"],
+      "aliases": ["cruise", "adaptive cruise"],
       "pop": 1
     },
     {
       "id": "power-windows",
       "display": "Power windows",
-      "aliases": [],
+      "aliases": ["electric windows", "auto down window", "one touch windows"],
       "pop": 1
     },
     {
       "id": "cupholders",
       "display": "Cupholders",
-      "aliases": ["cup holders", "cupholder"],
+      "aliases": [
+        "cup holders",
+        "cupholder",
+        "drink holder",
+        "removable cup holders"
+      ],
       "pop": 1
     },
     {
@@ -36,20 +61,20 @@
     {
       "id": "power-mirrors",
       "display": "Power mirrors",
-      "aliases": [],
+      "aliases": ["electric mirrors"],
       "pop": 2
     },
     {
       "id": "power-steering",
       "display": "Power steering",
-      "aliases": [],
+      "aliases": ["electric power steering"],
       "pop": 2
     },
     {
       "id": "heated-seats",
       "display": "Heated seats",
-      "aliases": ["seat heaters"],
-      "pop": 2
+      "aliases": ["seat heaters", "seat warmers", "warm seats"],
+      "pop": 1
     },
     {
       "id": "leather-seats",
@@ -78,13 +103,20 @@
     {
       "id": "navigation",
       "display": "Navigation",
-      "aliases": ["nav", "gps", "sat nav"],
+      "aliases": ["nav", "gps", "sat nav", "navigation system", "maps"],
       "pop": 2
     },
     {
       "id": "backup-camera",
       "display": "Backup camera",
-      "aliases": ["rear camera", "reverse camera", "rearview camera"],
+      "aliases": [
+        "rear camera",
+        "reverse camera",
+        "rearview camera",
+        "back up camera",
+        "parking camera",
+        "camera"
+      ],
       "pop": 2
     },
     {
@@ -94,20 +126,39 @@
         "remote keyless entry",
         "key fob",
         "smart key",
-        "advanced keyless entry"
+        "advanced keyless entry",
+        "keyless",
+        "remote entry",
+        "remote unlock",
+        "remote key",
+        "key remote"
       ],
       "pop": 2
     },
     {
       "id": "push-button-start",
       "display": "Push-button start",
-      "aliases": ["push button start", "start button"],
+      "aliases": [
+        "push button start",
+        "start button",
+        "push start",
+        "keyless start",
+        "start stop button",
+        "push to start",
+        "keyless ignition"
+      ],
       "pop": 2
     },
     {
       "id": "bose-sound-system",
       "display": "Bose sound system",
-      "aliases": ["bose", "bose stereo"],
+      "aliases": [
+        "bose",
+        "bose stereo",
+        "premium sound",
+        "sound system",
+        "bose speakers"
+      ],
       "pop": 2
     },
     {
@@ -119,61 +170,92 @@
     {
       "id": "cassette-player",
       "display": "Cassette player",
-      "aliases": ["cassette", "tape deck"],
+      "aliases": ["cassette", "tape deck", "tape player"],
       "pop": 3
     },
     {
       "id": "satellite-radio",
       "display": "Satellite radio",
-      "aliases": ["siriusxm", "sirius", "xm radio"],
+      "aliases": ["siriusxm", "sirius", "xm radio", "xm", "sirius xm"],
       "pop": 3
     },
     {
       "id": "usb-ports",
       "display": "USB ports",
-      "aliases": ["usb"],
-      "pop": 3
+      "aliases": [
+        "usb",
+        "usb port",
+        "usb charger",
+        "phone charging",
+        "usb c",
+        "phone charger",
+        "usb charging"
+      ],
+      "pop": 2
     },
     {
       "id": "aux-input",
       "display": "Aux input",
-      "aliases": ["aux", "aux jack"],
+      "aliases": [
+        "aux",
+        "aux jack",
+        "aux cord",
+        "aux port",
+        "headphone jack",
+        "aux cable"
+      ],
       "pop": 3
     },
     {
       "id": "headrest-speakers",
       "display": "Headrest speakers",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["headrest speaker", "speakers in headrest"],
+      "pop": 2
     },
     {
       "id": "mazda-connect",
       "display": "Mazda Connect",
-      "aliases": ["infotainment"],
+      "aliases": ["infotainment", "infotainment system"],
       "pop": 3
     },
     {
       "id": "trip-computer",
       "display": "Trip computer",
-      "aliases": [],
+      "aliases": ["mpg readout", "fuel economy display"],
       "pop": 3
     },
     {
       "id": "steering-wheel-audio-controls",
       "display": "Steering wheel audio controls",
-      "aliases": ["steering wheel controls"],
+      "aliases": [
+        "steering wheel controls",
+        "steering wheel buttons",
+        "steering wheel volume"
+      ],
       "pop": 3
     },
     {
       "id": "blind-spot-monitoring",
       "display": "Blind spot monitoring",
-      "aliases": ["blind spot monitor", "bsm"],
+      "aliases": [
+        "blind spot monitor",
+        "bsm",
+        "blind spot",
+        "blind spot detection"
+      ],
       "pop": 3
     },
     {
       "id": "tire-pressure-monitoring",
       "display": "Tire pressure monitoring",
-      "aliases": ["tpms"],
+      "aliases": [
+        "tpms",
+        "tire pressure sensors",
+        "tire pressure sensor",
+        "tire pressure monitor",
+        "tire pressure monitor system",
+        "tire monitor"
+      ],
       "pop": 3
     },
     {
@@ -185,37 +267,58 @@
     {
       "id": "automatic-headlights",
       "display": "Automatic headlights",
-      "aliases": ["auto headlights"],
+      "aliases": ["auto headlights", "auto lights"],
       "pop": 3
     },
     {
       "id": "rain-sensing-wipers",
       "display": "Rain-sensing wipers",
-      "aliases": ["auto wipers", "rain sensing wipers"],
+      "aliases": [
+        "auto wipers",
+        "rain sensing wipers",
+        "automatic wipers",
+        "auto wiper"
+      ],
       "pop": 3
     },
     {
       "id": "wind-blocker",
       "display": "Wind blocker",
-      "aliases": ["wind deflector"],
+      "aliases": ["wind deflector", "windblocker", "wind screen", "windbreak"],
       "pop": 3
     },
     {
       "id": "power-retractable-hard-top",
       "display": "Power Retractable Hard Top",
-      "aliases": ["prht", "retractable hardtop", "power top"],
+      "aliases": [
+        "prht",
+        "retractable hardtop",
+        "power top",
+        "power roof",
+        "power hardtop",
+        "automatic roof",
+        "folding hardtop",
+        "retractable roof"
+      ],
       "pop": 3
     },
     {
       "id": "rear-window-defroster",
       "display": "Rear window defroster",
-      "aliases": ["rear defrost", "defroster"],
+      "aliases": [
+        "rear defrost",
+        "defroster",
+        "defrost",
+        "rear defogger",
+        "defogger",
+        "heated rear window"
+      ],
       "pop": 3
     },
     {
       "id": "remote-trunk-release",
       "display": "Remote trunk release",
-      "aliases": ["trunk release"],
+      "aliases": ["trunk release", "trunk button", "trunk opener"],
       "pop": 3
     },
     {
@@ -227,7 +330,7 @@
     {
       "id": "lane-departure-warning",
       "display": "Lane departure warning",
-      "aliases": ["ldws"],
+      "aliases": ["ldws", "lane assist", "lane departure", "lane keep assist"],
       "pop": 4
     },
     {
@@ -245,13 +348,27 @@
     {
       "id": "smart-city-brake-support",
       "display": "Smart City Brake Support",
-      "aliases": ["scbs", "automatic emergency braking"],
+      "aliases": [
+        "scbs",
+        "automatic emergency braking",
+        "automatic braking",
+        "auto braking",
+        "emergency braking",
+        "collision warning",
+        "forward collision warning",
+        "collision alert"
+      ],
       "pop": 4
     },
     {
       "id": "telescoping-steering-wheel",
       "display": "Telescoping steering wheel",
-      "aliases": ["telescoping wheel", "tilt and telescope"],
+      "aliases": [
+        "telescoping wheel",
+        "tilt and telescope",
+        "telescopic steering",
+        "adjustable steering wheel"
+      ],
       "pop": 4,
       "note": "ND from 2019"
     },
@@ -267,6 +384,599 @@
       "aliases": [],
       "pop": 4,
       "note": "NA"
+    },
+    {
+      "id": "radio",
+      "display": "Radio",
+      "aliases": ["stereo", "am fm radio", "head unit", "music"],
+      "pop": 2
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": ["speaker", "door speakers"],
+      "pop": 3
+    },
+    {
+      "id": "subwoofer",
+      "display": "Subwoofer",
+      "aliases": ["sub", "bass"],
+      "pop": 3
+    },
+    {
+      "id": "touchscreen",
+      "display": "Touchscreen",
+      "aliases": ["touch screen", "screen", "display"],
+      "pop": 2
+    },
+    {
+      "id": "commander-knob",
+      "display": "Commander knob",
+      "aliases": ["rotary knob", "control knob", "infotainment knob"],
+      "pop": 3
+    },
+    {
+      "id": "voice-control",
+      "display": "Voice control",
+      "aliases": ["voice commands", "voice command", "voice recognition"],
+      "pop": 3
+    },
+    {
+      "id": "hands-free-calling",
+      "display": "Hands-free calling",
+      "aliases": ["hands free phone", "phone calls", "microphone"],
+      "pop": 3
+    },
+    {
+      "id": "wireless-carplay",
+      "display": "Wireless CarPlay",
+      "aliases": ["wireless apple carplay"],
+      "pop": 3
+    },
+    {
+      "id": "hd-radio",
+      "display": "HD Radio",
+      "aliases": ["digital radio", "dab radio", "dab"],
+      "pop": 3
+    },
+    {
+      "id": "pandora",
+      "display": "Pandora",
+      "aliases": [
+        "aha",
+        "stitcher",
+        "streaming radio",
+        "Spotify",
+        "music streaming",
+        "streaming music",
+        "Apple Music"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "text-message-display",
+      "display": "Text message display",
+      "aliases": ["text messages", "sms"],
+      "pop": 4
+    },
+    {
+      "id": "mazda-connected-services",
+      "display": "Mazda Connected Services",
+      "aliases": [
+        "mazda app",
+        "mymazda app",
+        "phone app",
+        "connected services"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "remote-start",
+      "display": "Remote start",
+      "aliases": ["remote engine start"],
+      "pop": 3
+    },
+    {
+      "id": "alexa",
+      "display": "Alexa",
+      "aliases": ["amazon alexa"],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "heater",
+      "display": "Heater",
+      "aliases": ["heat", "heating", "hot air"],
+      "pop": 2
+    },
+    {
+      "id": "air-vents",
+      "display": "Air vents",
+      "aliases": ["vents", "eyeball vents", "face vents"],
+      "pop": 3
+    },
+    {
+      "id": "fan",
+      "display": "Fan",
+      "aliases": ["blower", "fan speed", "blower motor"],
+      "pop": 3
+    },
+    {
+      "id": "front-defroster",
+      "display": "Front defroster",
+      "aliases": ["windshield defroster", "front defrost"],
+      "pop": 3
+    },
+    {
+      "id": "air-recirculation",
+      "display": "Air recirculation",
+      "aliases": ["recirculation", "recirc"],
+      "pop": 3
+    },
+    {
+      "id": "cabin-air-filter",
+      "display": "Cabin air filter",
+      "aliases": ["pollen filter"],
+      "pop": 4
+    },
+    {
+      "id": "airbags",
+      "display": "Airbags",
+      "aliases": ["airbag", "side airbags"],
+      "pop": 2
+    },
+    {
+      "id": "seatbelts",
+      "display": "Seatbelts",
+      "aliases": ["seat belt", "seatbelt"],
+      "pop": 3
+    },
+    {
+      "id": "anti-lock-brakes",
+      "display": "Anti-lock brakes",
+      "aliases": ["abs", "abs brakes"],
+      "pop": 3
+    },
+    {
+      "id": "stability-control",
+      "display": "Stability control",
+      "aliases": [
+        "dsc",
+        "dynamic stability control",
+        "traction control",
+        "tcs"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "hill-start-assist",
+      "display": "Hill start assist",
+      "aliases": ["hill assist", "hill hold", "hill launch assist"],
+      "pop": 4
+    },
+    {
+      "id": "kinematic-posture-control",
+      "display": "Kinematic Posture Control",
+      "aliases": ["kpc"],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "dsc-track-mode",
+      "display": "DSC-Track mode",
+      "aliases": ["track mode", "dsc track"],
+      "pop": 4,
+      "note": "ND"
+    },
+    {
+      "id": "sport-mode",
+      "display": "Sport mode",
+      "aliases": ["drive selection", "sport switch", "drive mode"],
+      "pop": 3
+    },
+    {
+      "id": "i-stop",
+      "display": "i-Stop",
+      "aliases": ["auto start stop", "stop start", "start stop"],
+      "pop": 4
+    },
+    {
+      "id": "i-eloop",
+      "display": "i-ELOOP",
+      "aliases": ["eloop", "regenerative braking", "energy recovery"],
+      "pop": 4
+    },
+    {
+      "id": "soft-top",
+      "display": "Soft top",
+      "aliases": [
+        "convertible top",
+        "convertible roof",
+        "roof",
+        "folding roof"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "manual-top",
+      "display": "Manual top",
+      "aliases": ["one hand top", "one handed soft top", "easy fold roof"],
+      "pop": 3
+    },
+    {
+      "id": "glass-rear-window",
+      "display": "Glass rear window",
+      "aliases": ["glass window"],
+      "pop": 3
+    },
+    {
+      "id": "zip-down-rear-window",
+      "display": "Zip-down rear window",
+      "aliases": ["zippered window", "plastic window", "zip window"],
+      "pop": 4,
+      "note": "NA and early NB"
+    },
+    {
+      "id": "glove-box",
+      "display": "Glove box",
+      "aliases": ["glovebox", "locking glove box", "glove compartment"],
+      "pop": 3
+    },
+    {
+      "id": "center-console-storage",
+      "display": "Center console storage",
+      "aliases": ["center console", "console", "console bin", "storage bin"],
+      "pop": 3
+    },
+    {
+      "id": "armrest",
+      "display": "Armrest",
+      "aliases": ["center armrest", "arm rest"],
+      "pop": 3
+    },
+    {
+      "id": "rear-storage-bins",
+      "display": "Rear storage bins",
+      "aliases": [
+        "storage behind seats",
+        "rear storage",
+        "behind seat storage",
+        "storage compartment",
+        "cubbies"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "door-pockets",
+      "display": "Door pockets",
+      "aliases": ["door storage", "door bins"],
+      "pop": 3
+    },
+    {
+      "id": "seatback-pocket",
+      "display": "Seatback pocket",
+      "aliases": ["seat back pockets", "map pocket"],
+      "pop": 4
+    },
+    {
+      "id": "sun-visors",
+      "display": "Sun visors",
+      "aliases": ["visor", "sun visor", "sunvisor"],
+      "pop": 3
+    },
+    {
+      "id": "vanity-mirror",
+      "display": "Vanity mirror",
+      "aliases": ["visor mirror", "makeup mirror"],
+      "pop": 4
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["digital clock"],
+      "pop": 3
+    },
+    {
+      "id": "cigarette-lighter",
+      "display": "Cigarette lighter",
+      "aliases": ["lighter", "12v outlet", "power outlet", "12 volt socket"],
+      "pop": 3
+    },
+    {
+      "id": "ashtray",
+      "display": "Ashtray",
+      "aliases": ["ash tray"],
+      "pop": 3
+    },
+    {
+      "id": "dome-light",
+      "display": "Dome light",
+      "aliases": [
+        "interior light",
+        "map light",
+        "courtesy light",
+        "map lights",
+        "lights",
+        "cabin lights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "footwell-lights",
+      "display": "Footwell lights",
+      "aliases": ["ambient lighting", "interior lighting"],
+      "pop": 4
+    },
+    {
+      "id": "trunk-light",
+      "display": "Trunk light",
+      "aliases": ["cargo light"],
+      "pop": 4
+    },
+    {
+      "id": "adjustable-seats",
+      "display": "Adjustable seats",
+      "aliases": [
+        "seat adjuster",
+        "reclining seats",
+        "seat adjust",
+        "sliding seats",
+        "seat height adjustment",
+        "seats",
+        "comfy seats",
+        "comfortable seats"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lumbar-support",
+      "display": "Lumbar support",
+      "aliases": ["lumbar"],
+      "pop": 4
+    },
+    {
+      "id": "recaro-seats",
+      "display": "Recaro seats",
+      "aliases": ["recaros", "sport seats", "bucket seats"],
+      "pop": 3
+    },
+    {
+      "id": "headrests",
+      "display": "Headrests",
+      "aliases": ["headrest", "head rest"],
+      "pop": 4
+    },
+    {
+      "id": "heated-mirrors",
+      "display": "Heated mirrors",
+      "aliases": ["heated side mirrors", "mirror defroster"],
+      "pop": 4
+    },
+    {
+      "id": "side-mirrors",
+      "display": "Side mirrors",
+      "aliases": ["mirrors", "mirror"],
+      "pop": 3
+    },
+    {
+      "id": "rearview-mirror",
+      "display": "Rearview mirror",
+      "aliases": ["rear view mirror"],
+      "pop": 4
+    },
+    {
+      "id": "homelink",
+      "display": "HomeLink",
+      "aliases": ["garage door opener", "garage opener", "homelink mirror"],
+      "pop": 4
+    },
+    {
+      "id": "security-alarm",
+      "display": "Security alarm",
+      "aliases": [
+        "alarm",
+        "car alarm",
+        "anti theft",
+        "immobilizer",
+        "engine immobilizer",
+        "alarm system"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tilt-steering-wheel",
+      "display": "Tilt steering wheel",
+      "aliases": ["tilt steering", "tilt wheel"],
+      "pop": 4
+    },
+    {
+      "id": "heated-steering-wheel",
+      "display": "Heated steering wheel",
+      "aliases": ["warm steering wheel"],
+      "pop": 4
+    },
+    {
+      "id": "leather-steering-wheel",
+      "display": "Leather steering wheel",
+      "aliases": ["leather wrapped steering wheel"],
+      "pop": 3
+    },
+    {
+      "id": "led-headlights",
+      "display": "LED headlights",
+      "aliases": ["led lights", "leds"],
+      "pop": 3
+    },
+    {
+      "id": "hid-headlights",
+      "display": "HID headlights",
+      "aliases": ["xenon headlights", "xenons", "xenon", "hids"],
+      "pop": 4
+    },
+    {
+      "id": "pop-up-headlights",
+      "display": "Pop-up headlights",
+      "aliases": ["pop ups", "flip up headlights", "popups"],
+      "pop": 3,
+      "note": "NA"
+    },
+    {
+      "id": "fog-lights",
+      "display": "Fog lights",
+      "aliases": ["fogs", "fog lamps"],
+      "pop": 4
+    },
+    {
+      "id": "high-beam-control",
+      "display": "High beam control",
+      "aliases": ["auto high beams", "automatic high beams", "hbc"],
+      "pop": 4
+    },
+    {
+      "id": "intermittent-wipers",
+      "display": "Intermittent wipers",
+      "aliases": ["windshield wipers", "wipers", "variable wipers"],
+      "pop": 3
+    },
+    {
+      "id": "windshield-washers",
+      "display": "Windshield washers",
+      "aliases": ["washer fluid", "washer jets", "windshield washer"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-leveling",
+      "display": "Headlight leveling",
+      "aliases": ["headlight level adjuster"],
+      "pop": 4
+    },
+    {
+      "id": "daytime-running-lights",
+      "display": "Daytime running lights",
+      "aliases": ["drls", "drl", "running lights"],
+      "pop": 4
+    },
+    {
+      "id": "parking-sensors",
+      "display": "Parking sensors",
+      "aliases": ["park assist", "rear parking sensors"],
+      "pop": 4
+    },
+    {
+      "id": "driver-attention-alert",
+      "display": "Driver attention alert",
+      "aliases": ["attention alert", "drowsy driver alert"],
+      "pop": 4
+    },
+    {
+      "id": "rear-brake-support",
+      "display": "Rear brake support",
+      "aliases": ["reverse auto braking", "rear smart city brake support"],
+      "pop": 4
+    },
+    {
+      "id": "active-hood",
+      "display": "Active hood",
+      "aliases": ["active bonnet", "pop up hood"],
+      "pop": 4
+    },
+    {
+      "id": "color-multi-info-display",
+      "display": "Color multi-info display",
+      "aliases": [
+        "multi information display",
+        "tft gauge",
+        "digital gauge",
+        "digital display",
+        "digital dash",
+        "digital speedometer",
+        "digital gauges"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "outside-temperature-display",
+      "display": "Outside temperature display",
+      "aliases": ["outside temp", "thermometer"],
+      "pop": 4
+    },
+    {
+      "id": "tachometer",
+      "display": "Tachometer",
+      "aliases": ["gauges", "gauge cluster", "tach"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-door-release",
+      "display": "Fuel door release",
+      "aliases": ["gas door release", "fuel lid release"],
+      "pop": 4
+    },
+    {
+      "id": "paddle-shifters",
+      "display": "Paddle shifters",
+      "aliases": ["paddles"],
+      "pop": 4
+    },
+    {
+      "id": "automatic-transmission",
+      "display": "Automatic transmission",
+      "aliases": ["automatic"],
+      "pop": 4
+    },
+    {
+      "id": "sd-card-slot",
+      "display": "SD card slot",
+      "aliases": ["sd card", "navigation sd card"],
+      "pop": 4
+    },
+    {
+      "id": "mp3-player-input",
+      "display": "MP3 player input",
+      "aliases": ["mp3", "mp3 cd player", "ipod", "ipod adapter"],
+      "pop": 4
+    },
+    {
+      "id": "cd-changer",
+      "display": "CD changer",
+      "aliases": ["6 cd changer", "six disc changer", "6 disc changer"],
+      "pop": 4
+    },
+    {
+      "id": "dead-pedal",
+      "display": "Dead pedal",
+      "aliases": ["footrest", "foot rest"],
+      "pop": 4
+    },
+    {
+      "id": "floor-mats",
+      "display": "Floor mats",
+      "aliases": ["mats", "floor mat"],
+      "pop": 4
+    },
+    {
+      "id": "coming-home-lights",
+      "display": "Coming-home lights",
+      "aliases": ["follow me home lights", "leaving home light"],
+      "pop": 4
+    },
+    {
+      "id": "cargo-net",
+      "display": "Cargo net",
+      "aliases": ["trunk net"],
+      "pop": 4
+    },
+    {
+      "id": "trunk",
+      "display": "Trunk",
+      "aliases": ["trunk space", "boot", "luggage space"],
+      "pop": 4
+    },
+    {
+      "id": "manual-windows",
+      "display": "Manual windows",
+      "aliases": ["crank windows", "window cranks", "roll up windows"],
+      "pop": 4
     }
   ]
 }

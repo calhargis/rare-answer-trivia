@@ -253,6 +253,8 @@ and thin lists from the schedule from that date on; validator and scheduler both
 enforce it. Older prompts stay in the repo because past days used them. A prompt
 is "easy" when its mean pop is under 2.5 or it has 15 or more pop 1-2 answers:
 a mean alone punishes long lists. Reuse is 14 days until the pools grow.
+`"retired": true` keeps a prompt for the days that used it and never schedules it
+again; questions only experts could answer were retired after the rehearsals.
 
 ## 2026-12-22 — Rehearsals and daily triage
 

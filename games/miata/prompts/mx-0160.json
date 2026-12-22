@@ -1,36 +1,66 @@
 {
   "id": "mx-0160",
   "text": "Name a feeling people say they get from driving a Miata",
-  "tags": ["feelings", "driving"],
+  "tags": ["feelings-words", "feelings", "driving"],
+  "loose": true,
   "answers": [
     {
       "id": "joy",
       "display": "Joy",
-      "aliases": ["joyful", "joyous"],
+      "aliases": [
+        "joyful",
+        "joyous",
+        "pure joy",
+        "happy joy",
+        "joy of driving"
+      ],
       "pop": 1
     },
     {
       "id": "happiness",
       "display": "Happiness",
-      "aliases": ["happy"],
+      "aliases": ["happy", "happier", "cheerful", "cheerfulness", "cheer"],
       "pop": 1
     },
     {
       "id": "freedom",
       "display": "Freedom",
-      "aliases": ["free"],
+      "aliases": [
+        "free",
+        "feeling free",
+        "liberated",
+        "liberation",
+        "liberating",
+        "freeing"
+      ],
       "pop": 1
     },
     {
       "id": "fun",
       "display": "Fun",
-      "aliases": [],
+      "aliases": [
+        "having fun",
+        "funny",
+        "enjoyment",
+        "enjoy",
+        "enjoying",
+        "zoomies",
+        "zoom zoom"
+      ],
       "pop": 1
     },
     {
       "id": "smiles",
       "display": "Smiles",
-      "aliases": ["smile", "grin", "grinning", "Miata grin"],
+      "aliases": [
+        "smile",
+        "grin",
+        "grinning",
+        "Miata grin",
+        "smiling",
+        "ear to ear grin",
+        "big smile"
+      ],
       "pop": 1
     },
     {
@@ -42,55 +72,116 @@
     {
       "id": "thrill",
       "display": "Thrill",
-      "aliases": ["thrilled", "thrilling"],
+      "aliases": ["thrilled", "thrilling", "thrills", "joyride"],
       "pop": 2
     },
     {
       "id": "relaxation",
       "display": "Relaxation",
-      "aliases": ["relaxed", "relaxing"],
+      "aliases": [
+        "relaxed",
+        "relaxing",
+        "relax",
+        "chill",
+        "chilled",
+        "at ease",
+        "ease",
+        "laid back"
+      ],
       "pop": 2
     },
     {
       "id": "calm",
       "display": "Calm",
-      "aliases": ["calmness"],
+      "aliases": ["calmness", "serene", "serenity", "tranquil", "tranquility"],
       "pop": 2
     },
     {
       "id": "nostalgia",
       "display": "Nostalgia",
-      "aliases": ["nostalgic"],
+      "aliases": [
+        "nostalgic",
+        "memories",
+        "the good old days",
+        "childhood memories",
+        "reminiscing"
+      ],
       "pop": 2
     },
     {
       "id": "feeling-young",
       "display": "Feeling young",
-      "aliases": ["young again", "youthful", "younger"],
+      "aliases": [
+        "young again",
+        "youthful",
+        "younger",
+        "young",
+        "youth",
+        "like a kid",
+        "like a kid again",
+        "like a teenager",
+        "childlike",
+        "teenager again",
+        "feel young"
+      ],
       "pop": 2
     },
     {
       "id": "adrenaline",
       "display": "Adrenaline",
-      "aliases": ["adrenaline rush", "rush"],
+      "aliases": [
+        "adrenaline rush",
+        "rush",
+        "adrenalin",
+        "adrenaline high",
+        "pumped",
+        "amped"
+      ],
       "pop": 2
     },
     {
       "id": "connection",
       "display": "Connection",
-      "aliases": ["connected", "one with the car", "connected to the car"],
+      "aliases": [
+        "connected",
+        "one with the car",
+        "connected to the car",
+        "connectedness",
+        "one with the road",
+        "bonded",
+        "bond",
+        "oneness",
+        "connected to the road",
+        "in touch with the road"
+      ],
       "pop": 2
     },
     {
       "id": "carefree",
       "display": "Carefree",
-      "aliases": [],
+      "aliases": [
+        "worry free",
+        "no worries",
+        "no cares",
+        "care free",
+        "no stress",
+        "stress free",
+        "stress relief",
+        "destressed"
+      ],
       "pop": 2
     },
     {
       "id": "alive",
       "display": "Alive",
-      "aliases": ["feel alive", "feeling alive"],
+      "aliases": [
+        "feel alive",
+        "feeling alive",
+        "aliveness",
+        "life",
+        "being alive",
+        "energized by life"
+      ],
       "pop": 2
     },
     {
@@ -102,13 +193,13 @@
     {
       "id": "confidence",
       "display": "Confidence",
-      "aliases": ["confident"],
+      "aliases": ["confident", "self assured", "bold"],
       "pop": 3
     },
     {
       "id": "pride",
       "display": "Pride",
-      "aliases": ["proud"],
+      "aliases": ["proud", "prideful", "feeling proud"],
       "pop": 3
     },
     {
@@ -144,7 +235,17 @@
     {
       "id": "focus",
       "display": "Focus",
-      "aliases": ["focused", "flow"],
+      "aliases": [
+        "focused",
+        "flow",
+        "in the zone",
+        "concentration",
+        "the zone",
+        "locked in",
+        "present",
+        "mindfulness",
+        "in the moment"
+      ],
       "pop": 3
     },
     {
@@ -156,7 +257,12 @@
     {
       "id": "escape",
       "display": "Escape",
-      "aliases": ["escapism"],
+      "aliases": [
+        "escapism",
+        "getting away",
+        "getting away from it all",
+        "away from it all"
+      ],
       "pop": 3
     },
     {
@@ -174,13 +280,13 @@
     {
       "id": "satisfaction",
       "display": "Satisfaction",
-      "aliases": ["satisfied"],
+      "aliases": ["satisfied", "satisfying", "gratified", "gratification"],
       "pop": 3
     },
     {
       "id": "exposed",
       "display": "Exposed",
-      "aliases": ["vulnerable"],
+      "aliases": ["vulnerable", "open", "out in the open", "openness"],
       "pop": 3
     },
     {
@@ -192,14 +298,862 @@
     {
       "id": "wonder",
       "display": "Wonder",
-      "aliases": [],
+      "aliases": ["awe", "amazement", "amazed", "awestruck"],
       "pop": 4
     },
     {
       "id": "fear",
       "display": "Fear",
-      "aliases": ["scared", "nervous"],
+      "aliases": [
+        "scared",
+        "nervous",
+        "scary",
+        "terror",
+        "terrified",
+        "afraid",
+        "frightened"
+      ],
       "pop": 4
+    },
+    {
+      "id": "speed",
+      "display": "Speed",
+      "aliases": [
+        "fast",
+        "feeling fast",
+        "speedy",
+        "sense of speed",
+        "going fast",
+        "quick"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "love",
+      "display": "Love",
+      "aliases": ["loving", "in love", "loved", "passion", "passionate"],
+      "pop": 2
+    },
+    {
+      "id": "cool",
+      "display": "Cool",
+      "aliases": ["feeling cool", "coolness", "badass", "like a badass"],
+      "pop": 2
+    },
+    {
+      "id": "wind-in-your-hair",
+      "display": "Wind in your hair",
+      "aliases": [
+        "wind",
+        "breeze",
+        "breezy",
+        "wind in my hair",
+        "wind through your hair",
+        "fresh air"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "open-air",
+      "display": "Open air",
+      "aliases": [
+        "outdoors",
+        "one with nature",
+        "nature",
+        "sunshine",
+        "sun",
+        "sunny",
+        "warmth",
+        "warm"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "like-a-race-car-driver",
+      "display": "Like a race car driver",
+      "aliases": [
+        "race car driver",
+        "racing driver",
+        "race car",
+        "racer",
+        "racing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "energy",
+      "display": "Energy",
+      "aliases": ["energized", "energetic", "energised", "pep", "lively"],
+      "pop": 2
+    },
+    {
+      "id": "laughter",
+      "display": "Laughter",
+      "aliases": ["laughing", "giggles", "giggling", "giggly", "laugh"],
+      "pop": 3
+    },
+    {
+      "id": "go-kart-feeling",
+      "display": "Go-kart feeling",
+      "aliases": ["go kart", "go karting", "like a go kart", "gokart"],
+      "pop": 3
+    },
+    {
+      "id": "control",
+      "display": "Control",
+      "aliases": ["in control", "total control", "power over the car"],
+      "pop": 3
+    },
+    {
+      "id": "power",
+      "display": "Power",
+      "aliases": ["powerful", "strong", "strength"],
+      "pop": 3
+    },
+    {
+      "id": "adventure",
+      "display": "Adventure",
+      "aliases": [
+        "adventurous",
+        "adventuring",
+        "exploring",
+        "exploration",
+        "wanderlust"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "flying",
+      "display": "Flying",
+      "aliases": ["like flying", "floating", "flight", "weightless", "soaring"],
+      "pop": 3
+    },
+    {
+      "id": "light",
+      "display": "Light",
+      "aliases": [
+        "lightness",
+        "light on your feet",
+        "lighthearted",
+        "light hearted"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ecstasy",
+      "display": "Ecstasy",
+      "aliases": [
+        "ecstatic",
+        "elated",
+        "elation",
+        "over the moon",
+        "overjoyed"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "amusement",
+      "display": "Amusement",
+      "aliases": ["amused", "entertained", "entertainment", "entertaining"],
+      "pop": 3
+    },
+    {
+      "id": "sexy",
+      "display": "Sexy",
+      "aliases": ["hot", "attractive", "sexiness", "flirty"],
+      "pop": 3
+    },
+    {
+      "id": "mischief",
+      "display": "Mischief",
+      "aliases": [
+        "mischievous",
+        "naughty",
+        "cheeky",
+        "rebellious",
+        "rebel",
+        "rebellion"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "silly",
+      "display": "Silly",
+      "aliases": ["goofy", "silliness", "goofiness"],
+      "pop": 3
+    },
+    {
+      "id": "comfort",
+      "display": "Comfort",
+      "aliases": ["comfortable", "comfy", "cozy", "comforting", "cosy"],
+      "pop": 3
+    },
+    {
+      "id": "discomfort",
+      "display": "Discomfort",
+      "aliases": [
+        "uncomfortable",
+        "cramped",
+        "sore",
+        "back pain",
+        "sore back",
+        "claustrophobic",
+        "squished",
+        "achy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "small",
+      "display": "Small",
+      "aliases": [
+        "tiny",
+        "feeling small",
+        "little",
+        "low",
+        "low to the ground"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "anxiety",
+      "display": "Anxiety",
+      "aliases": [
+        "anxious",
+        "worried",
+        "worry",
+        "stress",
+        "stressed",
+        "nervousness"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cold",
+      "display": "Cold",
+      "aliases": ["freezing", "chilly"],
+      "pop": 3
+    },
+    {
+      "id": "sunburned",
+      "display": "Sunburned",
+      "aliases": ["sunburn", "hot and sweaty", "sweaty", "burnt"],
+      "pop": 3
+    },
+    {
+      "id": "anticipation",
+      "display": "Anticipation",
+      "aliases": ["eager", "eagerness", "can't wait", "looking forward"],
+      "pop": 3
+    },
+    {
+      "id": "refreshed",
+      "display": "Refreshed",
+      "aliases": [
+        "refreshing",
+        "refreshment",
+        "rejuvenated",
+        "rejuvenation",
+        "recharged",
+        "renewed"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "therapy",
+      "display": "Therapy",
+      "aliases": [
+        "therapeutic",
+        "healing",
+        "mental reset",
+        "clear head",
+        "clear mind",
+        "clearing your head",
+        "cathartic",
+        "catharsis"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "belonging",
+      "display": "Belonging",
+      "aliases": [
+        "community",
+        "camaraderie",
+        "part of a club",
+        "friendship",
+        "included",
+        "togetherness",
+        "family"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "romance",
+      "display": "Romance",
+      "aliases": ["romantic"],
+      "pop": 3
+    },
+    {
+      "id": "good-mood",
+      "display": "Good mood",
+      "aliases": [
+        "feel good",
+        "feeling good",
+        "good vibes",
+        "good",
+        "happy vibes",
+        "vibes",
+        "positive",
+        "positivity"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "agility",
+      "display": "Agility",
+      "aliases": ["agile", "nimble", "nimbleness", "balanced", "balance"],
+      "pop": 3
+    },
+    {
+      "id": "like-a-kid-in-a-candy-store",
+      "display": "Like a kid in a candy store",
+      "aliases": [
+        "kid in a candy store",
+        "kid on christmas",
+        "like christmas morning"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "amazing",
+      "display": "Amazing",
+      "aliases": [
+        "awesome",
+        "great",
+        "wonderful",
+        "fantastic",
+        "incredible",
+        "epic"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "special",
+      "display": "Special",
+      "aliases": ["unique", "different", "feeling special"],
+      "pop": 3
+    },
+    {
+      "id": "simple-pleasure",
+      "display": "Simple pleasure",
+      "aliases": ["simplicity", "pleasure", "simple", "pure", "purity"],
+      "pop": 3
+    },
+    {
+      "id": "gratitude",
+      "display": "Gratitude",
+      "aliases": [
+        "grateful",
+        "thankful",
+        "appreciation",
+        "lucky",
+        "blessed",
+        "fortunate"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "accomplishment",
+      "display": "Accomplishment",
+      "aliases": ["accomplished", "achievement", "success", "successful"],
+      "pop": 3
+    },
+    {
+      "id": "addiction",
+      "display": "Addiction",
+      "aliases": [
+        "addicted",
+        "addicting",
+        "addictive",
+        "hooked",
+        "wanting more",
+        "craving"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "engaged",
+      "display": "Engaged",
+      "aliases": ["engagement", "involved", "involvement", "engaging"],
+      "pop": 3
+    },
+    {
+      "id": "butterflies",
+      "display": "Butterflies",
+      "aliases": [
+        "butterflies in your stomach",
+        "stomach drop",
+        "tingles",
+        "goosebumps",
+        "chills"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "glee",
+      "display": "Glee",
+      "aliases": ["gleeful", "merriment", "mirth", "jolly", "merry"],
+      "pop": 4
+    },
+    {
+      "id": "jubilation",
+      "display": "Jubilation",
+      "aliases": ["jubilant", "triumphant", "triumph"],
+      "pop": 4
+    },
+    {
+      "id": "whimsy",
+      "display": "Whimsy",
+      "aliases": ["whimsical", "magic", "magical", "enchantment", "enchanted"],
+      "pop": 4
+    },
+    {
+      "id": "zest",
+      "display": "Zest",
+      "aliases": ["zesty", "vigor", "vitality", "vitalized"],
+      "pop": 4
+    },
+    {
+      "id": "spontaneity",
+      "display": "Spontaneity",
+      "aliases": ["spontaneous", "impulsive"],
+      "pop": 4
+    },
+    {
+      "id": "optimism",
+      "display": "Optimism",
+      "aliases": ["optimistic", "hope", "hopeful"],
+      "pop": 4
+    },
+    {
+      "id": "inspiration",
+      "display": "Inspiration",
+      "aliases": ["inspired", "inspiring", "creative", "creativity"],
+      "pop": 4
+    },
+    {
+      "id": "motivation",
+      "display": "Motivation",
+      "aliases": ["motivated", "determined", "determination"],
+      "pop": 4
+    },
+    {
+      "id": "curiosity",
+      "display": "Curiosity",
+      "aliases": ["curious"],
+      "pop": 4
+    },
+    {
+      "id": "surprise",
+      "display": "Surprise",
+      "aliases": ["surprised", "shocked", "shock"],
+      "pop": 4
+    },
+    {
+      "id": "independence",
+      "display": "Independence",
+      "aliases": ["independent", "solitude", "alone time", "me time", "alone"],
+      "pop": 4
+    },
+    {
+      "id": "invincible",
+      "display": "Invincible",
+      "aliases": ["invincibility", "unstoppable", "fearless", "fearlessness"],
+      "pop": 4
+    },
+    {
+      "id": "heroic",
+      "display": "Heroic",
+      "aliases": [
+        "like a hero",
+        "hero",
+        "like James Bond",
+        "James Bond",
+        "movie star",
+        "like a movie star"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "famous",
+      "display": "Famous",
+      "aliases": ["celebrity", "like a celebrity", "like a star"],
+      "pop": 4
+    },
+    {
+      "id": "rich",
+      "display": "Rich",
+      "aliases": [
+        "like a millionaire",
+        "luxury",
+        "luxurious",
+        "classy",
+        "fancy",
+        "sophisticated"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "invisible",
+      "display": "Invisible",
+      "aliases": ["invisibility", "unseen", "not seen", "overlooked"],
+      "pop": 4
+    },
+    {
+      "id": "vigilance",
+      "display": "Vigilance",
+      "aliases": [
+        "alert",
+        "alertness",
+        "aware",
+        "awareness",
+        "awake",
+        "wide awake"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "heightened-senses",
+      "display": "Heightened senses",
+      "aliases": ["senses", "sensory", "stimulated", "stimulation"],
+      "pop": 4
+    },
+    {
+      "id": "frustration",
+      "display": "Frustration",
+      "aliases": ["frustrated", "anger", "angry", "annoyed", "rage"],
+      "pop": 4
+    },
+    {
+      "id": "embarrassment",
+      "display": "Embarrassment",
+      "aliases": ["embarrassed", "silly looking", "self conscious"],
+      "pop": 4
+    },
+    {
+      "id": "regret",
+      "display": "Regret",
+      "aliases": ["sadness", "sad", "wanting to sell it"],
+      "pop": 4
+    },
+    {
+      "id": "impatience",
+      "display": "Impatience",
+      "aliases": ["impatient", "restless"],
+      "pop": 4
+    },
+    {
+      "id": "envy",
+      "display": "Envy",
+      "aliases": ["jealousy", "jealous", "envied", "envious"],
+      "pop": 4
+    },
+    {
+      "id": "humility",
+      "display": "Humility",
+      "aliases": ["humble", "humbled"],
+      "pop": 4
+    },
+    {
+      "id": "harmony",
+      "display": "Harmony",
+      "aliases": [
+        "harmonious",
+        "unity",
+        "in sync",
+        "synced",
+        "sync",
+        "rhythm",
+        "dancing",
+        "like dancing",
+        "dance"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "precision",
+      "display": "Precision",
+      "aliases": ["precise", "sharp", "sharpness"],
+      "pop": 4
+    },
+    {
+      "id": "responsiveness",
+      "display": "Responsiveness",
+      "aliases": [
+        "responsive",
+        "road feel",
+        "feedback",
+        "direct",
+        "feel the road",
+        "feeling the road"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "smoothness",
+      "display": "Smoothness",
+      "aliases": ["smooth", "flowing"],
+      "pop": 4
+    },
+    {
+      "id": "bumpy",
+      "display": "Bumpy",
+      "aliases": ["bouncy", "bounce", "rough", "jarring", "stiff"],
+      "pop": 4
+    },
+    {
+      "id": "daring",
+      "display": "Daring",
+      "aliases": [
+        "danger",
+        "dangerous",
+        "risky",
+        "brave",
+        "bravery",
+        "courage"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mastery",
+      "display": "Mastery",
+      "aliases": [
+        "skilled",
+        "skillful",
+        "competent",
+        "like a pro",
+        "like a good driver",
+        "better driver"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "challenge",
+      "display": "Challenge",
+      "aliases": ["challenged", "challenging"],
+      "pop": 4
+    },
+    {
+      "id": "fulfillment",
+      "display": "Fulfillment",
+      "aliases": [
+        "fulfilled",
+        "fulfilling",
+        "complete",
+        "completeness",
+        "wholeness",
+        "whole"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "timelessness",
+      "display": "Timelessness",
+      "aliases": ["timeless", "vintage", "retro", "like the 90s", "90s"],
+      "pop": 4
+    },
+    {
+      "id": "vacation-feeling",
+      "display": "Vacation feeling",
+      "aliases": [
+        "vacation",
+        "on vacation",
+        "holiday",
+        "on holiday",
+        "summer",
+        "summertime",
+        "beach vibes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cheap-thrill",
+      "display": "Cheap thrill",
+      "aliases": ["cheap thrills", "bang for your buck"],
+      "pop": 4
+    },
+    {
+      "id": "affection",
+      "display": "Affection",
+      "aliases": ["fondness", "fond", "tenderness"],
+      "pop": 4
+    },
+    {
+      "id": "attachment",
+      "display": "Attachment",
+      "aliases": ["attached", "loyalty", "loyal", "like a pet"],
+      "pop": 4
+    },
+    {
+      "id": "miata-wave",
+      "display": "Miata wave",
+      "aliases": ["waving", "the wave"],
+      "pop": 4
+    },
+    {
+      "id": "forgetting-your-problems",
+      "display": "Forgetting your problems",
+      "aliases": [
+        "forget your problems",
+        "forget everything",
+        "problems melt away",
+        "forgetting",
+        "unwinding",
+        "unwind"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wanting-to-keep-driving",
+      "display": "Wanting to keep driving",
+      "aliases": [
+        "never want to stop",
+        "don't want to stop",
+        "wanting to drive more",
+        "longing",
+        "keep driving"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tired",
+      "display": "Tired",
+      "aliases": ["tiredness", "exhaustion", "exhausted", "fatigue", "sleepy"],
+      "pop": 4
+    },
+    {
+      "id": "dizzy",
+      "display": "Dizzy",
+      "aliases": ["dizziness", "nausea", "nauseous", "car sick", "carsick"],
+      "pop": 4
+    },
+    {
+      "id": "loud",
+      "display": "Loud",
+      "aliases": ["noisy", "noise", "deaf"],
+      "pop": 4
+    },
+    {
+      "id": "trust",
+      "display": "Trust",
+      "aliases": [
+        "trusting",
+        "trustworthy",
+        "secure",
+        "safe",
+        "safety",
+        "security"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "unsafe",
+      "display": "Unsafe",
+      "aliases": [
+        "insecure",
+        "unsafe around trucks",
+        "danger from trucks",
+        "intimidated"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "respect",
+      "display": "Respect",
+      "aliases": ["admiration", "admired", "respected"],
+      "pop": 4
+    },
+    {
+      "id": "center-of-attention",
+      "display": "Center of attention",
+      "aliases": [
+        "attention",
+        "noticed",
+        "being noticed",
+        "looked at",
+        "show off",
+        "showing off"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "buzz",
+      "display": "Buzz",
+      "aliases": [
+        "buzzed",
+        "buzzing",
+        "high",
+        "natural high",
+        "dopamine",
+        "endorphins",
+        "dopamine hit"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "g-forces",
+      "display": "G-forces",
+      "aliases": [
+        "corners",
+        "cornering",
+        "g force",
+        "g forces",
+        "cornering joy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rawness",
+      "display": "Rawness",
+      "aliases": ["raw", "visceral", "analog", "primal", "wild", "wildness"],
+      "pop": 4
+    },
+    {
+      "id": "authenticity",
+      "display": "Authenticity",
+      "aliases": ["authentic", "real", "genuine", "honest"],
+      "pop": 4
+    },
+    {
+      "id": "sentimental",
+      "display": "Sentimental",
+      "aliases": ["emotional", "tearful", "moved", "touched", "emotion"],
+      "pop": 4
+    },
+    {
+      "id": "joie-de-vivre",
+      "display": "Joie de vivre",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kando",
+      "display": "Kando",
+      "aliases": ["kandou"],
+      "pop": 5
+    },
+    {
+      "id": "reverie",
+      "display": "Reverie",
+      "aliases": ["daydreaming", "dreamy", "dreaming", "dream", "like a dream"],
+      "pop": 5
+    },
+    {
+      "id": "whee",
+      "display": "Whee",
+      "aliases": ["woohoo", "yippee", "wheee", "woo", "yeehaw"],
+      "pop": 5
     }
   ]
 }

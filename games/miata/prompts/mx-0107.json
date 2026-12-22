@@ -2,53 +2,91 @@
   "id": "mx-0107",
   "text": "Name a reason a Miata won't start",
   "tags": ["problems", "no-start"],
+  "loose": true,
   "answers": [
     {
       "id": "dead-battery",
       "display": "Dead battery",
-      "aliases": ["flat battery", "battery"],
+      "aliases": [
+        "flat battery",
+        "battery",
+        "bad battery",
+        "weak battery",
+        "drained battery",
+        "low battery",
+        "old battery",
+        "battery died",
+        "no power",
+        "dead cell",
+        "dead battery cell",
+        "needs a jump",
+        "needs a jump start"
+      ],
       "pop": 1
     },
     {
       "id": "bad-starter",
       "display": "Bad starter",
-      "aliases": ["starter"],
+      "aliases": ["starter", "starter motor", "starter died", "dead starter"],
       "pop": 1
     },
     {
       "id": "out-of-gas",
       "display": "Out of gas",
-      "aliases": ["empty tank", "no fuel", "out of fuel"],
+      "aliases": [
+        "empty tank",
+        "no fuel",
+        "out of fuel",
+        "no gas",
+        "empty gas tank",
+        "forgot to fill up",
+        "no petrol",
+        "out of petrol",
+        "ran out of gas",
+        "low fuel",
+        "gas",
+        "fuel"
+      ],
       "pop": 1
     },
     {
       "id": "fuel-pump",
       "display": "Fuel pump",
-      "aliases": ["bad fuel pump"],
+      "aliases": [
+        "bad fuel pump",
+        "dead fuel pump",
+        "fuel pump failure",
+        "no fuel pressure"
+      ],
       "pop": 2
     },
     {
       "id": "ignition-switch",
       "display": "Ignition switch",
-      "aliases": [],
+      "aliases": ["ignition", "bad ignition"],
       "pop": 3
     },
     {
       "id": "immobilizer",
       "display": "Immobilizer",
-      "aliases": [],
+      "aliases": [
+        "immobiliser",
+        "security light",
+        "anti-theft system",
+        "car thinks it's being stolen"
+      ],
       "pop": 3
     },
     {
       "id": "blown-fuse",
       "display": "Blown fuse",
-      "aliases": ["fuse"],
+      "aliases": ["fuse", "bad fuse", "fuses", "main fuse"],
       "pop": 2
     },
     {
       "id": "efi-main-relay",
       "display": "EFI main relay",
-      "aliases": ["main relay"],
+      "aliases": ["main relay", "relay", "bad relay"],
       "pop": 4
     },
     {
@@ -60,140 +98,1187 @@
     {
       "id": "cam-angle-sensor",
       "display": "Cam angle sensor",
-      "aliases": ["CAS"],
+      "aliases": [
+        "CAS",
+        "cam sensor",
+        "camshaft sensor",
+        "camshaft position sensor",
+        "cam position sensor",
+        "cas unplugged",
+        "cas plug",
+        "unplugged cas",
+        "bad cas"
+      ],
       "pop": 4
     },
     {
       "id": "crank-position-sensor",
       "display": "Crank position sensor",
-      "aliases": ["crank sensor", "crankshaft position sensor"],
+      "aliases": [
+        "crank sensor",
+        "crankshaft position sensor",
+        "CKP sensor",
+        "crank angle sensor"
+      ],
       "pop": 3
     },
     {
       "id": "coil-pack",
       "display": "Coil pack",
-      "aliases": ["ignition coil", "coils"],
+      "aliases": ["ignition coil", "coils", "bad coil", "dead coil pack"],
       "pop": 3
     },
     {
       "id": "spark-plugs",
       "display": "Spark plugs",
-      "aliases": ["fouled plugs"],
+      "aliases": [
+        "fouled plugs",
+        "bad spark plugs",
+        "plugs",
+        "fouled spark plugs",
+        "worn spark plugs",
+        "wet plugs"
+      ],
       "pop": 2
     },
     {
       "id": "flooded-engine",
       "display": "Flooded engine",
-      "aliases": ["flooded"],
+      "aliases": [
+        "flooded",
+        "too much gas",
+        "flooded with fuel",
+        "engine is flooded"
+      ],
       "pop": 2
     },
     {
       "id": "broken-timing-belt",
       "display": "Broken timing belt",
-      "aliases": ["timing belt"],
+      "aliases": [
+        "timing belt",
+        "snapped timing belt",
+        "timing belt broke",
+        "timing belt snapped"
+      ],
       "pop": 2
     },
     {
       "id": "corroded-battery-terminals",
       "display": "Corroded battery terminals",
-      "aliases": ["battery terminals", "loose battery cable"],
+      "aliases": [
+        "battery terminals",
+        "dirty battery terminals",
+        "corroded terminals",
+        "battery corrosion",
+        "corrosion",
+        "terminals"
+      ],
       "pop": 2
     },
     {
       "id": "bad-ground",
       "display": "Bad ground",
-      "aliases": ["ground strap"],
+      "aliases": [
+        "ground strap",
+        "ground",
+        "bad earth",
+        "ground wire",
+        "grounding issue",
+        "loose ground"
+      ],
       "pop": 3
     },
     {
       "id": "clutch-switch",
       "display": "Clutch switch",
-      "aliases": ["clutch interlock switch", "clutch safety switch"],
+      "aliases": [
+        "clutch interlock switch",
+        "clutch safety switch",
+        "clutch pedal switch",
+        "clutch start switch",
+        "starter interlock"
+      ],
       "pop": 3
     },
     {
       "id": "clutch-not-pressed",
       "display": "Clutch not pressed",
-      "aliases": ["didn't press the clutch"],
-      "pop": 3
+      "aliases": [
+        "didn't press the clutch",
+        "forgot to push the clutch",
+        "clutch not in",
+        "not pushing in the clutch",
+        "clutch pedal",
+        "clutch",
+        "didn't push the clutch",
+        "clutch not pushed in",
+        "foot not on the clutch"
+      ],
+      "pop": 2
     },
     {
       "id": "neutral-safety-switch",
       "display": "Neutral safety switch",
-      "aliases": [],
+      "aliases": ["park neutral switch", "inhibitor switch"],
       "pop": 4,
       "note": "Automatics"
     },
     {
       "id": "dead-alternator",
       "display": "Dead alternator",
-      "aliases": ["alternator"],
+      "aliases": [
+        "alternator",
+        "bad alternator",
+        "alternator failure",
+        "battery not charging",
+        "alternator died",
+        "alternator went bad",
+        "broken alternator"
+      ],
       "pop": 2
     },
     {
       "id": "clogged-fuel-filter",
       "display": "Clogged fuel filter",
-      "aliases": ["fuel filter"],
+      "aliases": ["fuel filter", "dirty fuel filter"],
       "pop": 3
     },
     {
       "id": "ecu-failure",
       "display": "ECU failure",
-      "aliases": ["ECU", "computer", "engine computer"],
+      "aliases": [
+        "ECU",
+        "computer",
+        "engine computer",
+        "bad ECU",
+        "fried ECU",
+        "dead ECU",
+        "PCM",
+        "ECM"
+      ],
       "pop": 3
     },
     {
       "id": "key-fob-battery",
       "display": "Key fob battery",
-      "aliases": ["dead key fob"],
+      "aliases": [
+        "dead key fob",
+        "key fob",
+        "dead key battery",
+        "fob battery",
+        "key battery"
+      ],
       "pop": 4
     },
     {
       "id": "hydrolock",
       "display": "Hydrolock",
-      "aliases": ["hydrolocked"],
+      "aliases": [
+        "hydrolocked",
+        "water in the engine",
+        "engine full of water",
+        "drove through deep water"
+      ],
       "pop": 4
     },
     {
       "id": "low-compression",
       "display": "Low compression",
-      "aliases": [],
+      "aliases": ["no compression", "bad compression", "compression"],
       "pop": 4
     },
     {
       "id": "seized-engine",
       "display": "Seized engine",
-      "aliases": ["engine seized", "blown engine"],
+      "aliases": [
+        "engine seized",
+        "blown engine",
+        "locked up engine",
+        "engine locked up",
+        "dead engine",
+        "engine failure",
+        "bad engine",
+        "engine"
+      ],
       "pop": 3
     },
     {
       "id": "clogged-fuel-injectors",
       "display": "Clogged fuel injectors",
-      "aliases": ["fuel injectors", "injectors"],
+      "aliases": [
+        "fuel injectors",
+        "injectors",
+        "bad injectors",
+        "stuck injector"
+      ],
       "pop": 3
     },
     {
       "id": "bad-wiring",
       "display": "Bad wiring",
-      "aliases": ["wiring"],
+      "aliases": [
+        "wiring",
+        "electrical problem",
+        "electrical issue",
+        "electrical",
+        "broken wire",
+        "loose wire",
+        "wires",
+        "short circuit",
+        "wiring harness",
+        "shorted wire",
+        "electrical short",
+        "short",
+        "gremlins",
+        "lucas electrics"
+      ],
       "pop": 3
     },
     {
       "id": "rodent-damage",
       "display": "Rodent damage",
-      "aliases": ["mice chewed the wires"],
+      "aliases": [
+        "mice chewed the wires",
+        "mice",
+        "rats",
+        "rodents",
+        "squirrels",
+        "chewed wires",
+        "mouse nest",
+        "mice ate the wires",
+        "mice ate the wiring",
+        "chewed wiring"
+      ],
       "pop": 4
     },
     {
       "id": "fuel-pressure-regulator",
       "display": "Fuel pressure regulator",
-      "aliases": [],
+      "aliases": ["FPR", "regulator", "low fuel pressure", "fuel pressure"],
       "pop": 4
     },
     {
       "id": "igniter",
       "display": "Igniter",
-      "aliases": [],
+      "aliases": [
+        "ignitor",
+        "ignition module",
+        "ignition control module",
+        "ICM"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "no-spark",
+      "display": "No spark",
+      "aliases": ["spark", "no ignition spark"],
+      "pop": 2
+    },
+    {
+      "id": "too-cold",
+      "display": "Too cold",
+      "aliases": [
+        "cold weather",
+        "cold",
+        "freezing weather",
+        "winter",
+        "frozen",
+        "cold start",
+        "it's cold",
+        "snow",
+        "ice",
+        "freezing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wrong-key",
+      "display": "Wrong key",
+      "aliases": [
+        "bad key",
+        "broken key",
+        "key",
+        "wrong keys",
+        "key doesn't work",
+        "key broke"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lost-key",
+      "display": "Lost key",
+      "aliases": [
+        "lost keys",
+        "no key",
+        "can't find the key",
+        "forgot the keys",
+        "missing key"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "in-gear",
+      "display": "In gear",
+      "aliases": [
+        "car is in gear",
+        "not in neutral",
+        "left in gear",
+        "not in park",
+        "wrong gear"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "loose-battery-cable",
+      "display": "Loose battery cable",
+      "aliases": [
+        "battery cable",
+        "loose battery terminal",
+        "loose battery",
+        "loose connection",
+        "battery disconnected",
+        "battery not connected",
+        "bad connection",
+        "bad battery connection"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "left-the-lights-on",
+      "display": "Left the lights on",
+      "aliases": [
+        "lights left on",
+        "headlights left on",
+        "left headlights on",
+        "dome light left on",
+        "left the door open",
+        "door left open",
+        "door ajar",
+        "interior light left on",
+        "radio left on",
+        "left the radio on",
+        "left radio on",
+        "interior light on"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bad-gas",
+      "display": "Bad gas",
+      "aliases": [
+        "old gas",
+        "stale gas",
+        "stale fuel",
+        "old fuel",
+        "bad fuel",
+        "water in the gas",
+        "contaminated fuel",
+        "water in the fuel"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "blown-head-gasket",
+      "display": "Blown head gasket",
+      "aliases": ["head gasket"],
+      "pop": 2
+    },
+    {
+      "id": "it-sat-too-long",
+      "display": "It sat too long",
+      "aliases": [
+        "sitting too long",
+        "sat all winter",
+        "sitting",
+        "been sitting",
+        "storage",
+        "not driven",
+        "hasn't been driven",
+        "parked too long"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "rust",
+      "display": "Rust",
+      "aliases": ["rusted out", "corroded parts", "it rusted"],
+      "pop": 2
+    },
+    {
+      "id": "starter-solenoid",
+      "display": "Starter solenoid",
+      "aliases": ["solenoid", "bad solenoid"],
+      "pop": 2
+    },
+    {
+      "id": "kill-switch",
+      "display": "Kill switch",
+      "aliases": [
+        "kill switch is on",
+        "hidden kill switch",
+        "battery cutoff switch",
+        "battery disconnect switch"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "clogged-air-filter",
+      "display": "Clogged air filter",
+      "aliases": ["air filter", "dirty air filter", "blocked intake", "no air"],
+      "pop": 3
+    },
+    {
+      "id": "vacuum-leak",
+      "display": "Vacuum leak",
+      "aliases": ["vacuum hose", "air leak", "intake leak"],
+      "pop": 3
+    },
+    {
+      "id": "spark-plug-wires",
+      "display": "Spark plug wires",
+      "aliases": [
+        "plug wires",
+        "bad plug wires",
+        "HT leads",
+        "ignition leads",
+        "spark plug leads",
+        "spark plug cables"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-timing",
+      "display": "Bad timing",
+      "aliases": [
+        "timing",
+        "timing is off",
+        "jumped timing",
+        "ignition timing",
+        "timing off",
+        "timing issue",
+        "engine timing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "skipped-timing-belt-tooth",
+      "display": "Skipped timing belt tooth",
+      "aliases": [
+        "timing belt off a tooth",
+        "belt jumped a tooth",
+        "jumped a tooth",
+        "timing belt slipped"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mass-airflow-sensor",
+      "display": "Mass airflow sensor",
+      "aliases": [
+        "MAF",
+        "MAF sensor",
+        "mass air flow",
+        "air flow meter",
+        "AFM",
+        "airflow sensor",
+        "afm door",
+        "afm flap",
+        "air flow meter door"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coolant-temperature-sensor",
+      "display": "Coolant temperature sensor",
+      "aliases": [
+        "coolant temp sensor",
+        "CTS",
+        "temp sensor",
+        "temperature sensor",
+        "ECT sensor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-sensor",
+      "display": "Bad sensor",
+      "aliases": ["sensor", "sensors", "faulty sensor", "sensor failure"],
+      "pop": 3
+    },
+    {
+      "id": "throttle-body",
+      "display": "Throttle body",
+      "aliases": ["dirty throttle body", "throttle", "stuck throttle"],
+      "pop": 3
+    },
+    {
+      "id": "idle-air-control-valve",
+      "display": "Idle air control valve",
+      "aliases": [
+        "IACV",
+        "idle valve",
+        "ISC valve",
+        "idle control valve",
+        "IAC"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "steering-wheel-lock",
+      "display": "Steering wheel lock",
+      "aliases": [
+        "steering lock",
+        "locked steering wheel",
+        "steering column lock",
+        "wheel is locked"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ignition-lock-cylinder",
+      "display": "Ignition lock cylinder",
+      "aliases": [
+        "ignition cylinder",
+        "key won't turn",
+        "key stuck",
+        "lock cylinder",
+        "worn ignition cylinder",
+        "ignition barrel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fuel-line-leak",
+      "display": "Fuel line leak",
+      "aliases": [
+        "fuel leak",
+        "gas leak",
+        "leaking fuel line",
+        "fuel line",
+        "clogged fuel line"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-tune",
+      "display": "Bad tune",
+      "aliases": [
+        "tune",
+        "ECU tune",
+        "wrong tune",
+        "tuning",
+        "bad map",
+        "standalone tune"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "overheated-engine",
+      "display": "Overheated engine",
+      "aliases": ["overheated", "overheating", "engine overheated", "overheat"],
+      "pop": 3
+    },
+    {
+      "id": "no-oil",
+      "display": "No oil",
+      "aliases": [
+        "low oil",
+        "out of oil",
+        "oil",
+        "oil starvation",
+        "low oil pressure",
+        "no oil in the engine",
+        "no oil in engine"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "parasitic-drain",
+      "display": "Parasitic drain",
+      "aliases": [
+        "parasitic draw",
+        "battery drain",
+        "electrical drain",
+        "something draining the battery"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "thrown-rod",
+      "display": "Thrown rod",
+      "aliases": [
+        "threw a rod",
+        "spun bearing",
+        "rod knock",
+        "broken rod",
+        "spun rod bearing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bent-valves",
+      "display": "Bent valves",
+      "aliases": [
+        "bent valve",
+        "burnt valve",
+        "broken valve",
+        "bad valves",
+        "valves"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wrong-battery",
+      "display": "Wrong battery",
+      "aliases": ["wrong size battery", "battery too small", "cheap battery"],
+      "pop": 3
+    },
+    {
+      "id": "bad-fuel-pump-relay",
+      "display": "Bad fuel pump relay",
+      "aliases": ["pump relay"],
+      "pop": 3
+    },
+    {
+      "id": "starter-relay",
+      "display": "Starter relay",
+      "aliases": ["bad starter relay", "starter fuse"],
+      "pop": 3
+    },
+    {
+      "id": "aftermarket-alarm",
+      "display": "Aftermarket alarm",
+      "aliases": [
+        "alarm",
+        "car alarm",
+        "alarm system",
+        "alarm fault",
+        "security system",
+        "security"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "moisture-in-the-ignition",
+      "display": "Moisture in the ignition",
+      "aliases": [
+        "wet",
+        "rain",
+        "moisture",
+        "humidity",
+        "damp",
+        "got wet",
+        "wet ignition",
+        "damp ignition",
+        "water damage",
+        "water"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "loose-wire-on-the-starter",
+      "display": "Loose wire on the starter",
+      "aliases": [
+        "loose starter wire",
+        "starter wire",
+        "starter connection",
+        "starter cable",
+        "corroded starter wire"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bad-mechanic-work",
+      "display": "Bad mechanic work",
+      "aliases": [
+        "previous owner",
+        "bad mechanic",
+        "someone worked on it wrong",
+        "botched repair",
+        "DIY gone wrong",
+        "user error",
+        "driver error"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "aftermarket-stereo-wiring",
+      "display": "Aftermarket stereo wiring",
+      "aliases": [
+        "stereo",
+        "radio wiring",
+        "aftermarket radio",
+        "bad radio install",
+        "stereo draining the battery"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "low-battery-voltage",
+      "display": "Low battery voltage",
+      "aliases": [
+        "low voltage",
+        "not enough voltage",
+        "voltage",
+        "low cranking amps"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "blown-main-fuse",
+      "display": "Blown main fuse",
+      "aliases": [
+        "80 amp fuse",
+        "main fuse blown",
+        "fusible link",
+        "blown fusible link",
+        "fuse link"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stolen-parts",
+      "display": "Stolen parts",
+      "aliases": [
+        "stolen battery",
+        "someone stole the battery",
+        "someone stole parts",
+        "theft",
+        "vandalism"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "stretched-timing-chain",
+      "display": "Stretched timing chain",
+      "aliases": ["timing chain", "broken timing chain"],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "worn-piston-rings",
+      "display": "Worn piston rings",
+      "aliases": [
+        "piston rings",
+        "rings",
+        "bad rings",
+        "cracked piston",
+        "piston"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clogged-exhaust",
+      "display": "Clogged exhaust",
+      "aliases": [
+        "exhaust",
+        "blocked exhaust",
+        "clogged catalytic converter",
+        "catalytic converter",
+        "clogged cat",
+        "potato in the exhaust",
+        "blocked tailpipe"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oxygen-sensor",
+      "display": "Oxygen sensor",
+      "aliases": ["O2 sensor", "bad O2 sensor"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-position-sensor",
+      "display": "Throttle position sensor",
+      "aliases": ["TPS"],
+      "pop": 4
+    },
+    {
+      "id": "clogged-pcv-valve",
+      "display": "Clogged PCV valve",
+      "aliases": ["PCV valve", "PCV"],
+      "pop": 4
+    },
+    {
+      "id": "egr-valve",
+      "display": "EGR valve",
+      "aliases": ["EGR", "stuck EGR valve"],
+      "pop": 4
+    },
+    {
+      "id": "leaking-fuel-injectors",
+      "display": "Leaking fuel injectors",
+      "aliases": ["leaky injector", "leaking injector", "dripping injector"],
+      "pop": 4
+    },
+    {
+      "id": "wrong-spark-plug-gap",
+      "display": "Wrong spark plug gap",
+      "aliases": ["spark plug gap", "plug gap"],
+      "pop": 4
+    },
+    {
+      "id": "swapped-spark-plug-wires",
+      "display": "Swapped spark plug wires",
+      "aliases": [
+        "wrong firing order",
+        "plug wires in the wrong order",
+        "firing order",
+        "crossed plug wires"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "unplugged-connector",
+      "display": "Unplugged connector",
+      "aliases": [
+        "something unplugged",
+        "unplugged sensor",
+        "loose connector",
+        "loose plug",
+        "disconnected plug",
+        "connector"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "inertia-fuel-cutoff-switch",
+      "display": "Inertia fuel cutoff switch",
+      "aliases": [
+        "fuel cutoff switch",
+        "inertia switch",
+        "fuel cut off",
+        "fuel shutoff"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "broken-crankshaft",
+      "display": "Broken crankshaft",
+      "aliases": ["crankshaft", "snapped crank", "broken crank", "crank"],
+      "pop": 4
+    },
+    {
+      "id": "crank-keyway-damage",
+      "display": "Crank keyway damage",
+      "aliases": [
+        "crank pulley",
+        "short nose crank",
+        "damaged keyway",
+        "crank keyway",
+        "crank pulley wobble",
+        "woodruff key"
+      ],
+      "pop": 4,
+      "note": "Early 1.6 engines"
+    },
+    {
+      "id": "stripped-flywheel-teeth",
+      "display": "Stripped flywheel teeth",
+      "aliases": [
+        "flywheel",
+        "flywheel teeth",
+        "bad flywheel",
+        "ring gear",
+        "flexplate",
+        "stripped ring gear"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "clogged-fuel-tank-vent",
+      "display": "Clogged fuel tank vent",
+      "aliases": [
+        "gas tank vent",
+        "vapor lock",
+        "fuel tank vent",
+        "EVAP",
+        "charcoal canister",
+        "purge valve"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rusty-fuel-tank",
+      "display": "Rusty fuel tank",
+      "aliases": [
+        "rust in the gas tank",
+        "dirty fuel tank",
+        "sediment in the tank",
+        "dirt in the fuel",
+        "dirty fuel"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wrong-fuel",
+      "display": "Wrong fuel",
+      "aliases": [
+        "diesel",
+        "put diesel in it",
+        "diesel in the tank",
+        "wrong gas",
+        "sugar in the gas tank"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "frozen-fuel-line",
+      "display": "Frozen fuel line",
+      "aliases": ["frozen gas line", "ice in the fuel line"],
+      "pop": 4
+    },
+    {
+      "id": "bad-push-button-start",
+      "display": "Bad push-button start",
+      "aliases": [
+        "start button",
+        "push start",
+        "starter button",
+        "brake not pressed",
+        "brake pedal not pressed",
+        "start stop button"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "brake-light-switch",
+      "display": "Brake light switch",
+      "aliases": ["brake switch", "brake pedal switch"],
+      "pop": 4,
+      "note": "Keyless-start cars check that you press the pedal"
+    },
+    {
+      "id": "bad-voltage-regulator",
+      "display": "Bad voltage regulator",
+      "aliases": ["voltage regulator"],
+      "pop": 4
+    },
+    {
+      "id": "battery-clamp",
+      "display": "Battery clamp",
+      "aliases": ["terminal clamp", "loose battery clamp", "battery tie down"],
+      "pop": 4
+    },
+    {
+      "id": "blown-turbo",
+      "display": "Blown turbo",
+      "aliases": ["turbo", "turbo failure", "supercharger", "boost"],
+      "pop": 4
+    },
+    {
+      "id": "key-not-programmed",
+      "display": "Key not programmed",
+      "aliases": [
+        "unprogrammed key",
+        "new key not programmed",
+        "transponder key",
+        "key chip",
+        "chip key",
+        "transponder"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seized-accessory-belt",
+      "display": "Seized accessory belt",
+      "aliases": [
+        "belt",
+        "serpentine belt",
+        "drive belt",
+        "broken belt",
+        "accessory belt",
+        "fan belt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "seized-ac-compressor",
+      "display": "Seized AC compressor",
+      "aliases": ["AC compressor", "locked AC compressor"],
+      "pop": 4
+    },
+    {
+      "id": "dash-cam-battery-drain",
+      "display": "Dash cam battery drain",
+      "aliases": ["dash cam", "dashcam"],
+      "pop": 4
+    },
+    {
+      "id": "trickle-charger-unplugged",
+      "display": "Trickle charger unplugged",
+      "aliases": [
+        "battery tender unplugged",
+        "forgot the battery tender",
+        "no battery tender",
+        "battery tender"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trunk-light-stuck-on",
+      "display": "Trunk light stuck on",
+      "aliases": ["trunk light", "boot light"],
+      "pop": 4
+    },
+    {
+      "id": "stuck-pop-up-headlight-motor",
+      "display": "Stuck pop-up headlight motor",
+      "aliases": [
+        "headlight motor draining battery",
+        "headlights stuck up",
+        "headlight motor",
+        "headlights",
+        "pop up headlights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "engine-swap-gone-wrong",
+      "display": "Engine swap gone wrong",
+      "aliases": [
+        "engine swap",
+        "unfinished engine swap",
+        "LS swap",
+        "project car"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "no-engine",
+      "display": "No engine",
+      "aliases": [
+        "engine is missing",
+        "engine is out",
+        "engine removed",
+        "no motor",
+        "missing engine"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "incorrect-oil",
+      "display": "Incorrect oil",
+      "aliases": ["wrong oil", "thick oil", "oil too thick"],
+      "pop": 4
+    },
+    {
+      "id": "wiped-camshaft",
+      "display": "Wiped camshaft",
+      "aliases": ["camshaft", "broken camshaft", "cam"],
+      "pop": 4
+    },
+    {
+      "id": "bad-fuel-sender",
+      "display": "Bad fuel sender",
+      "aliases": [
+        "fuel gauge",
+        "broken fuel gauge",
+        "fuel gauge lied",
+        "gas gauge"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bad-diode",
+      "display": "Bad diode",
+      "aliases": ["diode", "alternator diode"],
+      "pop": 5
+    },
+    {
+      "id": "burnt-ecu-capacitor",
+      "display": "Burnt ECU capacitor",
+      "aliases": ["leaking capacitor", "capacitor", "ECU capacitor"],
+      "pop": 5
+    },
+    {
+      "id": "clogged-injector-screen",
+      "display": "Clogged injector screen",
+      "aliases": [
+        "fuel sock",
+        "fuel pump sock",
+        "clogged fuel sock",
+        "fuel strainer"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "fuel-pump-wiring",
+      "display": "Fuel pump wiring",
+      "aliases": ["melted fuel pump connector", "fuel pump connector"],
+      "pop": 5
+    },
+    {
+      "id": "high-altitude",
+      "display": "High altitude",
+      "aliases": ["altitude"],
+      "pop": 5
+    },
+    {
+      "id": "hot-soak",
+      "display": "Hot soak",
+      "aliases": ["heat soak", "too hot", "hot weather", "heat"],
+      "pop": 5
+    },
+    {
+      "id": "neglect",
+      "display": "Neglect",
+      "aliases": [
+        "poor maintenance",
+        "bad maintenance",
+        "lack of maintenance",
+        "no maintenance",
+        "old age",
+        "old",
+        "car is old",
+        "it's old",
+        "it's a Miata",
+        "too many miles",
+        "high mileage",
+        "abandoned"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "transmission-problem",
+      "display": "Transmission problem",
+      "aliases": [
+        "transmission",
+        "broken transmission",
+        "bad transmission",
+        "gearbox",
+        "broken clutch",
+        "bad clutch",
+        "worn clutch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-in-the-spark-plug-wells",
+      "display": "Oil in the spark plug wells",
+      "aliases": [
+        "oil in plug wells",
+        "leaking valve cover gasket",
+        "valve cover gasket",
+        "valve cover leak",
+        "oil on the plugs"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bad-luck",
+      "display": "Bad luck",
+      "aliases": [
+        "curse",
+        "cursed",
+        "bad day",
+        "it hates you",
+        "its mad at you",
+        "karma",
+        "mercury retrograde",
+        "murphys law"
+      ],
       "pop": 4
     }
   ]

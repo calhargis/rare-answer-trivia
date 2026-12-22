@@ -1,156 +1,293 @@
 {
   "id": "mx-0092",
   "text": "Name a car audio brand",
-  "tags": ["audio", "brands"],
+  "tags": ["brands-a", "audio", "brands"],
   "answers": [
     {
       "id": "pioneer",
       "display": "Pioneer",
-      "aliases": [],
+      "aliases": [
+        "Pioneer stereo",
+        "DEH",
+        "Pioneer speakers",
+        "Pioneer subs",
+        "Pioneer radio"
+      ],
       "pop": 1
     },
     {
       "id": "kenwood",
       "display": "Kenwood",
-      "aliases": [],
+      "aliases": [
+        "Kenwood Excelon",
+        "Excelon",
+        "Kenwood speakers",
+        "Kenwood stereo",
+        "Kenwood subs",
+        "Kenwood radio"
+      ],
       "pop": 1
     },
     {
       "id": "alpine",
       "display": "Alpine",
-      "aliases": [],
+      "aliases": [
+        "Alpine Type R",
+        "Type R",
+        "Alpine speakers",
+        "Alpine stereo",
+        "Alpine subs",
+        "Alpine radio"
+      ],
       "pop": 1
     },
     {
       "id": "sony",
       "display": "Sony",
-      "aliases": [],
+      "aliases": [
+        "Sony Xplod",
+        "Xplod",
+        "Sony speakers",
+        "Sony stereo",
+        "Sony subs",
+        "Sony radio",
+        "soni"
+      ],
       "pop": 1
     },
     {
       "id": "bose",
       "display": "Bose",
-      "aliases": [],
+      "aliases": ["Bose speakers", "Bose stereo", "Bose subs", "Bose radio"],
       "pop": 1
     },
     {
       "id": "jvc",
       "display": "JVC",
-      "aliases": [],
+      "aliases": ["JVC speakers", "JVC stereo", "JVC subs", "JVC radio"],
       "pop": 2
     },
     {
       "id": "jl-audio",
       "display": "JL Audio",
-      "aliases": ["JL"],
+      "aliases": [
+        "JL",
+        "JL Audio subs",
+        "JL Audio speakers",
+        "JL Audio stereo",
+        "JL Audio radio"
+      ],
       "pop": 2
     },
     {
       "id": "rockford-fosgate",
       "display": "Rockford Fosgate",
-      "aliases": ["Rockford"],
+      "aliases": [
+        "Rockford",
+        "Fosgate",
+        "RF",
+        "Punch",
+        "Rockford Fosgate speakers",
+        "Rockford Fosgate stereo",
+        "Rockford Fosgate subs",
+        "Rockford Fosgate radio"
+      ],
       "pop": 2
     },
     {
       "id": "kicker",
       "display": "Kicker",
-      "aliases": [],
+      "aliases": [
+        "Kicker CompR",
+        "CompR",
+        "Kicker speakers",
+        "Kicker stereo",
+        "Kicker subs",
+        "Kicker radio"
+      ],
       "pop": 2
     },
     {
       "id": "clarion",
       "display": "Clarion",
-      "aliases": [],
+      "aliases": [
+        "Clarion speakers",
+        "Clarion stereo",
+        "Clarion subs",
+        "Clarion radio"
+      ],
       "pop": 2
     },
     {
       "id": "infinity",
       "display": "Infinity",
-      "aliases": [],
+      "aliases": [
+        "Infinity speakers",
+        "Infinity stereo",
+        "Infinity subs",
+        "Infinity radio"
+      ],
       "pop": 2
     },
     {
       "id": "polk",
       "display": "Polk",
-      "aliases": ["Polk Audio"],
+      "aliases": [
+        "Polk Audio",
+        "Polk speakers",
+        "Polk stereo",
+        "Polk subs",
+        "Polk radio"
+      ],
       "pop": 2
     },
     {
       "id": "boss",
       "display": "Boss",
-      "aliases": ["Boss Audio"],
+      "aliases": [
+        "Boss Audio",
+        "Boss Audio Systems",
+        "Boss speakers",
+        "Boss stereo",
+        "Boss subs",
+        "Boss radio"
+      ],
       "pop": 2
     },
     {
       "id": "focal",
       "display": "Focal",
-      "aliases": [],
+      "aliases": [
+        "Focal Utopia",
+        "Focal speakers",
+        "Focal stereo",
+        "Focal subs",
+        "Focal radio"
+      ],
       "pop": 2
     },
     {
       "id": "pyle",
       "display": "Pyle",
-      "aliases": [],
+      "aliases": [
+        "Pyle Audio",
+        "Pyle speakers",
+        "Pyle stereo",
+        "Pyle subs",
+        "Pyle radio"
+      ],
       "pop": 2
     },
     {
       "id": "dual",
       "display": "Dual",
-      "aliases": [],
+      "aliases": ["Dual speakers", "Dual stereo", "Dual subs", "Dual radio"],
       "pop": 2
     },
     {
       "id": "blaupunkt",
       "display": "Blaupunkt",
-      "aliases": [],
+      "aliases": [
+        "Blaupunkt speakers",
+        "Blaupunkt stereo",
+        "Blaupunkt subs",
+        "Blaupunkt radio"
+      ],
       "pop": 2
     },
     {
       "id": "hertz",
       "display": "Hertz",
-      "aliases": [],
+      "aliases": [
+        "Hertz Audio",
+        "Hertz speakers",
+        "Hertz stereo",
+        "Hertz subs",
+        "Hertz radio"
+      ],
       "pop": 3
     },
     {
       "id": "harman-kardon",
       "display": "Harman Kardon",
-      "aliases": [],
+      "aliases": [
+        "Harman",
+        "Harmon Kardon",
+        "Harman Kardon speakers",
+        "Harman Kardon stereo",
+        "Harman Kardon subs",
+        "Harman Kardon radio"
+      ],
       "pop": 2
     },
     {
       "id": "mb-quart",
       "display": "MB Quart",
-      "aliases": [],
+      "aliases": [
+        "MB Quart speakers",
+        "MB Quart stereo",
+        "MB Quart subs",
+        "MB Quart radio"
+      ],
       "pop": 3
     },
     {
       "id": "memphis",
       "display": "Memphis",
-      "aliases": ["Memphis Audio"],
+      "aliases": [
+        "Memphis Audio",
+        "Memphis speakers",
+        "Memphis stereo",
+        "Memphis subs",
+        "Memphis radio"
+      ],
       "pop": 3
     },
     {
       "id": "rockville",
       "display": "Rockville",
-      "aliases": [],
+      "aliases": [
+        "Rockville speakers",
+        "Rockville stereo",
+        "Rockville subs",
+        "Rockville radio"
+      ],
       "pop": 3
     },
     {
       "id": "skar",
       "display": "Skar",
-      "aliases": ["Skar Audio"],
+      "aliases": [
+        "Skar Audio",
+        "Skar speakers",
+        "Skar stereo",
+        "Skar subs",
+        "Skar radio"
+      ],
       "pop": 3
     },
     {
       "id": "orion",
       "display": "Orion",
-      "aliases": [],
+      "aliases": [
+        "Orion Audio",
+        "Orion speakers",
+        "Orion stereo",
+        "Orion subs",
+        "Orion radio"
+      ],
       "pop": 3
     },
     {
       "id": "panasonic",
       "display": "Panasonic",
-      "aliases": [],
+      "aliases": [
+        "Technics",
+        "Panasonic speakers",
+        "Panasonic stereo",
+        "Panasonic subs",
+        "Panasonic radio"
+      ],
       "pop": 2
     },
     {
@@ -174,7 +311,7 @@
     {
       "id": "retrosound",
       "display": "Retrosound",
-      "aliases": ["Retro Sound"],
+      "aliases": ["Retro Sound", "RetroSound USA"],
       "pop": 4
     },
     {
@@ -188,6 +325,948 @@
       "display": "Planet Audio",
       "aliases": [],
       "pop": 4
+    },
+    {
+      "id": "jbl",
+      "display": "JBL",
+      "aliases": [
+        "JBL speakers",
+        "jbl audio",
+        "JBL stereo",
+        "JBL subs",
+        "JBL radio"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "lg",
+      "display": "LG",
+      "aliases": ["LG speakers", "LG stereo", "LG subs", "LG radio"],
+      "pop": 2
+    },
+    {
+      "id": "beats",
+      "display": "Beats",
+      "aliases": [
+        "Beats by Dre",
+        "Beats Audio",
+        "Beats speakers",
+        "Beats stereo",
+        "Beats subs",
+        "Beats radio"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "bang-and-olufsen",
+      "display": "Bang & Olufsen",
+      "aliases": [
+        "B&O",
+        "Bang & Olufsen speakers",
+        "Bang & Olufsen stereo",
+        "Bang & Olufsen subs",
+        "Bang & Olufsen radio"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "klipsch",
+      "display": "Klipsch",
+      "aliases": [
+        "Klipsch speakers",
+        "Klipsch stereo",
+        "Klipsch subs",
+        "Klipsch radio"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "philips",
+      "display": "Philips",
+      "aliases": [
+        "Philips speakers",
+        "Philips stereo",
+        "Philips subs",
+        "Philips radio"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cerwin-vega",
+      "display": "Cerwin-Vega",
+      "aliases": [
+        "Cerwin",
+        "Cerwin-Vega speakers",
+        "Cerwin-Vega stereo",
+        "Cerwin-Vega subs",
+        "Cerwin-Vega radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mtx",
+      "display": "MTX",
+      "aliases": [
+        "MTX Audio",
+        "Thunder",
+        "MTX speakers",
+        "MTX stereo",
+        "MTX subs",
+        "MTX radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "ds18",
+      "display": "DS18",
+      "aliases": ["DS18 speakers", "DS18 stereo", "DS18 subs", "DS18 radio"],
+      "pop": 3
+    },
+    {
+      "id": "atoto",
+      "display": "Atoto",
+      "aliases": [
+        "Atoto speakers",
+        "Atoto stereo",
+        "Atoto subs",
+        "Atoto radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "joying",
+      "display": "Joying",
+      "aliases": [
+        "Joying speakers",
+        "Joying stereo",
+        "Joying subs",
+        "Joying radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "eonon",
+      "display": "Eonon",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "seicane",
+      "display": "Seicane",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dasaita",
+      "display": "Dasaita",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "teyes",
+      "display": "Teyes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "crutchfield",
+      "display": "Crutchfield",
+      "aliases": [
+        "Crutchfield speakers",
+        "Crutchfield stereo",
+        "Crutchfield subs",
+        "Crutchfield radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "insignia",
+      "display": "Insignia",
+      "aliases": ["Best Buy"],
+      "pop": 4
+    },
+    {
+      "id": "metra",
+      "display": "Metra",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "scosche",
+      "display": "Scosche",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "soundstream",
+      "display": "Soundstream",
+      "aliases": [
+        "Soundstream speakers",
+        "Soundstream stereo",
+        "Soundstream subs",
+        "Soundstream radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "nakamichi",
+      "display": "Nakamichi",
+      "aliases": [
+        "Nakamichi speakers",
+        "Nakamichi stereo",
+        "Nakamichi subs",
+        "Nakamichi radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mark-levinson",
+      "display": "Mark Levinson",
+      "aliases": [
+        "Levinson",
+        "Mark Levinson speakers",
+        "Mark Levinson stereo",
+        "Mark Levinson subs",
+        "Mark Levinson radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "burmester",
+      "display": "Burmester",
+      "aliases": [
+        "Burmester speakers",
+        "Burmester stereo",
+        "Burmester subs",
+        "Burmester radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bowers-and-wilkins",
+      "display": "Bowers & Wilkins",
+      "aliases": [
+        "B&W",
+        "Bowers & Wilkins speakers",
+        "Bowers & Wilkins stereo",
+        "Bowers & Wilkins subs",
+        "Bowers & Wilkins radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "kef",
+      "display": "KEF",
+      "aliases": ["KEF speakers", "KEF stereo", "KEF subs", "KEF radio"],
+      "pop": 3
+    },
+    {
+      "id": "meridian",
+      "display": "Meridian",
+      "aliases": [
+        "Meridian speakers",
+        "Meridian stereo",
+        "Meridian subs",
+        "Meridian radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "naim",
+      "display": "Naim",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "eclipse",
+      "display": "Eclipse",
+      "aliases": [
+        "Eclipse speakers",
+        "Eclipse stereo",
+        "Eclipse subs",
+        "Eclipse radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "fujitsu-ten",
+      "display": "Fujitsu Ten",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "audiocontrol",
+      "display": "AudioControl",
+      "aliases": [
+        "AudioControl speakers",
+        "AudioControl stereo",
+        "AudioControl subs",
+        "AudioControl radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "american-bass",
+      "display": "American Bass",
+      "aliases": [
+        "American Bass speakers",
+        "American Bass stereo",
+        "American Bass subs",
+        "American Bass radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "massive-audio",
+      "display": "Massive Audio",
+      "aliases": ["Massive"],
+      "pop": 5
+    },
+    {
+      "id": "diamond-audio",
+      "display": "Diamond Audio",
+      "aliases": ["Diamond"],
+      "pop": 5
+    },
+    {
+      "id": "image-dynamics",
+      "display": "Image Dynamics",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dynaudio",
+      "display": "Dynaudio",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rainbow",
+      "display": "Rainbow",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "eton",
+      "display": "Eton",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "helix",
+      "display": "Helix",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "match",
+      "display": "Match",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "brax",
+      "display": "Brax",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "gladen",
+      "display": "Gladen",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ground-zero",
+      "display": "Ground Zero",
+      "aliases": ["Ground Zero Audio"],
+      "pop": 5
+    },
+    {
+      "id": "hybrid-audio-technologies",
+      "display": "Hybrid Audio Technologies",
+      "aliases": ["Hybrid Audio"],
+      "pop": 5
+    },
+    {
+      "id": "cdt-audio",
+      "display": "CDT Audio",
+      "aliases": ["CDT"],
+      "pop": 5
+    },
+    {
+      "id": "precision-power",
+      "display": "Precision Power",
+      "aliases": ["PPI"],
+      "pop": 4
+    },
+    {
+      "id": "zapco",
+      "display": "Zapco",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "linear-power",
+      "display": "Linear Power",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "phoenix-gold",
+      "display": "Phoenix Gold",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "a-d-s",
+      "display": "a/d/s/",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lightning-audio",
+      "display": "Lightning Audio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "power-acoustik",
+      "display": "Power Acoustik",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "power-bass",
+      "display": "Power Bass",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hifonics",
+      "display": "Hifonics",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "autotek",
+      "display": "Autotek",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "audiobahn",
+      "display": "Audiobahn",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "lanzar",
+      "display": "Lanzar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "volfenhag",
+      "display": "Volfenhag",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "jensen",
+      "display": "Jensen",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "audiovox",
+      "display": "Audiovox",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "magnavox",
+      "display": "Magnavox",
+      "aliases": [
+        "Magnavox speakers",
+        "Magnavox stereo",
+        "Magnavox subs",
+        "Magnavox radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "craig",
+      "display": "Craig",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kraco",
+      "display": "Kraco",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sparkomatic",
+      "display": "Sparkomatic",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "coustic",
+      "display": "Coustic",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sherwood",
+      "display": "Sherwood",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "realistic",
+      "display": "Realistic",
+      "aliases": ["Radio Shack"],
+      "pop": 5
+    },
+    {
+      "id": "grundig",
+      "display": "Grundig",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "becker",
+      "display": "Becker",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bosch",
+      "display": "Bosch",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "delco",
+      "display": "Delco",
+      "aliases": ["ACDelco", "Delphi"],
+      "pop": 4
+    },
+    {
+      "id": "aiwa",
+      "display": "Aiwa",
+      "aliases": ["Aiwa speakers", "Aiwa stereo", "Aiwa subs", "Aiwa radio"],
+      "pop": 3
+    },
+    {
+      "id": "sanyo",
+      "display": "Sanyo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hitachi",
+      "display": "Hitachi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mitsubishi",
+      "display": "Mitsubishi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "carrozzeria",
+      "display": "Carrozzeria",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "addzest",
+      "display": "Addzest",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fusion",
+      "display": "Fusion",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wet-sounds",
+      "display": "Wet Sounds",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nvx",
+      "display": "NVX",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "deaf-bonce",
+      "display": "Deaf Bonce",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "alphard",
+      "display": "Alphard",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "digital-designs",
+      "display": "Digital Designs",
+      "aliases": ["DD Audio", "DD"],
+      "pop": 5
+    },
+    {
+      "id": "fi-car-audio",
+      "display": "Fi Car Audio",
+      "aliases": ["Fi Audio"],
+      "pop": 5
+    },
+    {
+      "id": "incriminator-audio",
+      "display": "Incriminator Audio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ampere-audio",
+      "display": "Ampere Audio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "down4sound",
+      "display": "Down4Sound",
+      "aliases": ["D4S"],
+      "pop": 5
+    },
+    {
+      "id": "ct-sounds",
+      "display": "CT Sounds",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stereo-integrity",
+      "display": "Stereo Integrity",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tang-band",
+      "display": "Tang Band",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dayton-audio",
+      "display": "Dayton Audio",
+      "aliases": ["Dayton"],
+      "pop": 5
+    },
+    {
+      "id": "scan-speak",
+      "display": "Scan-Speak",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "seas",
+      "display": "Seas",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vifa",
+      "display": "Vifa",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "illusion-audio",
+      "display": "Illusion Audio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "arc-audio",
+      "display": "Arc Audio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mosconi",
+      "display": "Mosconi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "minidsp",
+      "display": "miniDSP",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "audiofrog",
+      "display": "Audiofrog",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vibe",
+      "display": "Vibe",
+      "aliases": ["Vibe Audio"],
+      "pop": 5
+    },
+    {
+      "id": "fli",
+      "display": "Fli",
+      "aliases": ["Fli Audio"],
+      "pop": 5
+    },
+    {
+      "id": "in-phase",
+      "display": "In Phase",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mac-audio",
+      "display": "Mac Audio",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "magnat",
+      "display": "Magnat",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "canton",
+      "display": "Canton",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "elac",
+      "display": "ELAC",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "earthquake",
+      "display": "Earthquake",
+      "aliases": ["Earthquake Sound"],
+      "pop": 5
+    },
+    {
+      "id": "cadence",
+      "display": "Cadence",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "boston-acoustics",
+      "display": "Boston Acoustics",
+      "aliases": ["Boston"],
+      "pop": 4
+    },
+    {
+      "id": "acoustic-research",
+      "display": "Acoustic Research",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "dynamat",
+      "display": "Dynamat",
+      "aliases": [
+        "Dynamat speakers",
+        "Dynamat stereo",
+        "Dynamat subs",
+        "Dynamat radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "lexicon",
+      "display": "Lexicon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "revel",
+      "display": "Revel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "els",
+      "display": "ELS",
+      "aliases": ["ELS Studio"],
+      "pop": 4
+    },
+    {
+      "id": "krell",
+      "display": "Krell",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mcintosh",
+      "display": "McIntosh",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fender",
+      "display": "Fender",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "denon",
+      "display": "Denon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "marantz",
+      "display": "Marantz",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "carpuride",
+      "display": "Carpuride",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ottocast",
+      "display": "Ottocast",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "beat-sonic",
+      "display": "Beat-Sonic",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pac",
+      "display": "PAC",
+      "aliases": ["PAC Audio"],
+      "pop": 5
+    },
+    {
+      "id": "siriusxm",
+      "display": "SiriusXM",
+      "aliases": ["Sirius"],
+      "pop": 5
+    },
+    {
+      "id": "stinger",
+      "display": "Stinger",
+      "aliases": ["Stinger Electronics"],
+      "pop": 4
+    },
+    {
+      "id": "knukonceptz",
+      "display": "KnuKonceptz",
+      "aliases": ["Knukoncepts"],
+      "pop": 5
+    },
+    {
+      "id": "taramps",
+      "display": "Taramps",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "stetsom",
+      "display": "Stetsom",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "soundigital",
+      "display": "Soundigital",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bazooka",
+      "display": "Bazooka",
+      "aliases": ["Bazooka Tubes"],
+      "pop": 4
+    },
+    {
+      "id": "directed",
+      "display": "Directed",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rca",
+      "display": "RCA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sharp",
+      "display": "Sharp",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "coby",
+      "display": "Coby",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "yamaha",
+      "display": "Yamaha",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "linn",
+      "display": "Linn",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "belva",
+      "display": "Belva",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "monster",
+      "display": "Monster",
+      "aliases": ["Monster Cable"],
+      "pop": 5
+    },
+    {
+      "id": "continental",
+      "display": "Continental",
+      "aliases": ["Continental radio"],
+      "pop": 5
     }
   ]
 }

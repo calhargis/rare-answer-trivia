@@ -2,6 +2,16 @@
   "id": "mx-0038",
   "text": "Name a part of a Miata engine",
   "tags": ["engines", "parts"],
+  "loose": true,
+  "rejects": [
+    "carburetor",
+    "carb",
+    "distributor",
+    "push rods",
+    "pushrods",
+    "transmission",
+    "clutch"
+  ],
   "answers": [
     {
       "id": "spark-plugs",
@@ -18,13 +28,22 @@
     {
       "id": "cylinder-head",
       "display": "Cylinder head",
-      "aliases": ["head"],
+      "aliases": ["head", "heads", "cyl head"],
       "pop": 1
     },
     {
       "id": "engine-block",
       "display": "Engine block",
-      "aliases": ["block"],
+      "aliases": [
+        "block",
+        "motor block",
+        "cylinder block",
+        "short block",
+        "iron block",
+        "motor",
+        "engine",
+        "crankcase"
+      ],
       "pop": 2
     },
     {
@@ -36,45 +55,60 @@
     {
       "id": "camshaft",
       "display": "Camshaft",
-      "aliases": ["cams", "cam", "camshafts"],
+      "aliases": [
+        "cams",
+        "cam",
+        "camshafts",
+        "camshaft lobes",
+        "exhaust cam",
+        "intake cam",
+        "overhead cam",
+        "twin cams"
+      ],
       "pop": 2
     },
     {
       "id": "valves",
       "display": "Valves",
-      "aliases": ["valve"],
+      "aliases": [
+        "valve",
+        "intake valves",
+        "exhaust valves",
+        "valvetrain",
+        "valve train"
+      ],
       "pop": 2
     },
     {
       "id": "connecting-rods",
       "display": "Connecting rods",
-      "aliases": ["rods", "con rods"],
+      "aliases": ["rods", "con rods", "rod", "conrod", "piston rods"],
       "pop": 2
     },
     {
       "id": "timing-belt",
       "display": "Timing belt",
-      "aliases": [],
+      "aliases": ["cambelt", "cam belt"],
       "pop": 1,
       "note": "NA and NB"
     },
     {
       "id": "timing-chain",
       "display": "Timing chain",
-      "aliases": [],
+      "aliases": ["cam chain", "chain"],
       "pop": 3,
       "note": "NC and ND"
     },
     {
       "id": "valve-cover",
       "display": "Valve cover",
-      "aliases": ["cam cover"],
+      "aliases": ["cam cover", "rocker cover", "head cover"],
       "pop": 2
     },
     {
       "id": "oil-pan",
       "display": "Oil pan",
-      "aliases": ["sump"],
+      "aliases": ["sump", "sump pan"],
       "pop": 2
     },
     {
@@ -86,74 +120,105 @@
     {
       "id": "head-gasket",
       "display": "Head gasket",
-      "aliases": [],
+      "aliases": ["blown head gasket"],
       "pop": 2
     },
     {
       "id": "intake-manifold",
       "display": "Intake manifold",
-      "aliases": ["intake"],
+      "aliases": [
+        "intake",
+        "manifold",
+        "intake runners",
+        "inlet manifold",
+        "plenum",
+        "intake plenum",
+        "vics",
+        "vics butterflies",
+        "vics valves",
+        "vtcs",
+        "intake butterflies"
+      ],
       "pop": 2
     },
     {
       "id": "exhaust-manifold",
       "display": "Exhaust manifold",
-      "aliases": ["header", "headers"],
+      "aliases": [
+        "header",
+        "headers",
+        "exhaust header",
+        "exhaust",
+        "turbo manifold"
+      ],
       "pop": 2
     },
     {
       "id": "throttle-body",
       "display": "Throttle body",
-      "aliases": [],
+      "aliases": ["throttle", "throttle plate", "butterfly valve"],
       "pop": 2
     },
     {
       "id": "fuel-injectors",
       "display": "Fuel injectors",
-      "aliases": ["injectors", "injector"],
+      "aliases": ["injectors", "injector", "fuel injection"],
       "pop": 2
     },
     {
       "id": "ignition-coils",
       "display": "Ignition coils",
-      "aliases": ["coil packs", "coils", "coil pack"],
+      "aliases": [
+        "coil packs",
+        "coils",
+        "coil pack",
+        "coil",
+        "ignition coil pack",
+        "coil on plug"
+      ],
       "pop": 2
     },
     {
       "id": "spark-plug-wires",
       "display": "Spark plug wires",
-      "aliases": ["plug wires"],
+      "aliases": [
+        "plug wires",
+        "ht leads",
+        "ignition wires",
+        "spark plug leads",
+        "ignition leads"
+      ],
       "pop": 3,
       "note": "NA and NB"
     },
     {
       "id": "alternator",
       "display": "Alternator",
-      "aliases": [],
+      "aliases": ["alt", "generator"],
       "pop": 2
     },
     {
       "id": "starter",
       "display": "Starter",
-      "aliases": ["starter motor"],
-      "pop": 2
+      "aliases": ["starter motor", "starting motor"],
+      "pop": 3
     },
     {
       "id": "water-pump",
       "display": "Water pump",
-      "aliases": [],
+      "aliases": ["coolant pump"],
       "pop": 2
     },
     {
       "id": "thermostat",
       "display": "Thermostat",
       "aliases": [],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "radiator",
       "display": "Radiator",
-      "aliases": [],
+      "aliases": ["rad"],
       "pop": 1
     },
     {
@@ -165,7 +230,13 @@
     {
       "id": "crank-pulley",
       "display": "Crank pulley",
-      "aliases": ["crankshaft pulley", "harmonic balancer"],
+      "aliases": [
+        "crankshaft pulley",
+        "harmonic balancer",
+        "pulley",
+        "crank bolt",
+        "harmonic damper"
+      ],
       "pop": 3
     },
     {
@@ -175,20 +246,26 @@
         "serpentine belt",
         "accessory belt",
         "fan belt",
-        "drive belt"
+        "drive belt",
+        "belt",
+        "belts",
+        "alternator belt",
+        "v belt",
+        "aux belt",
+        "ac belt"
       ],
       "pop": 3
     },
     {
       "id": "air-filter",
       "display": "Air filter",
-      "aliases": [],
+      "aliases": ["filter", "air cleaner"],
       "pop": 2
     },
     {
       "id": "mass-airflow-sensor",
       "display": "Mass airflow sensor",
-      "aliases": ["maf", "maf sensor"],
+      "aliases": ["maf", "maf sensor", "air flow sensor"],
       "pop": 3
     },
     {
@@ -201,14 +278,26 @@
     {
       "id": "cam-angle-sensor",
       "display": "Cam angle sensor",
-      "aliases": ["cas"],
+      "aliases": [
+        "cas",
+        "crank angle sensor",
+        "camshaft position sensor",
+        "cam sensor"
+      ],
       "pop": 4,
       "note": "NA and NB"
     },
     {
       "id": "oxygen-sensor",
       "display": "Oxygen sensor",
-      "aliases": ["o2 sensor", "lambda sensor"],
+      "aliases": [
+        "o2 sensor",
+        "lambda sensor",
+        "o2",
+        "lambda",
+        "sensor",
+        "sensors"
+      ],
       "pop": 3
     },
     {
@@ -220,7 +309,13 @@
     {
       "id": "idle-air-control-valve",
       "display": "Idle air control valve",
-      "aliases": ["iac", "iac valve"],
+      "aliases": [
+        "iac",
+        "iac valve",
+        "idle valve",
+        "idle control valve",
+        "isc valve"
+      ],
       "pop": 4
     },
     {
@@ -232,14 +327,21 @@
     {
       "id": "hydraulic-lifters",
       "display": "Hydraulic lifters",
-      "aliases": ["lifters", "lash adjusters", "tappets"],
+      "aliases": [
+        "lifters",
+        "lash adjusters",
+        "tappets",
+        "hla",
+        "valve lifters",
+        "valve tappets"
+      ],
       "pop": 4
     },
     {
       "id": "flywheel",
       "display": "Flywheel",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["flex plate", "flexplate"],
+      "pop": 3
     },
     {
       "id": "oil-cooler",
@@ -256,14 +358,545 @@
     {
       "id": "cam-gears",
       "display": "Cam gears",
-      "aliases": ["cam gear", "cam sprockets"],
+      "aliases": [
+        "cam gear",
+        "cam sprockets",
+        "timing gears",
+        "timing gear",
+        "adjustable cam gears",
+        "camshaft gear",
+        "camshaft gears",
+        "camshaft sprocket"
+      ],
       "pop": 4
     },
     {
       "id": "timing-belt-tensioner",
       "display": "Timing belt tensioner",
-      "aliases": ["tensioner"],
+      "aliases": ["tensioner", "belt tensioner"],
       "pop": 4
+    },
+    {
+      "id": "cylinders",
+      "display": "Cylinders",
+      "aliases": [
+        "cylinder",
+        "cylinder bore",
+        "bores",
+        "cylinder wall",
+        "combustion chamber"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "turbocharger",
+      "display": "Turbocharger",
+      "aliases": ["turbo", "turbos"],
+      "pop": 2,
+      "note": "Mazdaspeed"
+    },
+    {
+      "id": "battery",
+      "display": "Battery",
+      "aliases": ["car battery"],
+      "pop": 2
+    },
+    {
+      "id": "piston-rings",
+      "display": "Piston rings",
+      "aliases": ["rings", "oil rings", "compression rings"],
+      "pop": 3
+    },
+    {
+      "id": "main-bearings",
+      "display": "Main bearings",
+      "aliases": [
+        "bearings",
+        "bearing",
+        "crank bearings",
+        "crankshaft bearings"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rod-bearings",
+      "display": "Rod bearings",
+      "aliases": ["connecting rod bearings", "big end bearings"],
+      "pop": 3
+    },
+    {
+      "id": "wrist-pins",
+      "display": "Wrist pins",
+      "aliases": ["piston pins", "gudgeon pins", "wrist pin"],
+      "pop": 4
+    },
+    {
+      "id": "thrust-bearing",
+      "display": "Thrust bearing",
+      "aliases": ["thrust washer"],
+      "pop": 4
+    },
+    {
+      "id": "valve-springs",
+      "display": "Valve springs",
+      "aliases": ["valve spring"],
+      "pop": 3
+    },
+    {
+      "id": "valve-guides",
+      "display": "Valve guides",
+      "aliases": ["valve guide"],
+      "pop": 4
+    },
+    {
+      "id": "valve-seats",
+      "display": "Valve seats",
+      "aliases": ["valve seat"],
+      "pop": 4
+    },
+    {
+      "id": "valve-stem-seals",
+      "display": "Valve stem seals",
+      "aliases": ["valve seals"],
+      "pop": 4
+    },
+    {
+      "id": "valve-retainers",
+      "display": "Valve retainers",
+      "aliases": ["valve keepers", "spring retainers", "valve locks"],
+      "pop": 4
+    },
+    {
+      "id": "cam-caps",
+      "display": "Cam caps",
+      "aliases": ["camshaft caps", "cam bearings"],
+      "pop": 4
+    },
+    {
+      "id": "rocker-arms",
+      "display": "Rocker arms",
+      "aliases": [
+        "rockers",
+        "roller followers",
+        "cam followers",
+        "roller rockers"
+      ],
+      "pop": 4,
+      "note": "NC and ND"
+    },
+    {
+      "id": "variable-valve-timing",
+      "display": "Variable valve timing",
+      "aliases": ["vvt", "vvt actuator", "vvt solenoid", "oil control valve"],
+      "pop": 4,
+      "note": "From the 2001 NB"
+    },
+    {
+      "id": "dipstick",
+      "display": "Dipstick",
+      "aliases": ["oil dipstick", "dip stick", "oil level stick"],
+      "pop": 3
+    },
+    {
+      "id": "oil-cap",
+      "display": "Oil cap",
+      "aliases": ["oil filler cap", "oil fill cap"],
+      "pop": 3
+    },
+    {
+      "id": "oil",
+      "display": "Oil",
+      "aliases": ["engine oil", "motor oil"],
+      "pop": 3
+    },
+    {
+      "id": "drain-plug",
+      "display": "Drain plug",
+      "aliases": [
+        "oil drain plug",
+        "sump plug",
+        "oil drain bolt",
+        "drain bolt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "oil-pickup",
+      "display": "Oil pickup",
+      "aliases": ["oil pickup tube", "oil strainer", "pickup tube"],
+      "pop": 4
+    },
+    {
+      "id": "oil-squirters",
+      "display": "Oil squirters",
+      "aliases": ["oil jets", "piston oil jets"],
+      "pop": 4
+    },
+    {
+      "id": "oil-pressure-sensor",
+      "display": "Oil pressure sensor",
+      "aliases": ["oil pressure sender", "oil sender", "oil pressure switch"],
+      "pop": 4
+    },
+    {
+      "id": "windage-tray",
+      "display": "Windage tray",
+      "aliases": ["oil baffle", "baffle"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-rail",
+      "display": "Fuel rail",
+      "aliases": ["fuel log"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-pump",
+      "display": "Fuel pump",
+      "aliases": ["gas pump", "high pressure fuel pump"],
+      "pop": 3
+    },
+    {
+      "id": "fuel-pressure-regulator",
+      "display": "Fuel pressure regulator",
+      "aliases": ["fpr"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-lines",
+      "display": "Fuel lines",
+      "aliases": ["fuel line", "fuel hose"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-filter",
+      "display": "Fuel filter",
+      "aliases": ["gas filter"],
+      "pop": 4
+    },
+    {
+      "id": "ecu",
+      "display": "ECU",
+      "aliases": [
+        "computer",
+        "engine computer",
+        "engine control unit",
+        "ecm",
+        "pcm"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "wiring-harness",
+      "display": "Wiring harness",
+      "aliases": ["engine harness", "wiring", "wires"],
+      "pop": 3
+    },
+    {
+      "id": "motor-mounts",
+      "display": "Motor mounts",
+      "aliases": ["engine mounts", "mounts", "engine mount"],
+      "pop": 3
+    },
+    {
+      "id": "coolant-hoses",
+      "display": "Coolant hoses",
+      "aliases": [
+        "radiator hoses",
+        "hoses",
+        "hose",
+        "heater hose",
+        "upper radiator hose"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "freeze-plugs",
+      "display": "Freeze plugs",
+      "aliases": ["coolant plug", "freeze plug", "core plugs"],
+      "pop": 4
+    },
+    {
+      "id": "coolant-temperature-sensor",
+      "display": "Coolant temperature sensor",
+      "aliases": ["temp sensor", "coolant temp sensor", "water temp sensor"],
+      "pop": 4
+    },
+    {
+      "id": "thermostat-housing",
+      "display": "Thermostat housing",
+      "aliases": ["water neck", "thermostat cover"],
+      "pop": 4
+    },
+    {
+      "id": "expansion-tank",
+      "display": "Expansion tank",
+      "aliases": [
+        "overflow tank",
+        "coolant reservoir",
+        "overflow bottle",
+        "coolant tank"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "radiator-fan",
+      "display": "Radiator fan",
+      "aliases": ["cooling fan", "fan", "fans", "electric fan"],
+      "pop": 4
+    },
+    {
+      "id": "radiator-cap",
+      "display": "Radiator cap",
+      "aliases": ["rad cap"],
+      "pop": 4
+    },
+    {
+      "id": "vacuum-hoses",
+      "display": "Vacuum hoses",
+      "aliases": ["vacuum lines", "vacuum line", "vacuum hose"],
+      "pop": 3
+    },
+    {
+      "id": "gaskets",
+      "display": "Gaskets",
+      "aliases": ["gasket", "seals", "o rings"],
+      "pop": 3
+    },
+    {
+      "id": "valve-cover-gasket",
+      "display": "Valve cover gasket",
+      "aliases": ["cam cover gasket", "rocker cover gasket"],
+      "pop": 4
+    },
+    {
+      "id": "intake-manifold-gasket",
+      "display": "Intake manifold gasket",
+      "aliases": ["intake gasket"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-manifold-gasket",
+      "display": "Exhaust manifold gasket",
+      "aliases": ["exhaust gasket"],
+      "pop": 4
+    },
+    {
+      "id": "oil-pan-gasket",
+      "display": "Oil pan gasket",
+      "aliases": ["sump gasket"],
+      "pop": 4
+    },
+    {
+      "id": "rear-main-seal",
+      "display": "Rear main seal",
+      "aliases": ["rms", "rear crank seal"],
+      "pop": 4
+    },
+    {
+      "id": "front-main-seal",
+      "display": "Front main seal",
+      "aliases": ["front crank seal", "crank seal"],
+      "pop": 4
+    },
+    {
+      "id": "cam-seals",
+      "display": "Cam seals",
+      "aliases": ["cam seal", "camshaft seal", "camshaft seals"],
+      "pop": 4
+    },
+    {
+      "id": "cylinder-head-bolts",
+      "display": "Cylinder head bolts",
+      "aliases": ["head bolts", "head studs", "arp studs"],
+      "pop": 4
+    },
+    {
+      "id": "timing-cover",
+      "display": "Timing cover",
+      "aliases": ["timing belt cover", "front cover"],
+      "pop": 4
+    },
+    {
+      "id": "idler-pulley",
+      "display": "Idler pulley",
+      "aliases": ["timing belt idler", "idler"],
+      "pop": 4
+    },
+    {
+      "id": "woodruff-key",
+      "display": "Woodruff key",
+      "aliases": ["crank key", "crank keyway"],
+      "pop": 4
+    },
+    {
+      "id": "crank-position-sensor",
+      "display": "Crank position sensor",
+      "aliases": ["crankshaft position sensor", "ckp", "crank trigger"],
+      "pop": 4
+    },
+    {
+      "id": "crank-sprocket",
+      "display": "Crank sprocket",
+      "aliases": ["crankshaft sprocket", "crankshaft gear", "timing sprocket"],
+      "pop": 4
+    },
+    {
+      "id": "catalytic-converter",
+      "display": "Catalytic converter",
+      "aliases": ["cat", "cats"],
+      "pop": 3
+    },
+    {
+      "id": "egr-valve",
+      "display": "EGR valve",
+      "aliases": ["egr"],
+      "pop": 4
+    },
+    {
+      "id": "air-box",
+      "display": "Air box",
+      "aliases": ["airbox", "air filter box", "intake box"],
+      "pop": 4
+    },
+    {
+      "id": "intake-pipe",
+      "display": "Intake pipe",
+      "aliases": [
+        "cold air intake",
+        "intake tube",
+        "intake hose",
+        "crossover tube",
+        "cai"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-downpipe",
+      "display": "Exhaust downpipe",
+      "aliases": ["downpipe", "down pipe", "midpipe"],
+      "pop": 4
+    },
+    {
+      "id": "heat-shield",
+      "display": "Heat shield",
+      "aliases": ["exhaust heat shield"],
+      "pop": 4
+    },
+    {
+      "id": "intercooler",
+      "display": "Intercooler",
+      "aliases": [],
+      "pop": 4,
+      "note": "Mazdaspeed"
+    },
+    {
+      "id": "wastegate",
+      "display": "Wastegate",
+      "aliases": ["waste gate", "wastegate actuator"],
+      "pop": 4,
+      "note": "Mazdaspeed"
+    },
+    {
+      "id": "ac-compressor",
+      "display": "AC compressor",
+      "aliases": [
+        "compressor",
+        "ac pump",
+        "air conditioner compressor",
+        "air conditioning compressor"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "power-steering-pump",
+      "display": "Power steering pump",
+      "aliases": ["ps pump"],
+      "pop": 3
+    },
+    {
+      "id": "ignition-module",
+      "display": "Ignition module",
+      "aliases": ["igniter", "ignitor"],
+      "pop": 4
+    },
+    {
+      "id": "intake-air-temperature-sensor",
+      "display": "Intake air temperature sensor",
+      "aliases": ["iat sensor", "iat"],
+      "pop": 4
+    },
+    {
+      "id": "map-sensor",
+      "display": "MAP sensor",
+      "aliases": ["manifold pressure sensor"],
+      "pop": 4
+    },
+    {
+      "id": "charcoal-canister",
+      "display": "Charcoal canister",
+      "aliases": ["evap canister", "purge valve", "purge solenoid"],
+      "pop": 4
+    },
+    {
+      "id": "main-bearing-girdle",
+      "display": "Main bearing girdle",
+      "aliases": ["bearing caps", "main caps", "main bearing caps", "bedplate"],
+      "pop": 5
+    },
+    {
+      "id": "engine-cover",
+      "display": "Engine cover",
+      "aliases": ["plastic engine cover", "beauty cover"],
+      "pop": 5
+    },
+    {
+      "id": "bolts",
+      "display": "Bolts",
+      "aliases": ["engine bolts", "bolt", "nuts and bolts"],
+      "pop": 4
+    },
+    {
+      "id": "oil-separator",
+      "display": "Oil separator",
+      "aliases": ["oil catch can", "catch can", "air oil separator"],
+      "pop": 5
+    },
+    {
+      "id": "lifting-eye",
+      "display": "Lifting eye",
+      "aliases": ["engine hoist hook", "engine hook"],
+      "pop": 5
+    },
+    {
+      "id": "oil-passages",
+      "display": "Oil passages",
+      "aliases": ["oil galleries", "oil gallery"],
+      "pop": 5
+    },
+    {
+      "id": "water-jacket",
+      "display": "Water jacket",
+      "aliases": ["coolant passages", "water passages"],
+      "pop": 5
+    },
+    {
+      "id": "intake-ports",
+      "display": "Intake ports",
+      "aliases": ["exhaust ports", "ports", "intake port"],
+      "pop": 4
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["antifreeze", "radiator fluid"],
+      "pop": 3
+    },
+    {
+      "id": "throttle-cable",
+      "display": "Throttle cable",
+      "aliases": ["accelerator cable"],
+      "pop": 3
     }
   ]
 }

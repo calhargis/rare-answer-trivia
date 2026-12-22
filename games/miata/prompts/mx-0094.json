@@ -1,48 +1,128 @@
 {
   "id": "mx-0094",
-  "text": "Name a mod or gear for a Miata track day",
+  "text": "Name a mod or piece of gear for a Miata track day",
   "tags": ["track-mods", "safety"],
   "answers": [
     {
       "id": "roll-bar",
       "display": "Roll bar",
-      "aliases": ["roll hoop", "rollbar"],
+      "aliases": [
+        "roll hoop",
+        "rollbar",
+        "hard dog",
+        "blackbird",
+        "rollover bar",
+        "roll over protection"
+      ],
       "pop": 1
     },
     {
       "id": "helmet",
       "display": "Helmet",
-      "aliases": [],
+      "aliases": [
+        "racing helmet",
+        "full face helmet",
+        "SA2020 helmet",
+        "brain bucket"
+      ],
       "pop": 1
     },
     {
       "id": "brake-pads",
       "display": "Brake pads",
-      "aliases": ["track pads", "pads"],
+      "aliases": [
+        "track pads",
+        "pads",
+        "race pads",
+        "race brake pads",
+        "hawk pads",
+        "new brakes",
+        "better brakes",
+        "good brakes",
+        "brakes"
+      ],
       "pop": 1
     },
     {
       "id": "tires",
       "display": "Tires",
-      "aliases": ["track tires", "sticky tires", "R-comps"],
+      "aliases": [
+        "track tires",
+        "sticky tires",
+        "R-comps",
+        "race tires",
+        "slicks",
+        "200 treadwear",
+        "200tw tires",
+        "good tires",
+        "new tires",
+        "tyres",
+        "semi slicks",
+        "hoosiers",
+        "hoosier tires",
+        "grippy tires",
+        "toyo r888",
+        "yokohama",
+        "r compound tires",
+        "r compounds",
+        "r comp tires",
+        "hoosier a7",
+        "RE71RS",
+        "RT660",
+        "AR1",
+        "autocross tires"
+      ],
       "pop": 1
     },
     {
       "id": "brake-fluid",
       "display": "Brake fluid",
-      "aliases": ["high-temp brake fluid"],
+      "aliases": [
+        "high-temp brake fluid",
+        "RBF600",
+        "dot 4",
+        "fresh brake fluid",
+        "racing brake fluid",
+        "dot 4 fluid",
+        "dot 5.1",
+        "motul",
+        "motul 600",
+        "motul RBF 660",
+        "motul RBF600",
+        "dot 4 brake fluid",
+        "SRF",
+        "castrol srf",
+        "RBF 660",
+        "ATE typ 200"
+      ],
       "pop": 2
     },
     {
       "id": "harness",
       "display": "Harness",
-      "aliases": ["harnesses", "racing harness", "5-point harness"],
+      "aliases": [
+        "harnesses",
+        "racing harness",
+        "5-point harness",
+        "6-point harness",
+        "4-point harness",
+        "belts",
+        "seat belts",
+        "race harness",
+        "harness bar"
+      ],
       "pop": 2
     },
     {
       "id": "racing-seat",
       "display": "Racing seat",
-      "aliases": ["seat", "bucket seat", "race seat"],
+      "aliases": [
+        "seat",
+        "bucket seat",
+        "race seat",
+        "fixed back seat",
+        "aftermarket seat"
+      ],
       "pop": 2
     },
     {
@@ -54,37 +134,66 @@
     {
       "id": "coilovers",
       "display": "Coilovers",
-      "aliases": ["coilover"],
+      "aliases": [
+        "coilover",
+        "suspension",
+        "shocks",
+        "xidas",
+        "springs",
+        "stiffer suspension",
+        "coils",
+        "stiffer springs",
+        "stiff springs"
+      ],
       "pop": 2
     },
     {
       "id": "tow-hook",
       "display": "Tow hook",
-      "aliases": ["tow hooks", "tow strap"],
+      "aliases": ["tow hooks", "tow strap", "tow eye", "tow point", "tow rope"],
       "pop": 2
     },
     {
       "id": "stainless-brake-lines",
       "display": "Stainless brake lines",
-      "aliases": ["brake lines", "braided brake lines"],
+      "aliases": [
+        "brake lines",
+        "braided brake lines",
+        "ss lines",
+        "ss brake lines",
+        "steel lines"
+      ],
       "pop": 2
     },
     {
       "id": "tire-pressure-gauge",
       "display": "Tire pressure gauge",
-      "aliases": ["pressure gauge"],
+      "aliases": ["pressure gauge", "tire gauge", "tyre gauge", "air gauge"],
       "pop": 2
     },
     {
       "id": "gopro",
       "display": "GoPro",
-      "aliases": ["camera", "dash cam"],
+      "aliases": [
+        "camera",
+        "dash cam",
+        "video camera",
+        "go pro camera",
+        "action camera"
+      ],
       "pop": 2
     },
     {
       "id": "hans-device",
       "display": "HANS device",
-      "aliases": ["HANS", "head and neck restraint"],
+      "aliases": [
+        "HANS",
+        "head and neck restraint",
+        "neck brace",
+        "neck collar",
+        "neck roll",
+        "neck support"
+      ],
       "pop": 3
     },
     {
@@ -120,37 +229,57 @@
     {
       "id": "lap-timer",
       "display": "Lap timer",
-      "aliases": ["lap timing app", "timer", "data logger"],
+      "aliases": [
+        "lap timing app",
+        "timer",
+        "data logger",
+        "aim solo",
+        "garmin catalyst",
+        "stopwatch",
+        "data logging",
+        "transponder",
+        "aim",
+        "garmin",
+        "aim solo 2",
+        "garmin lap timer"
+      ],
       "pop": 3
     },
     {
       "id": "racing-gloves",
       "display": "Racing gloves",
-      "aliases": ["gloves"],
+      "aliases": ["gloves", "driving gloves"],
       "pop": 2
     },
     {
       "id": "racing-shoes",
       "display": "Racing shoes",
-      "aliases": ["driving shoes"],
+      "aliases": ["driving shoes", "shoes", "closed toe shoes", "race shoes"],
       "pop": 3
     },
     {
       "id": "fire-suit",
       "display": "Fire suit",
-      "aliases": ["race suit", "firesuit"],
+      "aliases": ["race suit", "firesuit", "racing suit", "suit", "nomex"],
       "pop": 3
     },
     {
       "id": "numbers",
       "display": "Numbers",
-      "aliases": ["car numbers", "number decals"],
+      "aliases": [
+        "car numbers",
+        "number decals",
+        "number magnets",
+        "magnetic numbers",
+        "number plates",
+        "number stickers"
+      ],
       "pop": 3
     },
     {
       "id": "aluminum-radiator",
       "display": "Aluminum radiator",
-      "aliases": ["radiator"],
+      "aliases": ["radiator", "bigger radiator", "better radiator"],
       "pop": 3
     },
     {
@@ -162,25 +291,32 @@
     {
       "id": "alignment",
       "display": "Alignment",
-      "aliases": ["track alignment"],
+      "aliases": ["track alignment", "toe", "caster"],
       "pop": 2
     },
     {
       "id": "jack",
       "display": "Jack",
-      "aliases": ["floor jack", "jack stands"],
+      "aliases": ["floor jack", "jack stands", "low profile jack"],
       "pop": 2
     },
     {
       "id": "lsd",
       "display": "LSD",
-      "aliases": ["limited slip differential"],
+      "aliases": [
+        "limited slip differential",
+        "diff",
+        "torsen",
+        "differential",
+        "limited slip",
+        "limited slip diff"
+      ],
       "pop": 3
     },
     {
       "id": "arm-restraints",
       "display": "Arm restraints",
-      "aliases": [],
+      "aliases": ["arm straps"],
       "pop": 4
     },
     {
@@ -192,8 +328,850 @@
     {
       "id": "accusump",
       "display": "Accusump",
+      "aliases": ["oil accumulator", "accumulator"],
+      "pop": 4
+    },
+    {
+      "id": "roll-cage",
+      "display": "Roll cage",
+      "aliases": ["cage", "full cage"],
+      "pop": 2
+    },
+    {
+      "id": "hardtop",
+      "display": "Hardtop",
+      "aliases": ["roof", "detachable hardtop"],
+      "pop": 2
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": [
+        "water bottle",
+        "drinking water",
+        "drinks",
+        "gatorade",
+        "hydration"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "engine-oil",
+      "display": "Engine oil",
+      "aliases": [
+        "oil",
+        "fresh oil",
+        "extra oil",
+        "oil change",
+        "spare oil",
+        "quart of oil"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "big-brake-kit",
+      "display": "Big brake kit",
+      "aliases": [
+        "bbk",
+        "big brakes",
+        "larger brakes",
+        "wilwood brakes",
+        "brake calipers",
+        "calipers"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lightweight-wheels",
+      "display": "Lightweight wheels",
+      "aliases": [
+        "wheels",
+        "track wheels",
+        "light wheels",
+        "rims",
+        "15x9 wheels",
+        "6ULs"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "spare-tires",
+      "display": "Spare tires",
+      "aliases": [
+        "extra tires",
+        "spare wheels",
+        "extra wheels",
+        "spare set of tires",
+        "spare"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wing",
+      "display": "Wing",
+      "aliases": ["spoiler", "rear wing", "big wing"],
+      "pop": 2
+    },
+    {
+      "id": "splitter",
+      "display": "Splitter",
+      "aliases": ["front splitter", "air dam", "front lip", "aero", "canards"],
+      "pop": 2
+    },
+    {
+      "id": "racing-steering-wheel",
+      "display": "Racing steering wheel",
+      "aliases": ["steering wheel", "race steering wheel", "momo wheel"],
+      "pop": 2
+    },
+    {
+      "id": "quick-release-hub",
+      "display": "Quick release hub",
+      "aliases": ["quick release", "quick release steering wheel"],
+      "pop": 3
+    },
+    {
+      "id": "tools",
+      "display": "Tools",
+      "aliases": [
+        "tool box",
+        "tool kit",
+        "tool bag",
+        "wrenches",
+        "basic tools",
+        "socket set",
+        "sockets"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "impact-wrench",
+      "display": "Impact wrench",
+      "aliases": ["impact gun", "impact driver", "cordless impact"],
+      "pop": 3
+    },
+    {
+      "id": "lug-nuts",
+      "display": "Lug nuts",
+      "aliases": [
+        "lugs",
+        "spare lug nuts",
+        "wheel studs",
+        "extended studs",
+        "lug wrench",
+        "breaker bar"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tire-pump",
+      "display": "Tire pump",
+      "aliases": [
+        "air compressor",
+        "air tank",
+        "inflator",
+        "air pump",
+        "bike pump"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "zip-ties",
+      "display": "Zip ties",
+      "aliases": ["cable ties"],
+      "pop": 3
+    },
+    {
+      "id": "duct-tape",
+      "display": "Duct tape",
+      "aliases": ["tape", "race tape", "gaffer tape", "gorilla tape"],
+      "pop": 3
+    },
+    {
+      "id": "painters-tape",
+      "display": "Painter's tape",
+      "aliases": ["blue tape", "masking tape"],
+      "pop": 3
+    },
+    {
+      "id": "hood-pins",
+      "display": "Hood pins",
+      "aliases": ["hood latches"],
+      "pop": 3
+    },
+    {
+      "id": "hood-vents",
+      "display": "Hood vents",
+      "aliases": ["vented hood", "hood louvers", "louvers"],
+      "pop": 3
+    },
+    {
+      "id": "camber-bolts",
+      "display": "Camber bolts",
+      "aliases": [
+        "camber plates",
+        "camber",
+        "extended lower ball joints",
+        "camber kit",
+        "ball joints",
+        "elbj",
+        "elbjs",
+        "extended ball joints"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "bushings",
+      "display": "Bushings",
+      "aliases": ["poly bushings", "delrin bushings", "control arms"],
+      "pop": 3
+    },
+    {
+      "id": "bracing",
+      "display": "Bracing",
+      "aliases": [
+        "chassis bracing",
+        "frame rails",
+        "strut bar",
+        "frame rail braces",
+        "strut tower bar",
+        "butterfly brace"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "door-bars",
+      "display": "Door bars",
       "aliases": [],
       "pop": 4
+    },
+    {
+      "id": "roll-bar-padding",
+      "display": "Roll bar padding",
+      "aliases": ["padding", "sfi padding", "bar padding"],
+      "pop": 4
+    },
+    {
+      "id": "brake-rotors",
+      "display": "Brake rotors",
+      "aliases": ["rotors", "brake discs", "slotted rotors", "new rotors"],
+      "pop": 3
+    },
+    {
+      "id": "brake-bias-valve",
+      "display": "Brake bias valve",
+      "aliases": [
+        "proportioning valve",
+        "brake proportioning valve",
+        "bias adjuster"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "titanium-shims",
+      "display": "Titanium shims",
+      "aliases": ["brake shims", "pad shims"],
+      "pop": 5
+    },
+    {
+      "id": "coolant-reroute",
+      "display": "Coolant reroute",
+      "aliases": ["reroute kit"],
+      "pop": 5
+    },
+    {
+      "id": "coolant",
+      "display": "Coolant",
+      "aliases": ["fresh coolant", "water wetter", "distilled water"],
+      "pop": 3
+    },
+    {
+      "id": "radiator-ducting",
+      "display": "Radiator ducting",
+      "aliases": ["ducting", "radiator panel", "cooling panel", "undertray"],
+      "pop": 4
+    },
+    {
+      "id": "gauges",
+      "display": "Gauges",
+      "aliases": [
+        "oil pressure gauge",
+        "oil temp gauge",
+        "water temp gauge",
+        "coolant temp gauge",
+        "temp gauge",
+        "wideband",
+        "wideband o2"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "shift-light",
+      "display": "Shift light",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "turbo",
+      "display": "Turbo",
+      "aliases": [
+        "turbocharger",
+        "turbo kit",
+        "supercharger",
+        "more power",
+        "engine swap"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "exhaust",
+      "display": "Exhaust",
+      "aliases": [
+        "muffler",
+        "header",
+        "quiet exhaust",
+        "sound turndown",
+        "race exhaust"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tune",
+      "display": "Tune",
+      "aliases": ["ecu tune", "ecu", "standalone ecu"],
+      "pop": 3
+    },
+    {
+      "id": "intake",
+      "display": "Intake",
+      "aliases": ["cold air intake", "air filter"],
+      "pop": 3
+    },
+    {
+      "id": "lightweight-battery",
+      "display": "Lightweight battery",
+      "aliases": ["battery", "lithium battery", "relocated battery"],
+      "pop": 3
+    },
+    {
+      "id": "flywheel",
+      "display": "Flywheel",
+      "aliases": ["lightweight flywheel"],
+      "pop": 4
+    },
+    {
+      "id": "clutch",
+      "display": "Clutch",
+      "aliases": ["racing clutch", "performance clutch", "upgraded clutch"],
+      "pop": 3
+    },
+    {
+      "id": "short-shifter",
+      "display": "Short shifter",
+      "aliases": ["shifter", "short throw shifter", "shift knob"],
+      "pop": 4
+    },
+    {
+      "id": "race-pedals",
+      "display": "Race pedals",
+      "aliases": [
+        "pedals",
+        "pedal covers",
+        "heel toe pedal",
+        "aluminum pedals"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dead-pedal",
+      "display": "Dead pedal",
+      "aliases": ["footrest"],
+      "pop": 4
+    },
+    {
+      "id": "wide-mirror",
+      "display": "Wide mirror",
+      "aliases": [
+        "mirror",
+        "rear view mirror",
+        "panoramic mirror",
+        "wink mirror",
+        "side mirrors",
+        "blind spot mirror"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "communicator",
+      "display": "Communicator",
+      "aliases": [
+        "walkie talkie",
+        "radio",
+        "intercom",
+        "headset",
+        "helmet intercom",
+        "two way radio"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cool-shirt",
+      "display": "Cool shirt",
+      "aliases": ["cooling vest", "cooling shirt"],
+      "pop": 4
+    },
+    {
+      "id": "fan",
+      "display": "Fan",
+      "aliases": ["portable fan", "battery fan", "misting fan", "cooling fan"],
+      "pop": 3
+    },
+    {
+      "id": "canopy",
+      "display": "Canopy",
+      "aliases": ["pop up tent", "tent", "easy up", "ez up", "gazebo"],
+      "pop": 3
+    },
+    {
+      "id": "folding-chair",
+      "display": "Folding chair",
+      "aliases": ["chair", "camp chair", "lawn chair"],
+      "pop": 3
+    },
+    {
+      "id": "cooler",
+      "display": "Cooler",
+      "aliases": ["ice chest", "ice", "ice box"],
+      "pop": 3
+    },
+    {
+      "id": "snacks",
+      "display": "Snacks",
+      "aliases": ["food", "lunch", "sandwich", "granola bar", "bananas"],
+      "pop": 3
+    },
+    {
+      "id": "sunscreen",
+      "display": "Sunscreen",
+      "aliases": ["sunblock", "sun cream", "suntan lotion"],
+      "pop": 3
+    },
+    {
+      "id": "hat",
+      "display": "Hat",
+      "aliases": ["cap", "baseball cap", "visor"],
+      "pop": 3
+    },
+    {
+      "id": "sunglasses",
+      "display": "Sunglasses",
+      "aliases": ["shades", "glasses", "eye protection", "clear glasses"],
+      "pop": 3
+    },
+    {
+      "id": "long-sleeves",
+      "display": "Long sleeves",
+      "aliases": [
+        "long sleeve shirt",
+        "long pants",
+        "jeans",
+        "cotton shirt",
+        "pants",
+        "cotton clothing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "balaclava",
+      "display": "Balaclava",
+      "aliases": ["head sock", "helmet liner"],
+      "pop": 4
+    },
+    {
+      "id": "racing-socks",
+      "display": "Racing socks",
+      "aliases": ["nomex socks", "fire socks", "nomex underwear", "underwear"],
+      "pop": 4
+    },
+    {
+      "id": "knee-pads",
+      "display": "Knee pads",
+      "aliases": ["rib protector", "knee brace", "knee pad"],
+      "pop": 4
+    },
+    {
+      "id": "ear-plugs",
+      "display": "Ear plugs",
+      "aliases": ["hearing protection"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-can",
+      "display": "Fuel can",
+      "aliases": [
+        "gas can",
+        "extra gas",
+        "gas",
+        "jerry can",
+        "spare gas",
+        "race fuel",
+        "full tank of gas",
+        "fuel jug",
+        "gas jug",
+        "race jug"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "funnel",
+      "display": "Funnel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "spare-brake-pads",
+      "display": "Spare brake pads",
+      "aliases": ["extra brake pads", "backup pads", "spare brakes"],
+      "pop": 3
+    },
+    {
+      "id": "brake-bleeder-kit",
+      "display": "Brake bleeder kit",
+      "aliases": [
+        "brake bleeder",
+        "bleeder bottle",
+        "speed bleeders",
+        "motive bleeder"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tire-pyrometer",
+      "display": "Tire pyrometer",
+      "aliases": [
+        "pyrometer",
+        "tire temp gauge",
+        "tire probe",
+        "infrared thermometer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "tire-warmers",
+      "display": "Tire warmers",
+      "aliases": ["tyre warmers", "tire blankets"],
+      "pop": 4
+    },
+    {
+      "id": "tire-paint",
+      "display": "Tire paint",
+      "aliases": ["white shoe polish", "shoe polish", "chalk", "tire chalk"],
+      "pop": 5
+    },
+    {
+      "id": "wheel-chocks",
+      "display": "Wheel chocks",
+      "aliases": ["chocks"],
+      "pop": 4
+    },
+    {
+      "id": "trailer",
+      "display": "Trailer",
+      "aliases": ["tow vehicle", "truck and trailer", "tow rig", "car trailer"],
+      "pop": 3
+    },
+    {
+      "id": "ratchet-straps",
+      "display": "Ratchet straps",
+      "aliases": ["tie downs", "straps"],
+      "pop": 4
+    },
+    {
+      "id": "shop-towels",
+      "display": "Shop towels",
+      "aliases": ["rags", "towel", "paper towels", "microfiber towel"],
+      "pop": 3
+    },
+    {
+      "id": "window-cleaner",
+      "display": "Window cleaner",
+      "aliases": ["glass cleaner", "windex", "clean windshield", "squeegee"],
+      "pop": 3
+    },
+    {
+      "id": "rain-gear",
+      "display": "Rain gear",
+      "aliases": ["umbrella", "rain jacket", "poncho", "rain tires"],
+      "pop": 4
+    },
+    {
+      "id": "sun-shade",
+      "display": "Sun shade",
+      "aliases": ["windshield shade", "car cover"],
+      "pop": 4
+    },
+    {
+      "id": "tarp",
+      "display": "Tarp",
+      "aliases": ["plastic bin", "storage bin", "tub", "blanket"],
+      "pop": 4
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First aid kit",
+      "aliases": ["bandaids", "first aid", "medical kit"],
+      "pop": 4
+    },
+    {
+      "id": "phone-mount",
+      "display": "Phone mount",
+      "aliases": ["phone", "phone holder", "tablet", "ipad"],
+      "pop": 3
+    },
+    {
+      "id": "notebook",
+      "display": "Notebook",
+      "aliases": ["track map", "pen", "notepad", "log book"],
+      "pop": 4
+    },
+    {
+      "id": "tech-inspection-form",
+      "display": "Tech inspection form",
+      "aliases": ["tech form", "tech sheet", "waiver"],
+      "pop": 4
+    },
+    {
+      "id": "track-insurance",
+      "display": "Track insurance",
+      "aliases": ["insurance", "hagerty track insurance"],
+      "pop": 3
+    },
+    {
+      "id": "drivers-license",
+      "display": "Driver's license",
+      "aliases": ["license", "id"],
+      "pop": 3
+    },
+    {
+      "id": "driving-coach",
+      "display": "Driving coach",
+      "aliases": [
+        "instructor",
+        "coach",
+        "driving instructor",
+        "better driver",
+        "practice"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "spill-kit",
+      "display": "Spill kit",
+      "aliases": ["kitty litter", "oil dry"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-cell",
+      "display": "Fuel cell",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fuel-surge-tank",
+      "display": "Fuel surge tank",
+      "aliases": ["surge tank", "fuel starvation kit", "baffled tank"],
+      "pop": 5
+    },
+    {
+      "id": "dry-sump",
+      "display": "Dry sump",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fire-suppression-system",
+      "display": "Fire suppression system",
+      "aliases": ["fire system", "fire bottle", "fire suppression"],
+      "pop": 4
+    },
+    {
+      "id": "dash-cluster",
+      "display": "Dash cluster",
+      "aliases": ["digital dash", "race dash", "aim dash"],
+      "pop": 5
+    },
+    {
+      "id": "wheel-bearings",
+      "display": "Wheel bearings",
+      "aliases": ["hubs", "upgraded hubs", "wheel hubs", "arp studs"],
+      "pop": 4
+    },
+    {
+      "id": "lightweight-doors",
+      "display": "Lightweight doors",
+      "aliases": [
+        "gutted doors",
+        "gutted interior",
+        "weight reduction",
+        "stripped interior"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "rear-diffuser",
+      "display": "Rear diffuser",
+      "aliases": ["diffuser"],
+      "pop": 4
+    },
+    {
+      "id": "fender-flares",
+      "display": "Fender flares",
+      "aliases": ["flares", "rolled fenders", "wide fenders"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-spacers",
+      "display": "Wheel spacers",
+      "aliases": ["spacers"],
+      "pop": 4
+    },
+    {
+      "id": "headlight-cover",
+      "display": "Headlight cover",
+      "aliases": ["headlight tape", "headlight delete", "tail light tape"],
+      "pop": 5
+    },
+    {
+      "id": "seat-brackets",
+      "display": "Seat brackets",
+      "aliases": [
+        "seat mount",
+        "seat rails",
+        "foamectomy",
+        "lowered seat",
+        "seat lowering",
+        "foam delete"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "windblocker",
+      "display": "Windblocker",
+      "aliases": ["wind deflector", "wind screen"],
+      "pop": 4
+    },
+    {
+      "id": "wheel-lock-key",
+      "display": "Wheel lock key",
+      "aliases": ["wheel lock", "spare key", "extra key"],
+      "pop": 4
+    },
+    {
+      "id": "extra-fuses",
+      "display": "Extra fuses",
+      "aliases": [
+        "fuses",
+        "spare fuse",
+        "spare parts",
+        "spare hoses",
+        "spare belt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "safety-wire",
+      "display": "Safety wire",
+      "aliases": ["safety wire pliers", "lockwire"],
+      "pop": 5
+    },
+    {
+      "id": "suspension-end-links",
+      "display": "Suspension end links",
+      "aliases": ["end links", "sway bar links"],
+      "pop": 4
+    },
+    {
+      "id": "catch-can",
+      "display": "Catch can",
+      "aliases": ["oil catch can", "coolant overflow", "overflow tank"],
+      "pop": 4
+    },
+    {
+      "id": "extra-clothes",
+      "display": "Extra clothes",
+      "aliases": [
+        "change of clothes",
+        "clothes",
+        "spare clothes",
+        "jacket",
+        "clean shirt"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "friend",
+      "display": "Friend",
+      "aliases": ["mechanic", "crew", "pit crew", "buddy"],
+      "pop": 4
+    },
+    {
+      "id": "skid-plate",
+      "display": "Skid plate",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mouth-guard",
+      "display": "Mouth guard",
+      "aliases": ["mouthpiece"],
+      "pop": 5
+    },
+    {
+      "id": "engine-mounts",
+      "display": "Engine mounts",
+      "aliases": [
+        "motor mounts",
+        "stiff motor mounts",
+        "poly mounts",
+        "mounts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "power-steering-delete",
+      "display": "Power steering delete",
+      "aliases": [
+        "depower rack",
+        "depowered rack",
+        "steering rack",
+        "manual rack",
+        "depowered steering"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "silicone-hoses",
+      "display": "Silicone hoses",
+      "aliases": ["hoses", "radiator hoses", "coolant hoses"],
+      "pop": 4
+    },
+    {
+      "id": "corner-weighting",
+      "display": "Corner weighting",
+      "aliases": [
+        "corner weight",
+        "corner balance",
+        "corner balancing",
+        "corner weights"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "visor-tear-offs",
+      "display": "Visor tear-offs",
+      "aliases": ["tear offs", "tearoffs"],
+      "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

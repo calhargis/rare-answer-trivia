@@ -1,0 +1,1759 @@
+{
+  "id": "od-0164",
+  "text": "Name a girl group",
+  "tags": ["girl-groups", "pop-world"],
+  "answers": [
+    {
+      "id": "spice-girls",
+      "display": "Spice Girls",
+      "aliases": ["Spice"],
+      "pop": 1
+    },
+    {
+      "id": "little-mix",
+      "display": "Little Mix",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "destinys-child",
+      "display": "Destiny's Child",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "blackpink",
+      "display": "Blackpink",
+      "aliases": [],
+      "pop": 1
+    },
+    {
+      "id": "fifth-harmony",
+      "display": "Fifth Harmony",
+      "aliases": ["5H", "5 Harmony", "5th harmony", "fith harmony"],
+      "pop": 1
+    },
+    {
+      "id": "tlc",
+      "display": "TLC",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "the-pussycat-dolls",
+      "display": "The Pussycat Dolls",
+      "aliases": ["PCD"],
+      "pop": 2
+    },
+    {
+      "id": "girls-aloud",
+      "display": "Girls Aloud",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "the-supremes",
+      "display": "The Supremes",
+      "aliases": ["Diana Ross and the Supremes"],
+      "pop": 2
+    },
+    {
+      "id": "sugababes",
+      "display": "Sugababes",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "twice",
+      "display": "Twice",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "katseye",
+      "display": "Katseye",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "the-saturdays",
+      "display": "The Saturdays",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "girls-generation",
+      "display": "Girls' Generation",
+      "aliases": ["SNSD"],
+      "pop": 2
+    },
+    {
+      "id": "en-vogue",
+      "display": "En Vogue",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "the-cheetah-girls",
+      "display": "The Cheetah Girls",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "danity-kane",
+      "display": "Danity Kane",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "flo",
+      "display": "FLO",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "all-saints",
+      "display": "All Saints",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "the-bangles",
+      "display": "The Bangles",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "newjeans",
+      "display": "NewJeans",
+      "aliases": ["NJZ"],
+      "pop": 2
+    },
+    {
+      "id": "red-velvet",
+      "display": "Red Velvet",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "salt-n-pepa",
+      "display": "Salt-N-Pepa",
+      "aliases": ["Salt and Pepper"],
+      "pop": 2
+    },
+    {
+      "id": "haim",
+      "display": "HAIM",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "the-go-gos",
+      "display": "The Go-Go's",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "bananarama",
+      "display": "Bananarama",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "eternal",
+      "display": "Eternal",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "atomic-kitten",
+      "display": "Atomic Kitten",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "b-witched",
+      "display": "B*Witched",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "xscape",
+      "display": "Xscape",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "swv",
+      "display": "SWV",
+      "aliases": ["Sisters with Voices"],
+      "pop": 3
+    },
+    {
+      "id": "3lw",
+      "display": "3LW",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dream",
+      "display": "Dream",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "edens-crush",
+      "display": "Eden's Crush",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dixie-chicks",
+      "display": "Dixie Chicks",
+      "aliases": ["The Chicks"],
+      "pop": 3
+    },
+    {
+      "id": "pistol-annies",
+      "display": "Pistol Annies",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "boygenius",
+      "display": "Boygenius",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-ronettes",
+      "display": "The Ronettes",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-shirelles",
+      "display": "The Shirelles",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-andrews-sisters",
+      "display": "The Andrews Sisters",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sister-sledge",
+      "display": "Sister Sledge",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-pointer-sisters",
+      "display": "The Pointer Sisters",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wilson-phillips",
+      "display": "Wilson Phillips",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "expose",
+      "display": "Expose",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "le-sserafim",
+      "display": "Le Sserafim",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "aespa",
+      "display": "aespa",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "itzy",
+      "display": "ITZY",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "g-i-dle",
+      "display": "(G)I-DLE",
+      "aliases": ["i-dle"],
+      "pop": 3
+    },
+    {
+      "id": "ive",
+      "display": "IVE",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mamamoo",
+      "display": "Mamamoo",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "2ne1",
+      "display": "2NE1",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kara",
+      "display": "KARA",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wonder-girls",
+      "display": "Wonder Girls",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "f-x",
+      "display": "f(x)",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "loona",
+      "display": "Loona",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "illit",
+      "display": "Illit",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "babymonster",
+      "display": "Babymonster",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "xg",
+      "display": "XG",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "nmixx",
+      "display": "Nmixx",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stayc",
+      "display": "Stayc",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "kep1er",
+      "display": "Kep1er",
+      "aliases": ["Kepler"],
+      "pop": 3
+    },
+    {
+      "id": "cimorelli",
+      "display": "Cimorelli",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "citizen-queen",
+      "display": "Citizen Queen",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "boys-world",
+      "display": "Boys World",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stooshe",
+      "display": "Stooshe",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "neon-jungle",
+      "display": "Neon Jungle",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "four-of-diamonds",
+      "display": "Four of Diamonds",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "m-o",
+      "display": "M.O",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-veronicas",
+      "display": "The Veronicas",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "no-angels",
+      "display": "No Angels",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "everglow",
+      "display": "Everglow",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "t-ara",
+      "display": "T-ara",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sistar",
+      "display": "Sistar",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "aoa",
+      "display": "AOA",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "apink",
+      "display": "Apink",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "gfriend",
+      "display": "GFriend",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "exid",
+      "display": "EXID",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "miss-a",
+      "display": "Miss A",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "iz-one",
+      "display": "IZ*ONE",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dreamcatcher",
+      "display": "Dreamcatcher",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "oh-my-girl",
+      "display": "Oh My Girl",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "huntrix",
+      "display": "Huntrix",
+      "aliases": ["Huntr/x"],
+      "pop": 3
+    },
+    {
+      "id": "the-runaways",
+      "display": "The Runaways",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "aly-and-aj",
+      "display": "Aly & AJ",
+      "aliases": ["78violet"],
+      "pop": 3
+    },
+    {
+      "id": "tegan-and-sara",
+      "display": "Tegan and Sara",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-marvelettes",
+      "display": "The Marvelettes",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "martha-and-the-vandellas",
+      "display": "Martha and the Vandellas",
+      "aliases": ["Martha Reeves and the Vandellas"],
+      "pop": 3
+    },
+    {
+      "id": "the-shangri-las",
+      "display": "The Shangri-Las",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-crystals",
+      "display": "The Crystals",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-chiffons",
+      "display": "The Chiffons",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-dixie-cups",
+      "display": "The Dixie Cups",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "honeyz",
+      "display": "Honeyz",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mis-teeq",
+      "display": "Mis-Teeq",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hepburn",
+      "display": "Hepburn",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cleopatra",
+      "display": "Cleopatra",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "precious",
+      "display": "Precious",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "the-three-degrees",
+      "display": "The Three Degrees",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "labelle",
+      "display": "Labelle",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-emotions",
+      "display": "The Emotions",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-nolans",
+      "display": "The Nolans",
+      "aliases": ["Nolan Sisters"],
+      "pop": 4
+    },
+    {
+      "id": "the-weather-girls",
+      "display": "The Weather Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-mary-jane-girls",
+      "display": "The Mary Jane Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vanity-6",
+      "display": "Vanity 6",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "klymaxx",
+      "display": "Klymaxx",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-cover-girls",
+      "display": "The Cover Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "seduction",
+      "display": "Seduction",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sweet-sensation",
+      "display": "Sweet Sensation",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jj-fad",
+      "display": "JJ Fad",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "702",
+      "display": "702",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "total",
+      "display": "Total",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "blaque",
+      "display": "Blaque",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "allure",
+      "display": "Allure",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "changing-faces",
+      "display": "Changing Faces",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "brownstone",
+      "display": "Brownstone",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jade",
+      "display": "Jade",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "zhane",
+      "display": "Zhané",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "kut-klose",
+      "display": "Kut Klose",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cherish",
+      "display": "Cherish",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "electrik-red",
+      "display": "Electrik Red",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "girlicious",
+      "display": "Girlicious",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "richgirl",
+      "display": "RichGirl",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "paradiso-girls",
+      "display": "Paradiso Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "blush",
+      "display": "Blush",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "play",
+      "display": "Play",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pyt",
+      "display": "PYT",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "m2m",
+      "display": "M2M",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "no-secrets",
+      "display": "No Secrets",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "huckapoo",
+      "display": "Huckapoo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "slumber-party-girls",
+      "display": "Slumber Party Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "school-gyrls",
+      "display": "School Gyrls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "everlife",
+      "display": "Everlife",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "barlowgirl",
+      "display": "BarlowGirl",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "point-of-grace",
+      "display": "Point of Grace",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "zoegirl",
+      "display": "ZOEgirl",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "shedaisy",
+      "display": "SHeDAISY",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-wreckers",
+      "display": "The Wreckers",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-judds",
+      "display": "The Judds",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "runaway-june",
+      "display": "Runaway June",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bellefire",
+      "display": "Bellefire",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "girl-thing",
+      "display": "Girl Thing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "madasun",
+      "display": "Madasun",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "21st-century-girls",
+      "display": "21st Century Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fe-m-il",
+      "display": "Fe-M@il",
+      "aliases": ["Femail"],
+      "pop": 4
+    },
+    {
+      "id": "thunderbugs",
+      "display": "Thunderbugs",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vanilla",
+      "display": "Vanilla",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "n-tyce",
+      "display": "N-Tyce",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "shampoo",
+      "display": "Shampoo",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bardot",
+      "display": "Bardot",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "girlband",
+      "display": "Girlband",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cherrybomb",
+      "display": "Cherrybomb",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "young-divas",
+      "display": "Young Divas",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "tatu",
+      "display": "Tatu",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "serebro",
+      "display": "Serebro",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "via-gra",
+      "display": "VIA Gra",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "las-ketchup",
+      "display": "Las Ketchup",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "flans",
+      "display": "Flans",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "pandora",
+      "display": "Pandora",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jeans",
+      "display": "Jeans",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rouge",
+      "display": "Rouge",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ventino",
+      "display": "Ventino",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "monrose",
+      "display": "Monrose",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "queensberry",
+      "display": "Queensberry",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "preluders",
+      "display": "Preluders",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "l5",
+      "display": "L5",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "morning-musume",
+      "display": "Morning Musume",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "akb48",
+      "display": "AKB48",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "perfume",
+      "display": "Perfume",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "babymetal",
+      "display": "Babymetal",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ske48",
+      "display": "SKE48",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nmb48",
+      "display": "NMB48",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nogizaka46",
+      "display": "Nogizaka46",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sakurazaka46",
+      "display": "Sakurazaka46",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "speed",
+      "display": "Speed",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "scandal",
+      "display": "Scandal",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "niziu",
+      "display": "NiziU",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "misamo",
+      "display": "MISAMO",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "s-h-e",
+      "display": "S.H.E",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "twins",
+      "display": "Twins",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "jkt48",
+      "display": "JKT48",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bnk48",
+      "display": "BNK48",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bini",
+      "display": "BINI",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "mnl48",
+      "display": "MNL48",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sexbomb-girls",
+      "display": "SexBomb Girls",
+      "aliases": ["SexBomb"],
+      "pop": 4
+    },
+    {
+      "id": "brown-eyed-girls",
+      "display": "Brown Eyed Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "s-e-s",
+      "display": "S.E.S.",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fin-k-l",
+      "display": "Fin.K.L",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "4minute",
+      "display": "4Minute",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "after-school",
+      "display": "After School",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "girls-day",
+      "display": "Girl's Day",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nine-muses",
+      "display": "Nine Muses",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "secret",
+      "display": "Secret",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "orange-caramel",
+      "display": "Orange Caramel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rainbow",
+      "display": "Rainbow",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wjsn",
+      "display": "WJSN",
+      "aliases": ["Cosmic Girls"],
+      "pop": 4
+    },
+    {
+      "id": "lovelyz",
+      "display": "Lovelyz",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "momoland",
+      "display": "Momoland",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "clc",
+      "display": "CLC",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fromis-9",
+      "display": "fromis_9",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "gugudan",
+      "display": "Gugudan",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "i-o-i",
+      "display": "I.O.I",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "weki-meki",
+      "display": "Weki Meki",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "weeekly",
+      "display": "Weeekly",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "billlie",
+      "display": "Billlie",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "kiss-of-life",
+      "display": "Kiss of Life",
+      "aliases": ["KIOF"],
+      "pop": 4
+    },
+    {
+      "id": "triples",
+      "display": "tripleS",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "viviz",
+      "display": "VIVIZ",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "h1-key",
+      "display": "H1-Key",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "purple-kiss",
+      "display": "Purple Kiss",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rocket-punch",
+      "display": "Rocket Punch",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hearts2hearts",
+      "display": "Hearts2Hearts",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "meovv",
+      "display": "Meovv",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "say-my-name",
+      "display": "Say My Name",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fifty-fifty",
+      "display": "Fifty Fifty",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vcha",
+      "display": "VCHA",
+      "aliases": ["Girlset"],
+      "pop": 4
+    },
+    {
+      "id": "izna",
+      "display": "izna",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ladies-code",
+      "display": "Ladies' Code",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "crayon-pop",
+      "display": "Crayon Pop",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stellar",
+      "display": "Stellar",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dal-shabet",
+      "display": "Dal Shabet",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fiestar",
+      "display": "FIESTAR",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hello-venus",
+      "display": "Hello Venus",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "laboum",
+      "display": "Laboum",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-bobbettes",
+      "display": "The Bobbettes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-chantels",
+      "display": "The Chantels",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-cookies",
+      "display": "The Cookies",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-angels",
+      "display": "The Angels",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-toys",
+      "display": "The Toys",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-velvelettes",
+      "display": "The Velvelettes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-exciters",
+      "display": "The Exciters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-jaynetts",
+      "display": "The Jaynetts",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-orlons",
+      "display": "The Orlons",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-boswell-sisters",
+      "display": "The Boswell Sisters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-lennon-sisters",
+      "display": "The Lennon Sisters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-mcguire-sisters",
+      "display": "The McGuire Sisters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-chordettes",
+      "display": "The Chordettes",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-fontane-sisters",
+      "display": "The Fontane Sisters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-beverley-sisters",
+      "display": "The Beverley Sisters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-vernons-girls",
+      "display": "The Vernons Girls",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "honey-cone",
+      "display": "Honey Cone",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "love-unlimited",
+      "display": "Love Unlimited",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "first-choice",
+      "display": "First Choice",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-ritchie-family",
+      "display": "The Ritchie Family",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "silver-convention",
+      "display": "Silver Convention",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "baccara",
+      "display": "Baccara",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "luv",
+      "display": "Luv'",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "arabesque",
+      "display": "Arabesque",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "toto-coelo",
+      "display": "Toto Coelo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fanny",
+      "display": "Fanny",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-slits",
+      "display": "The Slits",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-raincoats",
+      "display": "The Raincoats",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sleater-kinney",
+      "display": "Sleater-Kinney",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "l7",
+      "display": "L7",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "bikini-kill",
+      "display": "Bikini Kill",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "babes-in-toyland",
+      "display": "Babes in Toyland",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "vixen",
+      "display": "Vixen",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "girlschool",
+      "display": "Girlschool",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-donnas",
+      "display": "The Donnas",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "kittie",
+      "display": "Kittie",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "warpaint",
+      "display": "Warpaint",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hinds",
+      "display": "Hinds",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-aces",
+      "display": "The Aces",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "muna",
+      "display": "MUNA",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "joseph",
+      "display": "Joseph",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First Aid Kit",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-staves",
+      "display": "The Staves",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "ibeyi",
+      "display": "Ibeyi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "chloe-x-halle",
+      "display": "Chloe x Halle",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "icona-pop",
+      "display": "Icona Pop",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "nina-sky",
+      "display": "Nina Sky",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-puppini-sisters",
+      "display": "The Puppini Sisters",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "pussy-riot",
+      "display": "Pussy Riot",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-last-dinner-party",
+      "display": "The Last Dinner Party",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wet-leg",
+      "display": "Wet Leg",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "say-lou-lou",
+      "display": "Say Lou Lou",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-faders",
+      "display": "The Faders",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "frank",
+      "display": "Frank",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "red-blooded-women",
+      "display": "Red Blooded Women",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-411",
+      "display": "The 411",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "clea",
+      "display": "Clea",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "sirens",
+      "display": "Sirens",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "mini-viva",
+      "display": "Mini Viva",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "parade",
+      "display": "Parade",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "girls-cant-catch",
+      "display": "Girls Can't Catch",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "miss-frank",
+      "display": "Miss Frank",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "belle-amie",
+      "display": "Belle Amie",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "rhythmix",
+      "display": "Rhythmix",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "4th-impact",
+      "display": "4th Impact",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "svn",
+      "display": "SVN",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "say-now",
+      "display": "Say Now",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "remember-monday",
+      "display": "Remember Monday",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "no-na",
+      "display": "No Na",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "grl",
+      "display": "GRL",
+      "aliases": [],
+      "pop": 5
+    }
+  ]
+}

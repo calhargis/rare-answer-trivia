@@ -1,41 +1,54 @@
 {
   "id": "od-0111",
-  "text": "Name a song One Direction covered on The X Factor, on tour or on a record",
-  "tags": ["covers"],
+  "text": "Name a song by another artist that One Direction or a member has covered",
+  "tags": ["songs-b", "covers"],
   "answers": [
     {
       "id": "one-way-or-another-teenage-kicks",
       "display": "One Way or Another (Teenage Kicks)",
-      "aliases": ["One Way or Another", "Teenage Kicks"],
+      "aliases": [
+        "One Way or Another",
+        "Teenage Kicks",
+        "One Way or Another Blondie",
+        "that blondie song",
+        "blondie",
+        "the blondie one",
+        "blondie song"
+      ],
       "pop": 1,
       "note": "Blondie / The Undertones; Comic Relief"
     },
     {
       "id": "teenage-dirtbag",
       "display": "Teenage Dirtbag",
-      "aliases": [],
-      "pop": 2,
+      "aliases": ["Teenage Dirtbag Wheatus", "wheatus"],
+      "pop": 1,
       "note": "Wheatus; Take Me Home Tour"
     },
     {
       "id": "torn",
       "display": "Torn",
-      "aliases": [],
-      "pop": 2,
+      "aliases": [
+        "Torn Natalie Imbruglia",
+        "natalie imbruglia one",
+        "natalie imbruglia",
+        "torn natalie"
+      ],
+      "pop": 1,
       "note": "X Factor and Up All Night Tour"
     },
     {
       "id": "viva-la-vida",
       "display": "Viva la Vida",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Viva la Vida Coldplay", "coldplay"],
+      "pop": 2,
       "note": "Coldplay; X Factor week 1"
     },
     {
       "id": "my-life-would-suck-without-you",
       "display": "My Life Would Suck Without You",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Kelly Clarkson; X Factor"
     },
     {
@@ -49,14 +62,14 @@
       "id": "total-eclipse-of-the-heart",
       "display": "Total Eclipse of the Heart",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Bonnie Tyler; X Factor"
     },
     {
       "id": "kids-in-america",
       "display": "Kids in America",
       "aliases": [],
-      "pop": 4,
+      "pop": 2,
       "note": "Kim Wilde; X Factor"
     },
     {
@@ -70,14 +83,14 @@
       "id": "all-you-need-is-love",
       "display": "All You Need Is Love",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "The Beatles; X Factor"
     },
     {
       "id": "summer-of-69",
       "display": "Summer of '69",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Bryan Adams; X Factor"
     },
     {
@@ -98,14 +111,14 @@
       "id": "chasing-cars",
       "display": "Chasing Cars",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Snow Patrol; X Factor"
     },
     {
       "id": "your-song",
       "display": "Your Song",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Elton John; X Factor final"
     },
     {
@@ -118,15 +131,15 @@
     {
       "id": "use-somebody",
       "display": "Use Somebody",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Use Somebody Kings of Leon", "kings of leon"],
+      "pop": 2,
       "note": "Kings of Leon; Up All Night Tour"
     },
     {
       "id": "i-gotta-feeling",
       "display": "I Gotta Feeling",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Black Eyed Peas; Up All Night Tour"
     },
     {
@@ -139,15 +152,15 @@
     {
       "id": "valerie",
       "display": "Valerie",
-      "aliases": [],
-      "pop": 4,
+      "aliases": ["Valerie Amy Winehouse"],
+      "pop": 3,
       "note": "The Zutons; Up All Night Tour"
     },
     {
       "id": "the-a-team",
       "display": "The A Team",
       "aliases": [],
-      "pop": 4,
+      "pop": 3,
       "note": "Ed Sheeran; Up All Night Tour"
     },
     {
@@ -168,14 +181,14 @@
       "id": "the-fresh-prince-of-bel-air-theme",
       "display": "The Fresh Prince of Bel-Air theme",
       "aliases": ["Fresh Prince", "Fresh Prince of Bel-Air"],
-      "pop": 4,
+      "pop": 3,
       "note": "Take Me Home and On the Road Again tours"
     },
     {
       "id": "my-heart-will-go-on",
       "display": "My Heart Will Go On",
       "aliases": [],
-      "pop": 5,
+      "pop": 3,
       "note": "Celine Dion; Take Me Home Tour"
     },
     {
@@ -189,14 +202,14 @@
       "id": "uptown-funk",
       "display": "Uptown Funk",
       "aliases": [],
-      "pop": 4,
+      "pop": 2,
       "note": "Mark Ronson; On the Road Again Tour"
     },
     {
       "id": "get-lucky",
       "display": "Get Lucky",
       "aliases": [],
-      "pop": 5,
+      "pop": 3,
       "note": "Daft Punk; On the Road Again Tour"
     },
     {
@@ -261,6 +274,689 @@
       "aliases": ["Band Aid 30"],
       "pop": 3,
       "note": "Band Aid 30, 2014"
+    },
+    {
+      "id": "the-chain",
+      "display": "The Chain",
+      "aliases": [
+        "The Chain Fleetwood Mac",
+        "the chain fleetwood",
+        "fleetwood mac"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "isnt-she-lovely",
+      "display": "Isn't She Lovely",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "fourfiveseconds",
+      "display": "FourFiveSeconds",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "toxic",
+      "display": "Toxic",
+      "aliases": [],
+      "pop": 2
+    },
+    {
+      "id": "youre-still-the-one",
+      "display": "You're Still the One",
+      "aliases": ["still the one", "shania twain song"],
+      "pop": 3
+    },
+    {
+      "id": "juice",
+      "display": "Juice",
+      "aliases": ["juice lizzo", "lizzo song"],
+      "pop": 3
+    },
+    {
+      "id": "girl-crush",
+      "display": "Girl Crush",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "everybody-wants-to-rule-the-world",
+      "display": "Everybody Wants to Rule the World",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "cry-me-a-river",
+      "display": "Cry Me a River",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "let-me-love-you",
+      "display": "Let Me Love You",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "so-sick",
+      "display": "So Sick",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "hey-there-delilah",
+      "display": "Hey There Delilah",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "too-sweet",
+      "display": "Too Sweet",
+      "aliases": ["Too Sweet Hozier"],
+      "pop": 3
+    },
+    {
+      "id": "love-yourself",
+      "display": "Love Yourself",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "dancing-in-the-dark",
+      "display": "Dancing in the Dark",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "man-i-feel-like-a-woman",
+      "display": "Man! I Feel Like a Woman!",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "landslide",
+      "display": "Landslide",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "over-the-rainbow",
+      "display": "Over the Rainbow",
+      "aliases": ["Somewhere Over the Rainbow"],
+      "pop": 3
+    },
+    {
+      "id": "yellow",
+      "display": "Yellow",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mamma-mia",
+      "display": "Mamma Mia",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shape-of-you",
+      "display": "Shape of You",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lego-house",
+      "display": "Lego House",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "mr-brightside",
+      "display": "Mr. Brightside",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "505",
+      "display": "505",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "sweater-weather",
+      "display": "Sweater Weather",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "teenage-dream",
+      "display": "Teenage Dream",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "stand-by-me",
+      "display": "Stand by Me",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "happy-birthday",
+      "display": "Happy Birthday",
+      "aliases": ["Happy Birthday to You"],
+      "pop": 3
+    },
+    {
+      "id": "everywhere",
+      "display": "Everywhere",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "wet-dream",
+      "display": "Wet Dream",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "before-you-go",
+      "display": "Before You Go",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "lover",
+      "display": "Lover",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sledgehammer",
+      "display": "Sledgehammer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "big-yellow-taxi",
+      "display": "Big Yellow Taxi",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wild-thoughts",
+      "display": "Wild Thoughts",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hopelessly-devoted-to-you",
+      "display": "Hopelessly Devoted to You",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "songbird",
+      "display": "Songbird",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-horses",
+      "display": "The Horses",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "i-will-survive",
+      "display": "I Will Survive",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stop-draggin-my-heart-around",
+      "display": "Stop Draggin' My Heart Around",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "leather-and-lace",
+      "display": "Leather and Lace",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "wonderful-christmastime",
+      "display": "Wonderful Christmastime",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ultralight-beam",
+      "display": "Ultralight Beam",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "hey-ya",
+      "display": "Hey Ya!",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "vossi-bop",
+      "display": "Vossi Bop",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "bridge-over-troubled-water",
+      "display": "Bridge over Troubled Water",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "psycho-killer",
+      "display": "Psycho Killer",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "i-wont-back-down",
+      "display": "I Won't Back Down",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "life-in-the-fast-lane",
+      "display": "Life in the Fast Lane",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "desperado",
+      "display": "Desperado",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "crying-in-the-club",
+      "display": "Crying in the Club",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "issues",
+      "display": "Issues",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ceilings",
+      "display": "Ceilings",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "circles",
+      "display": "Circles",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "treat-you-better",
+      "display": "Treat You Better",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "outnumbered",
+      "display": "Outnumbered",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "big-jet-plane",
+      "display": "Big Jet Plane",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "new-york-state-of-mind",
+      "display": "New York State of Mind",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "nothing-compares-2-u",
+      "display": "Nothing Compares 2 U",
+      "aliases": ["Nothing Compares to You"],
+      "pop": 4
+    },
+    {
+      "id": "seventeen-going-under",
+      "display": "Seventeen Going Under",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "something-in-the-orange",
+      "display": "Something in the Orange",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "where-the-streets-have-no-name",
+      "display": "Where the Streets Have No Name",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "youve-got-a-friend-in-me",
+      "display": "You've Got a Friend in Me",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stargazing",
+      "display": "Stargazing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "edge-of-seventeen",
+      "display": "Edge of Seventeen",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cant-take-my-eyes-off-you",
+      "display": "Can't Take My Eyes Off You",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "7",
+      "display": "7",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "beautiful-war",
+      "display": "Beautiful War",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "chemical",
+      "display": "Chemical",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "my-hero",
+      "display": "My Hero",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "the-middle",
+      "display": "The Middle",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "attention",
+      "display": "Attention",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "what-about-us",
+      "display": "What About Us",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stay",
+      "display": "Stay",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "promises",
+      "display": "Promises",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "amazing",
+      "display": "Amazing",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "cold-heart",
+      "display": "Cold Heart",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "everything-i-wanted",
+      "display": "Everything I Wanted",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "how-do-you-sleep",
+      "display": "How Do You Sleep?",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "youngblood",
+      "display": "Youngblood",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "beautiful-girls",
+      "display": "Beautiful Girls",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "rock-your-body",
+      "display": "Rock Your Body",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "ill-be-there-for-you",
+      "display": "I'll Be There for You",
+      "aliases": ["Friends Theme"],
+      "pop": 4
+    },
+    {
+      "id": "the-way-you-make-me-feel",
+      "display": "The Way You Make Me Feel",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "9-to-5",
+      "display": "9 to 5",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "naive",
+      "display": "Naive",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fly-me-to-the-moon",
+      "display": "Fly Me to the Moon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "me-myself-and-i",
+      "display": "Me, Myself and I",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "stop-crying-your-heart-out",
+      "display": "Stop Crying Your Heart Out",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "make-you-feel-my-love",
+      "display": "Make You Feel My Love",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "champagne-supernova",
+      "display": "Champagne Supernova",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "a-whole-new-world",
+      "display": "A Whole New World",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "dancing-in-the-moonlight-its-caught-me-in-its-spotlight",
+      "display": "Dancing in the Moonlight (It's Caught Me in Its Spotlight)",
+      "aliases": ["Dancing in the Moonlight"],
+      "pop": 5
+    },
+    {
+      "id": "scared-to-be-lonely",
+      "display": "Scared to Be Lonely",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "old-tricks",
+      "display": "Old Tricks",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "die-a-happy-man",
+      "display": "Die a Happy Man",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "drive-safe",
+      "display": "Drive Safe",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "candy",
+      "display": "Candy",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "charlemagne",
+      "display": "Charlemagne",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "choosin-texas",
+      "display": "Choosin' Texas",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hey-ma",
+      "display": "Hey Ma",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "killeagh",
+      "display": "Killeagh",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "spancil-hill",
+      "display": "Spancil Hill",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "the-sun-will-never-settle",
+      "display": "The Sun Will Never Settle",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "moral-of-the-story",
+      "display": "Moral of the Story",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "endless-love",
+      "display": "Endless Love",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "no-hard-feelings",
+      "display": "No Hard Feelings",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "hummingbird",
+      "display": "Hummingbird",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "matter-red",
+      "display": "Matter Red",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "here-comes-the-river",
+      "display": "Here Comes the River",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "las-mananitas",
+      "display": "Las Mañanitas",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tutira-mai-nga-iwi",
+      "display": "Tūtira Mai Ngā Iwi",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "wonderwall",
+      "display": "Wonderwall",
+      "aliases": ["wonderwal", "wonderwall oasis", "oasis song"],
+      "pop": 2,
+      "note": "Oasis"
     }
   ]
 }

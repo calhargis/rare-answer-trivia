@@ -1,0 +1,1400 @@
+{
+  "id": "od-0145",
+  "text": "Name an instrument or a sound you might hear on a pop record",
+  "tags": ["instruments-sounds"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "guitar",
+      "display": "Guitar",
+      "aliases": ["guitars", "guitar solo", "guitar riff", "guitar strumming"],
+      "pop": 1
+    },
+    {
+      "id": "drums",
+      "display": "Drums",
+      "aliases": [
+        "drum",
+        "drum kit",
+        "drum set",
+        "drumming",
+        "percussion drums",
+        "drumsticks",
+        "drum sticks"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "piano",
+      "display": "Piano",
+      "aliases": ["grand piano", "upright piano", "pianos"],
+      "pop": 1
+    },
+    {
+      "id": "bass-guitar",
+      "display": "Bass guitar",
+      "aliases": [
+        "bass",
+        "bassline",
+        "bass line",
+        "electric bass",
+        "base",
+        "base guitar"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "electric-guitar",
+      "display": "Electric guitar",
+      "aliases": ["electric guitar solo", "lead guitar"],
+      "pop": 2
+    },
+    {
+      "id": "synthesizer",
+      "display": "Synthesizer",
+      "aliases": ["synth", "synths", "synthesiser", "synth pad", "synth line"],
+      "pop": 2
+    },
+    {
+      "id": "clapping",
+      "display": "Clapping",
+      "aliases": ["claps", "hand claps", "handclaps", "hand clapping"],
+      "pop": 2
+    },
+    {
+      "id": "violin",
+      "display": "Violin",
+      "aliases": ["violins", "violin solo"],
+      "pop": 2
+    },
+    {
+      "id": "keyboard",
+      "display": "Keyboard",
+      "aliases": ["keyboards", "keys", "electric keyboard"],
+      "pop": 2
+    },
+    {
+      "id": "saxophone",
+      "display": "Saxophone",
+      "aliases": ["sax", "saxophones", "sax solo"],
+      "pop": 2
+    },
+    {
+      "id": "acoustic-guitar",
+      "display": "Acoustic guitar",
+      "aliases": ["acoustic", "acoustic strumming"],
+      "pop": 2
+    },
+    {
+      "id": "tambourine",
+      "display": "Tambourine",
+      "aliases": ["tambourines"],
+      "pop": 2
+    },
+    {
+      "id": "trumpet",
+      "display": "Trumpet",
+      "aliases": ["trumpets"],
+      "pop": 2
+    },
+    {
+      "id": "vocals",
+      "display": "Vocals",
+      "aliases": ["singing", "voice", "voices", "lead vocals", "singer"],
+      "pop": 2
+    },
+    {
+      "id": "auto-tune",
+      "display": "Auto-Tune",
+      "aliases": [
+        "autotuned vocals",
+        "autotune voice",
+        "pitch correction",
+        "tuned vocals"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "harmonies",
+      "display": "Harmonies",
+      "aliases": ["harmony", "vocal harmonies", "harmonising", "harmonizing"],
+      "pop": 2
+    },
+    {
+      "id": "drum-machine",
+      "display": "Drum machine",
+      "aliases": [
+        "electronic drums",
+        "808 drums",
+        "programmed drums",
+        "electric drums"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "beat",
+      "display": "Beat",
+      "aliases": [
+        "dance beat",
+        "beats",
+        "rhythm",
+        "drum beat",
+        "disco beat",
+        "trap beat",
+        "house beat",
+        "drum pattern"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "strings",
+      "display": "Strings",
+      "aliases": [
+        "string section",
+        "string quartet",
+        "orchestral strings",
+        "violins and cellos",
+        "string instruments",
+        "stringed instruments",
+        "string instrument"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "finger-snaps",
+      "display": "Finger snaps",
+      "aliases": [
+        "finger clicks",
+        "clicking fingers",
+        "snapping",
+        "snaps",
+        "finger snapping",
+        "clicks",
+        "finger click"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cymbals",
+      "display": "Cymbals",
+      "aliases": [
+        "cymbal",
+        "crash cymbal",
+        "ride cymbal",
+        "cymbal crash",
+        "crash"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "whistling",
+      "display": "Whistling",
+      "aliases": ["whistle", "whistles"],
+      "pop": 3
+    },
+    {
+      "id": "flute",
+      "display": "Flute",
+      "aliases": ["flutes"],
+      "pop": 3
+    },
+    {
+      "id": "cello",
+      "display": "Cello",
+      "aliases": ["cellos"],
+      "pop": 3
+    },
+    {
+      "id": "harmonica",
+      "display": "Harmonica",
+      "aliases": ["mouth organ"],
+      "pop": 3
+    },
+    {
+      "id": "ukulele",
+      "display": "Ukulele",
+      "aliases": ["uke"],
+      "pop": 3
+    },
+    {
+      "id": "backing-vocals",
+      "display": "Backing vocals",
+      "aliases": [
+        "background vocals",
+        "backup singers",
+        "backing singers",
+        "background singers",
+        "bvs",
+        "backup vocals",
+        "backup singing",
+        "backing singing"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "bells",
+      "display": "Bells",
+      "aliases": ["bell", "church bells", "bell ringing", "ringing bell"],
+      "pop": 3
+    },
+    {
+      "id": "rap",
+      "display": "Rap",
+      "aliases": ["rapping", "rap verse", "rapper"],
+      "pop": 3
+    },
+    {
+      "id": "cowbell",
+      "display": "Cowbell",
+      "aliases": ["cow bell"],
+      "pop": 3
+    },
+    {
+      "id": "banjo",
+      "display": "Banjo",
+      "aliases": ["banjos"],
+      "pop": 3
+    },
+    {
+      "id": "maracas",
+      "display": "Maracas",
+      "aliases": ["maraca"],
+      "pop": 3
+    },
+    {
+      "id": "triangle",
+      "display": "Triangle",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "shaker",
+      "display": "Shaker",
+      "aliases": ["shakers", "egg shaker", "rattle", "shaking"],
+      "pop": 3
+    },
+    {
+      "id": "bass-drop",
+      "display": "Bass drop",
+      "aliases": ["drop", "beat drop"],
+      "pop": 3
+    },
+    {
+      "id": "808",
+      "display": "808",
+      "aliases": ["808s", "808 bass", "eight oh eight"],
+      "pop": 3
+    },
+    {
+      "id": "snare-drum",
+      "display": "Snare drum",
+      "aliases": ["snare", "snares"],
+      "pop": 3
+    },
+    {
+      "id": "kick-drum",
+      "display": "Kick drum",
+      "aliases": ["kick", "bass drum", "kicks", "four on the floor"],
+      "pop": 3
+    },
+    {
+      "id": "trombone",
+      "display": "Trombone",
+      "aliases": ["trombones"],
+      "pop": 3
+    },
+    {
+      "id": "horns",
+      "display": "Horns",
+      "aliases": ["brass", "brass section", "horn section", "horn"],
+      "pop": 3
+    },
+    {
+      "id": "orchestra",
+      "display": "Orchestra",
+      "aliases": ["orchestral", "full orchestra", "symphony"],
+      "pop": 3
+    },
+    {
+      "id": "organ",
+      "display": "Organ",
+      "aliases": [
+        "hammond organ",
+        "church organ",
+        "pipe organ",
+        "electric organ"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "harp",
+      "display": "Harp",
+      "aliases": ["harps"],
+      "pop": 3
+    },
+    {
+      "id": "xylophone",
+      "display": "Xylophone",
+      "aliases": ["xylophones"],
+      "pop": 3
+    },
+    {
+      "id": "hi-hat",
+      "display": "Hi-hat",
+      "aliases": ["high hat", "hi hats", "hihats"],
+      "pop": 3
+    },
+    {
+      "id": "choir",
+      "display": "Choir",
+      "aliases": ["gospel choir", "choirs", "children's choir"],
+      "pop": 3
+    },
+    {
+      "id": "crowd-noise",
+      "display": "Crowd noise",
+      "aliases": [
+        "crowd",
+        "cheering",
+        "audience",
+        "crowd cheering",
+        "applause",
+        "crowd chant",
+        "screaming fans",
+        "crowd singing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ad-libs",
+      "display": "Ad-libs",
+      "aliases": ["adlib", "yeah", "ad libbing", "yeahs"],
+      "pop": 4
+    },
+    {
+      "id": "ooh",
+      "display": "Ooh",
+      "aliases": [
+        "oohs",
+        "oohs and aahs",
+        "aah",
+        "oh oh oh",
+        "woah",
+        "whoa",
+        "ohs",
+        "woo",
+        "wooo",
+        "woah oh",
+        "doo doo",
+        "doo wop"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "na-na-na",
+      "display": "Na na na",
+      "aliases": ["na nas", "nah nah nah", "la la la", "na na", "la las"],
+      "pop": 4
+    },
+    {
+      "id": "hey",
+      "display": "Hey",
+      "aliases": [
+        "hey hey",
+        "shouting",
+        "shouts",
+        "gang vocals",
+        "chanting",
+        "a chant",
+        "people yelling hey",
+        "people shouting hey",
+        "hey chant",
+        "yelling hey",
+        "hey hey hey",
+        "people shouting"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "screaming",
+      "display": "Screaming",
+      "aliases": ["scream", "screams", "yelling", "yell"],
+      "pop": 4
+    },
+    {
+      "id": "laughter",
+      "display": "Laughter",
+      "aliases": ["laughing", "laugh", "giggling", "giggle"],
+      "pop": 4
+    },
+    {
+      "id": "breathing",
+      "display": "Breathing",
+      "aliases": ["breath", "gasp", "heavy breathing", "breaths", "sigh"],
+      "pop": 4
+    },
+    {
+      "id": "humming",
+      "display": "Humming",
+      "aliases": ["hum"],
+      "pop": 4
+    },
+    {
+      "id": "beatboxing",
+      "display": "Beatboxing",
+      "aliases": ["beat box", "beatbox"],
+      "pop": 4
+    },
+    {
+      "id": "falsetto",
+      "display": "Falsetto",
+      "aliases": ["high notes", "high note", "falsetto vocals"],
+      "pop": 4
+    },
+    {
+      "id": "whispering",
+      "display": "Whispering",
+      "aliases": ["whisper", "whispers", "whispered vocals"],
+      "pop": 4
+    },
+    {
+      "id": "talking",
+      "display": "Talking",
+      "aliases": [
+        "spoken word",
+        "spoken intro",
+        "talking voice",
+        "speech",
+        "speaking"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stomping",
+      "display": "Stomping",
+      "aliases": [
+        "foot stomps",
+        "stomps",
+        "stomp",
+        "foot stomp",
+        "feet stomping",
+        "stamping",
+        "boots",
+        "boots stomping"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vocoder",
+      "display": "Vocoder",
+      "aliases": ["robot voice", "robotic voice", "talk box", "talkbox"],
+      "pop": 4
+    },
+    {
+      "id": "vocal-chops",
+      "display": "Vocal chops",
+      "aliases": [
+        "vocal chop",
+        "chopped vocals",
+        "vocal samples",
+        "pitched vocals",
+        "chipmunk vocals"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "sample",
+      "display": "Sample",
+      "aliases": ["samples", "sampler", "sampling"],
+      "pop": 4
+    },
+    {
+      "id": "bongos",
+      "display": "Bongos",
+      "aliases": ["bongo", "bongo drums"],
+      "pop": 4
+    },
+    {
+      "id": "congas",
+      "display": "Congas",
+      "aliases": ["conga drum", "conga"],
+      "pop": 4
+    },
+    {
+      "id": "timpani",
+      "display": "Timpani",
+      "aliases": ["kettle drum", "kettle drums"],
+      "pop": 4
+    },
+    {
+      "id": "drum-roll",
+      "display": "Drum roll",
+      "aliases": ["drum fill", "drum solo", "drum fills"],
+      "pop": 4
+    },
+    {
+      "id": "glockenspiel",
+      "display": "Glockenspiel",
+      "aliases": ["glock"],
+      "pop": 4
+    },
+    {
+      "id": "marimba",
+      "display": "Marimba",
+      "aliases": ["marimbas"],
+      "pop": 4
+    },
+    {
+      "id": "steel-drums",
+      "display": "Steel drums",
+      "aliases": ["steel pan", "steel pans", "steel drum"],
+      "pop": 4
+    },
+    {
+      "id": "double-bass",
+      "display": "Double bass",
+      "aliases": ["upright bass", "stand up bass", "standup bass"],
+      "pop": 4
+    },
+    {
+      "id": "viola",
+      "display": "Viola",
+      "aliases": ["violas"],
+      "pop": 4
+    },
+    {
+      "id": "fiddle",
+      "display": "Fiddle",
+      "aliases": ["fiddles"],
+      "pop": 4
+    },
+    {
+      "id": "mandolin",
+      "display": "Mandolin",
+      "aliases": ["mandolins"],
+      "pop": 4
+    },
+    {
+      "id": "accordion",
+      "display": "Accordion",
+      "aliases": ["accordian", "squeezebox"],
+      "pop": 4
+    },
+    {
+      "id": "clarinet",
+      "display": "Clarinet",
+      "aliases": ["clarinets"],
+      "pop": 4
+    },
+    {
+      "id": "french-horn",
+      "display": "French horn",
+      "aliases": ["french horns"],
+      "pop": 4
+    },
+    {
+      "id": "tuba",
+      "display": "Tuba",
+      "aliases": ["tubas"],
+      "pop": 4
+    },
+    {
+      "id": "bagpipes",
+      "display": "Bagpipes",
+      "aliases": ["bagpipe", "pipes"],
+      "pop": 4
+    },
+    {
+      "id": "sitar",
+      "display": "Sitar",
+      "aliases": ["sitars"],
+      "pop": 4
+    },
+    {
+      "id": "electric-piano",
+      "display": "Electric piano",
+      "aliases": ["rhodes", "wurlitzer", "rhodes piano", "fender rhodes"],
+      "pop": 4
+    },
+    {
+      "id": "harpsichord",
+      "display": "Harpsichord",
+      "aliases": ["harpsicord"],
+      "pop": 4
+    },
+    {
+      "id": "pan-pipes",
+      "display": "Pan pipes",
+      "aliases": ["pan flute", "panpipe"],
+      "pop": 4
+    },
+    {
+      "id": "recorder",
+      "display": "Recorder",
+      "aliases": ["recorders"],
+      "pop": 4
+    },
+    {
+      "id": "kazoo",
+      "display": "Kazoo",
+      "aliases": ["kazoos"],
+      "pop": 4
+    },
+    {
+      "id": "wind-chimes",
+      "display": "Wind chimes",
+      "aliases": ["chimes", "chime"],
+      "pop": 4
+    },
+    {
+      "id": "sleigh-bells",
+      "display": "Sleigh bells",
+      "aliases": ["jingle bells", "jingle bell", "sleigh bell"],
+      "pop": 5
+    },
+    {
+      "id": "record-scratch",
+      "display": "Record scratch",
+      "aliases": [
+        "scratching",
+        "dj scratch",
+        "turntables",
+        "scratches",
+        "turntable",
+        "dj scratching",
+        "vinyl scratch",
+        "decks"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "siren",
+      "display": "Siren",
+      "aliases": ["sirens", "police siren", "ambulance"],
+      "pop": 5
+    },
+    {
+      "id": "air-horn",
+      "display": "Air horn",
+      "aliases": ["airhorn", "foghorn"],
+      "pop": 5
+    },
+    {
+      "id": "phone-ringing",
+      "display": "Phone ringing",
+      "aliases": [
+        "telephone",
+        "phone",
+        "ringtone",
+        "dial tone",
+        "voicemail",
+        "ringing phone",
+        "telephone ring",
+        "doorbell"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "car-sounds",
+      "display": "Car sounds",
+      "aliases": [
+        "car horn",
+        "car engine",
+        "engine",
+        "car starting",
+        "revving",
+        "beep beep",
+        "traffic"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "rain",
+      "display": "Rain",
+      "aliases": [
+        "rainfall",
+        "thunder",
+        "storm",
+        "thunderstorm",
+        "rain sounds"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "heartbeat",
+      "display": "Heartbeat",
+      "aliases": ["heart beat", "heartbeats"],
+      "pop": 5
+    },
+    {
+      "id": "clock-ticking",
+      "display": "Clock ticking",
+      "aliases": ["ticking", "clock", "tick tock", "alarm clock"],
+      "pop": 5
+    },
+    {
+      "id": "birds",
+      "display": "Birds",
+      "aliases": ["birdsong", "birds chirping", "bird sounds", "tweeting"],
+      "pop": 5
+    },
+    {
+      "id": "vinyl-crackle",
+      "display": "Vinyl crackle",
+      "aliases": [
+        "crackle",
+        "static",
+        "record crackle",
+        "white noise",
+        "hiss",
+        "tape hiss",
+        "fuzz"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "laser-sounds",
+      "display": "Laser sounds",
+      "aliases": [
+        "lasers",
+        "laser",
+        "zap",
+        "pew pew",
+        "video game sounds",
+        "bleeps",
+        "beeps",
+        "beep",
+        "8 bit",
+        "sound effects",
+        "sound effect",
+        "computer noises",
+        "computer sounds",
+        "electronic sounds",
+        "glitch",
+        "synthetic sounds"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "explosion",
+      "display": "Explosion",
+      "aliases": ["explosions", "boom", "bang", "cannon"],
+      "pop": 5
+    },
+    {
+      "id": "riser",
+      "display": "Riser",
+      "aliases": [
+        "build up",
+        "buildup",
+        "swoosh",
+        "whoosh",
+        "sweep",
+        "uplifter"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "silence",
+      "display": "Silence",
+      "aliases": ["a pause", "quiet"],
+      "pop": 5
+    },
+    {
+      "id": "reverb",
+      "display": "Reverb",
+      "aliases": ["echo", "delay", "echoes"],
+      "pop": 5
+    },
+    {
+      "id": "distortion",
+      "display": "Distortion",
+      "aliases": [
+        "distorted guitar",
+        "power chords",
+        "power chord",
+        "overdrive",
+        "feedback",
+        "guitar feedback"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "sub-bass",
+      "display": "Sub-bass",
+      "aliases": [
+        "sub",
+        "wobble bass",
+        "dubstep bass",
+        "synth bass",
+        "bass wobble"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "slap-bass",
+      "display": "Slap bass",
+      "aliases": ["bass slap", "slapping bass"],
+      "pop": 5
+    },
+    {
+      "id": "slide-guitar",
+      "display": "Slide guitar",
+      "aliases": [
+        "pedal steel",
+        "steel guitar",
+        "lap steel",
+        "pedal steel guitar"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "twelve-string-guitar",
+      "display": "Twelve-string guitar",
+      "aliases": ["12 string guitar", "twelve string", "12 string"],
+      "pop": 5
+    },
+    {
+      "id": "wah-wah-pedal",
+      "display": "Wah-wah pedal",
+      "aliases": ["wah wah", "wah guitar", "wah"],
+      "pop": 5
+    },
+    {
+      "id": "arpeggio",
+      "display": "Arpeggio",
+      "aliases": ["arpeggiator", "arp", "arpeggios"],
+      "pop": 5
+    },
+    {
+      "id": "classical-guitar",
+      "display": "Classical guitar",
+      "aliases": ["spanish guitar", "nylon string guitar", "flamenco guitar"],
+      "pop": 5
+    },
+    {
+      "id": "woodblock",
+      "display": "Woodblock",
+      "aliases": ["wood block", "wood blocks", "claves", "clave"],
+      "pop": 5
+    },
+    {
+      "id": "tom-toms",
+      "display": "Tom-toms",
+      "aliases": ["toms", "tom tom", "tom", "floor tom"],
+      "pop": 5
+    },
+    {
+      "id": "rimshot",
+      "display": "Rimshot",
+      "aliases": ["rim click", "rim shot", "cross stick"],
+      "pop": 5
+    },
+    {
+      "id": "percussion",
+      "display": "Percussion",
+      "aliases": ["percussions"],
+      "pop": 5
+    },
+    {
+      "id": "oboe",
+      "display": "Oboe",
+      "aliases": ["oboes"],
+      "pop": 5
+    },
+    {
+      "id": "bassoon",
+      "display": "Bassoon",
+      "aliases": ["bassoons"],
+      "pop": 5
+    },
+    {
+      "id": "piccolo",
+      "display": "Piccolo",
+      "aliases": ["piccolos"],
+      "pop": 5
+    },
+    {
+      "id": "theremin",
+      "display": "Theremin",
+      "aliases": ["theramin"],
+      "pop": 5
+    },
+    {
+      "id": "mellotron",
+      "display": "Mellotron",
+      "aliases": ["melotron"],
+      "pop": 5
+    },
+    {
+      "id": "melodica",
+      "display": "Melodica",
+      "aliases": ["melodicas"],
+      "pop": 5
+    },
+    {
+      "id": "kalimba",
+      "display": "Kalimba",
+      "aliases": ["thumb piano", "mbira"],
+      "pop": 5
+    },
+    {
+      "id": "vibraphone",
+      "display": "Vibraphone",
+      "aliases": ["vibes", "vibraphones"],
+      "pop": 5
+    },
+    {
+      "id": "celesta",
+      "display": "Celesta",
+      "aliases": ["celeste", "music box"],
+      "pop": 5
+    },
+    {
+      "id": "didgeridoo",
+      "display": "Didgeridoo",
+      "aliases": ["didge"],
+      "pop": 5
+    },
+    {
+      "id": "gong",
+      "display": "Gong",
+      "aliases": ["gongs"],
+      "pop": 5
+    },
+    {
+      "id": "guiro",
+      "display": "Güiro",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "cabasa",
+      "display": "Cabasa",
+      "aliases": ["cabasas"],
+      "pop": 5
+    },
+    {
+      "id": "cajon",
+      "display": "Cajón",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "djembe",
+      "display": "Djembe",
+      "aliases": ["djembes"],
+      "pop": 5
+    },
+    {
+      "id": "tabla",
+      "display": "Tabla",
+      "aliases": ["tablas"],
+      "pop": 5
+    },
+    {
+      "id": "dhol",
+      "display": "Dhol",
+      "aliases": ["dhol drum"],
+      "pop": 5
+    },
+    {
+      "id": "taiko-drum",
+      "display": "Taiko drum",
+      "aliases": ["taiko", "taiko drums"],
+      "pop": 5
+    },
+    {
+      "id": "timbales",
+      "display": "Timbales",
+      "aliases": ["timbale"],
+      "pop": 5
+    },
+    {
+      "id": "castanets",
+      "display": "Castanets",
+      "aliases": ["castanet"],
+      "pop": 5
+    },
+    {
+      "id": "agogo-bells",
+      "display": "Agogo bells",
+      "aliases": ["agogo"],
+      "pop": 5
+    },
+    {
+      "id": "vibraslap",
+      "display": "Vibraslap",
+      "aliases": ["vibra slap"],
+      "pop": 5
+    },
+    {
+      "id": "rainstick",
+      "display": "Rainstick",
+      "aliases": ["rain stick"],
+      "pop": 5
+    },
+    {
+      "id": "lute",
+      "display": "Lute",
+      "aliases": ["lutes"],
+      "pop": 5
+    },
+    {
+      "id": "lyre",
+      "display": "Lyre",
+      "aliases": ["lyres"],
+      "pop": 5
+    },
+    {
+      "id": "zither",
+      "display": "Zither",
+      "aliases": ["zithers"],
+      "pop": 5
+    },
+    {
+      "id": "dulcimer",
+      "display": "Dulcimer",
+      "aliases": ["hammered dulcimer"],
+      "pop": 5
+    },
+    {
+      "id": "bouzouki",
+      "display": "Bouzouki",
+      "aliases": ["bouzoukis"],
+      "pop": 5
+    },
+    {
+      "id": "koto",
+      "display": "Koto",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "erhu",
+      "display": "Erhu",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "oud",
+      "display": "Oud",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "tin-whistle",
+      "display": "Tin whistle",
+      "aliases": ["penny whistle", "irish whistle"],
+      "pop": 5
+    },
+    {
+      "id": "bugle",
+      "display": "Bugle",
+      "aliases": ["bugles", "cornet", "flugelhorn"],
+      "pop": 5
+    },
+    {
+      "id": "baritone-guitar",
+      "display": "Baritone guitar",
+      "aliases": ["baritone sax"],
+      "pop": 5
+    },
+    {
+      "id": "clavinet",
+      "display": "Clavinet",
+      "aliases": ["clavi"],
+      "pop": 5
+    },
+    {
+      "id": "harmonium",
+      "display": "Harmonium",
+      "aliases": ["harmoniums"],
+      "pop": 5
+    },
+    {
+      "id": "moog",
+      "display": "Moog",
+      "aliases": ["moog synthesizer", "moog synth", "minimoog"],
+      "pop": 5
+    },
+    {
+      "id": "keytar",
+      "display": "Keytar",
+      "aliases": ["key tar"],
+      "pop": 5
+    },
+    {
+      "id": "theorbo",
+      "display": "Theorbo",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "loop",
+      "display": "Loop",
+      "aliases": ["loops", "loop pedal", "drum loop", "looper"],
+      "pop": 5
+    },
+    {
+      "id": "click-track",
+      "display": "Click track",
+      "aliases": [
+        "metronome",
+        "counting in",
+        "count in",
+        "count off",
+        "one two three four"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "sidechain",
+      "display": "Sidechain",
+      "aliases": ["sidechain pump", "pumping"],
+      "pop": 5
+    },
+    {
+      "id": "reversed-sounds",
+      "display": "Reversed sounds",
+      "aliases": [
+        "reversed vocals",
+        "reverse cymbal",
+        "backwards vocals",
+        "backwards guitar",
+        "reversed"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "camera-shutter",
+      "display": "Camera shutter",
+      "aliases": ["camera click", "camera", "shutter"],
+      "pop": 5
+    },
+    {
+      "id": "cash-register",
+      "display": "Cash register",
+      "aliases": ["cha ching", "money sound", "till", "coins"],
+      "pop": 5
+    },
+    {
+      "id": "glass-breaking",
+      "display": "Glass breaking",
+      "aliases": [
+        "smashing glass",
+        "broken glass",
+        "glass smash",
+        "breaking glass"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "footsteps",
+      "display": "Footsteps",
+      "aliases": ["walking", "high heels"],
+      "pop": 5
+    },
+    {
+      "id": "door-slam",
+      "display": "Door slam",
+      "aliases": [
+        "door",
+        "door closing",
+        "door knock",
+        "knocking",
+        "door creaking"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "gunshot",
+      "display": "Gunshot",
+      "aliases": ["gun shot", "gun", "gun cock"],
+      "pop": 5
+    },
+    {
+      "id": "ocean-waves",
+      "display": "Ocean waves",
+      "aliases": ["waves", "the sea", "seagulls", "water"],
+      "pop": 5
+    },
+    {
+      "id": "water-drops",
+      "display": "Water drops",
+      "aliases": ["water drop", "dripping", "drip", "bubbles"],
+      "pop": 5
+    },
+    {
+      "id": "wind",
+      "display": "Wind",
+      "aliases": ["wind noise", "wind blowing"],
+      "pop": 5
+    },
+    {
+      "id": "kiss",
+      "display": "Kiss",
+      "aliases": ["kissing sound", "kiss sound"],
+      "pop": 5
+    },
+    {
+      "id": "bottle-pop",
+      "display": "Bottle pop",
+      "aliases": [
+        "cork pop",
+        "pop",
+        "can opening",
+        "bottle opening",
+        "champagne pop"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "dog-barking",
+      "display": "Dog barking",
+      "aliases": ["dog", "bark", "howling", "wolf howl", "howl", "barking"],
+      "pop": 5
+    },
+    {
+      "id": "cat-meow",
+      "display": "Cat meow",
+      "aliases": [
+        "cat",
+        "meow",
+        "lion roar",
+        "roar",
+        "purr",
+        "roaring",
+        "lion"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "baby-crying",
+      "display": "Baby crying",
+      "aliases": ["baby", "crying", "baby cooing", "baby sounds"],
+      "pop": 5
+    },
+    {
+      "id": "mouth-pop",
+      "display": "Mouth pop",
+      "aliases": ["tongue click", "mouth sounds", "lip pop", "tongue pop"],
+      "pop": 5
+    },
+    {
+      "id": "yodelling",
+      "display": "Yodelling",
+      "aliases": ["yodel", "yodeling"],
+      "pop": 5
+    },
+    {
+      "id": "vocal-run",
+      "display": "Vocal run",
+      "aliases": [
+        "vocal runs",
+        "riffing",
+        "riffs and runs",
+        "melisma",
+        "vocal riff",
+        "runs"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "growl",
+      "display": "Growl",
+      "aliases": ["growling", "vocal fry"],
+      "pop": 5
+    },
+    {
+      "id": "radio-static",
+      "display": "Radio static",
+      "aliases": ["radio", "radio tuning", "radio noise", "radio voice"],
+      "pop": 5
+    },
+    {
+      "id": "fire-crackling",
+      "display": "Fire crackling",
+      "aliases": ["fire", "fireworks", "firework"],
+      "pop": 5
+    },
+    {
+      "id": "helicopter",
+      "display": "Helicopter",
+      "aliases": ["plane", "aeroplane", "airplane", "jet"],
+      "pop": 5
+    },
+    {
+      "id": "train",
+      "display": "Train",
+      "aliases": ["train whistle", "train horn"],
+      "pop": 5
+    },
+    {
+      "id": "typing",
+      "display": "Typing",
+      "aliases": ["typewriter", "keyboard typing", "computer"],
+      "pop": 5
+    },
+    {
+      "id": "school-bell",
+      "display": "School bell",
+      "aliases": ["playground", "kids playing", "children", "kids"],
+      "pop": 5
+    },
+    {
+      "id": "party-noise",
+      "display": "Party noise",
+      "aliases": ["party", "people talking", "chatter", "party sounds"],
+      "pop": 5
+    },
+    {
+      "id": "marching-band",
+      "display": "Marching band",
+      "aliases": ["drumline", "marching drums", "drum line", "marching snare"],
+      "pop": 5
+    },
+    {
+      "id": "bass-clarinet",
+      "display": "Bass clarinet",
+      "aliases": ["contrabassoon"],
+      "pop": 5
+    },
+    {
+      "id": "tapping",
+      "display": "Tapping",
+      "aliases": ["tap dancing", "tapping feet", "table tapping"],
+      "pop": 5
+    },
+    {
+      "id": "moaning",
+      "display": "Moaning",
+      "aliases": ["sultry sounds", "groan"],
+      "pop": 5
+    },
+    {
+      "id": "a-cappella",
+      "display": "A cappella",
+      "aliases": ["acapella"],
+      "pop": 5
+    },
+    {
+      "id": "spoons",
+      "display": "Spoons",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "washboard",
+      "display": "Washboard",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "countdown",
+      "display": "Countdown",
+      "aliases": ["3 2 1", "one two three"],
+      "pop": 4
+    }
+  ]
+}

@@ -1,85 +1,155 @@
 {
   "id": "mx-0062",
   "text": "Name a part of a Miata intake, exhaust or fuel system",
-  "tags": ["intake", "parts"],
+  "tags": ["power", "intake", "parts"],
   "answers": [
     {
       "id": "air-filter",
       "display": "Air filter",
-      "aliases": [],
+      "aliases": [
+        "filter",
+        "engine air filter",
+        "intake filter",
+        "air cleaner",
+        "cone filter",
+        "pod filter",
+        "k&n filter"
+      ],
       "pop": 1
     },
     {
       "id": "airbox",
       "display": "Airbox",
-      "aliases": ["air box"],
+      "aliases": [
+        "air box",
+        "air filter box",
+        "filter housing",
+        "air filter housing",
+        "air cleaner box",
+        "intake box"
+      ],
       "pop": 2
     },
     {
       "id": "intake-pipe",
       "display": "Intake pipe",
-      "aliases": ["intake tube", "intake hose", "intake"],
+      "aliases": [
+        "intake tube",
+        "intake hose",
+        "intake",
+        "air intake tube",
+        "intake duct",
+        "air intake",
+        "intake piping",
+        "air intake pipe",
+        "air tube",
+        "rubber intake boot",
+        "crossover tube",
+        "intake crossover tube",
+        "crossover pipe"
+      ],
       "pop": 2
     },
     {
       "id": "throttle-body",
       "display": "Throttle body",
-      "aliases": [],
+      "aliases": ["throttle", "tb"],
       "pop": 2
     },
     {
       "id": "intake-manifold",
       "display": "Intake manifold",
-      "aliases": [],
+      "aliases": ["inlet manifold", "manifold", "intake mani"],
       "pop": 2
     },
     {
       "id": "mass-airflow-sensor",
       "display": "Mass airflow sensor",
-      "aliases": ["maf", "maf sensor"],
+      "aliases": [
+        "maf",
+        "maf sensor",
+        "airflow sensor",
+        "mass air flow",
+        "air mass sensor"
+      ],
       "pop": 3
     },
     {
       "id": "air-flow-meter",
       "display": "Air flow meter",
-      "aliases": ["afm", "vane meter", "flapper"],
+      "aliases": [
+        "afm",
+        "vane meter",
+        "flapper",
+        "vane air flow meter",
+        "flapper door",
+        "airflow meter"
+      ],
       "pop": 4,
       "note": "NA"
     },
     {
       "id": "idle-air-control-valve",
       "display": "Idle air control valve",
-      "aliases": ["iac", "iac valve"],
+      "aliases": [
+        "iac",
+        "iac valve",
+        "idle control valve",
+        "isc valve",
+        "idle valve"
+      ],
       "pop": 4
     },
     {
       "id": "exhaust-manifold",
       "display": "Exhaust manifold",
-      "aliases": ["header", "headers"],
+      "aliases": [
+        "header",
+        "headers",
+        "exhaust header",
+        "exhaust headers",
+        "tubular manifold",
+        "manifolds"
+      ],
       "pop": 2
     },
     {
       "id": "catalytic-converter",
       "display": "Catalytic converter",
-      "aliases": ["cat", "catalyst"],
+      "aliases": [
+        "cat",
+        "catalyst",
+        "cats",
+        "cat converter",
+        "converter",
+        "high flow cat"
+      ],
       "pop": 1
     },
     {
       "id": "muffler",
       "display": "Muffler",
-      "aliases": ["silencer"],
+      "aliases": [
+        "silencer",
+        "mufflers",
+        "back box",
+        "rear silencer",
+        "exhaust muffler",
+        "exhaust can",
+        "backbox"
+      ],
       "pop": 1
     },
     {
       "id": "mid-pipe",
       "display": "Mid-pipe",
-      "aliases": [],
+      "aliases": ["middle pipe", "centre pipe", "mid section"],
       "pop": 3
     },
     {
       "id": "downpipe",
       "display": "Downpipe",
-      "aliases": ["down pipe"],
+      "aliases": ["down pipe", "front pipe"],
       "pop": 3
     },
     {
@@ -91,125 +161,690 @@
     {
       "id": "tailpipe",
       "display": "Tailpipe",
-      "aliases": ["exhaust tip", "exhaust tips"],
+      "aliases": [
+        "exhaust tip",
+        "exhaust tips",
+        "tips",
+        "tip",
+        "exhaust outlet",
+        "tailpipes",
+        "muffler tip"
+      ],
       "pop": 2
     },
     {
       "id": "exhaust-hangers",
       "display": "Exhaust hangers",
-      "aliases": ["hangers"],
+      "aliases": [
+        "hangers",
+        "exhaust mount",
+        "exhaust rubber",
+        "exhaust bushings",
+        "rubber hangers"
+      ],
       "pop": 3
     },
     {
       "id": "heat-shield",
       "display": "Heat shield",
-      "aliases": ["heat shields"],
+      "aliases": ["heat shields", "exhaust shield", "manifold heat shield"],
       "pop": 3
     },
     {
       "id": "oxygen-sensor",
       "display": "Oxygen sensor",
-      "aliases": ["o2 sensor", "lambda sensor"],
+      "aliases": [
+        "o2 sensor",
+        "lambda sensor",
+        "o2",
+        "wideband",
+        "oxygen sensors",
+        "sensor",
+        "sensors"
+      ],
       "pop": 2
     },
     {
       "id": "fuel-tank",
       "display": "Fuel tank",
-      "aliases": ["gas tank"],
-      "pop": 1
+      "aliases": ["gas tank", "petrol tank", "tank", "fuel cell"],
+      "pop": 2
     },
     {
       "id": "fuel-pump",
       "display": "Fuel pump",
-      "aliases": ["gas pump"],
+      "aliases": ["gas pump", "petrol pump", "pump"],
       "pop": 1
     },
     {
       "id": "fuel-filter",
       "display": "Fuel filter",
-      "aliases": [],
+      "aliases": ["gas filter", "petrol filter"],
       "pop": 2
     },
     {
       "id": "fuel-lines",
       "display": "Fuel lines",
-      "aliases": ["fuel line", "fuel hoses"],
+      "aliases": [
+        "fuel line",
+        "fuel hoses",
+        "gas line",
+        "fuel pipe",
+        "fuel hose",
+        "petrol pipe",
+        "lines"
+      ],
       "pop": 2
     },
     {
       "id": "fuel-rail",
       "display": "Fuel rail",
-      "aliases": [],
+      "aliases": ["injector rail", "rail"],
       "pop": 3
     },
     {
       "id": "fuel-injectors",
       "display": "Fuel injectors",
-      "aliases": ["injectors", "injector"],
-      "pop": 1
+      "aliases": [
+        "injectors",
+        "injector",
+        "fuel injection",
+        "fuel injector",
+        "efi"
+      ],
+      "pop": 2
     },
     {
       "id": "fuel-pressure-regulator",
       "display": "Fuel pressure regulator",
-      "aliases": ["fpr"],
+      "aliases": ["fpr", "pressure regulator"],
       "pop": 3
     },
     {
       "id": "gas-cap",
       "display": "Gas cap",
-      "aliases": ["fuel cap"],
+      "aliases": [
+        "fuel cap",
+        "petrol cap",
+        "fuel filler cap",
+        "tank cap",
+        "filler cap"
+      ],
       "pop": 2
     },
     {
       "id": "filler-neck",
       "display": "Filler neck",
-      "aliases": ["fuel filler neck"],
+      "aliases": [
+        "fuel filler neck",
+        "fuel neck",
+        "gas filler neck",
+        "gas tank neck"
+      ],
       "pop": 4
     },
     {
       "id": "fuel-sending-unit",
       "display": "Fuel sending unit",
-      "aliases": ["fuel level sender", "sending unit"],
+      "aliases": [
+        "fuel level sender",
+        "sending unit",
+        "fuel sender",
+        "fuel level sensor",
+        "fuel float",
+        "float"
+      ],
       "pop": 4
     },
     {
       "id": "charcoal-canister",
       "display": "Charcoal canister",
-      "aliases": ["evap canister", "evap"],
+      "aliases": [
+        "evap canister",
+        "evap",
+        "carbon canister",
+        "evap system",
+        "canister"
+      ],
       "pop": 4
     },
     {
       "id": "pcv-valve",
       "display": "PCV valve",
-      "aliases": ["pcv"],
+      "aliases": ["pcv", "positive crankcase ventilation"],
       "pop": 4
     },
     {
       "id": "turbocharger",
       "display": "Turbocharger",
-      "aliases": ["turbo"],
-      "pop": 3,
+      "aliases": ["turbo", "turbine"],
+      "pop": 2,
       "note": "Mazdaspeed MX-5"
     },
     {
       "id": "intercooler",
       "display": "Intercooler",
-      "aliases": [],
+      "aliases": ["ic", "fmic", "front mount intercooler"],
       "pop": 4,
       "note": "Mazdaspeed MX-5"
     },
     {
       "id": "throttle-cable",
       "display": "Throttle cable",
-      "aliases": [],
+      "aliases": ["accelerator cable", "gas cable"],
       "pop": 3,
       "note": "NA and NB"
     },
     {
       "id": "exhaust-gaskets",
       "display": "Exhaust gaskets",
-      "aliases": ["exhaust gasket"],
+      "aliases": ["exhaust gasket", "gasket", "gaskets", "donut gasket"],
       "pop": 4
+    },
+    {
+      "id": "exhaust-pipe",
+      "display": "Exhaust pipe",
+      "aliases": [
+        "exhaust",
+        "pipe",
+        "pipes",
+        "exhaust piping",
+        "exhaust system",
+        "exhaust tube"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "cold-air-intake",
+      "display": "Cold air intake",
+      "aliases": ["cai", "cold air", "short ram intake", "aftermarket intake"],
+      "pop": 2
+    },
+    {
+      "id": "supercharger",
+      "display": "Supercharger",
+      "aliases": ["super charger", "blower"],
+      "pop": 3
+    },
+    {
+      "id": "gas",
+      "display": "Gas",
+      "aliases": ["gasoline", "fuel", "petrol", "premium"],
+      "pop": 3
+    },
+    {
+      "id": "gas-pedal",
+      "display": "Gas pedal",
+      "aliases": [
+        "accelerator",
+        "accelerator pedal",
+        "throttle pedal",
+        "pedal"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "cat-back-exhaust",
+      "display": "Cat-back exhaust",
+      "aliases": ["catback", "cat back", "exhaust kit", "aftermarket exhaust"],
+      "pop": 3
+    },
+    {
+      "id": "axle-back-exhaust",
+      "display": "Axle-back exhaust",
+      "aliases": ["axle back"],
+      "pop": 5
+    },
+    {
+      "id": "test-pipe",
+      "display": "Test pipe",
+      "aliases": ["decat", "decat pipe", "cat delete", "straight pipe"],
+      "pop": 4
+    },
+    {
+      "id": "flex-pipe",
+      "display": "Flex pipe",
+      "aliases": ["flex section", "flexi pipe", "flex joint"],
+      "pop": 5
+    },
+    {
+      "id": "exhaust-flange",
+      "display": "Exhaust flange",
+      "aliases": ["flange", "flanges"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-bolts",
+      "display": "Exhaust bolts",
+      "aliases": [
+        "exhaust studs",
+        "exhaust nuts",
+        "manifold studs",
+        "manifold bolts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-clamp",
+      "display": "Exhaust clamp",
+      "aliases": ["muffler clamp", "band clamp"],
+      "pop": 4
+    },
+    {
+      "id": "header-collector",
+      "display": "Header collector",
+      "aliases": ["collector", "merge collector"],
+      "pop": 5
+    },
+    {
+      "id": "header-primaries",
+      "display": "Header primaries",
+      "aliases": ["runners", "primary tubes", "exhaust runners"],
+      "pop": 5
+    },
+    {
+      "id": "exhaust-manifold-gasket",
+      "display": "Exhaust manifold gasket",
+      "aliases": ["header gasket"],
+      "pop": 4
+    },
+    {
+      "id": "intake-manifold-gasket",
+      "display": "Intake manifold gasket",
+      "aliases": ["intake gasket"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-body-gasket",
+      "display": "Throttle body gasket",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "exhaust-valves",
+      "display": "Exhaust valves",
+      "aliases": ["exhaust valve"],
+      "pop": 4
+    },
+    {
+      "id": "intake-valves",
+      "display": "Intake valves",
+      "aliases": ["valves", "intake valve", "inlet valve"],
+      "pop": 4
+    },
+    {
+      "id": "egr-valve",
+      "display": "EGR valve",
+      "aliases": ["egr"],
+      "pop": 4
+    },
+    {
+      "id": "egr-tube",
+      "display": "EGR tube",
+      "aliases": ["egr pipe"],
+      "pop": 5
+    },
+    {
+      "id": "throttle-position-sensor",
+      "display": "Throttle position sensor",
+      "aliases": ["tps", "throttle sensor"],
+      "pop": 4
+    },
+    {
+      "id": "throttle-plate",
+      "display": "Throttle plate",
+      "aliases": [
+        "butterfly valve",
+        "throttle butterfly",
+        "butterfly",
+        "throttle blade"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vacuum-hoses",
+      "display": "Vacuum hoses",
+      "aliases": [
+        "vacuum lines",
+        "vacuum hose",
+        "vac lines",
+        "vacuum tube",
+        "hose",
+        "hoses",
+        "rubber hose"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pcv-hose",
+      "display": "PCV hose",
+      "aliases": ["crankcase breather hose", "breather hose", "breather"],
+      "pop": 5
+    },
+    {
+      "id": "brake-booster-vacuum-hose",
+      "display": "Brake booster vacuum hose",
+      "aliases": ["brake booster hose"],
+      "pop": 5
+    },
+    {
+      "id": "intake-air-temperature-sensor",
+      "display": "Intake air temperature sensor",
+      "aliases": ["iat", "iat sensor", "air temp sensor"],
+      "pop": 4
+    },
+    {
+      "id": "map-sensor",
+      "display": "MAP sensor",
+      "aliases": ["map", "manifold pressure sensor"],
+      "pop": 4
+    },
+    {
+      "id": "hose-clamps",
+      "display": "Hose clamps",
+      "aliases": ["clamps", "clamp", "worm gear clamp"],
+      "pop": 4
+    },
+    {
+      "id": "silicone-coupler",
+      "display": "Silicone coupler",
+      "aliases": ["couplers", "silicone hose", "coupler", "intake coupler"],
+      "pop": 4
+    },
+    {
+      "id": "velocity-stacks",
+      "display": "Velocity stacks",
+      "aliases": ["velocity stack", "trumpets", "air horns"],
+      "pop": 5
+    },
+    {
+      "id": "individual-throttle-bodies",
+      "display": "Individual throttle bodies",
+      "aliases": ["itb", "itbs", "throttle bodies"],
+      "pop": 4
+    },
+    {
+      "id": "air-intake-snorkel",
+      "display": "Air intake snorkel",
+      "aliases": [
+        "snorkel",
+        "intake scoop",
+        "air inlet",
+        "intake horn",
+        "inlet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "intake-resonator",
+      "display": "Intake resonator",
+      "aliases": ["resonator box", "resonance chamber", "intake resonance box"],
+      "pop": 5
+    },
+    {
+      "id": "intake-runners",
+      "display": "Intake runners",
+      "aliases": ["intake runner", "manifold runner"],
+      "pop": 5
+    },
+    {
+      "id": "intake-plenum",
+      "display": "Intake plenum",
+      "aliases": ["plenum"],
+      "pop": 5
+    },
+    {
+      "id": "vics-valves",
+      "display": "VICS valves",
+      "aliases": [
+        "vics",
+        "variable intake control system",
+        "variable inertia charging"
+      ],
+      "pop": 5,
+      "note": "1.8 NB2"
+    },
+    {
+      "id": "vtcs-butterflies",
+      "display": "VTCS butterflies",
+      "aliases": ["vtcs", "tumble flaps"],
+      "pop": 5,
+      "note": "NB2 cold-start valves"
+    },
+    {
+      "id": "blow-off-valve",
+      "display": "Blow-off valve",
+      "aliases": [
+        "bov",
+        "blow off",
+        "bypass valve",
+        "diverter valve",
+        "recirc valve"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "wastegate",
+      "display": "Wastegate",
+      "aliases": ["waste gate"],
+      "pop": 4
+    },
+    {
+      "id": "wastegate-actuator",
+      "display": "Wastegate actuator",
+      "aliases": ["actuator"],
+      "pop": 5
+    },
+    {
+      "id": "intercooler-piping",
+      "display": "Intercooler piping",
+      "aliases": [
+        "charge pipe",
+        "boost pipe",
+        "intercooler pipes",
+        "charge pipes"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "boost-controller",
+      "display": "Boost controller",
+      "aliases": ["boost solenoid"],
+      "pop": 5
+    },
+    {
+      "id": "oil-catch-can",
+      "display": "Oil catch can",
+      "aliases": ["catch can"],
+      "pop": 5
+    },
+    {
+      "id": "gas-door",
+      "display": "Gas door",
+      "aliases": [
+        "fuel door",
+        "fuel filler door",
+        "gas flap",
+        "petrol flap",
+        "fuel flap",
+        "gas lid"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gas-door-release",
+      "display": "Gas door release",
+      "aliases": [
+        "fuel door release",
+        "gas door lever",
+        "fuel door cable",
+        "gas door cable"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-gauge",
+      "display": "Fuel gauge",
+      "aliases": ["gas gauge", "petrol gauge"],
+      "pop": 4
+    },
+    {
+      "id": "fuel-pump-relay",
+      "display": "Fuel pump relay",
+      "aliases": ["circuit opening relay"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-pump-strainer",
+      "display": "Fuel pump strainer",
+      "aliases": ["fuel sock", "pump sock", "fuel strainer"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-pump-hanger",
+      "display": "Fuel pump hanger",
+      "aliases": ["fuel pump assembly", "fuel pump module", "pump hanger"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-tank-straps",
+      "display": "Fuel tank straps",
+      "aliases": ["tank straps", "gas tank strap"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-tank-vent-hose",
+      "display": "Fuel tank vent hose",
+      "aliases": ["vent line", "vent hose", "tank vent", "vent"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-tank-cover",
+      "display": "Fuel tank cover",
+      "aliases": ["gas tank cover", "access panel", "fuel pump cover"],
+      "pop": 5
+    },
+    {
+      "id": "rollover-valve",
+      "display": "Rollover valve",
+      "aliases": ["fuel cut valve", "check valve"],
+      "pop": 5
+    },
+    {
+      "id": "purge-solenoid",
+      "display": "Purge solenoid",
+      "aliases": [
+        "purge valve",
+        "evap solenoid",
+        "evap purge valve",
+        "vapor canister purge valve"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fuel-return-line",
+      "display": "Fuel return line",
+      "aliases": ["return line"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-feed-line",
+      "display": "Fuel feed line",
+      "aliases": ["feed line", "supply line"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-pulsation-damper",
+      "display": "Fuel pulsation damper",
+      "aliases": ["pulsation damper", "fuel damper"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-injector-o-rings",
+      "display": "Fuel injector O-rings",
+      "aliases": ["injector seals", "o rings", "injector o ring"],
+      "pop": 4
+    },
+    {
+      "id": "injector-connectors",
+      "display": "Injector connectors",
+      "aliases": ["injector harness", "injector plugs", "injector wiring"],
+      "pop": 5
+    },
+    {
+      "id": "high-pressure-fuel-pump",
+      "display": "High-pressure fuel pump",
+      "aliases": ["hpfp", "direct injection pump"],
+      "pop": 4,
+      "note": "ND Skyactiv-G"
+    },
+    {
+      "id": "filler-hose",
+      "display": "Filler hose",
+      "aliases": ["fuel filler hose", "gas filler hose"],
+      "pop": 5
+    },
+    {
+      "id": "exhaust-wrap",
+      "display": "Exhaust wrap",
+      "aliases": ["header wrap", "heat wrap"],
+      "pop": 5
+    },
+    {
+      "id": "muffler-heat-shield",
+      "display": "Muffler heat shield",
+      "aliases": ["rear heat shield"],
+      "pop": 5
+    },
+    {
+      "id": "rear-oxygen-sensor",
+      "display": "Rear oxygen sensor",
+      "aliases": ["rear o2 sensor", "downstream o2 sensor", "second o2 sensor"],
+      "pop": 5
+    },
+    {
+      "id": "ecu",
+      "display": "ECU",
+      "aliases": ["engine computer", "computer", "ecm"],
+      "pop": 4
+    },
+    {
+      "id": "exhaust-ports",
+      "display": "Exhaust ports",
+      "aliases": ["exhaust port"],
+      "pop": 4
+    },
+    {
+      "id": "intake-ports",
+      "display": "Intake ports",
+      "aliases": ["intake port"],
+      "pop": 5
+    },
+    {
+      "id": "throttle-linkage",
+      "display": "Throttle linkage",
+      "aliases": ["linkage", "throttle spring", "throttle return spring"],
+      "pop": 5
+    },
+    {
+      "id": "fuel-pressure-sensor",
+      "display": "Fuel pressure sensor",
+      "aliases": ["pressure sensor"],
+      "pop": 5
+    },
+    {
+      "id": "induction-sound-enhancer",
+      "display": "Induction Sound Enhancer",
+      "aliases": ["sound tube", "intake sound enhancer", "ise"],
+      "pop": 4,
+      "note": "NC"
+    },
+    {
+      "id": "fuel-rail-insulators",
+      "display": "Fuel rail insulators",
+      "aliases": ["fuel rail spacers", "injector insulators"],
+      "pop": 5
     }
-  ]
+  ],
+  "loose": true
 }

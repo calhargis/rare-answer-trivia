@@ -1,204 +1,246 @@
 {
   "id": "mx-0093",
-  "text": "Name a motor oil brand",
-  "tags": ["maintenance", "brands"],
+  "text": "Name a brand of motor oil",
+  "tags": ["brands-b", "maintenance", "brands"],
   "answers": [
     {
       "id": "mobil-1",
       "display": "Mobil 1",
-      "aliases": ["Mobil"],
+      "aliases": [
+        "Mobil",
+        "Mobil One",
+        "Mobil 1 Synthetic",
+        "Mobil Super",
+        "Delvac",
+        "Mobil 1 oil"
+      ],
       "pop": 1
     },
     {
       "id": "castrol",
       "display": "Castrol",
-      "aliases": [],
+      "aliases": [
+        "GTX",
+        "Castrol GTX",
+        "Castrol Edge",
+        "Edge",
+        "Magnatec",
+        "Castrol oil"
+      ],
       "pop": 1
     },
     {
       "id": "pennzoil",
       "display": "Pennzoil",
-      "aliases": [],
+      "aliases": [
+        "Pennzoil Platinum",
+        "Pennzoil Ultra Platinum",
+        "Pennzoil Ultra"
+      ],
       "pop": 1
     },
     {
       "id": "valvoline",
       "display": "Valvoline",
-      "aliases": [],
+      "aliases": [
+        "VR1",
+        "Valvoline VR1",
+        "MaxLife",
+        "Restore and Protect",
+        "Valvoline oil"
+      ],
       "pop": 1
     },
     {
       "id": "royal-purple",
       "display": "Royal Purple",
-      "aliases": [],
+      "aliases": ["Royal Purple HPS", "Royal Purple oil"],
       "pop": 2
     },
     {
       "id": "amsoil",
       "display": "Amsoil",
-      "aliases": [],
+      "aliases": ["Amsoil Signature"],
       "pop": 2
     },
     {
       "id": "motul",
       "display": "Motul",
-      "aliases": [],
+      "aliases": ["Motul 300V", "8100", "300V", "Motul oil"],
       "pop": 2
     },
     {
       "id": "red-line",
       "display": "Red Line",
-      "aliases": ["Redline"],
+      "aliases": ["Redline", "Red Line oil"],
       "pop": 2
     },
     {
       "id": "liqui-moly",
       "display": "Liqui Moly",
-      "aliases": [],
+      "aliases": ["Liquid Moly", "Molygen", "Liqui Moly oil"],
       "pop": 2
     },
     {
       "id": "shell",
       "display": "Shell",
-      "aliases": ["Shell Rotella", "Rotella"],
+      "aliases": [
+        "Shell Rotella",
+        "Rotella",
+        "Shell Helix",
+        "Helix",
+        "Shell oil",
+        "T6",
+        "Rotella T6",
+        "Shell Rotella T6",
+        "Rotella T4"
+      ],
       "pop": 2
     },
     {
       "id": "quaker-state",
       "display": "Quaker State",
-      "aliases": [],
+      "aliases": ["Quaker State Ultimate", "Quaker", "Quaker State oil"],
       "pop": 2
     },
     {
       "id": "mazda-genuine",
       "display": "Mazda Genuine",
-      "aliases": ["Mazda", "Mazda oil", "Genuine Mazda"],
+      "aliases": [
+        "Mazda",
+        "Mazda oil",
+        "Genuine Mazda",
+        "Moly oil",
+        "Mazda Moly",
+        "OEM",
+        "Mazda Genuine oil"
+      ],
       "pop": 2
     },
     {
       "id": "lucas",
       "display": "Lucas",
-      "aliases": ["Lucas Oil"],
+      "aliases": ["Lucas Oil", "Lucas Racing Oil"],
       "pop": 2
     },
     {
       "id": "super-tech",
       "display": "Super Tech",
-      "aliases": ["Supertech"],
+      "aliases": ["Supertech", "Walmart", "Walmart brand", "Super Tech oil"],
       "pop": 2
     },
     {
       "id": "idemitsu",
       "display": "Idemitsu",
-      "aliases": [],
+      "aliases": ["Zepro", "Idemitsu oil"],
       "pop": 2
     },
     {
       "id": "ravenol",
       "display": "Ravenol",
-      "aliases": [],
+      "aliases": ["Ravenol oil"],
       "pop": 3
     },
     {
       "id": "driven",
       "display": "Driven",
-      "aliases": ["Driven Racing Oil"],
+      "aliases": ["Driven Racing Oil", "Driven Oil"],
       "pop": 3
     },
     {
       "id": "total",
       "display": "Total",
-      "aliases": ["TotalEnergies"],
+      "aliases": ["TotalEnergies", "Total Quartz", "Quartz", "Total oil"],
       "pop": 2
     },
     {
       "id": "elf",
       "display": "Elf",
-      "aliases": [],
+      "aliases": ["Elf oil"],
       "pop": 2
     },
     {
       "id": "kendall",
       "display": "Kendall",
-      "aliases": [],
+      "aliases": ["Kendall GT-1", "GT-1", "Kendall oil"],
       "pop": 3
     },
     {
       "id": "havoline",
       "display": "Havoline",
-      "aliases": [],
+      "aliases": ["Havoline oil"],
       "pop": 2
     },
     {
       "id": "chevron",
       "display": "Chevron",
-      "aliases": [],
+      "aliases": ["Delo", "Chevron oil"],
       "pop": 2
     },
     {
       "id": "eneos",
       "display": "Eneos",
-      "aliases": [],
+      "aliases": ["Eneos Sustina", "Eneos oil"],
       "pop": 3
     },
     {
       "id": "motorcraft",
       "display": "Motorcraft",
-      "aliases": [],
+      "aliases": ["Motorcraft oil"],
       "pop": 2
     },
     {
       "id": "acdelco",
       "display": "ACDelco",
-      "aliases": ["AC Delco"],
+      "aliases": ["AC Delco", "Delco", "ACDelco oil"],
       "pop": 2
     },
     {
       "id": "kirkland",
       "display": "Kirkland",
-      "aliases": ["Costco"],
+      "aliases": ["Costco", "Kirkland Signature", "Kirkland oil"],
       "pop": 2
     },
     {
       "id": "repsol",
       "display": "Repsol",
-      "aliases": [],
+      "aliases": ["Repsol oil"],
       "pop": 3
     },
     {
       "id": "gulf",
       "display": "Gulf",
-      "aliases": [],
+      "aliases": ["Gulf oil"],
       "pop": 2
     },
     {
       "id": "torco",
       "display": "Torco",
-      "aliases": [],
+      "aliases": ["Torco Oils"],
       "pop": 4
     },
     {
       "id": "fuchs",
       "display": "Fuchs",
-      "aliases": [],
+      "aliases": ["Fuchs Titan", "Fuchs oil"],
       "pop": 4
     },
     {
       "id": "joe-gibbs",
       "display": "Joe Gibbs",
-      "aliases": [],
+      "aliases": ["Joe Gibbs oil"],
       "pop": 4
     },
     {
       "id": "brad-penn",
       "display": "Brad Penn",
-      "aliases": [],
+      "aliases": ["PennGrade", "Penn Grade 1", "Brad Penn oil"],
       "pop": 4
     },
     {
       "id": "penrite",
       "display": "Penrite",
-      "aliases": [],
+      "aliases": ["Penrite oil"],
       "pop": 4
     },
     {
@@ -210,8 +252,722 @@
     {
       "id": "petro-canada",
       "display": "Petro-Canada",
-      "aliases": ["Petro Canada"],
+      "aliases": ["Petro Canada", "Petro-Canada oil"],
       "pop": 4
+    },
+    {
+      "id": "exxon",
+      "display": "Exxon",
+      "aliases": ["ExxonMobil", "Superflo", "Exxon oil"],
+      "pop": 2
+    },
+    {
+      "id": "bp",
+      "display": "BP",
+      "aliases": ["Visco", "BP oil"],
+      "pop": 2
+    },
+    {
+      "id": "texaco",
+      "display": "Texaco",
+      "aliases": ["Texaco oil"],
+      "pop": 2
+    },
+    {
+      "id": "stp",
+      "display": "STP",
+      "aliases": ["STP oil"],
+      "pop": 2
+    },
+    {
+      "id": "napa",
+      "display": "NAPA",
+      "aliases": ["Napa oil"],
+      "pop": 3
+    },
+    {
+      "id": "oreilly",
+      "display": "O'Reilly",
+      "aliases": ["O'Reilly Auto Parts", "O'Reilly oil"],
+      "pop": 3
+    },
+    {
+      "id": "amazon-basics",
+      "display": "Amazon Basics",
+      "aliases": ["Amazon", "Amazon Basics oil"],
+      "pop": 3
+    },
+    {
+      "id": "honda",
+      "display": "Honda",
+      "aliases": ["Honda oil", "HGMO"],
+      "pop": 3
+    },
+    {
+      "id": "toyota",
+      "display": "Toyota",
+      "aliases": ["Toyota oil", "TGMO"],
+      "pop": 3
+    },
+    {
+      "id": "mopar",
+      "display": "Mopar",
+      "aliases": ["Mopar oil"],
+      "pop": 3
+    },
+    {
+      "id": "nissan",
+      "display": "Nissan",
+      "aliases": ["Nissan oil"],
+      "pop": 3
+    },
+    {
+      "id": "subaru",
+      "display": "Subaru",
+      "aliases": ["Subaru oil"],
+      "pop": 4
+    },
+    {
+      "id": "bmw",
+      "display": "BMW",
+      "aliases": ["BMW oil", "Twinpower"],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz",
+      "display": "Mercedes-Benz",
+      "aliases": ["Mercedes", "Mercedes-Benz oil"],
+      "pop": 4
+    },
+    {
+      "id": "volkswagen",
+      "display": "Volkswagen",
+      "aliases": ["VW", "Volkswagen oil"],
+      "pop": 4
+    },
+    {
+      "id": "hyundai",
+      "display": "Hyundai",
+      "aliases": ["Hyundai oil"],
+      "pop": 4
+    },
+    {
+      "id": "harley-davidson",
+      "display": "Harley-Davidson",
+      "aliases": ["Harley", "Harley-Davidson oil"],
+      "pop": 4
+    },
+    {
+      "id": "yamaha",
+      "display": "Yamaha",
+      "aliases": ["Yamalube", "Yamaha oil"],
+      "pop": 4
+    },
+    {
+      "id": "kawasaki",
+      "display": "Kawasaki",
+      "aliases": ["Kawasaki oil"],
+      "pop": 4
+    },
+    {
+      "id": "suzuki",
+      "display": "Suzuki",
+      "aliases": ["Ecstar", "Suzuki oil"],
+      "pop": 4
+    },
+    {
+      "id": "gm",
+      "display": "GM",
+      "aliases": ["Dexos", "GM oil"],
+      "pop": 4
+    },
+    {
+      "id": "phillips-66",
+      "display": "Phillips 66",
+      "aliases": ["Phillips", "Phillips 66 oil"],
+      "pop": 3
+    },
+    {
+      "id": "conoco",
+      "display": "Conoco",
+      "aliases": ["Conoco oil"],
+      "pop": 3
+    },
+    {
+      "id": "76",
+      "display": "76",
+      "aliases": ["Union 76", "Unocal", "76 oil"],
+      "pop": 3
+    },
+    {
+      "id": "sunoco",
+      "display": "Sunoco",
+      "aliases": ["Sunoco oil"],
+      "pop": 3
+    },
+    {
+      "id": "sinclair",
+      "display": "Sinclair",
+      "aliases": ["Sinclair oil"],
+      "pop": 4
+    },
+    {
+      "id": "citgo",
+      "display": "Citgo",
+      "aliases": ["Citgo oil"],
+      "pop": 4
+    },
+    {
+      "id": "marathon",
+      "display": "Marathon",
+      "aliases": ["Marathon oil"],
+      "pop": 4
+    },
+    {
+      "id": "cenex",
+      "display": "Cenex",
+      "aliases": ["Cenex oil"],
+      "pop": 5
+    },
+    {
+      "id": "mystik",
+      "display": "Mystik",
+      "aliases": ["Mystik oil"],
+      "pop": 5
+    },
+    {
+      "id": "esso",
+      "display": "Esso",
+      "aliases": ["Esso oil"],
+      "pop": 4
+    },
+    {
+      "id": "schaeffers",
+      "display": "Schaeffer's",
+      "aliases": ["Schaeffer Oil"],
+      "pop": 3
+    },
+    {
+      "id": "triax",
+      "display": "Triax",
+      "aliases": ["Triax oil"],
+      "pop": 3
+    },
+    {
+      "id": "hpl",
+      "display": "HPL",
+      "aliases": ["High Performance Lubricants", "HPL oil"],
+      "pop": 4
+    },
+    {
+      "id": "maxima",
+      "display": "Maxima",
+      "aliases": ["Maxima oil"],
+      "pop": 4
+    },
+    {
+      "id": "bel-ray",
+      "display": "Bel-Ray",
+      "aliases": ["Bel-Ray oil"],
+      "pop": 5
+    },
+    {
+      "id": "eni",
+      "display": "Eni",
+      "aliases": ["Agip", "Eni oil"],
+      "pop": 4
+    },
+    {
+      "id": "petronas",
+      "display": "Petronas",
+      "aliases": ["Syntium", "Selenia", "Petronas oil"],
+      "pop": 4
+    },
+    {
+      "id": "lukoil",
+      "display": "Lukoil",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "gazpromneft",
+      "display": "Gazpromneft",
+      "aliases": ["Gazprom", "Gazpromneft oil"],
+      "pop": 5
+    },
+    {
+      "id": "zic",
+      "display": "ZIC",
+      "aliases": ["SK ZIC", "ZIC oil"],
+      "pop": 5
+    },
+    {
+      "id": "kixx",
+      "display": "Kixx",
+      "aliases": ["Kixx oil"],
+      "pop": 5
+    },
+    {
+      "id": "s-oil",
+      "display": "S-Oil",
+      "aliases": ["S-Oil Seven"],
+      "pop": 5
+    },
+    {
+      "id": "sinopec",
+      "display": "Sinopec",
+      "aliases": ["Sinopec oil"],
+      "pop": 5
+    },
+    {
+      "id": "petrochina",
+      "display": "PetroChina",
+      "aliases": ["Kunlun", "PetroChina oil"],
+      "pop": 5
+    },
+    {
+      "id": "caltex",
+      "display": "Caltex",
+      "aliases": ["Caltex oil"],
+      "pop": 5
+    },
+    {
+      "id": "ampol",
+      "display": "Ampol",
+      "aliases": ["Ampol oil"],
+      "pop": 5
+    },
+    {
+      "id": "nulon",
+      "display": "Nulon",
+      "aliases": ["Nulon oil"],
+      "pop": 5
+    },
+    {
+      "id": "gulf-western",
+      "display": "Gulf Western",
+      "aliases": ["Gulf Western oil"],
+      "pop": 5
+    },
+    {
+      "id": "hi-tec",
+      "display": "Hi-Tec",
+      "aliases": ["Hi-Tec Oils"],
+      "pop": 5
+    },
+    {
+      "id": "comma",
+      "display": "Comma",
+      "aliases": ["Comma oil"],
+      "pop": 4
+    },
+    {
+      "id": "morris",
+      "display": "Morris",
+      "aliases": ["Morris Lubricants", "Morris oil"],
+      "pop": 5
+    },
+    {
+      "id": "halfords",
+      "display": "Halfords",
+      "aliases": ["Halfords oil"],
+      "pop": 4
+    },
+    {
+      "id": "carlube",
+      "display": "Carlube",
+      "aliases": ["Triple R", "Carlube oil"],
+      "pop": 5
+    },
+    {
+      "id": "duckhams",
+      "display": "Duckhams",
+      "aliases": ["Duckhams oil"],
+      "pop": 5
+    },
+    {
+      "id": "silkolene",
+      "display": "Silkolene",
+      "aliases": ["Silkolene oil"],
+      "pop": 5
+    },
+    {
+      "id": "rock-oil",
+      "display": "Rock Oil",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "meguin",
+      "display": "Meguin",
+      "aliases": ["Meguin oil"],
+      "pop": 4
+    },
+    {
+      "id": "mannol",
+      "display": "Mannol",
+      "aliases": ["Mannol oil"],
+      "pop": 4
+    },
+    {
+      "id": "addinol",
+      "display": "Addinol",
+      "aliases": ["Addinol oil"],
+      "pop": 5
+    },
+    {
+      "id": "rowe",
+      "display": "Rowe",
+      "aliases": ["Rowe oil"],
+      "pop": 5
+    },
+    {
+      "id": "aral",
+      "display": "Aral",
+      "aliases": ["Aral oil"],
+      "pop": 4
+    },
+    {
+      "id": "bardahl",
+      "display": "Bardahl",
+      "aliases": ["Bardahl oil"],
+      "pop": 4
+    },
+    {
+      "id": "motorex",
+      "display": "Motorex",
+      "aliases": ["Motorex oil"],
+      "pop": 5
+    },
+    {
+      "id": "igol",
+      "display": "Igol",
+      "aliases": ["Igol oil"],
+      "pop": 5
+    },
+    {
+      "id": "yacco",
+      "display": "Yacco",
+      "aliases": ["Yacco oil"],
+      "pop": 5
+    },
+    {
+      "id": "ipone",
+      "display": "Ipone",
+      "aliases": ["Ipone oil"],
+      "pop": 5
+    },
+    {
+      "id": "unil-opal",
+      "display": "Unil Opal",
+      "aliases": ["Unil Opal oil"],
+      "pop": 5
+    },
+    {
+      "id": "wolf",
+      "display": "Wolf",
+      "aliases": ["Wolf oil"],
+      "pop": 5
+    },
+    {
+      "id": "kroon-oil",
+      "display": "Kroon Oil",
+      "aliases": ["Kroon"],
+      "pop": 5
+    },
+    {
+      "id": "champion",
+      "display": "Champion",
+      "aliases": ["Champion Oil"],
+      "pop": 5
+    },
+    {
+      "id": "eurol",
+      "display": "Eurol",
+      "aliases": ["Eurol oil"],
+      "pop": 5
+    },
+    {
+      "id": "febi",
+      "display": "Febi",
+      "aliases": ["Febi Bilstein", "Febi oil"],
+      "pop": 5
+    },
+    {
+      "id": "swag",
+      "display": "Swag",
+      "aliases": ["Swag oil"],
+      "pop": 5
+    },
+    {
+      "id": "pentosin",
+      "display": "Pentosin",
+      "aliases": ["Pentosin oil"],
+      "pop": 5
+    },
+    {
+      "id": "cepsa",
+      "display": "Cepsa",
+      "aliases": ["Cepsa oil"],
+      "pop": 5
+    },
+    {
+      "id": "galp",
+      "display": "Galp",
+      "aliases": ["Galp oil"],
+      "pop": 5
+    },
+    {
+      "id": "tamoil",
+      "display": "Tamoil",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "q8",
+      "display": "Q8",
+      "aliases": ["Kuwait Petroleum", "Q8 oil"],
+      "pop": 5
+    },
+    {
+      "id": "orlen",
+      "display": "Orlen",
+      "aliases": ["Orlen oil"],
+      "pop": 5
+    },
+    {
+      "id": "lotos",
+      "display": "Lotos",
+      "aliases": ["Lotos oil"],
+      "pop": 5
+    },
+    {
+      "id": "mol",
+      "display": "MOL",
+      "aliases": ["MOL oil"],
+      "pop": 5
+    },
+    {
+      "id": "omv",
+      "display": "OMV",
+      "aliases": ["OMV oil"],
+      "pop": 5
+    },
+    {
+      "id": "neste",
+      "display": "Neste",
+      "aliases": ["Neste oil"],
+      "pop": 5
+    },
+    {
+      "id": "statoil",
+      "display": "Statoil",
+      "aliases": ["Equinor"],
+      "pop": 5
+    },
+    {
+      "id": "hks",
+      "display": "HKS",
+      "aliases": ["HKS oil"],
+      "pop": 4
+    },
+    {
+      "id": "greddy",
+      "display": "Greddy",
+      "aliases": ["Greddy oil"],
+      "pop": 5
+    },
+    {
+      "id": "nismo",
+      "display": "Nismo",
+      "aliases": ["Nismo oil"],
+      "pop": 4
+    },
+    {
+      "id": "mugen",
+      "display": "Mugen",
+      "aliases": ["Mugen oil"],
+      "pop": 4
+    },
+    {
+      "id": "spoon",
+      "display": "Spoon",
+      "aliases": ["Spoon oil"],
+      "pop": 4
+    },
+    {
+      "id": "wakos",
+      "display": "Wako's",
+      "aliases": ["Wako's oil"],
+      "pop": 5
+    },
+    {
+      "id": "omega",
+      "display": "Omega",
+      "aliases": ["Omega 909", "Omega oil"],
+      "pop": 5
+    },
+    {
+      "id": "nutec",
+      "display": "Nutec",
+      "aliases": ["Nutec oil"],
+      "pop": 5
+    },
+    {
+      "id": "motys",
+      "display": "Moty's",
+      "aliases": ["Moty's oil"],
+      "pop": 5
+    },
+    {
+      "id": "cosmo",
+      "display": "Cosmo",
+      "aliases": ["Cosmo oil"],
+      "pop": 5
+    },
+    {
+      "id": "pertamina",
+      "display": "Pertamina",
+      "aliases": ["Fastron", "Pertamina oil"],
+      "pop": 5
+    },
+    {
+      "id": "ptt",
+      "display": "PTT",
+      "aliases": ["PTT oil"],
+      "pop": 5
+    },
+    {
+      "id": "veedol",
+      "display": "Veedol",
+      "aliases": ["Veedol oil"],
+      "pop": 5
+    },
+    {
+      "id": "hindustan-petroleum",
+      "display": "Hindustan Petroleum",
+      "aliases": ["HP Lubricants", "Hindustan Petroleum oil"],
+      "pop": 5
+    },
+    {
+      "id": "ypf",
+      "display": "YPF",
+      "aliases": ["Elaion", "YPF oil"],
+      "pop": 5
+    },
+    {
+      "id": "petrobras",
+      "display": "Petrobras",
+      "aliases": ["Lubrax", "Petrobras oil"],
+      "pop": 5
+    },
+    {
+      "id": "ipiranga",
+      "display": "Ipiranga",
+      "aliases": ["Ipiranga oil"],
+      "pop": 5
+    },
+    {
+      "id": "mag-1",
+      "display": "Mag 1",
+      "aliases": ["Mag 1 oil"],
+      "pop": 5
+    },
+    {
+      "id": "peak",
+      "display": "Peak",
+      "aliases": ["Peak oil"],
+      "pop": 4
+    },
+    {
+      "id": "wolfs-head",
+      "display": "Wolf's Head",
+      "aliases": ["Wolf's Head oil"],
+      "pop": 5
+    },
+    {
+      "id": "coastal",
+      "display": "Coastal",
+      "aliases": ["Coastal oil"],
+      "pop": 5
+    },
+    {
+      "id": "service-pro",
+      "display": "Service Pro",
+      "aliases": ["Service Pro oil"],
+      "pop": 5
+    },
+    {
+      "id": "trop-artic",
+      "display": "Trop-Artic",
+      "aliases": ["Trop-Artic oil"],
+      "pop": 5
+    },
+    {
+      "id": "tractor-supply",
+      "display": "Tractor Supply",
+      "aliases": ["Traveller", "Tractor Supply oil"],
+      "pop": 5
+    },
+    {
+      "id": "carquest",
+      "display": "Carquest",
+      "aliases": ["Carquest oil"],
+      "pop": 4
+    },
+    {
+      "id": "pep-boys",
+      "display": "Pep Boys",
+      "aliases": ["ProLine", "Pep Boys oil"],
+      "pop": 5
+    },
+    {
+      "id": "prime-guard",
+      "display": "Prime Guard",
+      "aliases": ["Prime Guard oil"],
+      "pop": 5
+    },
+    {
+      "id": "klotz",
+      "display": "Klotz",
+      "aliases": ["Klotz oil"],
+      "pop": 5
+    },
+    {
+      "id": "swepco",
+      "display": "Swepco",
+      "aliases": ["Swepco oil"],
+      "pop": 5
+    },
+    {
+      "id": "lat",
+      "display": "LAT",
+      "aliases": ["LAT oil"],
+      "pop": 5
+    },
+    {
+      "id": "vp-racing",
+      "display": "VP Racing",
+      "aliases": ["VP", "VP Racing oil"],
+      "pop": 4
+    },
+    {
+      "id": "comp-cams",
+      "display": "Comp Cams",
+      "aliases": ["Comp Cams oil"],
+      "pop": 5
+    },
+    {
+      "id": "richfield",
+      "display": "Richfield",
+      "aliases": ["Arco", "Richfield oil"],
+      "pop": 5
+    },
+    {
+      "id": "archoil",
+      "display": "Archoil",
+      "aliases": [],
+      "pop": 5
     }
   ]
 }

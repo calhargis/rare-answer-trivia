@@ -1,0 +1,1422 @@
+{
+  "id": "od-0152",
+  "text": "Name someone or something you'd find in a recording studio",
+  "tags": ["recording-studio"],
+  "loose": true,
+  "answers": [
+    {
+      "id": "microphone",
+      "display": "Microphone",
+      "aliases": [
+        "mic",
+        "microphones",
+        "mics",
+        "condenser mic",
+        "studio mic",
+        "recording mic",
+        "studio microphone"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "producer",
+      "display": "Producer",
+      "aliases": ["music producer", "producers", "record producer"],
+      "pop": 1
+    },
+    {
+      "id": "singer",
+      "display": "Singer",
+      "aliases": [
+        "singers",
+        "vocalist",
+        "vocalists",
+        "recording artist",
+        "the talent"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "headphones",
+      "display": "Headphones",
+      "aliases": [
+        "cans",
+        "headphone",
+        "head phones",
+        "studio headphones",
+        "headset",
+        "earphones",
+        "airpods"
+      ],
+      "pop": 1
+    },
+    {
+      "id": "guitar",
+      "display": "Guitar",
+      "aliases": ["guitars", "electric guitar", "acoustic guitar"],
+      "pop": 1
+    },
+    {
+      "id": "mixing-desk",
+      "display": "Mixing desk",
+      "aliases": [
+        "mixing board",
+        "mixer",
+        "soundboard",
+        "sound board",
+        "mixing console",
+        "console",
+        "sound desk",
+        "desk",
+        "mixing deck",
+        "the board",
+        "mixing table",
+        "sound mixer",
+        "sound mixing board",
+        "mixing equipment",
+        "buttons and sliders thing",
+        "the thing with sliders",
+        "big board with buttons",
+        "sliders and buttons",
+        "the thing with all the buttons",
+        "big desk with buttons",
+        "board with sliders",
+        "the board thing"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "speakers",
+      "display": "Speakers",
+      "aliases": ["speaker", "studio monitors", "monitors", "loudspeakers"],
+      "pop": 2
+    },
+    {
+      "id": "drums",
+      "display": "Drums",
+      "aliases": ["drum kit", "drum set", "drum"],
+      "pop": 2
+    },
+    {
+      "id": "sound-engineer",
+      "display": "Sound engineer",
+      "aliases": [
+        "engineer",
+        "audio engineer",
+        "recording engineer",
+        "sound guy",
+        "studio engineer",
+        "sound man",
+        "sound tech",
+        "sound technician",
+        "technician",
+        "audio tech",
+        "tech",
+        "editor"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "piano",
+      "display": "Piano",
+      "aliases": ["grand piano", "upright piano"],
+      "pop": 2
+    },
+    {
+      "id": "computer",
+      "display": "Computer",
+      "aliases": ["laptop", "mac", "imac", "macbook", "pc", "computers"],
+      "pop": 2
+    },
+    {
+      "id": "band",
+      "display": "Band",
+      "aliases": ["group", "musicians in a band", "boy band", "bands"],
+      "pop": 2
+    },
+    {
+      "id": "keyboard",
+      "display": "Keyboard",
+      "aliases": ["keyboards", "keys", "midi keyboard"],
+      "pop": 2
+    },
+    {
+      "id": "musicians",
+      "display": "Musicians",
+      "aliases": [
+        "musician",
+        "session musician",
+        "session musicians",
+        "artists",
+        "artist",
+        "players",
+        "rock star"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "recording-booth",
+      "display": "Recording booth",
+      "aliases": [
+        "booth",
+        "vocal booth",
+        "sound booth",
+        "isolation booth",
+        "soundproof booth",
+        "iso booth"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "soundproofing",
+      "display": "Soundproofing",
+      "aliases": [
+        "sound proofing",
+        "foam",
+        "acoustic foam",
+        "acoustic panels",
+        "soundproof walls",
+        "padded walls",
+        "foam panels",
+        "soundproof foam",
+        "soundproof room",
+        "foam walls",
+        "foam on the walls",
+        "egg box foam",
+        "sound panels",
+        "wall panels"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "songwriter",
+      "display": "Songwriter",
+      "aliases": [
+        "song writer",
+        "writers",
+        "songwriters",
+        "writer",
+        "composer"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "sofa",
+      "display": "Sofa",
+      "aliases": [
+        "couch",
+        "settee",
+        "leather sofa",
+        "leather couch",
+        "comfy sofa"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "instruments",
+      "display": "Instruments",
+      "aliases": ["musical instruments", "instrument"],
+      "pop": 2
+    },
+    {
+      "id": "amplifier",
+      "display": "Amplifier",
+      "aliases": ["amp", "amps", "guitar amp", "amplifiers", "marshall amp"],
+      "pop": 2
+    },
+    {
+      "id": "buttons",
+      "display": "Buttons",
+      "aliases": [
+        "button",
+        "switches",
+        "switch",
+        "lots of buttons",
+        "record button",
+        "recording button",
+        "big red button"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "music-stand",
+      "display": "Music stand",
+      "aliases": ["music stands", "stand"],
+      "pop": 3
+    },
+    {
+      "id": "bass-guitar",
+      "display": "Bass guitar",
+      "aliases": ["bass", "bass guitars"],
+      "pop": 3
+    },
+    {
+      "id": "synthesizer",
+      "display": "Synthesizer",
+      "aliases": ["synth", "synths", "synthesiser", "moog", "moog synth"],
+      "pop": 3
+    },
+    {
+      "id": "cables",
+      "display": "Cables",
+      "aliases": [
+        "wires",
+        "cable",
+        "leads",
+        "xlr cable",
+        "wire",
+        "cords",
+        "aux cord",
+        "jack lead"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pop-filter",
+      "display": "Pop filter",
+      "aliases": ["pop shield", "pop screen", "windscreen", "spit guard"],
+      "pop": 3
+    },
+    {
+      "id": "mic-stand",
+      "display": "Mic stand",
+      "aliases": ["microphone stand", "boom stand", "boom arm"],
+      "pop": 3
+    },
+    {
+      "id": "glass-window",
+      "display": "Glass window",
+      "aliases": [
+        "glass",
+        "window",
+        "control room window",
+        "big window",
+        "glass screen"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "control-room",
+      "display": "Control room",
+      "aliases": [],
+      "pop": 3
+    },
+    {
+      "id": "music-software",
+      "display": "Music software",
+      "aliases": [
+        "pro tools",
+        "logic",
+        "logic pro",
+        "ableton",
+        "garageband",
+        "software",
+        "fl studio",
+        "cubase",
+        "daw",
+        "protools",
+        "reaper"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "chair",
+      "display": "Chair",
+      "aliases": [
+        "chairs",
+        "office chair",
+        "swivel chair",
+        "stool",
+        "stools",
+        "seat",
+        "seats",
+        "spinny chair"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "gold-records",
+      "display": "Gold records",
+      "aliases": [
+        "gold record",
+        "platinum records",
+        "platinum disc",
+        "gold disc",
+        "framed records",
+        "plaques",
+        "awards",
+        "gold discs",
+        "records on the wall",
+        "gold record on the wall"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sheet-music",
+      "display": "Sheet music",
+      "aliases": [
+        "music sheets",
+        "notes",
+        "song sheet",
+        "music sheet",
+        "manuscript",
+        "chord sheet"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "faders",
+      "display": "Faders",
+      "aliases": ["fader", "sliders", "slider"],
+      "pop": 3
+    },
+    {
+      "id": "knobs",
+      "display": "Knobs",
+      "aliases": ["knob", "dials", "dial"],
+      "pop": 3
+    },
+    {
+      "id": "coffee",
+      "display": "Coffee",
+      "aliases": [
+        "coffee machine",
+        "coffee cup",
+        "coffee cups",
+        "mug",
+        "mugs",
+        "coffee maker"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "tea",
+      "display": "Tea",
+      "aliases": [
+        "cup of tea",
+        "honey and lemon",
+        "kettle",
+        "tea and honey",
+        "herbal tea"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "water",
+      "display": "Water",
+      "aliases": [
+        "bottled water",
+        "water bottle",
+        "bottle of water",
+        "bottles of water"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "manager",
+      "display": "Manager",
+      "aliases": ["band manager", "agent"],
+      "pop": 3
+    },
+    {
+      "id": "backing-singers",
+      "display": "Backing singers",
+      "aliases": [
+        "backup singers",
+        "background singers",
+        "choir",
+        "backing vocalist"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "rapper",
+      "display": "Rapper",
+      "aliases": ["rappers", "mc"],
+      "pop": 3
+    },
+    {
+      "id": "drum-machine",
+      "display": "Drum machine",
+      "aliases": [
+        "beat machine",
+        "mpc",
+        "808",
+        "drum pad",
+        "drum pads",
+        "beat pad",
+        "launchpad",
+        "midi controller"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "drummer",
+      "display": "Drummer",
+      "aliases": ["drummers"],
+      "pop": 3
+    },
+    {
+      "id": "guitarist",
+      "display": "Guitarist",
+      "aliases": ["guitar player", "guitarists", "bassist", "bass player"],
+      "pop": 3
+    },
+    {
+      "id": "tape-machine",
+      "display": "Tape machine",
+      "aliases": [
+        "tape recorder",
+        "tapes",
+        "tape",
+        "reel to reel",
+        "recorder",
+        "recording equipment",
+        "recording device",
+        "recording machine",
+        "cassette",
+        "cassette tape"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "violin",
+      "display": "Violin",
+      "aliases": [
+        "strings",
+        "string section",
+        "cello",
+        "violins",
+        "violinist",
+        "fiddle player"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "notebook",
+      "display": "Notebook",
+      "aliases": [
+        "notepad",
+        "paper",
+        "pen and paper",
+        "lyric book",
+        "lyric sheet",
+        "lyrics",
+        "words"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pen",
+      "display": "Pen",
+      "aliases": ["pencil", "pens", "pencils", "sharpie"],
+      "pop": 3
+    },
+    {
+      "id": "record-label-executive",
+      "display": "Record label executive",
+      "aliases": [
+        "record executive",
+        "label boss",
+        "simon cowell",
+        "record label",
+        "a&r",
+        "label executive",
+        "executives",
+        "music executive",
+        "anr"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "compressor",
+      "display": "Compressor",
+      "aliases": [
+        "compressors",
+        "equaliser",
+        "equalizer",
+        "eq",
+        "preamp",
+        "outboard gear",
+        "rack gear",
+        "preamps",
+        "limiter"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "audio-interface",
+      "display": "Audio interface",
+      "aliases": [
+        "interface",
+        "focusrite",
+        "scarlett",
+        "soundcard",
+        "sound card"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "auto-tune",
+      "display": "Auto-Tune",
+      "aliases": ["autotune plugin", "plugins", "plugin", "melodyne"],
+      "pop": 4
+    },
+    {
+      "id": "guitar-pedals",
+      "display": "Guitar pedals",
+      "aliases": [
+        "effects pedals",
+        "pedal",
+        "pedals",
+        "pedalboard",
+        "guitar pedal",
+        "pedal board"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "guitar-pick",
+      "display": "Guitar pick",
+      "aliases": ["plectrum", "picks", "pick"],
+      "pop": 4
+    },
+    {
+      "id": "guitar-strings",
+      "display": "Guitar strings",
+      "aliases": [
+        "strings for guitar",
+        "spare strings",
+        "capo",
+        "tuner",
+        "guitar tuner"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "drumsticks",
+      "display": "Drumsticks",
+      "aliases": ["drum sticks", "sticks"],
+      "pop": 4
+    },
+    {
+      "id": "tambourine",
+      "display": "Tambourine",
+      "aliases": ["tambourines"],
+      "pop": 4
+    },
+    {
+      "id": "shaker",
+      "display": "Shaker",
+      "aliases": [
+        "maracas",
+        "egg shaker",
+        "percussion",
+        "cowbell",
+        "triangle",
+        "bongos",
+        "bongo"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "trumpet",
+      "display": "Trumpet",
+      "aliases": ["horns", "brass section", "trombone", "saxophone", "sax"],
+      "pop": 4
+    },
+    {
+      "id": "ukulele",
+      "display": "Ukulele",
+      "aliases": ["banjo", "mandolin", "harmonica"],
+      "pop": 4
+    },
+    {
+      "id": "orchestra",
+      "display": "Orchestra",
+      "aliases": ["conductor", "string quartet"],
+      "pop": 4
+    },
+    {
+      "id": "organ",
+      "display": "Organ",
+      "aliases": ["hammond organ", "rhodes", "electric piano", "wurlitzer"],
+      "pop": 4
+    },
+    {
+      "id": "metronome",
+      "display": "Metronome",
+      "aliases": ["click track", "click", "tempo"],
+      "pop": 4
+    },
+    {
+      "id": "red-light",
+      "display": "Red light",
+      "aliases": [
+        "recording light",
+        "recording sign",
+        "on air sign",
+        "on air light",
+        "recording in progress sign",
+        "on air"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "lights",
+      "display": "Lights",
+      "aliases": [
+        "led lights",
+        "mood lighting",
+        "lamp",
+        "fairy lights",
+        "lamps",
+        "neon sign",
+        "lava lamp",
+        "dim lights"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "candles",
+      "display": "Candles",
+      "aliases": ["incense", "candle"],
+      "pop": 4
+    },
+    {
+      "id": "rug",
+      "display": "Rug",
+      "aliases": ["carpet", "persian rug", "rugs", "carpets"],
+      "pop": 4
+    },
+    {
+      "id": "snacks",
+      "display": "Snacks",
+      "aliases": [
+        "food",
+        "takeaway",
+        "pizza",
+        "crisps",
+        "chips",
+        "sweets",
+        "takeout",
+        "chinese food"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fridge",
+      "display": "Fridge",
+      "aliases": ["mini fridge", "fridge full of beer", "mini bar"],
+      "pop": 4
+    },
+    {
+      "id": "beer",
+      "display": "Beer",
+      "aliases": ["alcohol", "drinks", "whiskey", "whisky", "wine", "drink"],
+      "pop": 4
+    },
+    {
+      "id": "ashtray",
+      "display": "Ashtray",
+      "aliases": ["cigarettes", "smoke", "ash tray", "vape"],
+      "pop": 4
+    },
+    {
+      "id": "screens",
+      "display": "Screens",
+      "aliases": ["screen", "computer screen", "display", "computer monitor"],
+      "pop": 4
+    },
+    {
+      "id": "mouse",
+      "display": "Mouse",
+      "aliases": ["computer mouse"],
+      "pop": 4
+    },
+    {
+      "id": "hard-drive",
+      "display": "Hard drive",
+      "aliases": [
+        "usb stick",
+        "usb",
+        "hard drives",
+        "memory stick",
+        "backup drive",
+        "files"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "phone",
+      "display": "Phone",
+      "aliases": [
+        "iphone",
+        "phones",
+        "charger",
+        "phone charger",
+        "ipad",
+        "tablet"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "camera",
+      "display": "Camera",
+      "aliases": [
+        "cameras",
+        "film crew",
+        "cameraman",
+        "video camera",
+        "documentary crew",
+        "videographer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mixing-engineer",
+      "display": "Mixing engineer",
+      "aliases": [
+        "mix engineer",
+        "mixer engineer",
+        "mastering engineer",
+        "masterer"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "assistant",
+      "display": "Assistant",
+      "aliases": [
+        "intern",
+        "runner",
+        "tea boy",
+        "tape op",
+        "assistant engineer",
+        "studio assistant",
+        "interns"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vocal-coach",
+      "display": "Vocal coach",
+      "aliases": ["voice coach", "singing teacher"],
+      "pop": 4
+    },
+    {
+      "id": "arranger",
+      "display": "Arranger",
+      "aliases": ["musical director", "music director"],
+      "pop": 4
+    },
+    {
+      "id": "dj",
+      "display": "DJ",
+      "aliases": ["djs", "beatmaker", "beat maker"],
+      "pop": 4
+    },
+    {
+      "id": "turntable",
+      "display": "Turntable",
+      "aliases": ["record player", "turntables", "decks", "dj decks"],
+      "pop": 4
+    },
+    {
+      "id": "vinyl-records",
+      "display": "Vinyl records",
+      "aliases": ["vinyl", "records", "albums", "record", "cds", "cd", "album"],
+      "pop": 4
+    },
+    {
+      "id": "friends",
+      "display": "Friends",
+      "aliases": ["entourage", "girlfriend", "family", "hangers on", "mates"],
+      "pop": 4
+    },
+    {
+      "id": "bodyguard",
+      "display": "Bodyguard",
+      "aliases": ["security", "security guard", "minder"],
+      "pop": 4
+    },
+    {
+      "id": "receptionist",
+      "display": "Receptionist",
+      "aliases": ["front desk", "studio manager", "studio owner", "reception"],
+      "pop": 4
+    },
+    {
+      "id": "cleaner",
+      "display": "Cleaner",
+      "aliases": ["janitor"],
+      "pop": 4
+    },
+    {
+      "id": "fans",
+      "display": "Fans",
+      "aliases": ["a fan", "visitors", "guests"],
+      "pop": 4
+    },
+    {
+      "id": "pianist",
+      "display": "Pianist",
+      "aliases": ["keyboard player", "piano player", "keyboardist"],
+      "pop": 4
+    },
+    {
+      "id": "duet-partner",
+      "display": "Duet partner",
+      "aliases": ["featured artist", "guest singer", "collaborator"],
+      "pop": 5
+    },
+    {
+      "id": "talkback-button",
+      "display": "Talkback button",
+      "aliases": ["talkback", "intercom", "talk back mic", "talkback mic"],
+      "pop": 5
+    },
+    {
+      "id": "patch-bay",
+      "display": "Patch bay",
+      "aliases": ["patchbay", "patch cables", "stage box"],
+      "pop": 5
+    },
+    {
+      "id": "reverb",
+      "display": "Reverb",
+      "aliases": [
+        "echo chamber",
+        "reverb unit",
+        "echo",
+        "plate reverb",
+        "noise",
+        "background noise"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "posters",
+      "display": "Posters",
+      "aliases": ["poster", "pictures", "art", "photos", "artwork", "wall art"],
+      "pop": 5
+    },
+    {
+      "id": "clock",
+      "display": "Clock",
+      "aliases": ["watch", "timer"],
+      "pop": 5
+    },
+    {
+      "id": "whiteboard",
+      "display": "Whiteboard",
+      "aliases": ["white board", "track list", "to do list"],
+      "pop": 5
+    },
+    {
+      "id": "plants",
+      "display": "Plants",
+      "aliases": ["plant", "house plant", "pot plant"],
+      "pop": 5
+    },
+    {
+      "id": "cushions",
+      "display": "Cushions",
+      "aliases": ["pillow", "blanket", "pillows", "cushion", "blankets"],
+      "pop": 5
+    },
+    {
+      "id": "table",
+      "display": "Table",
+      "aliases": ["coffee table", "tables"],
+      "pop": 5
+    },
+    {
+      "id": "bed",
+      "display": "Bed",
+      "aliases": ["sleeping bag", "camp bed", "sofa bed"],
+      "pop": 5
+    },
+    {
+      "id": "toilet",
+      "display": "Toilet",
+      "aliases": ["bathroom", "loo", "restroom"],
+      "pop": 5
+    },
+    {
+      "id": "kitchen",
+      "display": "Kitchen",
+      "aliases": ["microwave", "lounge", "break room", "chill out room"],
+      "pop": 5
+    },
+    {
+      "id": "door",
+      "display": "Door",
+      "aliases": ["soundproof door", "heavy door", "doors"],
+      "pop": 5
+    },
+    {
+      "id": "walls",
+      "display": "Walls",
+      "aliases": ["thick walls", "wall", "ceiling"],
+      "pop": 5
+    },
+    {
+      "id": "vocals",
+      "display": "Vocals",
+      "aliases": ["vocal", "voice", "singing", "voices"],
+      "pop": 5
+    },
+    {
+      "id": "music",
+      "display": "Music",
+      "aliases": [
+        "songs",
+        "song",
+        "sound",
+        "beats",
+        "beat",
+        "demos",
+        "demo",
+        "track",
+        "tracks"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "backing-track",
+      "display": "Backing track",
+      "aliases": ["instrumental", "backing tracks", "playback"],
+      "pop": 5
+    },
+    {
+      "id": "sampler",
+      "display": "Sampler",
+      "aliases": ["samples", "sample"],
+      "pop": 5
+    },
+    {
+      "id": "live-room",
+      "display": "Live room",
+      "aliases": ["recording room", "studio room", "rehearsal room"],
+      "pop": 5
+    },
+    {
+      "id": "bass-traps",
+      "display": "Bass traps",
+      "aliases": [
+        "bass trap",
+        "diffuser",
+        "diffusers",
+        "baffles",
+        "egg boxes",
+        "egg cartons",
+        "curtains"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "vocal-shield",
+      "display": "Vocal shield",
+      "aliases": ["reflection filter", "mic shield"],
+      "pop": 5
+    },
+    {
+      "id": "shock-mount",
+      "display": "Shock mount",
+      "aliases": ["mic clip", "shockmount"],
+      "pop": 5
+    },
+    {
+      "id": "di-box",
+      "display": "DI box",
+      "aliases": ["direct box", "di"],
+      "pop": 5
+    },
+    {
+      "id": "power-supply",
+      "display": "Power supply",
+      "aliases": [
+        "plug sockets",
+        "extension lead",
+        "plugs",
+        "power strip",
+        "sockets",
+        "extension cord",
+        "surge protector",
+        "adapter",
+        "adaptor",
+        "plug adapter"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "gaffer-tape",
+      "display": "Gaffer tape",
+      "aliases": ["duct tape", "gaff tape", "electrical tape", "masking tape"],
+      "pop": 5
+    },
+    {
+      "id": "guitar-stand",
+      "display": "Guitar stand",
+      "aliases": [
+        "guitar rack",
+        "guitar case",
+        "cases",
+        "guitar hanger",
+        "flight case"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "cymbals",
+      "display": "Cymbals",
+      "aliases": ["hi hat", "snare", "kick drum", "snare drum", "cymbal"],
+      "pop": 5
+    },
+    {
+      "id": "dog",
+      "display": "Dog",
+      "aliases": ["studio dog", "pets", "cat"],
+      "pop": 5
+    },
+    {
+      "id": "air-conditioning",
+      "display": "Air conditioning",
+      "aliases": ["ac", "heater", "aircon"],
+      "pop": 5
+    },
+    {
+      "id": "tissues",
+      "display": "Tissues",
+      "aliases": ["tissue box"],
+      "pop": 5
+    },
+    {
+      "id": "throat-spray",
+      "display": "Throat spray",
+      "aliases": [
+        "throat lozenges",
+        "cough sweets",
+        "lozenges",
+        "vocal spray",
+        "honey",
+        "lemon"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "books",
+      "display": "Books",
+      "aliases": ["magazines", "book"],
+      "pop": 5
+    },
+    {
+      "id": "games-console",
+      "display": "Games console",
+      "aliases": [
+        "xbox",
+        "playstation",
+        "pool table",
+        "video games",
+        "dartboard",
+        "table tennis table",
+        "arcade machine",
+        "ping pong table"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tv",
+      "display": "TV",
+      "aliases": ["television", "telly", "ps5"],
+      "pop": 5
+    },
+    {
+      "id": "bin",
+      "display": "Bin",
+      "aliases": ["rubbish bin", "trash can", "trash", "rubbish"],
+      "pop": 5
+    },
+    {
+      "id": "harry-styles",
+      "display": "Harry Styles",
+      "aliases": ["harry"],
+      "pop": 5
+    },
+    {
+      "id": "one-direction",
+      "display": "One Direction",
+      "aliases": [
+        "1d",
+        "niall horan",
+        "louis tomlinson",
+        "liam payne",
+        "zayn",
+        "niall",
+        "louis",
+        "liam",
+        "zayn malik"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "julian-bunetta",
+      "display": "Julian Bunetta",
+      "aliases": ["john ryan", "jamie scott", "ryan tedder", "savan kotecha"],
+      "pop": 5
+    },
+    {
+      "id": "famous-producer",
+      "display": "Famous producer",
+      "aliases": [
+        "max martin",
+        "rick rubin",
+        "timbaland",
+        "dr dre",
+        "mark ronson",
+        "jack antonoff",
+        "pharrell"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "neumann-u-87",
+      "display": "Neumann U 87",
+      "aliases": [
+        "neumann",
+        "sm7b",
+        "shure sm7b",
+        "shure",
+        "sm58",
+        "u87",
+        "shure sm58"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "creativity",
+      "display": "Creativity",
+      "aliases": ["inspiration", "ideas", "passion", "magic"],
+      "pop": 5
+    },
+    {
+      "id": "arguments",
+      "display": "Arguments",
+      "aliases": ["tension", "fights", "drama"],
+      "pop": 5
+    },
+    {
+      "id": "contract",
+      "display": "Contract",
+      "aliases": ["contracts", "invoice", "bill", "money"],
+      "pop": 5
+    },
+    {
+      "id": "lawyer",
+      "display": "Lawyer",
+      "aliases": ["accountant", "publisher", "songwriting partner"],
+      "pop": 5
+    },
+    {
+      "id": "theremin",
+      "display": "Theremin",
+      "aliases": ["kazoo", "xylophone", "glockenspiel", "toy piano"],
+      "pop": 5
+    },
+    {
+      "id": "harp",
+      "display": "Harp",
+      "aliases": ["flute", "clarinet"],
+      "pop": 5
+    },
+    {
+      "id": "harpsichord",
+      "display": "Harpsichord",
+      "aliases": ["celeste"],
+      "pop": 5
+    },
+    {
+      "id": "loop-pedal",
+      "display": "Loop pedal",
+      "aliases": ["looper", "loop station"],
+      "pop": 5
+    },
+    {
+      "id": "vocoder",
+      "display": "Vocoder",
+      "aliases": ["talkbox", "talk box"],
+      "pop": 5
+    },
+    {
+      "id": "midi",
+      "display": "MIDI",
+      "aliases": ["midi cable", "midi cables"],
+      "pop": 5
+    },
+    {
+      "id": "oscilloscope",
+      "display": "Oscilloscope",
+      "aliases": [
+        "vu meter",
+        "meters",
+        "level meter",
+        "vu meters",
+        "sound waves",
+        "waveform"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "screwdriver",
+      "display": "Screwdriver",
+      "aliases": ["tools", "soldering iron", "spare parts"],
+      "pop": 5
+    },
+    {
+      "id": "batteries",
+      "display": "Batteries",
+      "aliases": ["battery"],
+      "pop": 5
+    },
+    {
+      "id": "hoodie",
+      "display": "Hoodie",
+      "aliases": ["hoodies", "jacket", "coat rack", "coats"],
+      "pop": 5
+    },
+    {
+      "id": "shoes",
+      "display": "Shoes",
+      "aliases": ["slippers", "socks"],
+      "pop": 5
+    },
+    {
+      "id": "session-guitarist",
+      "display": "Session guitarist",
+      "aliases": ["session drummer", "session player"],
+      "pop": 5
+    },
+    {
+      "id": "lyricist",
+      "display": "Lyricist",
+      "aliases": ["poet", "topliner", "top liner"],
+      "pop": 5
+    },
+    {
+      "id": "journalist",
+      "display": "Journalist",
+      "aliases": ["interviewer", "reporter", "photographer"],
+      "pop": 5
+    },
+    {
+      "id": "podcaster",
+      "display": "Podcaster",
+      "aliases": [
+        "voice actor",
+        "voiceover artist",
+        "podcast",
+        "voice over artist",
+        "narrator"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "tour-poster",
+      "display": "Tour poster",
+      "aliases": ["calendar", "schedule"],
+      "pop": 5
+    },
+    {
+      "id": "visitors-book",
+      "display": "Visitors' book",
+      "aliases": ["guest book"],
+      "pop": 5
+    },
+    {
+      "id": "trophy",
+      "display": "Trophy",
+      "aliases": ["grammy", "grammys", "brit award"],
+      "pop": 5
+    },
+    {
+      "id": "dust",
+      "display": "Dust",
+      "aliases": ["spiders"],
+      "pop": 5
+    },
+    {
+      "id": "sunglasses",
+      "display": "Sunglasses",
+      "aliases": ["hat"],
+      "pop": 5
+    },
+    {
+      "id": "bean-bag",
+      "display": "Bean bag",
+      "aliases": ["beanbag", "bean bags", "armchair", "recliner"],
+      "pop": 5
+    },
+    {
+      "id": "skateboard",
+      "display": "Skateboard",
+      "aliases": ["bike"],
+      "pop": 5
+    },
+    {
+      "id": "ear-plugs",
+      "display": "Ear plugs",
+      "aliases": ["earplugs", "in-ear monitors", "in ears"],
+      "pop": 5
+    },
+    {
+      "id": "tuning-fork",
+      "display": "Tuning fork",
+      "aliases": ["pitch pipe"],
+      "pop": 5
+    },
+    {
+      "id": "energy-drinks",
+      "display": "Energy drinks",
+      "aliases": [
+        "red bull",
+        "energy drink",
+        "coke",
+        "coca cola",
+        "soda",
+        "cans of coke"
+      ],
+      "pop": 5
+    },
+    {
+      "id": "chord-chart",
+      "display": "Chord chart",
+      "aliases": ["chords", "music notes", "musical notes"],
+      "pop": 5
+    },
+    {
+      "id": "ed-sheeran",
+      "display": "Ed Sheeran",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "first-aid-kit",
+      "display": "First aid kit",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "fire-extinguisher",
+      "display": "Fire extinguisher",
+      "aliases": [],
+      "pop": 5
+    },
+    {
+      "id": "silence",
+      "display": "Silence",
+      "aliases": ["quiet", "peace and quiet", "quiet please"],
+      "pop": 4
+    }
+  ]
+}
