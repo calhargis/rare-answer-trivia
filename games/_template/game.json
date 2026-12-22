@@ -7,6 +7,7 @@
   "promptsPerDay": 7,
   "secondsPerPrompt": 25,
   "reuseCooldownDays": 21,
+  "openPrompts": { "minAnswers": 60, "from": "__LAUNCH__" },
   "tiers": [
     { "name": "Common", "points": 10, "maxShare": 1.0 },
     { "name": "Solid", "points": 30, "maxShare": 0.2 },

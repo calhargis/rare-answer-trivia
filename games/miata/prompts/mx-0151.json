@@ -2,95 +2,239 @@
   "id": "mx-0151",
   "text": "Name a reason people give for buying a Miata",
   "tags": ["buying", "ownership"],
+  "loose": true,
   "answers": [
     {
       "id": "fun-to-drive",
       "display": "Fun to drive",
-      "aliases": ["fun"],
+      "aliases": [
+        "fun",
+        "fun car",
+        "they're fun",
+        "great to drive",
+        "enjoyable",
+        "pure fun",
+        "a blast",
+        "exciting",
+        "enjoyment",
+        "most fun car",
+        "driving pleasure",
+        "good driving car",
+        "driving",
+        "love driving",
+        "they love driving",
+        "love to drive",
+        "driving enjoyment",
+        "exhilarating",
+        "thrilling",
+        "zoom zoom",
+        "fun car to drive"
+      ],
       "pop": 1
     },
     {
       "id": "convertible",
       "display": "Convertible",
-      "aliases": ["top down", "open top", "drop top", "open-air driving"],
+      "aliases": [
+        "top down",
+        "open top",
+        "drop top",
+        "top down driving",
+        "roadster",
+        "drops the top",
+        "the top comes down",
+        "soft top",
+        "topless",
+        "no roof",
+        "roof comes off",
+        "cheap convertible"
+      ],
       "pop": 1
     },
     {
       "id": "reliable",
       "display": "Reliable",
-      "aliases": ["reliability"],
+      "aliases": [
+        "reliability",
+        "dependable",
+        "japanese reliability",
+        "doesn't break",
+        "won't break down",
+        "bulletproof",
+        "runs forever",
+        "low maintenance",
+        "durable"
+      ],
       "pop": 1
     },
     {
       "id": "affordable",
       "display": "Affordable",
-      "aliases": ["cheap", "price", "inexpensive"],
+      "aliases": [
+        "cheap",
+        "price",
+        "inexpensive",
+        "low price",
+        "cost",
+        "good value",
+        "value",
+        "budget friendly",
+        "bang for the buck",
+        "cheap sports car",
+        "great price",
+        "cheap to buy",
+        "not expensive",
+        "affordability",
+        "cheap fun",
+        "cheap fun car",
+        "save money",
+        "saves money"
+      ],
       "pop": 1
     },
     {
       "id": "handling",
       "display": "Handling",
-      "aliases": ["great handling"],
+      "aliases": [
+        "great handling",
+        "handles well",
+        "cornering",
+        "corners well",
+        "corners great",
+        "good in corners",
+        "agile",
+        "nimble",
+        "agility",
+        "grip",
+        "takes corners"
+      ],
       "pop": 1
     },
     {
       "id": "manual-transmission",
       "display": "Manual transmission",
-      "aliases": ["stick shift", "manual", "stick"],
-      "pop": 1
+      "aliases": [
+        "stick shift",
+        "manual",
+        "stick",
+        "has a manual",
+        "5 speed",
+        "6 speed",
+        "stick shift car",
+        "three pedals",
+        "save the manuals",
+        "standard transmission"
+      ],
+      "pop": 2
     },
     {
       "id": "rear-wheel-drive",
       "display": "Rear-wheel drive",
-      "aliases": ["RWD", "rear wheel drive"],
-      "pop": 1
+      "aliases": ["RWD", "rear drive"],
+      "pop": 2
     },
     {
       "id": "lightweight",
       "display": "Lightweight",
-      "aliases": ["light"],
+      "aliases": ["light", "low weight", "weighs nothing"],
       "pop": 2
     },
     {
       "id": "cheap-parts",
       "display": "Cheap parts",
-      "aliases": ["parts are cheap", "cheap to fix"],
+      "aliases": [
+        "parts are cheap",
+        "cheap to fix",
+        "parts availability",
+        "parts are easy to find",
+        "affordable parts",
+        "lots of parts",
+        "easy to get parts"
+      ],
       "pop": 2
     },
     {
       "id": "easy-to-work-on",
       "display": "Easy to work on",
-      "aliases": ["DIY friendly", "simple to work on"],
+      "aliases": [
+        "DIY friendly",
+        "simple to work on",
+        "easy to fix",
+        "easy to repair",
+        "easy maintenance",
+        "easy to maintain",
+        "work on it yourself",
+        "easy to wrench on"
+      ],
       "pop": 2
     },
     {
       "id": "fuel-economy",
       "display": "Fuel economy",
-      "aliases": ["gas mileage", "mpg", "good mileage"],
+      "aliases": [
+        "gas mileage",
+        "mpg",
+        "good mileage",
+        "good gas mileage",
+        "good on gas",
+        "fuel efficient",
+        "efficient",
+        "gas",
+        "fuel mileage",
+        "cheap on gas"
+      ],
       "pop": 2
     },
     {
       "id": "looks",
       "display": "Looks",
-      "aliases": ["looks good", "styling", "cute"],
+      "aliases": [
+        "looks good",
+        "styling",
+        "looks cool",
+        "it looks good",
+        "style",
+        "design",
+        "good looking",
+        "beautiful",
+        "pretty",
+        "appearance",
+        "stylish",
+        "sporty looks",
+        "nice looking"
+      ],
       "pop": 2
     },
     {
       "id": "pop-up-headlights",
       "display": "Pop-up headlights",
-      "aliases": ["pop-ups"],
+      "aliases": [
+        "pop-ups",
+        "headlights",
+        "flip up headlights",
+        "winking headlights"
+      ],
       "pop": 2
     },
     {
       "id": "aftermarket-support",
       "display": "Aftermarket support",
-      "aliases": ["mods", "lots of mods", "aftermarket"],
-      "pop": 2
+      "aliases": ["aftermarket", "aftermarket parts"],
+      "pop": 3
     },
     {
       "id": "track-days",
       "display": "Track days",
-      "aliases": ["track", "track car"],
+      "aliases": [
+        "track",
+        "track car",
+        "race car",
+        "racing",
+        "race it",
+        "track use",
+        "cheap track car",
+        "hpde"
+      ],
       "pop": 2
     },
     {
@@ -102,55 +246,107 @@
     {
       "id": "community",
       "display": "Community",
-      "aliases": ["owners clubs", "Miata community", "car club"],
+      "aliases": [
+        "owners clubs",
+        "Miata community",
+        "car club",
+        "miata club",
+        "friends",
+        "meet people",
+        "car meets",
+        "make friends",
+        "car meet",
+        "social"
+      ],
       "pop": 2
     },
     {
       "id": "weekend-car",
       "display": "Weekend car",
-      "aliases": ["fun car", "toy", "second car"],
+      "aliases": [
+        "weekend toy",
+        "sunday driver",
+        "sunday drives",
+        "summer car",
+        "weekend fun"
+      ],
       "pop": 2
     },
     {
       "id": "low-running-costs",
       "display": "Low running costs",
-      "aliases": ["cheap to run", "cheap to own"],
-      "pop": 2
+      "aliases": [
+        "cheap to run",
+        "cheap to own",
+        "cheap to maintain",
+        "cheap maintenance",
+        "low cost of ownership"
+      ],
+      "pop": 3
     },
     {
       "id": "small-size",
       "display": "Small size",
-      "aliases": ["small", "compact"],
+      "aliases": [
+        "small",
+        "compact",
+        "tiny",
+        "it's small",
+        "little car",
+        "size"
+      ],
       "pop": 2
     },
     {
       "id": "miata-is-always-the-answer",
       "display": "Miata is always the answer",
-      "aliases": ["MIATA"],
+      "aliases": ["MIATA", "the answer is always miata", "answer"],
       "pop": 2
     },
     {
       "id": "nostalgia",
       "display": "Nostalgia",
-      "aliases": ["grew up with one"],
+      "aliases": [
+        "grew up with one",
+        "memories",
+        "childhood dream",
+        "reminds them of youth",
+        "had one before",
+        "dream car",
+        "always wanted one"
+      ],
       "pop": 3
     },
     {
       "id": "learning-to-drive-stick",
       "display": "Learning to drive stick",
-      "aliases": ["learn stick", "learn manual"],
+      "aliases": [
+        "learn stick",
+        "learn manual",
+        "learn to drive manual",
+        "learn to drive",
+        "first manual"
+      ],
       "pop": 3
     },
     {
       "id": "low-insurance",
       "display": "Low insurance",
-      "aliases": ["cheap insurance"],
+      "aliases": ["cheap insurance", "insurance"],
       "pop": 3
     },
     {
       "id": "resale-value",
       "display": "Resale value",
-      "aliases": ["holds its value"],
+      "aliases": [
+        "holds its value",
+        "good investment",
+        "investment",
+        "appreciating value",
+        "doesn't depreciate",
+        "low depreciation",
+        "collectible"
+      ],
       "pop": 3
     },
     {
@@ -168,7 +364,15 @@
     {
       "id": "simplicity",
       "display": "Simplicity",
-      "aliases": ["simple"],
+      "aliases": [
+        "simple",
+        "no frills",
+        "basic",
+        "no screens",
+        "few electronics",
+        "not many electronics",
+        "no computers"
+      ],
       "pop": 3
     },
     {
@@ -180,19 +384,40 @@
     {
       "id": "shifter-feel",
       "display": "Shifter feel",
-      "aliases": ["shifter", "short shifter"],
+      "aliases": [
+        "shifter",
+        "short shifter",
+        "shifting",
+        "short throws",
+        "gear shift",
+        "great gearbox",
+        "gearbox",
+        "transmission"
+      ],
       "pop": 3
     },
     {
       "id": "50-50-weight-distribution",
       "display": "50:50 weight distribution",
-      "aliases": ["50/50", "weight distribution"],
+      "aliases": [
+        "50/50",
+        "weight distribution",
+        "balance",
+        "balanced",
+        "perfect balance"
+      ],
       "pop": 3
     },
     {
       "id": "two-seats",
       "display": "Two seats",
-      "aliases": ["two-seater"],
+      "aliases": [
+        "two-seater",
+        "only two seats",
+        "no back seats",
+        "2 seats",
+        "no room for kids"
+      ],
       "pop": 3
     },
     {
@@ -204,19 +429,40 @@
     {
       "id": "momentum-driving",
       "display": "Momentum driving",
-      "aliases": ["slow car fast"],
+      "aliases": [
+        "slow car fast",
+        "driving slow car fast",
+        "more fun to drive a slow car fast",
+        "slow"
+      ],
       "pop": 4
     },
     {
       "id": "jinba-ittai",
       "display": "Jinba Ittai",
-      "aliases": ["horse and rider"],
+      "aliases": [
+        "horse and rider",
+        "one with the car",
+        "connected to the car",
+        "feels connected"
+      ],
       "pop": 4
     },
     {
       "id": "reviews",
       "display": "Reviews",
-      "aliases": ["car magazines", "good reviews"],
+      "aliases": [
+        "car magazines",
+        "good reviews",
+        "recommended",
+        "youtube",
+        "top gear",
+        "recommendation",
+        "friend recommended",
+        "donut media",
+        "internet told them to",
+        "influencers"
+      ],
       "pop": 4
     },
     {
@@ -228,7 +474,817 @@
     {
       "id": "road-trips",
       "display": "Road trips",
-      "aliases": ["road trip"],
+      "aliases": ["road trip", "travel", "vacation", "long drives", "trips"],
+      "pop": 4
+    },
+    {
+      "id": "sports-car",
+      "display": "Sports car",
+      "aliases": ["sporty", "cheap sports car feel", "wanted a sports car"],
+      "pop": 2
+    },
+    {
+      "id": "midlife-crisis",
+      "display": "Midlife crisis",
+      "aliases": ["retirement", "retirement gift", "retired", "treat yourself"],
+      "pop": 2
+    },
+    {
+      "id": "cute",
+      "display": "Cute",
+      "aliases": [
+        "adorable",
+        "happy face",
+        "smiling face",
+        "smiles",
+        "it smiles",
+        "they are cute",
+        "so cute"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "easy-to-modify",
+      "display": "Easy to modify",
+      "aliases": [
+        "mods",
+        "lots of mods",
+        "modding",
+        "customization",
+        "tuning",
+        "modifiable",
+        "easy to mod",
+        "customizable",
+        "modify it"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "wind-in-your-hair",
+      "display": "Wind in your hair",
+      "aliases": [
+        "wind in the hair",
+        "fresh air",
+        "open air driving",
+        "open air",
+        "wind"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "good-first-car",
+      "display": "Good first car",
+      "aliases": [
+        "first car",
+        "starter car",
+        "beginner friendly",
+        "good for beginners",
+        "first sports car"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "drifting",
+      "display": "Drifting",
+      "aliases": ["drift car", "drift", "learn to drift", "drifts", "sliding"],
+      "pop": 3
+    },
+    {
+      "id": "twisty-roads",
+      "display": "Twisty roads",
+      "aliases": [
+        "canyon carving",
+        "back roads",
+        "mountain roads",
+        "curvy roads",
+        "canyons",
+        "windy roads",
+        "carving corners",
+        "country roads",
+        "twisties"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "iconic",
+      "display": "Iconic",
+      "aliases": [
+        "legendary",
+        "icon",
+        "classic",
+        "famous",
+        "legend",
+        "history",
+        "heritage",
+        "iconic car",
+        "it's iconic",
+        "because it's iconic"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "best-selling-roadster",
+      "display": "Best-selling roadster",
+      "aliases": [
+        "popular",
+        "popularity",
+        "best seller",
+        "bestselling",
+        "everyone has one",
+        "world record"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mazda-quality",
+      "display": "Mazda quality",
+      "aliases": [
+        "Mazda",
+        "build quality",
+        "quality",
+        "well built",
+        "good brand",
+        "well made"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "japanese-car",
+      "display": "Japanese car",
+      "aliases": ["japanese", "JDM", "made in japan", "import"],
+      "pop": 3
+    },
+    {
+      "id": "sunny-weather",
+      "display": "Sunny weather",
+      "aliases": [
+        "summer",
+        "sunshine",
+        "nice weather",
+        "sun",
+        "good weather",
+        "live somewhere warm",
+        "california weather",
+        "fun in the sun"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "second-car",
+      "display": "Second car",
+      "aliases": ["extra car", "spare car", "third car", "fun second car"],
+      "pop": 3
+    },
+    {
+      "id": "toy",
+      "display": "Toy",
+      "aliases": ["plaything", "hobby", "toy car", "something to tinker with"],
+      "pop": 3
+    },
+    {
+      "id": "project-car",
+      "display": "Project car",
+      "aliases": [
+        "project",
+        "tinker",
+        "something to work on",
+        "learn to wrench",
+        "build",
+        "restoration",
+        "wrenching",
+        "learn mechanics",
+        "learn to work on cars"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "daily-driver",
+      "display": "Daily driver",
+      "aliases": [
+        "daily",
+        "commuter",
+        "commuting",
+        "commute",
+        "practical daily",
+        "practical",
+        "everyday car"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "pure-driving-experience",
+      "display": "Pure driving experience",
+      "aliases": [
+        "analog",
+        "driver's car",
+        "raw",
+        "analog feel",
+        "driving feel",
+        "engaging",
+        "connection to the road",
+        "road feel",
+        "feedback",
+        "purist",
+        "driving experience",
+        "driver engagement"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "go-kart-feel",
+      "display": "Go-kart feel",
+      "aliases": ["go kart", "feels like a go kart", "street legal go kart"],
+      "pop": 3
+    },
+    {
+      "id": "responsive",
+      "display": "Responsive",
+      "aliases": [
+        "throttle response",
+        "quick response",
+        "nippy",
+        "zippy",
+        "peppy",
+        "responsiveness"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "low-to-the-ground",
+      "display": "Low to the ground",
+      "aliases": [
+        "low",
+        "low center of gravity",
+        "sits low",
+        "low seating position"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "feels-fast",
+      "display": "Feels fast",
+      "aliases": [
+        "fast",
+        "speed",
+        "quick",
+        "sense of speed",
+        "feels faster than it is",
+        "acceleration"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "high-revving-engine",
+      "display": "High-revving engine",
+      "aliases": [
+        "engine",
+        "revs",
+        "rev happy",
+        "loves to rev",
+        "engine sound",
+        "sound",
+        "sounds good",
+        "exhaust note",
+        "sounds great"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "turbo-potential",
+      "display": "Turbo potential",
+      "aliases": [
+        "turbo",
+        "engine swaps",
+        "engine swap",
+        "ls swap",
+        "boost",
+        "big power potential",
+        "k swap"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "room-for-a-v8",
+      "display": "Room for a V8",
+      "aliases": ["v8 swap", "v8"],
+      "pop": 4
+    },
+    {
+      "id": "naturally-aspirated",
+      "display": "Naturally aspirated",
+      "aliases": ["no turbo lag", "NA engine", "naturally aspirated engine"],
+      "pop": 4
+    },
+    {
+      "id": "double-wishbone-suspension",
+      "display": "Double wishbone suspension",
+      "aliases": ["suspension", "good suspension", "wishbones"],
+      "pop": 4
+    },
+    {
+      "id": "great-chassis",
+      "display": "Great chassis",
+      "aliases": ["chassis", "frame", "platform", "great platform"],
+      "pop": 4
+    },
+    {
+      "id": "good-brakes",
+      "display": "Good brakes",
+      "aliases": ["brakes", "stopping power", "brakes well"],
+      "pop": 4
+    },
+    {
+      "id": "limited-slip-differential",
+      "display": "Limited slip differential",
+      "aliases": ["LSD", "diff"],
+      "pop": 4
+    },
+    {
+      "id": "stress-relief",
+      "display": "Stress relief",
+      "aliases": [
+        "relaxing",
+        "therapy",
+        "joy",
+        "happiness",
+        "makes me happy",
+        "makes you smile",
+        "puts a smile on your face",
+        "escape",
+        "happy",
+        "feel good",
+        "clear my head",
+        "mental break"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "freedom",
+      "display": "Freedom",
+      "aliases": ["feeling free", "free", "adventure", "independence"],
+      "pop": 3
+    },
+    {
+      "id": "to-look-cool",
+      "display": "To look cool",
+      "aliases": [
+        "cool",
+        "attention",
+        "cool car",
+        "turn heads",
+        "swag",
+        "coolness",
+        "show off",
+        "cool factor",
+        "status"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "unique",
+      "display": "Unique",
+      "aliases": [
+        "different",
+        "stand out",
+        "character",
+        "personality",
+        "charm",
+        "quirky",
+        "charming",
+        "soul"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "compliments",
+      "display": "Compliments",
+      "aliases": [
+        "people wave",
+        "waves from others",
+        "people like it",
+        "everyone loves it",
+        "friendly",
+        "miata wave"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "date-nights",
+      "display": "Date nights",
+      "aliases": [
+        "dates",
+        "romantic",
+        "romance",
+        "impress girls",
+        "impress a date",
+        "couples drives",
+        "girls"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "birthday-gift",
+      "display": "Birthday gift",
+      "aliases": [
+        "gift",
+        "present",
+        "graduation gift",
+        "birthday",
+        "anniversary",
+        "reward"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "retro-styling",
+      "display": "Retro styling",
+      "aliases": [
+        "vintage look",
+        "classic look",
+        "retro",
+        "vintage",
+        "old school",
+        "90s car",
+        "90s",
+        "old school feel"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "british-roadster-feel",
+      "display": "British roadster feel",
+      "aliases": [
+        "like a lotus elan",
+        "british roadster without the problems",
+        "lotus elan",
+        "british sports car",
+        "lotus",
+        "MG replacement"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cheaper-than-a-porsche",
+      "display": "Cheaper than a Porsche",
+      "aliases": [
+        "can't afford a porsche",
+        "boxster alternative",
+        "poor man's porsche",
+        "porsche alternative",
+        "cheaper than a corvette",
+        "s2000 too expensive",
+        "cheaper than an s2000"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "removable-hardtop",
+      "display": "Removable hardtop",
+      "aliases": ["hardtop", "detachable hardtop"],
+      "pop": 4
+    },
+    {
+      "id": "retractable-hardtop",
+      "display": "Retractable hardtop",
+      "aliases": ["PRHT", "RF", "power top", "folding hardtop"],
+      "pop": 4
+    },
+    {
+      "id": "easy-top",
+      "display": "Easy top",
+      "aliases": [
+        "one-handed top",
+        "easy to put the top down",
+        "quick top",
+        "easy roof"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "color",
+      "display": "Color",
+      "aliases": ["color options", "soul red", "paint color", "colors", "red"],
+      "pop": 4
+    },
+    {
+      "id": "interior",
+      "display": "Interior",
+      "aliases": [
+        "nice interior",
+        "cozy",
+        "cockpit",
+        "comfortable",
+        "comfort",
+        "cozy interior"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "technology",
+      "display": "Technology",
+      "aliases": [
+        "carplay",
+        "apple carplay",
+        "modern features",
+        "bose stereo",
+        "heated seats"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "safety",
+      "display": "Safety",
+      "aliases": [
+        "safe",
+        "airbags",
+        "good safety rating",
+        "forgiving",
+        "predictable",
+        "easy to control"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "still-made-new",
+      "display": "Still made new",
+      "aliases": [
+        "new car available",
+        "still in production",
+        "warranty",
+        "new ones available"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "longevity",
+      "display": "Longevity",
+      "aliases": [
+        "lasts forever",
+        "high mileage",
+        "lasts long",
+        "goes 200k miles",
+        "long lasting",
+        "lasts"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "easy-to-drive",
+      "display": "Easy to drive",
+      "aliases": [
+        "easy",
+        "easy manual",
+        "easy clutch",
+        "user friendly",
+        "light clutch"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "learn-to-race",
+      "display": "Learn to race",
+      "aliases": [
+        "get into racing",
+        "start racing",
+        "race school",
+        "driving skills",
+        "become a better driver",
+        "cheap racing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "time-attack",
+      "display": "Time attack",
+      "aliases": ["lap times", "time trials"],
+      "pop": 4
+    },
+    {
+      "id": "endurance-racing",
+      "display": "Endurance racing",
+      "aliases": [
+        "lemons",
+        "24 hours of lemons",
+        "champcar",
+        "budget endurance racing"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "rally",
+      "display": "Rally",
+      "aliases": [
+        "rallycross",
+        "off-road build",
+        "lift it",
+        "off roading",
+        "gambler 500"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "car-shows",
+      "display": "Car shows",
+      "aliases": ["cars and coffee", "show car", "shows"],
+      "pop": 4
+    },
+    {
+      "id": "no-real-rivals",
+      "display": "No real rivals",
+      "aliases": [
+        "no competition",
+        "no alternatives",
+        "only roadster left",
+        "last affordable roadster",
+        "only option",
+        "no other cars like it",
+        "only affordable convertible"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "low-taxes",
+      "display": "Low taxes",
+      "aliases": ["tax", "cheap registration", "cheap road tax"],
+      "pop": 4
+    },
+    {
+      "id": "cheap-tires",
+      "display": "Cheap tires",
+      "aliases": [
+        "small tires",
+        "tires last",
+        "cheap consumables",
+        "easy on tires",
+        "brakes last long"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "good-in-traffic",
+      "display": "Good in traffic",
+      "aliases": [
+        "city driving",
+        "city car",
+        "maneuverable",
+        "tight turning circle",
+        "easy to maneuver"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "fits-in-a-small-garage",
+      "display": "Fits in a small garage",
+      "aliases": [
+        "small garage",
+        "garage",
+        "takes little space",
+        "small footprint",
+        "saves space"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "good-visibility",
+      "display": "Good visibility",
+      "aliases": ["visibility", "see all around", "small blind spots"],
+      "pop": 4
+    },
+    {
+      "id": "usable-trunk",
+      "display": "Usable trunk",
+      "aliases": [
+        "trunk",
+        "trunk space",
+        "good trunk",
+        "fits groceries",
+        "cargo space"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "empty-nesters",
+      "display": "Empty nesters",
+      "aliases": ["kids moved out", "empty nest", "kids are grown", "no kids"],
+      "pop": 4
+    },
+    {
+      "id": "family-tradition",
+      "display": "Family tradition",
+      "aliases": [
+        "dad had one",
+        "parents had one",
+        "passed down",
+        "hand me down",
+        "dad's car",
+        "inherited",
+        "mom had one",
+        "family"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "impulse-buy",
+      "display": "Impulse buy",
+      "aliases": [
+        "found a good deal",
+        "good deal",
+        "impulse",
+        "deal",
+        "saw it for sale",
+        "it was for sale",
+        "why not"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "driving-games",
+      "display": "Driving games",
+      "aliases": ["gran turismo", "forza", "video games", "initial d", "anime"],
+      "pop": 4
+    },
+    {
+      "id": "motorcycle-alternative",
+      "display": "Motorcycle alternative",
+      "aliases": [
+        "motorcycle feel",
+        "safer than a motorcycle",
+        "like a motorcycle",
+        "motorcycle replacement"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "awards",
+      "display": "Awards",
+      "aliases": [
+        "award winning",
+        "car of the year",
+        "world car of the year",
+        "car and driver 10best"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "limited-editions",
+      "display": "Limited editions",
+      "aliases": ["special editions", "m edition", "rare edition", "rare"],
+      "pop": 4
+    },
+    {
+      "id": "lots-of-information-online",
+      "display": "Lots of information online",
+      "aliases": [
+        "forums",
+        "miata.net",
+        "how-to videos",
+        "youtube tutorials",
+        "forum support",
+        "documentation",
+        "flyin miata"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "slow-enough-to-be-legal",
+      "display": "Slow enough to be legal",
+      "aliases": [
+        "fun at legal speeds",
+        "fun at low speeds",
+        "fun at the speed limit",
+        "can't get speeding tickets",
+        "don't need much power",
+        "use all the power",
+        "low power"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "short-drivers",
+      "display": "Short drivers",
+      "aliases": [
+        "fits short people",
+        "fits me",
+        "right size for short people"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "dog-rides",
+      "display": "Dog rides",
+      "aliases": ["dog loves it", "dog"],
+      "pop": 4
+    },
+    {
+      "id": "good-for-the-environment",
+      "display": "Good for the environment",
+      "aliases": ["environment", "low emissions", "eco friendly"],
+      "pop": 4
+    },
+    {
+      "id": "peer-pressure",
+      "display": "Peer pressure",
+      "aliases": ["friends have one", "memes", "trend", "meme", "fomo", "hype"],
       "pop": 4
     }
   ]

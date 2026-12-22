@@ -20,7 +20,7 @@ for f in tests/fixtures/games/demo/prompts/dm-000[1-9].json; do
   node -e 'const fs=require("fs");const p=JSON.parse(fs.readFileSync(process.argv[1]));p.id=process.argv[2];fs.writeFileSync(process.argv[3],JSON.stringify(p,null,2));' \
     "$f" "$id" "$root/ci-smoke/prompts/$id.json"
 done
-node -e 'const fs=require("fs");const f=process.argv[1];const g=JSON.parse(fs.readFileSync(f));g.promptsPerDay=3;g.reuseCooldownDays=3;fs.writeFileSync(f,JSON.stringify(g,null,2));' \
+node -e 'const fs=require("fs");const f=process.argv[1];const g=JSON.parse(fs.readFileSync(f));g.promptsPerDay=3;g.reuseCooldownDays=3;delete g.openPrompts;fs.writeFileSync(f,JSON.stringify(g,null,2));' \
   "$root/ci-smoke/game.json"
 
 pnpm -s content:schedule ci-smoke --days 30 --root "$root"

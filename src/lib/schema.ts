@@ -36,6 +36,10 @@ export const gameConfigSchema = z
     promptsPerDay: z.number().int().min(1).max(12),
     secondsPerPrompt: z.number().int().min(5).max(120),
     reuseCooldownDays: z.number().int().min(0).max(365),
+    /** From this date on, only open prompts with at least this many answers may be scheduled. */
+    openPrompts: z
+      .object({ minAnswers: z.number().int().min(30).max(500), from: isoDate })
+      .optional(),
     tiers: z.array(tierSchema).min(2).max(8),
     progress: z.object({
       unit: z.string().min(1).max(16),
@@ -103,6 +107,7 @@ export const promptSchema = z.object({
   answers: z.array(answerSchema).min(1),
   smallSet: z.boolean().optional(),
   strictSpelling: z.boolean().optional(),
+  loose: z.boolean().optional(),
   rejects: z.array(z.string().min(1).max(60)).optional(),
   draft: z.boolean().optional(),
 });
@@ -124,7 +129,13 @@ export type Snapshot = z.infer<typeof snapshotSchema>;
 /** A prompt as the client receives it for one day. */
 export type DayPrompt = Pick<
   Prompt,
-  "id" | "text" | "answers" | "smallSet" | "strictSpelling" | "rejects"
+  | "id"
+  | "text"
+  | "answers"
+  | "smallSet"
+  | "strictSpelling"
+  | "loose"
+  | "rejects"
 >;
 
 export type DayPuzzle = {

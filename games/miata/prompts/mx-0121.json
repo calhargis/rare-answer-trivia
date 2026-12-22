@@ -1,60 +1,103 @@
 {
   "id": "mx-0121",
-  "text": "Name a famous driving road (the kind made for a Miata)",
+  "text": "Name a famous driving road",
   "tags": ["roads", "driving"],
   "answers": [
     {
       "id": "tail-of-the-dragon",
       "display": "Tail of the Dragon",
-      "aliases": ["Deals Gap", "US 129", "the dragon"],
+      "aliases": [
+        "Deals Gap",
+        "US 129",
+        "the dragon",
+        "dragon's tail",
+        "tail of dragon",
+        "dragon tail",
+        "Highway 129",
+        "Route 129",
+        "Hwy 129"
+      ],
       "pop": 1
     },
     {
       "id": "pacific-coast-highway",
       "display": "Pacific Coast Highway",
-      "aliases": ["PCH", "Highway 1", "Big Sur"],
+      "aliases": [
+        "PCH",
+        "Highway 1",
+        "Big Sur",
+        "California Highway 1",
+        "CA-1",
+        "Highway One",
+        "Pacific Coast",
+        "California 1",
+        "Route 1",
+        "California coast",
+        "Hwy 1",
+        "Pacific Highway",
+        "Pacific Coast Hwy",
+        "California Hwy 1",
+        "Hwy One",
+        "Pacific Hwy"
+      ],
       "pop": 1
     },
     {
       "id": "blue-ridge-parkway",
       "display": "Blue Ridge Parkway",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Blue Ridge", "Blue Ridge Mountains", "Blue Ridge Pkwy"],
+      "pop": 1
     },
     {
       "id": "beartooth-highway",
       "display": "Beartooth Highway",
-      "aliases": ["Beartooth"],
-      "pop": 3
+      "aliases": ["Beartooth", "Beartooth Pass", "Beartooth Hwy"],
+      "pop": 2
     },
     {
       "id": "going-to-the-sun-road",
       "display": "Going-to-the-Sun Road",
-      "aliases": ["Going to the Sun"],
-      "pop": 3
+      "aliases": [
+        "Going to the Sun",
+        "Glacier National Park road",
+        "Going-to-the-Sun Rd"
+      ],
+      "pop": 2
     },
     {
       "id": "angeles-crest-highway",
       "display": "Angeles Crest Highway",
-      "aliases": ["Angeles Crest"],
+      "aliases": [
+        "Angeles Crest",
+        "ACH",
+        "CA-2",
+        "Highway 2",
+        "Angeles Crest Hwy",
+        "Hwy 2"
+      ],
       "pop": 2
     },
     {
       "id": "mulholland-drive",
       "display": "Mulholland Drive",
-      "aliases": ["Mulholland"],
+      "aliases": [
+        "Mulholland",
+        "Mulholland Highway",
+        "Mulholland Dr",
+        "Mulholland Hwy"
+      ],
       "pop": 2
     },
     {
       "id": "cherohala-skyway",
       "display": "Cherohala Skyway",
-      "aliases": [],
+      "aliases": ["Cherohala"],
       "pop": 3
     },
     {
       "id": "moonshiner-28",
       "display": "Moonshiner 28",
-      "aliases": ["NC 28"],
+      "aliases": ["NC 28", "Highway 28", "Hellbender 28", "Hwy 28"],
       "pop": 3
     },
     {
@@ -66,50 +109,66 @@
     {
       "id": "million-dollar-highway",
       "display": "Million Dollar Highway",
-      "aliases": ["US 550"],
-      "pop": 3
+      "aliases": [
+        "US 550",
+        "Highway 550",
+        "Red Mountain Pass",
+        "Million Dollar Hwy",
+        "Hwy 550"
+      ],
+      "pop": 2
     },
     {
       "id": "pikes-peak-highway",
       "display": "Pikes Peak Highway",
-      "aliases": ["Pikes Peak"],
-      "pop": 3
+      "aliases": ["Pikes Peak", "Pikes Peak Hwy"],
+      "pop": 2
     },
     {
       "id": "trail-ridge-road",
       "display": "Trail Ridge Road",
-      "aliases": [],
+      "aliases": [
+        "Rocky Mountain National Park road",
+        "Trail Ridge",
+        "Trail Ridge Rd"
+      ],
       "pop": 3
     },
     {
       "id": "skyline-drive",
       "display": "Skyline Drive",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Shenandoah", "Skyline", "Skyline Dr"],
+      "pop": 2
     },
     {
       "id": "road-to-hana",
       "display": "Road to Hana",
-      "aliases": ["Hana Highway"],
-      "pop": 3
+      "aliases": ["Hana Highway", "Hana", "Rd to Hana", "Hana Hwy"],
+      "pop": 2
     },
     {
       "id": "route-66",
       "display": "Route 66",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Rt 66", "Highway 66", "US 66", "Hwy 66"],
+      "pop": 1
     },
     {
       "id": "stelvio-pass",
       "display": "Stelvio Pass",
-      "aliases": ["Stelvio", "Passo dello Stelvio"],
+      "aliases": [
+        "Stelvio",
+        "Passo dello Stelvio",
+        "Passo Stelvio",
+        "Stelvio Pass Italy",
+        "Italian Alps"
+      ],
       "pop": 2
     },
     {
       "id": "transfagarasan",
       "display": "Transfăgărășan",
-      "aliases": [],
-      "pop": 2
+      "aliases": ["Transfagarasan Highway", "DN7C", "Transfagarasan Hwy"],
+      "pop": 3
     },
     {
       "id": "furka-pass",
@@ -120,19 +179,24 @@
     {
       "id": "grossglockner-high-alpine-road",
       "display": "Grossglockner High Alpine Road",
-      "aliases": ["Grossglockner"],
+      "aliases": ["Grossglockner", "Grossglockner High Alpine Rd"],
       "pop": 3
     },
     {
       "id": "atlantic-ocean-road",
       "display": "Atlantic Ocean Road",
-      "aliases": ["Atlantic Road", "Atlanterhavsvegen"],
+      "aliases": [
+        "Atlantic Road",
+        "Atlanterhavsvegen",
+        "Atlantic Ocean Rd",
+        "Atlantic Rd"
+      ],
       "pop": 3
     },
     {
       "id": "trollstigen",
       "display": "Trollstigen",
-      "aliases": [],
+      "aliases": ["Troll's Path", "Trolls Ladder"],
       "pop": 3
     },
     {
@@ -144,80 +208,91 @@
     {
       "id": "bealach-na-ba",
       "display": "Bealach na Bà",
-      "aliases": [],
+      "aliases": ["Applecross Pass", "Applecross"],
       "pop": 4
     },
     {
       "id": "black-forest-high-road",
       "display": "Black Forest High Road",
-      "aliases": ["B500", "Schwarzwaldhochstrasse"],
+      "aliases": ["B500", "Schwarzwaldhochstrasse", "Black Forest High Rd"],
       "pop": 4
     },
     {
       "id": "snaefell-mountain-course",
       "display": "Snaefell Mountain Course",
-      "aliases": ["Isle of Man TT course"],
+      "aliases": [
+        "Isle of Man TT course",
+        "Isle of Man",
+        "Isle of Man TT",
+        "TT course",
+        "Snaefell"
+      ],
       "pop": 4
     },
     {
       "id": "great-ocean-road",
       "display": "Great Ocean Road",
-      "aliases": [],
-      "pop": 3
+      "aliases": ["Great Ocean Rd"],
+      "pop": 2
     },
     {
       "id": "hakone-turnpike",
       "display": "Hakone Turnpike",
-      "aliases": ["Mazda Turnpike", "Toyo Tires Turnpike"],
+      "aliases": ["Mazda Turnpike", "Toyo Tires Turnpike", "Hakone"],
       "pop": 4,
       "note": "Carried the Mazda Turnpike name for years"
     },
     {
       "id": "irohazaka",
       "display": "Irohazaka",
-      "aliases": [],
+      "aliases": ["Nikko Irohazaka"],
       "pop": 4
     },
     {
       "id": "mount-haruna",
       "display": "Mount Haruna",
-      "aliases": ["Haruna", "Akina"],
+      "aliases": ["Haruna", "Akina", "Mt Haruna", "Mt Akina", "Mount Akina"],
       "pop": 4
     },
     {
       "id": "ortega-highway",
       "display": "Ortega Highway",
-      "aliases": [],
+      "aliases": ["Highway 74", "CA-74", "Ortega Hwy", "Hwy 74"],
       "pop": 4
     },
     {
       "id": "palomar-mountain",
       "display": "Palomar Mountain",
-      "aliases": ["South Grade Road"],
+      "aliases": [
+        "South Grade Road",
+        "Mount Palomar",
+        "South Grade Rd",
+        "Mt Palomar"
+      ],
       "pop": 4
     },
     {
       "id": "natchez-trace-parkway",
       "display": "Natchez Trace Parkway",
-      "aliases": ["Natchez Trace"],
+      "aliases": ["Natchez Trace", "Natchez Trace Pkwy"],
       "pop": 4
     },
     {
       "id": "kancamagus-highway",
       "display": "Kancamagus Highway",
-      "aliases": ["the Kanc"],
+      "aliases": ["the Kanc", "Kancamagus", "Kancamagus Hwy"],
       "pop": 4
     },
     {
       "id": "independence-pass",
       "display": "Independence Pass",
-      "aliases": [],
+      "aliases": ["Highway 82", "Hwy 82"],
       "pop": 4
     },
     {
       "id": "sea-to-sky-highway",
       "display": "Sea to Sky Highway",
-      "aliases": ["Sea to Sky"],
+      "aliases": ["Sea to Sky", "Highway 99", "Sea to Sky Hwy", "Hwy 99"],
       "pop": 4
     },
     {
@@ -229,20 +304,27 @@
     {
       "id": "icefields-parkway",
       "display": "Icefields Parkway",
-      "aliases": [],
+      "aliases": ["Icefields Pkwy"],
       "pop": 4
     },
     {
       "id": "overseas-highway",
       "display": "Overseas Highway",
-      "aliases": [],
+      "aliases": [
+        "Florida Keys",
+        "Key West highway",
+        "Seven Mile Bridge",
+        "Keys Highway",
+        "Overseas Hwy",
+        "Keys Hwy"
+      ],
       "pop": 3
     },
     {
       "id": "amalfi-coast",
       "display": "Amalfi Coast",
-      "aliases": ["Amalfi Drive"],
-      "pop": 3
+      "aliases": ["Amalfi Drive", "Amalfi", "Amalfi coast road", "Amalfi Dr"],
+      "pop": 2
     },
     {
       "id": "gotthard-pass",
@@ -253,15 +335,1686 @@
     {
       "id": "chapman-s-peak-drive",
       "display": "Chapman's Peak Drive",
-      "aliases": ["Chapman's Peak"],
+      "aliases": ["Chapman's Peak", "Chapman's Peak Dr"],
       "pop": 4
     },
     {
       "id": "nordschleife-tourist-drives",
       "display": "Nordschleife tourist drives",
-      "aliases": ["touristenfahrten"],
-      "pop": 3,
+      "aliases": [
+        "touristenfahrten",
+        "Nürburgring",
+        "Nordschleife",
+        "Nurburg",
+        "the Ring",
+        "Green Hell"
+      ],
+      "pop": 2,
       "note": "The Nürburgring opens as a toll road on tourist days"
+    },
+    {
+      "id": "autobahn",
+      "display": "Autobahn",
+      "aliases": ["German autobahn"],
+      "pop": 2
+    },
+    {
+      "id": "highway-101",
+      "display": "Highway 101",
+      "aliases": [
+        "US 101",
+        "101",
+        "Oregon Coast Highway",
+        "Pacific Coast Scenic Byway",
+        "Oregon coast",
+        "Hwy 101",
+        "Oregon Coast Hwy"
+      ],
+      "pop": 2
+    },
+    {
+      "id": "lombard-street",
+      "display": "Lombard Street",
+      "aliases": ["Lombard", "crookedest street", "Lombard St"],
+      "pop": 2
+    },
+    {
+      "id": "highway-9",
+      "display": "Highway 9",
+      "aliases": ["CA-9", "California 9", "Hwy 9"],
+      "pop": 3
+    },
+    {
+      "id": "highway-33",
+      "display": "Highway 33",
+      "aliases": ["CA-33", "Maricopa Highway", "Hwy 33", "Maricopa Hwy"],
+      "pop": 3
+    },
+    {
+      "id": "highway-36",
+      "display": "Highway 36",
+      "aliases": ["CA-36", "California 36", "Hwy 36"],
+      "pop": 3
+    },
+    {
+      "id": "highway-58",
+      "display": "Highway 58",
+      "aliases": ["CA-58", "Hwy 58"],
+      "pop": 4
+    },
+    {
+      "id": "highway-128",
+      "display": "Highway 128",
+      "aliases": ["CA-128", "Hwy 128"],
+      "pop": 4
+    },
+    {
+      "id": "skyline-boulevard",
+      "display": "Skyline Boulevard",
+      "aliases": ["Highway 35", "CA-35", "Skyline Blvd", "Hwy 35"],
+      "pop": 3
+    },
+    {
+      "id": "mines-road",
+      "display": "Mines Road",
+      "aliases": ["Mines Rd"],
+      "pop": 4
+    },
+    {
+      "id": "mount-hamilton-road",
+      "display": "Mount Hamilton Road",
+      "aliases": [
+        "Mount Hamilton",
+        "Mt Hamilton",
+        "Mount Hamilton Rd",
+        "Mt Hamilton Road"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "latigo-canyon-road",
+      "display": "Latigo Canyon Road",
+      "aliases": ["Latigo Canyon", "Latigo", "Latigo Canyon Rd"],
+      "pop": 3
+    },
+    {
+      "id": "decker-canyon-road",
+      "display": "Decker Canyon Road",
+      "aliases": [
+        "Decker Canyon",
+        "Decker Road",
+        "Decker Canyon Rd",
+        "Decker Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "stunt-road",
+      "display": "Stunt Road",
+      "aliases": ["Stunt Rd"],
+      "pop": 4
+    },
+    {
+      "id": "malibu-canyon-road",
+      "display": "Malibu Canyon Road",
+      "aliases": ["Malibu Canyon", "Malibu", "Malibu Canyon Rd"],
+      "pop": 3
+    },
+    {
+      "id": "topanga-canyon-boulevard",
+      "display": "Topanga Canyon Boulevard",
+      "aliases": ["Topanga Canyon", "Topanga", "Topanga Canyon Blvd"],
+      "pop": 4
+    },
+    {
+      "id": "little-tujunga-canyon-road",
+      "display": "Little Tujunga Canyon Road",
+      "aliases": ["Little Tujunga", "Little T", "Little Tujunga Canyon Rd"],
+      "pop": 4
+    },
+    {
+      "id": "angeles-forest-highway",
+      "display": "Angeles Forest Highway",
+      "aliases": ["Angeles Forest", "Angeles Forest Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "glendora-mountain-road",
+      "display": "Glendora Mountain Road",
+      "aliases": ["GMR", "Glendora Mountain", "Glendora Mountain Rd"],
+      "pop": 4
+    },
+    {
+      "id": "rim-of-the-world-highway",
+      "display": "Rim of the World Highway",
+      "aliases": [
+        "Rim of the World",
+        "Highway 18",
+        "Rim of the World Hwy",
+        "Hwy 18"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pines-to-palms-highway",
+      "display": "Pines to Palms Highway",
+      "aliases": ["Pines to Palms", "Pines to Palms Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "tioga-pass",
+      "display": "Tioga Pass",
+      "aliases": [
+        "Tioga Road",
+        "Yosemite",
+        "Highway 120",
+        "Tioga Rd",
+        "Hwy 120"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "sonora-pass",
+      "display": "Sonora Pass",
+      "aliases": ["Highway 108", "Hwy 108"],
+      "pop": 4
+    },
+    {
+      "id": "ebbetts-pass",
+      "display": "Ebbetts Pass",
+      "aliases": ["Highway 4", "Hwy 4"],
+      "pop": 4
+    },
+    {
+      "id": "avenue-of-the-giants",
+      "display": "Avenue of the Giants",
+      "aliases": ["Redwood Highway", "Redwood Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "generals-highway",
+      "display": "Generals Highway",
+      "aliases": ["Sequoia National Park road", "Generals Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "kings-canyon-scenic-byway",
+      "display": "Kings Canyon Scenic Byway",
+      "aliases": ["Kings Canyon", "Highway 180", "Hwy 180"],
+      "pop": 4
+    },
+    {
+      "id": "historic-columbia-river-highway",
+      "display": "Historic Columbia River Highway",
+      "aliases": [
+        "Columbia River Gorge",
+        "Columbia River Highway",
+        "Rowena Crest",
+        "Rowena Loops",
+        "Historic Columbia River Hwy",
+        "Columbia River Hwy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mckenzie-pass",
+      "display": "McKenzie Pass",
+      "aliases": ["McKenzie Highway", "McKenzie Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "crater-lake-rim-drive",
+      "display": "Crater Lake Rim Drive",
+      "aliases": ["Rim Drive", "Crater Lake", "Crater Lake Rim Dr", "Rim Dr"],
+      "pop": 4
+    },
+    {
+      "id": "north-cascades-highway",
+      "display": "North Cascades Highway",
+      "aliases": ["North Cascades", "WA-20", "North Cascades Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "chuckanut-drive",
+      "display": "Chuckanut Drive",
+      "aliases": ["Chuckanut", "Chuckanut Dr"],
+      "pop": 4
+    },
+    {
+      "id": "chinook-pass",
+      "display": "Chinook Pass",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "lolo-pass",
+      "display": "Lolo Pass",
+      "aliases": ["US 12"],
+      "pop": 4
+    },
+    {
+      "id": "spiral-highway",
+      "display": "Spiral Highway",
+      "aliases": [
+        "Old Spiral Highway",
+        "Lewiston Grade",
+        "Spiral Hwy",
+        "Old Spiral Hwy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chief-joseph-scenic-byway",
+      "display": "Chief Joseph Scenic Byway",
+      "aliases": ["Chief Joseph Highway", "Chief Joseph", "Chief Joseph Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "scenic-byway-12",
+      "display": "Scenic Byway 12",
+      "aliases": [
+        "Utah Highway 12",
+        "Utah 12",
+        "Highway 12",
+        "Highway 12 Utah",
+        "Hwy 12 Utah",
+        "Utah Hwy 12",
+        "Hwy 12"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mirror-lake-highway",
+      "display": "Mirror Lake Highway",
+      "aliases": ["Mirror Lake", "Mirror Lake Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "alpine-loop",
+      "display": "Alpine Loop",
+      "aliases": ["Alpine Loop Scenic Byway", "American Fork Canyon"],
+      "pop": 3
+    },
+    {
+      "id": "nebo-loop",
+      "display": "Nebo Loop",
+      "aliases": ["Mount Nebo Scenic Byway", "Mt Nebo Scenic Byway"],
+      "pop": 4
+    },
+    {
+      "id": "big-cottonwood-canyon",
+      "display": "Big Cottonwood Canyon",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "little-cottonwood-canyon",
+      "display": "Little Cottonwood Canyon",
+      "aliases": ["Little Cottonwood"],
+      "pop": 4
+    },
+    {
+      "id": "provo-canyon",
+      "display": "Provo Canyon",
+      "aliases": ["US 189"],
+      "pop": 4
+    },
+    {
+      "id": "zion-mount-carmel-highway",
+      "display": "Zion-Mount Carmel Highway",
+      "aliases": [
+        "Zion Canyon Scenic Drive",
+        "Zion",
+        "Zion-Mount Carmel Hwy",
+        "Zion-Mt Carmel Highway",
+        "Zion Canyon Scenic Dr"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "burr-trail",
+      "display": "Burr Trail",
+      "aliases": ["Burr Trail Road", "Burr Trail Rd"],
+      "pop": 4
+    },
+    {
+      "id": "loneliest-road-in-america",
+      "display": "Loneliest Road in America",
+      "aliases": [
+        "US 50",
+        "Highway 50",
+        "Loneliest Road",
+        "Route 50",
+        "Loneliest Rd in America",
+        "Hwy 50",
+        "Loneliest Rd"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "valley-of-fire-road",
+      "display": "Valley of Fire Road",
+      "aliases": [
+        "Valley of Fire",
+        "Mouse's Tank Road",
+        "Valley of Fire Rd",
+        "Mouse's Tank Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mount-rose-highway",
+      "display": "Mount Rose Highway",
+      "aliases": ["Mount Rose", "Mount Rose Hwy", "Mt Rose Highway", "Mt Rose"],
+      "pop": 4
+    },
+    {
+      "id": "extraterrestrial-highway",
+      "display": "Extraterrestrial Highway",
+      "aliases": ["ET Highway", "Extraterrestrial Hwy", "ET Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "monument-valley-road",
+      "display": "Monument Valley road",
+      "aliases": [
+        "Monument Valley",
+        "US 163",
+        "Forrest Gump road",
+        "Forrest Gump Point"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "coronado-trail",
+      "display": "Coronado Trail",
+      "aliases": ["US 191", "Devil's Highway", "Route 666", "Devil's Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "mount-lemmon-highway",
+      "display": "Mount Lemmon Highway",
+      "aliases": [
+        "Mount Lemmon",
+        "Mt Lemmon",
+        "Catalina Highway",
+        "Mount Lemmon Hwy",
+        "Mt Lemmon Highway",
+        "Catalina Hwy"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "oatman-highway",
+      "display": "Oatman Highway",
+      "aliases": ["Oatman Road", "Sitgreaves Pass", "Oatman Hwy", "Oatman Rd"],
+      "pop": 4
+    },
+    {
+      "id": "apache-trail",
+      "display": "Apache Trail",
+      "aliases": ["Highway 88", "Hwy 88"],
+      "pop": 4
+    },
+    {
+      "id": "route-89a",
+      "display": "Route 89A",
+      "aliases": [
+        "Highway 89A",
+        "Oak Creek Canyon",
+        "Sedona",
+        "Jerome",
+        "Hwy 89A"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "high-road-to-taos",
+      "display": "High Road to Taos",
+      "aliases": ["Taos High Road", "High Rd to Taos", "Taos High Rd"],
+      "pop": 4
+    },
+    {
+      "id": "enchanted-circle",
+      "display": "Enchanted Circle",
+      "aliases": ["Enchanted Circle Scenic Byway"],
+      "pop": 4
+    },
+    {
+      "id": "mount-blue-sky-scenic-byway",
+      "display": "Mount Blue Sky Scenic Byway",
+      "aliases": [
+        "Mount Evans",
+        "Mount Evans Road",
+        "Mount Blue Sky",
+        "Mt Blue Sky Scenic Byway",
+        "Mt Evans",
+        "Mount Evans Rd",
+        "Mt Evans Road",
+        "Mt Blue Sky"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "san-juan-skyway",
+      "display": "San Juan Skyway",
+      "aliases": ["San Juan Mountains"],
+      "pop": 4
+    },
+    {
+      "id": "peak-to-peak-highway",
+      "display": "Peak to Peak Highway",
+      "aliases": ["Peak to Peak", "Peak to Peak Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "lookout-mountain-road",
+      "display": "Lookout Mountain Road",
+      "aliases": ["Lookout Mountain", "Lariat Loop", "Lookout Mountain Rd"],
+      "pop": 4
+    },
+    {
+      "id": "loveland-pass",
+      "display": "Loveland Pass",
+      "aliases": ["US 6"],
+      "pop": 4
+    },
+    {
+      "id": "grand-mesa-scenic-byway",
+      "display": "Grand Mesa Scenic Byway",
+      "aliases": ["Grand Mesa"],
+      "pop": 4
+    },
+    {
+      "id": "twisted-sisters",
+      "display": "Twisted Sisters",
+      "aliases": [
+        "Three Twisted Sisters",
+        "Three Sisters",
+        "Texas Hill Country",
+        "Ranch Road 337",
+        "Ranch Rd 337"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "river-road",
+      "display": "River Road",
+      "aliases": ["FM 170", "El Camino del Rio", "River Rd"],
+      "pop": 4
+    },
+    {
+      "id": "devils-backbone",
+      "display": "Devil's Backbone",
+      "aliases": ["Devils Backbone Texas"],
+      "pop": 4
+    },
+    {
+      "id": "pig-trail",
+      "display": "Pig Trail",
+      "aliases": ["Pig Trail Scenic Byway", "Arkansas 23"],
+      "pop": 3
+    },
+    {
+      "id": "arkansas-scenic-7",
+      "display": "Arkansas Scenic 7",
+      "aliases": ["Arkansas Highway 7", "Scenic 7", "Arkansas Hwy 7"],
+      "pop": 4
+    },
+    {
+      "id": "push-mountain-road",
+      "display": "Push Mountain Road",
+      "aliases": ["Push Mountain", "Arkansas 341", "Push Mountain Rd"],
+      "pop": 4
+    },
+    {
+      "id": "talimena-scenic-drive",
+      "display": "Talimena Scenic Drive",
+      "aliases": ["Talimena", "Talimena Scenic Byway", "Talimena Scenic Dr"],
+      "pop": 4
+    },
+    {
+      "id": "needles-highway",
+      "display": "Needles Highway",
+      "aliases": ["Needles", "Black Hills", "Custer State Park", "Needles Hwy"],
+      "pop": 3
+    },
+    {
+      "id": "iron-mountain-road",
+      "display": "Iron Mountain Road",
+      "aliases": ["Iron Mountain", "Iron Mountain Rd"],
+      "pop": 4
+    },
+    {
+      "id": "spearfish-canyon",
+      "display": "Spearfish Canyon",
+      "aliases": ["Spearfish Canyon Scenic Byway"],
+      "pop": 4
+    },
+    {
+      "id": "m-22",
+      "display": "M-22",
+      "aliases": ["Michigan M-22"],
+      "pop": 3
+    },
+    {
+      "id": "tunnel-of-trees",
+      "display": "Tunnel of Trees",
+      "aliases": ["M-119"],
+      "pop": 4
+    },
+    {
+      "id": "brockway-mountain-drive",
+      "display": "Brockway Mountain Drive",
+      "aliases": ["Brockway Mountain", "Brockway Mountain Dr"],
+      "pop": 4
+    },
+    {
+      "id": "north-shore-scenic-drive",
+      "display": "North Shore Scenic Drive",
+      "aliases": [
+        "Highway 61",
+        "MN-61",
+        "North Shore Drive",
+        "North Shore Scenic Dr",
+        "Hwy 61",
+        "North Shore Dr"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "triple-nickel",
+      "display": "Triple Nickel",
+      "aliases": ["Ohio 555", "Route 555"],
+      "pop": 4
+    },
+    {
+      "id": "cades-cove-loop",
+      "display": "Cades Cove Loop",
+      "aliases": ["Cades Cove"],
+      "pop": 4
+    },
+    {
+      "id": "newfound-gap-road",
+      "display": "Newfound Gap Road",
+      "aliases": [
+        "Newfound Gap",
+        "US 441",
+        "Smoky Mountains",
+        "Newfound Gap Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "foothills-parkway",
+      "display": "Foothills Parkway",
+      "aliases": ["Foothills Pkwy"],
+      "pop": 4
+    },
+    {
+      "id": "the-rattler",
+      "display": "The Rattler",
+      "aliases": ["NC 209"],
+      "pop": 4
+    },
+    {
+      "id": "devils-triangle",
+      "display": "Devil's Triangle",
+      "aliases": ["TN 116", "Devils Triangle Tennessee"],
+      "pop": 4
+    },
+    {
+      "id": "diamondback",
+      "display": "Diamondback",
+      "aliases": ["NC 226A", "Diamondback 226A", "226A"],
+      "pop": 4
+    },
+    {
+      "id": "wayah-road",
+      "display": "Wayah Road",
+      "aliases": ["Wayah", "Wayah Rd"],
+      "pop": 4
+    },
+    {
+      "id": "blood-mountain",
+      "display": "Blood Mountain",
+      "aliases": ["Neels Gap"],
+      "pop": 4
+    },
+    {
+      "id": "wolf-pen-gap-road",
+      "display": "Wolf Pen Gap Road",
+      "aliases": ["Wolf Pen Gap", "GA 180", "Suches", "Wolf Pen Gap Rd"],
+      "pop": 4
+    },
+    {
+      "id": "richard-russell-scenic-highway",
+      "display": "Richard Russell Scenic Highway",
+      "aliases": [
+        "Russell Brasstown Scenic Byway",
+        "GA 348",
+        "Richard Russell Scenic Hwy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "back-of-the-dragon",
+      "display": "Back of the Dragon",
+      "aliases": ["VA 16", "Dragon's Back"],
+      "pop": 3
+    },
+    {
+      "id": "highland-scenic-highway",
+      "display": "Highland Scenic Highway",
+      "aliases": ["Highland Scenic Byway", "Highland Scenic Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "hawks-nest",
+      "display": "Hawk's Nest",
+      "aliases": ["NY 97", "Route 97"],
+      "pop": 4
+    },
+    {
+      "id": "storm-king-highway",
+      "display": "Storm King Highway",
+      "aliases": ["Storm King", "NY 218", "Storm King Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "whiteface-veterans-memorial-highway",
+      "display": "Whiteface Veterans Memorial Highway",
+      "aliases": [
+        "Whiteface Mountain",
+        "Whiteface",
+        "Whiteface Veterans Memorial Hwy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "vermont-route-100",
+      "display": "Vermont Route 100",
+      "aliases": ["Route 100", "VT 100"],
+      "pop": 4
+    },
+    {
+      "id": "smugglers-notch",
+      "display": "Smugglers' Notch",
+      "aliases": ["VT 108"],
+      "pop": 4
+    },
+    {
+      "id": "lincoln-gap-road",
+      "display": "Lincoln Gap Road",
+      "aliases": ["Lincoln Gap", "Lincoln Gap Rd"],
+      "pop": 4
+    },
+    {
+      "id": "mount-washington-auto-road",
+      "display": "Mount Washington Auto Road",
+      "aliases": [
+        "Mount Washington",
+        "Mt Washington",
+        "Mount Washington Auto Rd",
+        "Mt Washington Auto Road"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "mohawk-trail",
+      "display": "Mohawk Trail",
+      "aliases": ["Route 2"],
+      "pop": 4
+    },
+    {
+      "id": "park-loop-road",
+      "display": "Park Loop Road",
+      "aliases": ["Acadia", "Cadillac Mountain", "Park Loop Rd"],
+      "pop": 4
+    },
+    {
+      "id": "a1a",
+      "display": "A1A",
+      "aliases": ["Florida A1A", "Route A1A", "Highway A1A", "Hwy A1A"],
+      "pop": 3
+    },
+    {
+      "id": "seward-highway",
+      "display": "Seward Highway",
+      "aliases": ["Seward", "Seward Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "dalton-highway",
+      "display": "Dalton Highway",
+      "aliases": ["Dalton Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "alaska-highway",
+      "display": "Alaska Highway",
+      "aliases": ["Alcan", "Alcan Highway", "Alaska Hwy", "Alcan Hwy"],
+      "pop": 3
+    },
+    {
+      "id": "duffey-lake-road",
+      "display": "Duffey Lake Road",
+      "aliases": ["Duffey Lake", "Duffey Lake Rd"],
+      "pop": 4
+    },
+    {
+      "id": "kananaskis-trail",
+      "display": "Kananaskis Trail",
+      "aliases": ["Highway 40", "Kananaskis", "Highwood Pass", "Hwy 40"],
+      "pop": 4
+    },
+    {
+      "id": "crowsnest-highway",
+      "display": "Crowsnest Highway",
+      "aliases": ["Highway 3", "Crowsnest", "Crowsnest Hwy", "Hwy 3"],
+      "pop": 4
+    },
+    {
+      "id": "mexican-federal-highway-40",
+      "display": "Mexican Federal Highway 40",
+      "aliases": [
+        "Devil's Spine",
+        "Espinazo del Diablo",
+        "Mexican Federal Hwy 40"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "pan-american-highway",
+      "display": "Pan-American Highway",
+      "aliases": ["Pan American", "Pan-American Hwy"],
+      "pop": 3
+    },
+    {
+      "id": "carretera-austral",
+      "display": "Carretera Austral",
+      "aliases": ["Ruta 7"],
+      "pop": 4
+    },
+    {
+      "id": "paso-de-los-caracoles",
+      "display": "Paso de los Caracoles",
+      "aliases": ["Los Caracoles", "Caracoles Pass", "Los Libertadores"],
+      "pop": 4
+    },
+    {
+      "id": "serra-do-rio-do-rastro",
+      "display": "Serra do Rio do Rastro",
+      "aliases": ["Rio do Rastro"],
+      "pop": 4
+    },
+    {
+      "id": "ruta-40",
+      "display": "Ruta 40",
+      "aliases": ["Route 40 Argentina"],
+      "pop": 4
+    },
+    {
+      "id": "yungas-road",
+      "display": "Yungas Road",
+      "aliases": [
+        "Death Road",
+        "North Yungas Road",
+        "Yungas Rd",
+        "Death Rd",
+        "North Yungas Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "cat-and-fiddle-road",
+      "display": "Cat and Fiddle Road",
+      "aliases": ["Cat and Fiddle", "A537", "Cat and Fiddle Rd"],
+      "pop": 4
+    },
+    {
+      "id": "snake-pass",
+      "display": "Snake Pass",
+      "aliases": ["A57"],
+      "pop": 3
+    },
+    {
+      "id": "evo-triangle",
+      "display": "Evo Triangle",
+      "aliases": ["B4501", "A543", "North Wales Triangle"],
+      "pop": 4
+    },
+    {
+      "id": "black-mountain-pass",
+      "display": "Black Mountain Pass",
+      "aliases": [
+        "A4069",
+        "Black Mountain Road",
+        "Black Mountain",
+        "Black Mountain Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "a82",
+      "display": "A82",
+      "aliases": ["Glencoe", "Loch Lomond road"],
+      "pop": 3
+    },
+    {
+      "id": "north-coast-500",
+      "display": "North Coast 500",
+      "aliases": ["NC500"],
+      "pop": 3
+    },
+    {
+      "id": "hardknott-pass",
+      "display": "Hardknott Pass",
+      "aliases": ["Hardknott"],
+      "pop": 4
+    },
+    {
+      "id": "wrynose-pass",
+      "display": "Wrynose Pass",
+      "aliases": ["Wrynose"],
+      "pop": 4
+    },
+    {
+      "id": "kirkstone-pass",
+      "display": "Kirkstone Pass",
+      "aliases": ["Kirkstone"],
+      "pop": 4
+    },
+    {
+      "id": "honister-pass",
+      "display": "Honister Pass",
+      "aliases": ["Honister"],
+      "pop": 4
+    },
+    {
+      "id": "buttertubs-pass",
+      "display": "Buttertubs Pass",
+      "aliases": ["Buttertubs"],
+      "pop": 4
+    },
+    {
+      "id": "hartside-pass",
+      "display": "Hartside Pass",
+      "aliases": ["Hartside", "A686"],
+      "pop": 4
+    },
+    {
+      "id": "holme-moss",
+      "display": "Holme Moss",
+      "aliases": ["A6024"],
+      "pop": 4
+    },
+    {
+      "id": "winnats-pass",
+      "display": "Winnats Pass",
+      "aliases": ["Winnats"],
+      "pop": 4
+    },
+    {
+      "id": "cheddar-gorge",
+      "display": "Cheddar Gorge",
+      "aliases": ["B3135"],
+      "pop": 4
+    },
+    {
+      "id": "horseshoe-pass",
+      "display": "Horseshoe Pass",
+      "aliases": ["A542"],
+      "pop": 4
+    },
+    {
+      "id": "llanberis-pass",
+      "display": "Llanberis Pass",
+      "aliases": ["Pen-y-Pass", "Snowdonia"],
+      "pop": 4
+    },
+    {
+      "id": "cairnwell-pass",
+      "display": "Cairnwell Pass",
+      "aliases": ["A93", "Glenshee"],
+      "pop": 4
+    },
+    {
+      "id": "causeway-coastal-route",
+      "display": "Causeway Coastal Route",
+      "aliases": ["Antrim Coast Road", "Giant's Causeway", "Antrim Coast Rd"],
+      "pop": 4
+    },
+    {
+      "id": "ring-of-kerry",
+      "display": "Ring of Kerry",
+      "aliases": ["Kerry"],
+      "pop": 4
+    },
+    {
+      "id": "conor-pass",
+      "display": "Conor Pass",
+      "aliases": ["Connor Pass"],
+      "pop": 4
+    },
+    {
+      "id": "healy-pass",
+      "display": "Healy Pass",
+      "aliases": ["Healy"],
+      "pop": 4
+    },
+    {
+      "id": "wild-atlantic-way",
+      "display": "Wild Atlantic Way",
+      "aliases": ["Atlantic Way"],
+      "pop": 4
+    },
+    {
+      "id": "sally-gap",
+      "display": "Sally Gap",
+      "aliases": [
+        "Wicklow Gap",
+        "Old Military Road",
+        "Wicklow Mountains",
+        "Old Military Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "route-napoleon",
+      "display": "Route Napoléon",
+      "aliases": ["N85", "Napoleon Road", "Napoleon Rd"],
+      "pop": 3
+    },
+    {
+      "id": "route-des-grandes-alpes",
+      "display": "Route des Grandes Alpes",
+      "aliases": ["Grandes Alpes"],
+      "pop": 4
+    },
+    {
+      "id": "col-du-galibier",
+      "display": "Col du Galibier",
+      "aliases": ["Galibier"],
+      "pop": 4
+    },
+    {
+      "id": "col-de-liseran",
+      "display": "Col de l'Iseran",
+      "aliases": ["Iseran"],
+      "pop": 4
+    },
+    {
+      "id": "col-de-la-bonette",
+      "display": "Col de la Bonette",
+      "aliases": ["Bonette", "Cime de la Bonette"],
+      "pop": 4
+    },
+    {
+      "id": "mont-ventoux",
+      "display": "Mont Ventoux",
+      "aliases": ["Ventoux"],
+      "pop": 4
+    },
+    {
+      "id": "alpe-dhuez",
+      "display": "Alpe d'Huez",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "col-du-tourmalet",
+      "display": "Col du Tourmalet",
+      "aliases": ["Tourmalet"],
+      "pop": 4
+    },
+    {
+      "id": "col-dizoard",
+      "display": "Col d'Izoard",
+      "aliases": ["Izoard"],
+      "pop": 4
+    },
+    {
+      "id": "col-de-la-croix-de-fer",
+      "display": "Col de la Croix de Fer",
+      "aliases": ["Croix de Fer"],
+      "pop": 4
+    },
+    {
+      "id": "gorges-du-verdon",
+      "display": "Gorges du Verdon",
+      "aliases": ["Verdon Gorge", "Verdon"],
+      "pop": 4
+    },
+    {
+      "id": "route-des-cretes",
+      "display": "Route des Crêtes",
+      "aliases": ["Vosges"],
+      "pop": 4
+    },
+    {
+      "id": "monaco-grand-prix-circuit",
+      "display": "Monaco Grand Prix circuit",
+      "aliases": ["Monaco", "Circuit de Monaco", "Monte Carlo"],
+      "pop": 4
+    },
+    {
+      "id": "grande-corniche",
+      "display": "Grande Corniche",
+      "aliases": [
+        "Corniche",
+        "Moyenne Corniche",
+        "French Riviera",
+        "Cote d'Azur"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "grimsel-pass",
+      "display": "Grimsel Pass",
+      "aliases": ["Grimsel"],
+      "pop": 4
+    },
+    {
+      "id": "susten-pass",
+      "display": "Susten Pass",
+      "aliases": ["Susten", "Swiss Alps"],
+      "pop": 4
+    },
+    {
+      "id": "klausen-pass",
+      "display": "Klausen Pass",
+      "aliases": ["Klausen"],
+      "pop": 4
+    },
+    {
+      "id": "san-bernardino-pass",
+      "display": "San Bernardino Pass",
+      "aliases": ["San Bernardino"],
+      "pop": 4
+    },
+    {
+      "id": "bernina-pass",
+      "display": "Bernina Pass",
+      "aliases": ["Bernina"],
+      "pop": 4
+    },
+    {
+      "id": "julier-pass",
+      "display": "Julier Pass",
+      "aliases": ["Julier"],
+      "pop": 4
+    },
+    {
+      "id": "fluela-pass",
+      "display": "Flüela Pass",
+      "aliases": ["Fluela"],
+      "pop": 4
+    },
+    {
+      "id": "splugen-pass",
+      "display": "Splügen Pass",
+      "aliases": ["Splugen"],
+      "pop": 4
+    },
+    {
+      "id": "simplon-pass",
+      "display": "Simplon Pass",
+      "aliases": ["Simplon"],
+      "pop": 4
+    },
+    {
+      "id": "nufenen-pass",
+      "display": "Nufenen Pass",
+      "aliases": ["Nufenen"],
+      "pop": 4
+    },
+    {
+      "id": "oberalp-pass",
+      "display": "Oberalp Pass",
+      "aliases": ["Oberalp"],
+      "pop": 4
+    },
+    {
+      "id": "great-st-bernard-pass",
+      "display": "Great St Bernard Pass",
+      "aliases": ["Great Saint Bernard", "St Bernard Pass", "Italian Job road"],
+      "pop": 4
+    },
+    {
+      "id": "little-st-bernard-pass",
+      "display": "Little St Bernard Pass",
+      "aliases": ["Little Saint Bernard"],
+      "pop": 4
+    },
+    {
+      "id": "gavia-pass",
+      "display": "Gavia Pass",
+      "aliases": ["Gavia", "Passo Gavia"],
+      "pop": 4
+    },
+    {
+      "id": "mortirolo-pass",
+      "display": "Mortirolo Pass",
+      "aliases": ["Mortirolo"],
+      "pop": 4
+    },
+    {
+      "id": "sella-pass",
+      "display": "Sella Pass",
+      "aliases": ["Passo Sella", "Sella"],
+      "pop": 4
+    },
+    {
+      "id": "pordoi-pass",
+      "display": "Pordoi Pass",
+      "aliases": ["Passo Pordoi", "Pordoi"],
+      "pop": 4
+    },
+    {
+      "id": "giau-pass",
+      "display": "Giau Pass",
+      "aliases": ["Passo Giau", "Giau"],
+      "pop": 4
+    },
+    {
+      "id": "gardena-pass",
+      "display": "Gardena Pass",
+      "aliases": ["Passo Gardena"],
+      "pop": 4
+    },
+    {
+      "id": "san-boldo-pass",
+      "display": "San Boldo Pass",
+      "aliases": ["Passo San Boldo"],
+      "pop": 4
+    },
+    {
+      "id": "great-dolomites-road",
+      "display": "Great Dolomites Road",
+      "aliases": [
+        "Dolomites",
+        "Grande Strada delle Dolomiti",
+        "Great Dolomites Rd"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "futa-pass",
+      "display": "Futa Pass",
+      "aliases": ["Passo della Futa"],
+      "pop": 4
+    },
+    {
+      "id": "chiantigiana",
+      "display": "Chiantigiana",
+      "aliases": ["SR 222", "Chianti road", "Tuscany"],
+      "pop": 4
+    },
+    {
+      "id": "targa-florio-circuit",
+      "display": "Targa Florio circuit",
+      "aliases": ["Targa Florio", "Madonie"],
+      "pop": 4
+    },
+    {
+      "id": "timmelsjoch",
+      "display": "Timmelsjoch",
+      "aliases": [
+        "Timmelsjoch High Alpine Road",
+        "Passo Rombo",
+        "Timmelsjoch High Alpine Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "silvretta-high-alpine-road",
+      "display": "Silvretta High Alpine Road",
+      "aliases": [
+        "Silvretta",
+        "Silvretta Hochalpenstrasse",
+        "Silvretta High Alpine Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "nockalm-road",
+      "display": "Nockalm Road",
+      "aliases": ["Nockalmstrasse", "Nockalm", "Nockalm Rd"],
+      "pop": 4
+    },
+    {
+      "id": "jaufen-pass",
+      "display": "Jaufen Pass",
+      "aliases": ["Passo Giovo"],
+      "pop": 4
+    },
+    {
+      "id": "rossfeld-panorama-road",
+      "display": "Rossfeld Panorama Road",
+      "aliases": ["Rossfeld", "Rossfeldstrasse", "Rossfeld Panorama Rd"],
+      "pop": 4
+    },
+    {
+      "id": "german-alpine-road",
+      "display": "German Alpine Road",
+      "aliases": [
+        "Deutsche Alpenstrasse",
+        "Alpine Road",
+        "German Alpine Rd",
+        "Alpine Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "romantic-road",
+      "display": "Romantic Road",
+      "aliases": ["Romantische Strasse", "Romantic Rd"],
+      "pop": 3
+    },
+    {
+      "id": "vrsic-pass",
+      "display": "Vršič Pass",
+      "aliases": ["Vrsic"],
+      "pop": 4
+    },
+    {
+      "id": "mangart-road",
+      "display": "Mangart Road",
+      "aliases": ["Mangart", "Mangart Rd"],
+      "pop": 4
+    },
+    {
+      "id": "transalpina",
+      "display": "Transalpina",
+      "aliases": ["DN67C"],
+      "pop": 4
+    },
+    {
+      "id": "lysebotn-road",
+      "display": "Lysebotn Road",
+      "aliases": ["Lysebotn", "Lysevegen", "Lysebotn Rd"],
+      "pop": 4
+    },
+    {
+      "id": "sognefjellet-road",
+      "display": "Sognefjellet Road",
+      "aliases": ["Sognefjellet", "Sognefjellsvegen", "Sognefjellet Rd"],
+      "pop": 4
+    },
+    {
+      "id": "lofoten-e10",
+      "display": "Lofoten E10",
+      "aliases": ["Lofoten", "E10"],
+      "pop": 4
+    },
+    {
+      "id": "adriatic-highway",
+      "display": "Adriatic Highway",
+      "aliases": [
+        "Jadranska Magistrala",
+        "D8",
+        "Croatian coast road",
+        "Adriatic Hwy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "kotor-serpentine",
+      "display": "Kotor Serpentine",
+      "aliases": ["Kotor", "Bay of Kotor"],
+      "pop": 4
+    },
+    {
+      "id": "sa-calobra",
+      "display": "Sa Calobra",
+      "aliases": ["Sa Calobra road", "Mallorca", "Coll dels Reis"],
+      "pop": 4
+    },
+    {
+      "id": "cap-de-formentor",
+      "display": "Cap de Formentor",
+      "aliases": ["Formentor"],
+      "pop": 4
+    },
+    {
+      "id": "ronda-road",
+      "display": "Ronda Road",
+      "aliases": ["A-397", "Ronda", "Ronda Rd"],
+      "pop": 4
+    },
+    {
+      "id": "n-222",
+      "display": "N-222",
+      "aliases": ["Douro Valley", "Douro"],
+      "pop": 4
+    },
+    {
+      "id": "iceland-ring-road",
+      "display": "Iceland Ring Road",
+      "aliases": [
+        "Ring Road",
+        "Route 1 Iceland",
+        "Iceland",
+        "Iceland Ring Rd",
+        "Ring Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "teide-road",
+      "display": "Teide road",
+      "aliases": ["TF-21", "Mount Teide", "Teide", "Tenerife", "Mt Teide"],
+      "pop": 4
+    },
+    {
+      "id": "d915",
+      "display": "D915",
+      "aliases": ["Bayburt Of Road", "Derebasi Turns", "Bayburt Of Rd"],
+      "pop": 4
+    },
+    {
+      "id": "mount-akagi",
+      "display": "Mount Akagi",
+      "aliases": ["Akagi", "Mt Akagi"],
+      "pop": 3
+    },
+    {
+      "id": "usui-pass",
+      "display": "Usui Pass",
+      "aliases": ["Usui", "Usui Toge"],
+      "pop": 3
+    },
+    {
+      "id": "mount-myogi",
+      "display": "Mount Myogi",
+      "aliases": ["Myogi", "Mt Myogi"],
+      "pop": 4
+    },
+    {
+      "id": "mount-tsukuba",
+      "display": "Mount Tsukuba",
+      "aliases": ["Tsukuba", "Mt Tsukuba", "Fruit Line"],
+      "pop": 4
+    },
+    {
+      "id": "izu-skyline",
+      "display": "Izu Skyline",
+      "aliases": ["Izu"],
+      "pop": 4
+    },
+    {
+      "id": "ashinoko-skyline",
+      "display": "Ashinoko Skyline",
+      "aliases": ["Ashinoko", "Lake Ashi Skyline"],
+      "pop": 4
+    },
+    {
+      "id": "nagao-pass",
+      "display": "Nagao Pass",
+      "aliases": ["Nagao"],
+      "pop": 4
+    },
+    {
+      "id": "tsubaki-line",
+      "display": "Tsubaki Line",
+      "aliases": ["Tsubaki"],
+      "pop": 4
+    },
+    {
+      "id": "shuto-expressway",
+      "display": "Shuto Expressway",
+      "aliases": [
+        "Wangan",
+        "C1 loop",
+        "Shutoko",
+        "Bayshore Route",
+        "Tokyo Expressway",
+        "C1",
+        "Wangan-sen"
+      ],
+      "pop": 3
+    },
+    {
+      "id": "venus-line",
+      "display": "Venus Line",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "fuji-subaru-line",
+      "display": "Fuji Subaru Line",
+      "aliases": ["Mount Fuji", "Mt Fuji", "Fuji Skyline"],
+      "pop": 4
+    },
+    {
+      "id": "mount-rokko",
+      "display": "Mount Rokko",
+      "aliases": ["Rokko", "Mt Rokko"],
+      "pop": 4
+    },
+    {
+      "id": "bandai-azuma-skyline",
+      "display": "Bandai-Azuma Skyline",
+      "aliases": ["Bandai Azuma"],
+      "pop": 4
+    },
+    {
+      "id": "shiga-kusatsu-kogen-route",
+      "display": "Shiga Kusatsu Kogen Route",
+      "aliases": ["Shiga Kogen"],
+      "pop": 4
+    },
+    {
+      "id": "hai-van-pass",
+      "display": "Hai Van Pass",
+      "aliases": ["Hai Van", "Top Gear Vietnam road"],
+      "pop": 3
+    },
+    {
+      "id": "ha-giang-loop",
+      "display": "Ha Giang Loop",
+      "aliases": ["Ha Giang"],
+      "pop": 4
+    },
+    {
+      "id": "mae-hong-son-loop",
+      "display": "Mae Hong Son Loop",
+      "aliases": ["Mae Hong Son"],
+      "pop": 4
+    },
+    {
+      "id": "tianmen-mountain-road",
+      "display": "Tianmen Mountain Road",
+      "aliases": [
+        "Tianmen",
+        "99 Bends",
+        "Heaven's Gate Road",
+        "Tianmen Mountain Rd",
+        "Heaven's Gate Rd"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "guoliang-tunnel-road",
+      "display": "Guoliang Tunnel Road",
+      "aliases": ["Guoliang Tunnel", "Guoliang", "Guoliang Tunnel Rd"],
+      "pop": 4
+    },
+    {
+      "id": "taroko-gorge",
+      "display": "Taroko Gorge",
+      "aliases": [
+        "Central Cross-Island Highway",
+        "Taroko",
+        "Central Cross-Island Hwy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "karakoram-highway",
+      "display": "Karakoram Highway",
+      "aliases": ["Karakoram", "Karakoram Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "khardung-la",
+      "display": "Khardung La",
+      "aliases": ["Khardung La Pass"],
+      "pop": 4
+    },
+    {
+      "id": "leh-manali-highway",
+      "display": "Leh-Manali Highway",
+      "aliases": ["Manali Leh", "Rohtang Pass", "Leh-Manali Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "jebel-hafeet",
+      "display": "Jebel Hafeet",
+      "aliases": ["Jebel Hafeet Mountain Road", "Jebel Hafeet Mountain Rd"],
+      "pop": 4
+    },
+    {
+      "id": "jebel-jais",
+      "display": "Jebel Jais",
+      "aliases": ["Jebel Jais Road", "Jebel Jais Rd"],
+      "pop": 4
+    },
+    {
+      "id": "dades-gorges",
+      "display": "Dadès Gorges",
+      "aliases": ["Dades Gorge", "Dades"],
+      "pop": 4
+    },
+    {
+      "id": "tizi-ntichka",
+      "display": "Tizi n'Tichka",
+      "aliases": ["Tichka Pass"],
+      "pop": 4
+    },
+    {
+      "id": "franschhoek-pass",
+      "display": "Franschhoek Pass",
+      "aliases": ["Franschhoek"],
+      "pop": 4
+    },
+    {
+      "id": "clarence-drive",
+      "display": "Clarence Drive",
+      "aliases": ["R44", "Clarence Dr"],
+      "pop": 4
+    },
+    {
+      "id": "sani-pass",
+      "display": "Sani Pass",
+      "aliases": ["Sani"],
+      "pop": 4
+    },
+    {
+      "id": "swartberg-pass",
+      "display": "Swartberg Pass",
+      "aliases": ["Swartberg"],
+      "pop": 4
+    },
+    {
+      "id": "garden-route",
+      "display": "Garden Route",
+      "aliases": ["South Africa Garden Route"],
+      "pop": 4
+    },
+    {
+      "id": "great-alpine-road",
+      "display": "Great Alpine Road",
+      "aliases": [
+        "Alpine Road Victoria",
+        "Great Alpine Rd",
+        "Alpine Rd Victoria"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "black-spur",
+      "display": "Black Spur",
+      "aliases": ["Black Spur Drive", "Black Spur Dr"],
+      "pop": 4
+    },
+    {
+      "id": "putty-road",
+      "display": "Putty Road",
+      "aliases": ["Putty", "Putty Rd"],
+      "pop": 4
+    },
+    {
+      "id": "oxley-highway",
+      "display": "Oxley Highway",
+      "aliases": ["The Oxley", "Oxley Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "old-pacific-highway",
+      "display": "Old Pacific Highway",
+      "aliases": ["Old Pac", "Old Pacific Hwy"],
+      "pop": 4
+    },
+    {
+      "id": "macquarie-pass",
+      "display": "Macquarie Pass",
+      "aliases": ["Macquarie"],
+      "pop": 4
+    },
+    {
+      "id": "grand-pacific-drive",
+      "display": "Grand Pacific Drive",
+      "aliases": ["Sea Cliff Bridge", "Grand Pacific Dr"],
+      "pop": 4
+    },
+    {
+      "id": "waterfall-way",
+      "display": "Waterfall Way",
+      "aliases": ["Waterfall Way NSW"],
+      "pop": 4
+    },
+    {
+      "id": "mount-panorama",
+      "display": "Mount Panorama",
+      "aliases": ["Bathurst", "Mt Panorama"],
+      "pop": 4
+    },
+    {
+      "id": "crown-range-road",
+      "display": "Crown Range Road",
+      "aliases": ["Crown Range", "Crown Range Rd"],
+      "pop": 4
+    },
+    {
+      "id": "milford-road",
+      "display": "Milford Road",
+      "aliases": [
+        "Milford Sound",
+        "Milford Sound Highway",
+        "Milford Rd",
+        "Milford Sound Hwy"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "arthurs-pass",
+      "display": "Arthur's Pass",
+      "aliases": [],
+      "pop": 4
+    },
+    {
+      "id": "sunset-boulevard",
+      "display": "Sunset Boulevard",
+      "aliases": ["Sunset Blvd", "Sunset Strip"],
+      "pop": 2
+    },
+    {
+      "id": "las-vegas-strip",
+      "display": "Las Vegas Strip",
+      "aliases": ["Las Vegas Boulevard", "Vegas Strip", "Las Vegas Blvd"],
+      "pop": 3
     }
   ]
 }

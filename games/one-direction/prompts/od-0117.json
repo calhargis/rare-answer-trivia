@@ -6,21 +6,28 @@
     {
       "id": "dusk-till-dawn",
       "display": "Dusk Till Dawn",
-      "aliases": ["Dusk til Dawn"],
+      "aliases": ["Dusk til Dawn", "Dusk"],
       "pop": 1,
       "note": "Zayn, Icarus Falls"
     },
     {
       "id": "i-dont-wanna-live-forever",
       "display": "I Don't Wanna Live Forever",
-      "aliases": ["IDWLF"],
+      "aliases": [
+        "IDWLF",
+        "Live Forever",
+        "Don't Wanna Live Forever",
+        "I Don't Want to Live Forever",
+        "Fifty Shades song",
+        "Fifty Shades Darker"
+      ],
       "pop": 1,
       "note": "Zayn, 2017"
     },
     {
       "id": "pillowtalk",
       "display": "Pillowtalk",
-      "aliases": ["Pillow Talk"],
+      "aliases": ["Pillow Talk", "Pillow"],
       "pop": 1,
       "note": "Zayn, Mind of Mine"
     },
@@ -69,7 +76,7 @@
     {
       "id": "still-got-time",
       "display": "Still Got Time",
-      "aliases": [],
+      "aliases": ["Got Time"],
       "pop": 2,
       "note": "Zayn, Icarus Falls"
     },
@@ -90,8 +97,8 @@
     {
       "id": "whole-new-world",
       "display": "A Whole New World",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Aladdin song", "Aladdin"],
+      "pop": 2,
       "note": "Zayn, 2019"
     },
     {
@@ -146,15 +153,15 @@
     {
       "id": "die-for-me",
       "display": "Die for Me",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Die"],
+      "pop": 2,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "drunk",
       "display": "Drunk",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
@@ -175,7 +182,7 @@
       "id": "fool-for-you",
       "display": "Fool for You",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
@@ -188,15 +195,15 @@
     {
       "id": "intermission-flower",
       "display": "Intermission: Flower",
-      "aliases": ["Flower"],
+      "aliases": ["Flower", "Intermission"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "love-like-this",
       "display": "Love Like This",
-      "aliases": [],
-      "pop": 3,
+      "aliases": ["Like This"],
+      "pop": 2,
       "note": "Zayn, 2023"
     },
     {
@@ -209,14 +216,14 @@
     {
       "id": "mind-of-mine-intro",
       "display": "Mind of Mine (Intro)",
-      "aliases": ["Mind of Mine"],
+      "aliases": ["Mind of Mine", "Intro"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "no-candle-no-light",
       "display": "No Candle No Light",
-      "aliases": [],
+      "aliases": ["No Candle"],
       "pop": 3,
       "note": "Zayn, Icarus Falls"
     },
@@ -252,13 +259,13 @@
       "id": "she",
       "display": "She",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Zayn, Mind of Mine"
     },
     {
       "id": "she-dont-love-me",
       "display": "She Don't Love Me",
-      "aliases": [],
+      "aliases": ["She Doesn't Love Me"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
@@ -307,7 +314,7 @@
     {
       "id": "tio",
       "display": "Tio",
-      "aliases": [],
+      "aliases": ["Take It Off"],
       "pop": 3,
       "note": "Zayn, Mind of Mine"
     },
@@ -329,13 +336,13 @@
       "id": "what-i-am",
       "display": "What I Am",
       "aliases": [],
-      "pop": 3,
+      "pop": 2,
       "note": "Zayn, Room Under the Stairs"
     },
     {
       "id": "when-loves-around",
       "display": "When Love's Around",
-      "aliases": [],
+      "aliases": ["Love's Around"],
       "pop": 3,
       "note": "Zayn, Nobody Is Listening"
     },
@@ -391,7 +398,7 @@
     {
       "id": "birds-on-a-cloud",
       "display": "Birds on a Cloud",
-      "aliases": [],
+      "aliases": ["Birds"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
@@ -461,7 +468,7 @@
     {
       "id": "flight-of-the-stars",
       "display": "Flight of the Stars",
-      "aliases": [],
+      "aliases": ["Flight"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
@@ -531,7 +538,7 @@
     {
       "id": "icarus-interlude",
       "display": "Icarus Interlude",
-      "aliases": [],
+      "aliases": ["icarus"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
@@ -643,7 +650,7 @@
     {
       "id": "something-in-the-water",
       "display": "Something in the Water",
-      "aliases": [],
+      "aliases": ["In the Water"],
       "pop": 4,
       "note": "Zayn, Room Under the Stairs"
     },
@@ -699,14 +706,14 @@
     {
       "id": "used-to-the-blues",
       "display": "Used to the Blues",
-      "aliases": [],
+      "aliases": ["The Blues"],
       "pop": 4,
       "note": "Zayn, Konnakol"
     },
     {
       "id": "you-wish-you-knew",
       "display": "You Wish You Knew",
-      "aliases": [],
+      "aliases": ["Wish You Knew"],
       "pop": 4,
       "note": "Zayn, Icarus Falls"
     },
@@ -734,7 +741,7 @@
     {
       "id": "ignorance-aint-bliss",
       "display": "Ignorance Ain't Bliss",
-      "aliases": [],
+      "aliases": ["Ignorance"],
       "pop": 5,
       "note": "Zayn, Room Under the Stairs"
     },
@@ -765,6 +772,20 @@
       "aliases": [],
       "pop": 5,
       "note": "Zayn, 2024"
+    },
+    {
+      "id": "who",
+      "display": "Who",
+      "aliases": [],
+      "pop": 5,
+      "note": "Zayn, Ghostbusters soundtrack, 2016"
+    },
+    {
+      "id": "fire-inside",
+      "display": "Fire Inside",
+      "aliases": [],
+      "pop": 5,
+      "note": "Yung Bleu featuring Zayn, 2022"
     }
   ]
 }

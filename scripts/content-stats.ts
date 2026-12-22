@@ -4,7 +4,7 @@
  * verify/draft counts and prompts never scheduled.
  */
 import { loadGame } from "../src/lib/content";
-import { EASY_MEAN_POP, MIN_ANSWERS, meanPop } from "../src/lib/validate";
+import { isEasy, MIN_ANSWERS, openPromptProblem } from "../src/lib/validate";
 import { fail, parseCli, print } from "./lib/cli";
 
 const cli = parseCli();
@@ -20,7 +20,7 @@ const live = prompts.filter((p) => !p.draft);
 const counts = live.map((p) => p.answers.length).sort((a, b) => a - b);
 const pop: Record<string, number> = { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0 };
 for (const p of live) for (const a of p.answers) pop[a.pop]++;
-const easy = live.filter((p) => meanPop(p) < EASY_MEAN_POP);
+const easy = live.filter(isEasy);
 const tags: Record<string, number> = {};
 for (const p of live) tags[p.tags[0]] = (tags[p.tags[0]] ?? 0) + 1;
 const scheduled = new Set(Object.values(game.schedule).flat());
@@ -47,6 +47,9 @@ const data = {
     count: easy.length,
     share: live.length ? Math.round((easy.length / live.length) * 100) : 0,
   },
+  schedulable: live.filter(
+    (p) => !openPromptProblem(game.config, p, "9999-12-31"),
+  ).length,
   needed: game.config.promptsPerDay * game.config.reuseCooldownDays,
   primaryTags: Object.fromEntries(
     Object.entries(tags).sort((a, b) => b[1] - a[1]),
@@ -55,10 +58,10 @@ const data = {
 };
 print(cli, data, () =>
   [
-    `${slug}: ${data.live} live prompts (${data.drafts} drafts, ${data.smallSet} smallSet); ready needs ${data.needed}`,
+    `${slug}: ${data.live} live prompts (${data.drafts} drafts, ${data.smallSet} smallSet), ${data.schedulable} schedulable; ready needs ${data.needed}`,
     `answers: ${data.answers.total} total, per prompt min ${data.answers.min} / median ${data.answers.median} / max ${data.answers.max}`,
     `pop 1-5: ${Object.values(pop).join(" / ")}`,
-    `easy (mean pop < ${EASY_MEAN_POP}): ${data.easy.count} (${data.easy.share}%)`,
+    `easy: ${data.easy.count} (${data.easy.share}%)`,
     `primary tags: ${Object.entries(data.primaryTags)
       .map(([t, n]) => `${t} ${n}`)
       .join(", ")}`,
