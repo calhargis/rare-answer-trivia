@@ -61,8 +61,25 @@ export function Archive({
               <button
                 type="button"
                 onClick={() => setPick(d)}
-                className="px-btn px-btn-quiet w-[calc(100%-8px)] flex-col gap-1 px-1 py-3"
+                className="px-btn px-btn-quiet relative w-[calc(100%-8px)] flex-col gap-1 px-1 py-3"
               >
+                {played[d] !== undefined && (
+                  // A stamp for a day already played.
+                  <svg
+                    viewBox="0 0 9 9"
+                    className="px-art px-stamp absolute -top-2 -right-2 h-7 w-7"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="var(--accent2)"
+                      d="M2 0h5v1h1v1h1v5h-1v1h-1v1h-5v-1h-1v-1h-1v-5h1v-1h1z"
+                    />
+                    <path
+                      fill="var(--bg)"
+                      d="M6 2h1v1h-1zM5 3h1v2h-1zM4 5h1v1h-1zM3 4h1v1h-1zM2 3h1v1h-1z"
+                    />
+                  </svg>
+                )}
                 <span className="text-xs">
                   #{puzzleNumber(game.launchDate, d)}
                 </span>

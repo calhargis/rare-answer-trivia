@@ -27,12 +27,31 @@ import {
   saveDay,
   seenHowTo,
 } from "@/lib/storage";
+import { formatProgress, maxScore, progressFor } from "@/lib/scoring";
 import { tierColors } from "@/lib/theme";
 import { useHydrated } from "@/hooks/useHydrated";
+import { useKeyboardOpen } from "@/hooks/useKeyboardOpen";
+import { useRollUp } from "@/hooks/useRollUp";
+import { Burst } from "./Burst";
+import { Scene } from "./scene/Scene";
+import type { SceneEvent, SceneMode } from "./scene/draw";
 import { HowToPlay } from "./HowToPlay";
 import { Results } from "./Results";
 import { Timer } from "./Timer";
 import { MissBadge, TierBadge } from "./TierBadge";
+
+/** What the scene above the play area should show; Play reports it. */
+type SceneView = {
+  progress: number;
+  mode: SceneMode;
+  event?: SceneEvent;
+  label?: string;
+};
+
+const IDLE: SceneView = { progress: 0, mode: "idle" };
+
+/** Milliseconds each number of the count-in stays up. */
+const COUNT_MS = 380;
 
 type Load =
   | { status: "loading" }
@@ -72,6 +91,17 @@ export function Game({
       ),
     [game],
   );
+
+  const [scene, setScene] = useState<SceneView>(IDLE);
+  const view = load.status === "ready" ? scene : IDLE;
+  // With the keyboard open there is little room: the scene shrinks to its
+  // progress strip and the prompt moves to the top of what is visible.
+  const keyboard = useKeyboardOpen();
+  const strip = keyboard && view.mode === "play";
+  const sceneBox = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (strip) sceneBox.current?.scrollIntoView({ block: "start" });
+  }, [strip, view.event]);
 
   const beforeLaunch = !!date && date < game.launchDate;
 
@@ -118,6 +148,18 @@ export function Game({
         </button>
       </div>
       <HowToPlay game={game} open={howTo} onClose={closeHowTo} />
+      <div ref={sceneBox} className="scroll-mt-2">
+        <Scene
+          motif={game.theme.motif}
+          theme={game.theme}
+          progress={view.progress}
+          mode={view.mode}
+          event={view.event}
+          stops={game.promptsPerDay}
+          size={strip ? "strip" : "full"}
+          label={view.label}
+        />
+      </div>
       {beforeLaunch && (
         <p className="px-box" data-testid="before-launch">
           The first puzzle arrives on{" "}
@@ -152,6 +194,7 @@ export function Game({
           archive={!!archiveDate}
           streak={streak}
           onStreak={setSavedStreak}
+          onScene={setScene}
           paused={howTo}
         />
       )}
@@ -167,6 +210,7 @@ function Play({
   archive,
   streak,
   onStreak,
+  onScene,
   paused,
 }: {
   game: ClientGame;
@@ -176,6 +220,7 @@ function Play({
   archive: boolean;
   streak: number;
   onStreak: (n: number) => void;
+  onScene: (view: SceneView) => void;
   paused: boolean;
 }) {
   const total = puzzle.prompts.length;
@@ -189,6 +234,9 @@ function Play({
     [puzzle],
   );
   const [input, setInput] = useState("");
+  const [count, setCount] = useState<number | null>(null);
+  const scoreSoFar = state.outcomes.reduce((s, o) => s + (o?.points ?? 0), 0);
+  const rolled = useRollUp(scoreSoFar);
   const saved = useRef(!!restored);
   // Play only renders in the browser (after the puzzle fetch), so window is defined.
   const shareUrl = `${window.location.origin}/${game.slug}`;
@@ -199,6 +247,54 @@ function Play({
     const id = window.setTimeout(() => dispatch({ type: "NEXT" }), REVEAL_MS);
     return () => window.clearTimeout(id);
   }, [state]);
+
+  // Count-in: 3, 2, 1, then the first prompt.
+  useEffect(() => {
+    if (count === null) return;
+    const id = window.setTimeout(() => {
+      if (count > 1) return setCount(count - 1);
+      setCount(null);
+      dispatch({ type: "START" });
+    }, COUNT_MS);
+    return () => window.clearTimeout(id);
+  }, [count]);
+
+  const start = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+      dispatch({ type: "START" });
+    else setCount(3);
+  };
+
+  // Tell the scene how far the player has come and what just happened.
+  useEffect(() => {
+    const max = maxScore(game);
+    const score = state.outcomes.reduce((s, o) => s + (o?.points ?? 0), 0);
+    const at = state.phase === "reveal" ? state.i : -1;
+    const last = at >= 0 ? state.outcomes[at] : undefined;
+    onScene({
+      progress: score / max,
+      mode:
+        state.phase === "intro"
+          ? "idle"
+          : state.phase === "results"
+            ? "finale"
+            : "play",
+      event: last
+        ? {
+            id: at + 1,
+            kind: last.tierIndex != null ? "hit" : "miss",
+            level:
+              last.tierIndex != null && game.tiers.length > 1
+                ? last.tierIndex / (game.tiers.length - 1)
+                : 0,
+          }
+        : undefined,
+      label:
+        state.phase === "results"
+          ? `${formatProgress(score, game)} ${game.progress.label} (${Math.round(progressFor(max, game)).toLocaleString("en-US")} max)`
+          : undefined,
+    });
+  }, [state, game, onScene]);
 
   // Save and submit once, when a fresh game reaches results.
   useEffect(() => {
@@ -285,7 +381,7 @@ function Play({
 
   if (state.phase === "intro") {
     return (
-      <section className="px-box flex flex-col items-center gap-5 py-8 text-center">
+      <section className="px-box flex min-h-52 flex-col items-center justify-center gap-5 py-6 text-center">
         <p className="px-title text-sm text-[var(--accent2)]">
           Puzzle #{puzzle.puzzleNumber}
           {archive ? ` · ${puzzle.date}` : ""}
@@ -293,13 +389,19 @@ function Play({
         <p>
           {total} prompts · {game.secondsPerPrompt} seconds each
         </p>
-        <button
-          type="button"
-          onClick={() => dispatch({ type: "START" })}
-          className="px-btn px-btn-lg"
-        >
-          Start
-        </button>
+        {count === null ? (
+          <button type="button" onClick={start} className="px-btn px-btn-lg">
+            Start
+          </button>
+        ) : (
+          <p
+            key={count}
+            role="status"
+            className="px-title px-pop px-count text-5xl text-[var(--accent)]"
+          >
+            {count}
+          </p>
+        )}
       </section>
     );
   }
@@ -315,8 +417,13 @@ function Play({
 
   return (
     <section aria-labelledby="prompt-text" className="flex flex-col gap-5">
-      <p className="px-label text-[var(--muted)]">
-        Prompt {i + 1} of {total}
+      <p className="px-label flex justify-between gap-3 text-[var(--muted)]">
+        <span>
+          Prompt {i + 1} of {total}
+        </span>
+        <span className="text-[var(--accent2)] tabular-nums">
+          Score {rolled}
+        </span>
       </p>
       <h2
         id="prompt-text"
@@ -358,7 +465,7 @@ function Play({
         </>
       ) : (
         <div
-          className="px-pop flex min-h-24 flex-col items-start gap-3"
+          className="px-pop relative flex min-h-24 flex-col items-start gap-3"
           data-testid="reveal"
         >
           {lastTier && last?.tierIndex != null ? (
@@ -366,11 +473,20 @@ function Play({
               <p className="text-[2rem] leading-none text-[var(--accent2)]">
                 {lastAnswer?.display}
               </p>
-              <TierBadge
-                name={lastTier.name}
-                points={lastTier.points}
-                color={colors[last.tierIndex]}
-              />
+              <span className="relative">
+                <TierBadge
+                  name={lastTier.name}
+                  points={lastTier.points}
+                  color={colors[last.tierIndex]}
+                />
+                <Burst
+                  level={
+                    game.tiers.length > 1
+                      ? last.tierIndex / (game.tiers.length - 1)
+                      : 0
+                  }
+                />
+              </span>
             </>
           ) : (
             <>
@@ -381,7 +497,9 @@ function Play({
                     ? `“${last.input}” isn’t on the list`
                     : ""}
               </p>
-              <MissBadge label={last?.timedOut ? "Time" : "Miss"} />
+              <span className="px-stumble">
+                <MissBadge label={last?.timedOut ? "Time" : "Miss"} />
+              </span>
             </>
           )}
         </div>

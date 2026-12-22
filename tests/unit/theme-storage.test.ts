@@ -144,16 +144,33 @@ describe("storage", () => {
 });
 
 describe("favicon", async () => {
-  const { faviconDataUrl, faviconSvg } = await import("@/lib/icon");
-  it("draws the first letter on the accent color", () => {
+  const { faviconDataUrl, faviconLetter, faviconSvg, glyphPath } =
+    await import("@/lib/icon");
+  it("draws the first letter as pixels on the accent color", () => {
     const svg = faviconSvg("pop-up", { accent: "#e4572e", bg: "#0f1a14" });
     expect(svg).toContain('fill="#e4572e"');
-    expect(svg).toContain(">P</text>");
+    expect(svg).toContain('shape-rendering="crispEdges"');
+    expect(svg).toContain(`d="${glyphPath("P")}"`);
+    expect(svg).not.toContain("<text");
+    expect(faviconLetter("pop-up")).toBe("P");
+    expect(faviconLetter("1 up")).toBe("1");
+    expect(faviconLetter("!!!")).toBe("?");
     expect(faviconSvg("!!!", { accent: "#000000", bg: "#000000" })).toContain(
-      ">?</text>",
+      `d="${glyphPath("?")}"`,
     );
     expect(faviconDataUrl("A", { accent: "#000000", bg: "#ffffff" })).toMatch(
       /^data:image\/svg\+xml,/,
     );
+  });
+  it("has a 5 × 7 glyph for every letter and digit", () => {
+    // P: 4 + 2 + 2 + 4 + 1 + 1 + 1 lit pixels.
+    expect(glyphPath("P").match(/M/g)).toHaveLength(15);
+    expect(glyphPath("P").startsWith("M0 0h1v1h-1z")).toBe(true);
+    const all = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789?";
+    const paths = [...all].map(glyphPath);
+    expect(new Set(paths).size).toBe(all.length);
+    for (const p of paths) expect(p).toMatch(/^(M\d \dh1v1h-1z)+$/);
+    // An unknown character falls back to "?".
+    expect(glyphPath("é")).toBe(glyphPath("?"));
   });
 });
