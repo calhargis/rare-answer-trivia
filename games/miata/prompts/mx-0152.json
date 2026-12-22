@@ -1,6 +1,6 @@
 {
   "id": "mx-0152",
-  "text": "Name a car, other than the Miata, that had pop-up headlights",
+  "text": "Name a car with pop-up or hidden headlights, other than the Miata",
   "tags": ["community", "pop-ups"],
   "rejects": ["Miata", "MX-5", "Mazda MX-5", "Mazda Miata", "Eunos Roadster"],
   "answers": [
@@ -12,26 +12,34 @@
         "C4 Corvette",
         "C5 Corvette",
         "C3 Corvette",
-        "C2 Corvette"
+        "C2 Corvette",
+        "Chevy Corvette",
+        "Vette",
+        "C4",
+        "C5",
+        "Corvette Stingray",
+        "Stingray",
+        "C3",
+        "C2"
       ],
       "pop": 1
     },
     {
       "id": "mazda-rx-7",
       "display": "Mazda RX-7",
-      "aliases": ["RX-7"],
+      "aliases": ["RX-7", "FD", "FC", "FB", "FD RX-7", "FC RX-7"],
       "pop": 1
     },
     {
       "id": "toyota-mr2",
       "display": "Toyota MR2",
-      "aliases": ["MR2"],
+      "aliases": ["MR2", "AW11", "SW20"],
       "pop": 2
     },
     {
       "id": "lamborghini-countach",
       "display": "Lamborghini Countach",
-      "aliases": ["Countach"],
+      "aliases": ["Countach", "Lambo Countach"],
       "pop": 2
     },
     {
@@ -49,7 +57,7 @@
     {
       "id": "mitsubishi-3000gt",
       "display": "Mitsubishi 3000GT",
-      "aliases": ["3000GT", "GTO"],
+      "aliases": ["3000GT", "GTO", "Mitsubishi GTO", "VR4", "3000GT VR4"],
       "pop": 2
     },
     {
@@ -61,14 +69,24 @@
     {
       "id": "toyota-ae86",
       "display": "Toyota AE86",
-      "aliases": ["AE86", "Sprinter Trueno", "Trueno", "Corolla GT-S"],
+      "aliases": [
+        "AE86",
+        "Sprinter Trueno",
+        "Trueno",
+        "Corolla GT-S",
+        "Hachi Roku",
+        "Corolla",
+        "Toyota Corolla",
+        "Toyota Trueno",
+        "Toyota Sprinter"
+      ],
       "pop": 2
     },
     {
       "id": "lotus-esprit",
       "display": "Lotus Esprit",
       "aliases": ["Esprit"],
-      "pop": 2
+      "pop": 3
     },
     {
       "id": "porsche-944",
@@ -79,7 +97,7 @@
     {
       "id": "pontiac-firebird",
       "display": "Pontiac Firebird",
-      "aliases": ["Firebird", "Trans Am"],
+      "aliases": ["Firebird", "Trans Am", "Pontiac Trans Am"],
       "pop": 2
     },
     {
@@ -97,25 +115,32 @@
     {
       "id": "toyota-supra",
       "display": "Toyota Supra",
-      "aliases": ["Supra", "MkIII Supra", "A70"],
+      "aliases": [
+        "Supra",
+        "MkIII Supra",
+        "A70",
+        "Celica Supra",
+        "Mk3 Supra",
+        "Mk2 Supra"
+      ],
       "pop": 2
     },
     {
       "id": "honda-prelude",
       "display": "Honda Prelude",
-      "aliases": ["Prelude"],
+      "aliases": ["Prelude", "Prelude Si"],
       "pop": 2
     },
     {
       "id": "nissan-240sx",
       "display": "Nissan 240SX",
-      "aliases": ["240SX", "S13"],
+      "aliases": ["240SX", "S13", "S13 240SX"],
       "pop": 2
     },
     {
       "id": "nissan-300zx",
       "display": "Nissan 300ZX",
-      "aliases": ["300ZX", "Z31"],
+      "aliases": ["300ZX", "Z31", "Z31 300ZX"],
       "pop": 3
     },
     {
@@ -127,7 +152,7 @@
     {
       "id": "lamborghini-diablo",
       "display": "Lamborghini Diablo",
-      "aliases": ["Diablo"],
+      "aliases": ["Diablo", "Lambo Diablo"],
       "pop": 3
     },
     {
@@ -145,13 +170,13 @@
     {
       "id": "acura-integra",
       "display": "Acura Integra",
-      "aliases": ["Integra"],
+      "aliases": ["Integra", "Honda Integra"],
       "pop": 3
     },
     {
       "id": "opel-gt",
       "display": "Opel GT",
-      "aliases": [],
+      "aliases": ["Buick Opel GT"],
       "pop": 3
     },
     {
@@ -181,7 +206,7 @@
     {
       "id": "ferrari-308",
       "display": "Ferrari 308",
-      "aliases": ["308"],
+      "aliases": ["308", "308 GTS", "308 GTB", "Magnum PI Ferrari"],
       "pop": 3
     },
     {
@@ -199,7 +224,16 @@
     {
       "id": "bmw-8-series",
       "display": "BMW 8 Series",
-      "aliases": ["850i", "E31"],
+      "aliases": [
+        "850i",
+        "E31",
+        "840i",
+        "BMW 850",
+        "850CSi",
+        "BMW E31",
+        "BMW 850i",
+        "BMW 840"
+      ],
       "pop": 3
     },
     {
@@ -211,19 +245,19 @@
     {
       "id": "nissan-180sx",
       "display": "Nissan 180SX",
-      "aliases": ["180SX"],
+      "aliases": ["180SX", "180"],
       "pop": 3
     },
     {
       "id": "mitsubishi-starion",
       "display": "Mitsubishi Starion",
-      "aliases": ["Starion", "Chrysler Conquest", "Conquest"],
+      "aliases": ["Starion", "Chrysler Conquest", "Conquest", "Dodge Conquest"],
       "pop": 4
     },
     {
       "id": "volvo-480",
       "display": "Volvo 480",
-      "aliases": ["480"],
+      "aliases": ["480", "Volvo 480 ES", "Volvo"],
       "pop": 4
     },
     {
@@ -235,13 +269,13 @@
     {
       "id": "saab-sonett-iii",
       "display": "Saab Sonett III",
-      "aliases": ["Sonett"],
+      "aliases": ["Sonett", "Saab Sonett", "Saab"],
       "pop": 4
     },
     {
       "id": "cord-810",
       "display": "Cord 810",
-      "aliases": ["Cord"],
+      "aliases": ["Cord", "Cord 812"],
       "pop": 4
     },
     {
@@ -253,13 +287,19 @@
     {
       "id": "dodge-daytona",
       "display": "Dodge Daytona",
-      "aliases": [],
+      "aliases": ["Daytona"],
       "pop": 4
     },
     {
       "id": "mazda-323f",
       "display": "Mazda 323F",
-      "aliases": ["323F", "Astina", "Familia Astina"],
+      "aliases": [
+        "323F",
+        "Astina",
+        "Familia Astina",
+        "Mazda Astina",
+        "Mazda 323"
+      ],
       "pop": 5
     },
     {
@@ -273,6 +313,772 @@
       "display": "Honda Accord",
       "aliases": ["Accord"],
       "pop": 3
+    },
+    {
+      "id": "dodge-charger",
+      "display": "Dodge Charger",
+      "aliases": ["Charger", "1969 Charger", "69 Charger", "Charger R/T"],
+      "pop": 2
+    },
+    {
+      "id": "dodge-charger-daytona",
+      "display": "Dodge Charger Daytona",
+      "aliases": ["Charger Daytona", "1969 Daytona"],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-superbird",
+      "display": "Plymouth Superbird",
+      "aliases": ["Superbird", "Road Runner Superbird"],
+      "pop": 4
+    },
+    {
+      "id": "dodge-stealth",
+      "display": "Dodge Stealth",
+      "aliases": ["Stealth"],
+      "pop": 3
+    },
+    {
+      "id": "eagle-talon",
+      "display": "Eagle Talon",
+      "aliases": ["Talon"],
+      "pop": 3
+    },
+    {
+      "id": "plymouth-laser",
+      "display": "Plymouth Laser",
+      "aliases": ["Laser"],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-lebaron",
+      "display": "Chrysler LeBaron",
+      "aliases": ["LeBaron"],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-new-yorker",
+      "display": "Chrysler New Yorker",
+      "aliases": ["New Yorker"],
+      "pop": 4
+    },
+    {
+      "id": "chrysler-fifth-avenue",
+      "display": "Chrysler Fifth Avenue",
+      "aliases": ["Fifth Avenue"],
+      "pop": 5
+    },
+    {
+      "id": "chrysler-300",
+      "display": "Chrysler 300",
+      "aliases": ["300"],
+      "pop": 5
+    },
+    {
+      "id": "chrysler-imperial",
+      "display": "Chrysler Imperial",
+      "aliases": ["Imperial"],
+      "pop": 5
+    },
+    {
+      "id": "plymouth-sport-fury",
+      "display": "Plymouth Sport Fury",
+      "aliases": ["Plymouth Fury", "Fury"],
+      "pop": 5
+    },
+    {
+      "id": "dodge-monaco",
+      "display": "Dodge Monaco",
+      "aliases": ["Monaco"],
+      "pop": 5
+    },
+    {
+      "id": "desoto",
+      "display": "DeSoto",
+      "aliases": ["DeSoto Custom", "1942 DeSoto"],
+      "pop": 5
+    },
+    {
+      "id": "chevrolet-camaro-rs",
+      "display": "Chevrolet Camaro RS",
+      "aliases": [
+        "Camaro",
+        "Chevy Camaro",
+        "Chevrolet Camaro",
+        "Rally Sport",
+        "Camaro Rally Sport",
+        "Chevy Camaro RS"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "chevrolet-caprice",
+      "display": "Chevrolet Caprice",
+      "aliases": ["Caprice", "Chevy Caprice"],
+      "pop": 5
+    },
+    {
+      "id": "pontiac-gto",
+      "display": "Pontiac GTO",
+      "aliases": ["Pontiac GTO Judge", "The Judge"],
+      "pop": 4
+    },
+    {
+      "id": "pontiac-grand-prix",
+      "display": "Pontiac Grand Prix",
+      "aliases": ["Grand Prix"],
+      "pop": 5
+    },
+    {
+      "id": "pontiac-sunbird",
+      "display": "Pontiac Sunbird",
+      "aliases": ["Sunbird"],
+      "pop": 4
+    },
+    {
+      "id": "buick-riviera",
+      "display": "Buick Riviera",
+      "aliases": ["Riviera"],
+      "pop": 4
+    },
+    {
+      "id": "buick-skyhawk",
+      "display": "Buick Skyhawk",
+      "aliases": ["Skyhawk"],
+      "pop": 5
+    },
+    {
+      "id": "oldsmobile-toronado",
+      "display": "Oldsmobile Toronado",
+      "aliases": ["Toronado"],
+      "pop": 4
+    },
+    {
+      "id": "cadillac-eldorado",
+      "display": "Cadillac Eldorado",
+      "aliases": ["Eldorado"],
+      "pop": 5
+    },
+    {
+      "id": "saturn-sc",
+      "display": "Saturn SC",
+      "aliases": [
+        "Saturn SC2",
+        "SC2",
+        "Saturn",
+        "Saturn SC1",
+        "Saturn S-Series Coupe"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "ford-thunderbird",
+      "display": "Ford Thunderbird",
+      "aliases": ["Thunderbird", "T-Bird"],
+      "pop": 4
+    },
+    {
+      "id": "mercury-cougar",
+      "display": "Mercury Cougar",
+      "aliases": ["Cougar"],
+      "pop": 4
+    },
+    {
+      "id": "mercury-capri",
+      "display": "Mercury Capri",
+      "aliases": ["Capri", "Ford Capri"],
+      "pop": 4
+    },
+    {
+      "id": "mercury-marquis",
+      "display": "Mercury Marquis",
+      "aliases": ["Marquis"],
+      "pop": 5
+    },
+    {
+      "id": "ford-ltd",
+      "display": "Ford LTD",
+      "aliases": ["LTD"],
+      "pop": 5
+    },
+    {
+      "id": "ford-galaxie",
+      "display": "Ford Galaxie",
+      "aliases": ["Galaxie", "Ford Galaxie XL"],
+      "pop": 5
+    },
+    {
+      "id": "ford-torino",
+      "display": "Ford Torino",
+      "aliases": ["Torino"],
+      "pop": 5
+    },
+    {
+      "id": "lincoln-continental",
+      "display": "Lincoln Continental",
+      "aliases": ["Continental", "Lincoln", "Lincoln Town Car"],
+      "pop": 4
+    },
+    {
+      "id": "lincoln-continental-mark-iii",
+      "display": "Lincoln Continental Mark III",
+      "aliases": ["Mark III", "Lincoln Mark III"],
+      "pop": 5
+    },
+    {
+      "id": "lincoln-continental-mark-iv",
+      "display": "Lincoln Continental Mark IV",
+      "aliases": ["Mark IV", "Lincoln Mark IV"],
+      "pop": 5
+    },
+    {
+      "id": "lincoln-continental-mark-v",
+      "display": "Lincoln Continental Mark V",
+      "aliases": ["Mark V", "Lincoln Mark V"],
+      "pop": 5
+    },
+    {
+      "id": "vector-w8",
+      "display": "Vector W8",
+      "aliases": ["Vector", "W8"],
+      "pop": 5
+    },
+    {
+      "id": "bricklin-sv-1",
+      "display": "Bricklin SV-1",
+      "aliases": ["Bricklin", "SV-1"],
+      "pop": 5
+    },
+    {
+      "id": "toyota-2000gt",
+      "display": "Toyota 2000GT",
+      "aliases": ["2000GT"],
+      "pop": 4
+    },
+    {
+      "id": "nissan-pulsar-nx",
+      "display": "Nissan Pulsar NX",
+      "aliases": ["Pulsar", "Nissan Pulsar", "Nissan EXA", "EXA"],
+      "pop": 4
+    },
+    {
+      "id": "nissan-silvia-s12",
+      "display": "Nissan Silvia S12",
+      "aliases": [
+        "S12",
+        "Silvia",
+        "Nissan Silvia",
+        "Nissan 200SX",
+        "200SX",
+        "S12 Silvia"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mazda-cosmo",
+      "display": "Mazda Cosmo",
+      "aliases": ["Cosmo"],
+      "pop": 4
+    },
+    {
+      "id": "mazda-929",
+      "display": "Mazda 929",
+      "aliases": ["929", "Mazda Luce"],
+      "pop": 5
+    },
+    {
+      "id": "honda-vigor",
+      "display": "Honda Vigor",
+      "aliases": ["Vigor"],
+      "pop": 5
+    },
+    {
+      "id": "subaru-xt",
+      "display": "Subaru XT",
+      "aliases": ["XT", "Subaru Alcyone", "Alcyone", "XT6", "Subaru XT6"],
+      "pop": 4
+    },
+    {
+      "id": "porsche-914",
+      "display": "Porsche 914",
+      "aliases": ["914"],
+      "pop": 4
+    },
+    {
+      "id": "porsche-968",
+      "display": "Porsche 968",
+      "aliases": ["968"],
+      "pop": 3
+    },
+    {
+      "id": "porsche-911-slantnose",
+      "display": "Porsche 911 Slantnose",
+      "aliases": [
+        "Slantnose",
+        "Flachbau",
+        "930 Slantnose",
+        "Porsche 930 Slantnose",
+        "flat nose 911",
+        "Flatnose"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "mercedes-benz-c111",
+      "display": "Mercedes-Benz C111",
+      "aliases": ["C111", "Mercedes C111"],
+      "pop": 5
+    },
+    {
+      "id": "lotus-elite",
+      "display": "Lotus Elite",
+      "aliases": ["Elite"],
+      "pop": 4
+    },
+    {
+      "id": "lotus-eclat",
+      "display": "Lotus Eclat",
+      "aliases": ["Eclat"],
+      "pop": 5
+    },
+    {
+      "id": "lotus-excel",
+      "display": "Lotus Excel",
+      "aliases": ["Excel"],
+      "pop": 5
+    },
+    {
+      "id": "lotus-elan-2",
+      "display": "Lotus Elan +2",
+      "aliases": ["Elan +2"],
+      "pop": 5
+    },
+    {
+      "id": "triumph-tr8",
+      "display": "Triumph TR8",
+      "aliases": ["TR8"],
+      "pop": 4
+    },
+    {
+      "id": "tvr-tasmin",
+      "display": "TVR Tasmin",
+      "aliases": [
+        "Tasmin",
+        "TVR 280i",
+        "TVR 350i",
+        "TVR",
+        "TVR 400SE",
+        "TVR Wedge"
+      ],
+      "pop": 4
+    },
+    {
+      "id": "aston-martin-lagonda",
+      "display": "Aston Martin Lagonda",
+      "aliases": ["Lagonda", "Aston Martin"],
+      "pop": 4
+    },
+    {
+      "id": "jaguar-xj220",
+      "display": "Jaguar XJ220",
+      "aliases": ["XJ220", "Jag XJ220"],
+      "pop": 4
+    },
+    {
+      "id": "reliant-scimitar-ss1",
+      "display": "Reliant Scimitar SS1",
+      "aliases": ["Scimitar", "Scimitar SS1", "Reliant Scimitar"],
+      "pop": 5
+    },
+    {
+      "id": "panther-solo",
+      "display": "Panther Solo",
+      "aliases": ["Solo"],
+      "pop": 5
+    },
+    {
+      "id": "ginetta-g32",
+      "display": "Ginetta G32",
+      "aliases": ["Ginetta"],
+      "pop": 5
+    },
+    {
+      "id": "ac-3000me",
+      "display": "AC 3000ME",
+      "aliases": ["3000ME"],
+      "pop": 5
+    },
+    {
+      "id": "matra-530",
+      "display": "Matra 530",
+      "aliases": ["530"],
+      "pop": 5
+    },
+    {
+      "id": "matra-bagheera",
+      "display": "Matra Bagheera",
+      "aliases": ["Bagheera"],
+      "pop": 5
+    },
+    {
+      "id": "matra-murena",
+      "display": "Matra Murena",
+      "aliases": ["Murena"],
+      "pop": 5
+    },
+    {
+      "id": "alpine-a610",
+      "display": "Alpine A610",
+      "aliases": ["A610", "Renault Alpine A610"],
+      "pop": 5
+    },
+    {
+      "id": "venturi-260",
+      "display": "Venturi 260",
+      "aliases": ["Venturi"],
+      "pop": 5
+    },
+    {
+      "id": "ferrari-f355",
+      "display": "Ferrari F355",
+      "aliases": ["F355", "Ferrari 355", "355"],
+      "pop": 3
+    },
+    {
+      "id": "ferrari-456",
+      "display": "Ferrari 456",
+      "aliases": ["456", "456 GT"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-mondial",
+      "display": "Ferrari Mondial",
+      "aliases": ["Mondial"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-288-gto",
+      "display": "Ferrari 288 GTO",
+      "aliases": ["288 GTO"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-512-bb",
+      "display": "Ferrari 512 BB",
+      "aliases": ["Berlinetta Boxer", "Ferrari Boxer", "512 BB", "365 GT4 BB"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-512-tr",
+      "display": "Ferrari 512 TR",
+      "aliases": ["512 TR"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-daytona",
+      "display": "Ferrari Daytona",
+      "aliases": ["365 GTB/4", "Ferrari 365 GTB/4"],
+      "pop": 4
+    },
+    {
+      "id": "ferrari-365-gtc-4",
+      "display": "Ferrari 365 GTC/4",
+      "aliases": ["365 GTC/4"],
+      "pop": 5
+    },
+    {
+      "id": "ferrari-412",
+      "display": "Ferrari 412",
+      "aliases": ["Ferrari 400", "412", "400i"],
+      "pop": 5
+    },
+    {
+      "id": "dino-308-gt4",
+      "display": "Dino 308 GT4",
+      "aliases": ["308 GT4", "Ferrari 308 GT4"],
+      "pop": 5
+    },
+    {
+      "id": "lamborghini-jalpa",
+      "display": "Lamborghini Jalpa",
+      "aliases": ["Jalpa", "Lambo Jalpa"],
+      "pop": 4
+    },
+    {
+      "id": "lamborghini-silhouette",
+      "display": "Lamborghini Silhouette",
+      "aliases": ["Silhouette", "Lambo Silhouette"],
+      "pop": 5
+    },
+    {
+      "id": "lamborghini-urraco",
+      "display": "Lamborghini Urraco",
+      "aliases": ["Urraco", "Lambo Urraco"],
+      "pop": 5
+    },
+    {
+      "id": "lamborghini-miura",
+      "display": "Lamborghini Miura",
+      "aliases": ["Miura", "Lambo Miura"],
+      "pop": 4
+    },
+    {
+      "id": "maserati-bora",
+      "display": "Maserati Bora",
+      "aliases": ["Bora"],
+      "pop": 5
+    },
+    {
+      "id": "maserati-merak",
+      "display": "Maserati Merak",
+      "aliases": ["Merak"],
+      "pop": 5
+    },
+    {
+      "id": "maserati-khamsin",
+      "display": "Maserati Khamsin",
+      "aliases": ["Khamsin"],
+      "pop": 5
+    },
+    {
+      "id": "maserati-indy",
+      "display": "Maserati Indy",
+      "aliases": ["Indy"],
+      "pop": 5
+    },
+    {
+      "id": "maserati-ghibli",
+      "display": "Maserati Ghibli",
+      "aliases": ["Ghibli"],
+      "pop": 5
+    },
+    {
+      "id": "de-tomaso-pantera",
+      "display": "De Tomaso Pantera",
+      "aliases": ["Pantera"],
+      "pop": 4
+    },
+    {
+      "id": "cizeta-v16t",
+      "display": "Cizeta V16T",
+      "aliases": ["Cizeta", "Cizeta-Moroder"],
+      "pop": 5
+    },
+    {
+      "id": "geo-storm",
+      "display": "Geo Storm",
+      "aliases": ["Storm"],
+      "pop": 4
+    },
+    {
+      "id": "isuzu-piazza",
+      "display": "Isuzu Piazza",
+      "aliases": ["Piazza", "Isuzu Impulse"],
+      "pop": 4
+    },
+    {
+      "id": "alfa-romeo-montreal",
+      "display": "Alfa Romeo Montreal",
+      "aliases": ["Montreal"],
+      "pop": 5
+    },
+    {
+      "id": "alpine-gta",
+      "display": "Alpine GTA",
+      "aliases": ["Renault Alpine GTA"],
+      "pop": 5
+    },
+    {
+      "id": "bitter-sc",
+      "display": "Bitter SC",
+      "aliases": ["Bitter"],
+      "pop": 5
+    },
+    {
+      "id": "clan-clover",
+      "display": "Clan Clover",
+      "aliases": ["Clan"],
+      "pop": 5
+    },
+    {
+      "id": "davis-divan",
+      "display": "Davis Divan",
+      "aliases": ["Divan"],
+      "pop": 5
+    },
+    {
+      "id": "de-tomaso-mangusta",
+      "display": "De Tomaso Mangusta",
+      "aliases": ["Mangusta"],
+      "pop": 4
+    },
+    {
+      "id": "de-tomaso-guara",
+      "display": "De Tomaso Guarà",
+      "aliases": ["Guara"],
+      "pop": 5
+    },
+    {
+      "id": "dodge-magnum",
+      "display": "Dodge Magnum",
+      "aliases": ["Magnum"],
+      "pop": 5
+    },
+    {
+      "id": "dodge-st-regis",
+      "display": "Dodge St. Regis",
+      "aliases": ["St Regis"],
+      "pop": 5
+    },
+    {
+      "id": "donkervoort-p24-rs",
+      "display": "Donkervoort P24 RS",
+      "aliases": ["Donkervoort"],
+      "pop": 5
+    },
+    {
+      "id": "ferrari-daytona-sp3",
+      "display": "Ferrari Daytona SP3",
+      "aliases": ["Daytona SP3"],
+      "pop": 4
+    },
+    {
+      "id": "ford-ranchero-gt",
+      "display": "Ford Ranchero GT",
+      "aliases": ["Ranchero", "Ford Ranchero"],
+      "pop": 5
+    },
+    {
+      "id": "ginetta-g33",
+      "display": "Ginetta G33",
+      "aliases": ["G33"],
+      "pop": 5
+    },
+    {
+      "id": "honda-ballade",
+      "display": "Honda Ballade",
+      "aliases": ["Ballade"],
+      "pop": 5
+    },
+    {
+      "id": "isdera-imperator-108i",
+      "display": "Isdera Imperator 108i",
+      "aliases": ["Isdera", "Imperator"],
+      "pop": 5
+    },
+    {
+      "id": "iso-grifo",
+      "display": "Iso Grifo",
+      "aliases": ["Grifo"],
+      "pop": 5
+    },
+    {
+      "id": "iso-lele",
+      "display": "Iso Lele",
+      "aliases": ["Lele"],
+      "pop": 5
+    },
+    {
+      "id": "jaguar-xjr-15",
+      "display": "Jaguar XJR-15",
+      "aliases": ["XJR-15", "Jag XJR-15"],
+      "pop": 5
+    },
+    {
+      "id": "lamborghini-islero",
+      "display": "Lamborghini Islero",
+      "aliases": ["Islero", "Lambo Islero"],
+      "pop": 5
+    },
+    {
+      "id": "lamborghini-jarama",
+      "display": "Lamborghini Jarama",
+      "aliases": ["Jarama", "Lambo Jarama"],
+      "pop": 5
+    },
+    {
+      "id": "lister-storm",
+      "display": "Lister Storm",
+      "aliases": ["Lister"],
+      "pop": 5
+    },
+    {
+      "id": "mazda-626",
+      "display": "Mazda 626",
+      "aliases": ["626"],
+      "pop": 5
+    },
+    {
+      "id": "mercury-cyclone",
+      "display": "Mercury Cyclone",
+      "aliases": ["Cyclone"],
+      "pop": 5
+    },
+    {
+      "id": "mercury-marauder",
+      "display": "Mercury Marauder",
+      "aliases": ["Marauder"],
+      "pop": 5
+    },
+    {
+      "id": "mercury-montego-mx",
+      "display": "Mercury Montego MX",
+      "aliases": ["Montego", "Mercury Montego"],
+      "pop": 5
+    },
+    {
+      "id": "panther-6",
+      "display": "Panther 6",
+      "aliases": ["Panther Six"],
+      "pop": 5
+    },
+    {
+      "id": "pontiac-tojan",
+      "display": "Pontiac Tojan",
+      "aliases": ["Tojan"],
+      "pop": 5
+    },
+    {
+      "id": "spectre-r42",
+      "display": "Spectre R42",
+      "aliases": ["Spectre"],
+      "pop": 5
+    },
+    {
+      "id": "toyota-tercel",
+      "display": "Toyota Tercel",
+      "aliases": ["Tercel"],
+      "pop": 5
+    },
+    {
+      "id": "vector-m12",
+      "display": "Vector M12",
+      "aliases": ["M12"],
+      "pop": 5
+    },
+    {
+      "id": "zimmer-quicksilver",
+      "display": "Zimmer Quicksilver",
+      "aliases": ["Zimmer"],
+      "pop": 5
+    },
+    {
+      "id": "aston-martin-bulldog",
+      "display": "Aston Martin Bulldog",
+      "aliases": ["Bulldog"],
+      "pop": 5
+    },
+    {
+      "id": "amc-amx-3",
+      "display": "AMC AMX/3",
+      "aliases": ["AMX/3", "AMX"],
+      "pop": 5
+    },
+    {
+      "id": "buick-y-job",
+      "display": "Buick Y-Job",
+      "aliases": ["Y-Job"],
+      "pop": 5
     }
   ]
 }

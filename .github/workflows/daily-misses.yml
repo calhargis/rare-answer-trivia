@@ -1,0 +1,51 @@
+name: Daily rejected answers
+
+# 04:00 UTC = evening in the US: early enough to fix lists before the next day's play.
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  misses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    env:
+      KV_REST_API_URL: ${{ secrets.KV_REST_API_URL }}
+      KV_REST_API_READ_ONLY_TOKEN: ${{ secrets.KV_REST_API_READ_ONLY_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Collect the last two days' rejected answers
+        run: |
+          out="$RUNNER_TEMP/misses.md"
+          {
+            echo "Rejected answers of the last 2 days (UTC). Triage with the triage-misses skill, then close this issue."
+            for dir in games/*/; do
+              slug="$(basename "$dir")"
+              case "$slug" in _*) continue ;; esac
+              printf '\n## %s\n\n```\n' "$slug"
+              pnpm -s exec tsx scripts/ops-misses.ts "$slug" --days 2 --limit 100
+              printf '```\n'
+            done
+          } > "$out"
+      - name: Update the open issue, or open one
+        run: |
+          num="$(gh issue list --repo "$GITHUB_REPOSITORY" --label daily-misses --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/misses.md"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Rejected answers to triage" --label daily-misses --body-file "$RUNNER_TEMP/misses.md"
+          fi

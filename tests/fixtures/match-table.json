@@ -73,8 +73,8 @@
     "game": "miata",
     "promptId": "mx-0065",
     "kind": "exact",
-    "input": "Front lip",
-    "expect": "front-lip"
+    "input": "Side markers",
+    "expect": "side-markers"
   },
   {
     "game": "miata",
@@ -108,8 +108,8 @@
     "game": "miata",
     "promptId": "mx-0097",
     "kind": "exact",
-    "input": "Feeler gauge",
-    "expect": "feeler-gauge"
+    "input": "Ball joint press",
+    "expect": "ball-joint-press"
   },
   {
     "game": "miata",
@@ -183,101 +183,101 @@
   },
   {
     "game": "miata",
-    "promptId": "mx-0009",
+    "promptId": "mx-0023",
     "kind": "alias",
-    "input": "zinc green",
-    "expect": "zinc-green-metallic"
+    "input": "artisan red",
+    "expect": "artisan-red-metallic"
   },
   {
     "game": "miata",
-    "promptId": "mx-0038",
+    "promptId": "mx-0045",
     "kind": "alias",
-    "input": "iac",
-    "expect": "idle-air-control-valve"
+    "input": "ebd",
+    "expect": "electronic-brakeforce-distribution"
   },
   {
     "game": "miata",
-    "promptId": "mx-0050",
+    "promptId": "mx-0061",
     "kind": "alias",
-    "input": "fan knob",
-    "expect": "fan-speed-knob"
+    "input": "starter motor",
+    "expect": "starter"
   },
   {
     "game": "miata",
-    "promptId": "mx-0059",
+    "promptId": "mx-0066",
     "kind": "alias",
-    "input": "'04",
-    "expect": "2004"
+    "input": "Work Wheels",
+    "expect": "work"
   },
   {
     "game": "miata",
-    "promptId": "mx-0069",
+    "promptId": "mx-0080",
     "kind": "alias",
-    "input": "NAPA Auto Parts",
-    "expect": "napa"
+    "input": "canard",
+    "expect": "canards"
   },
   {
     "game": "miata",
-    "promptId": "mx-0078",
+    "promptId": "mx-0096",
     "kind": "alias",
-    "input": "visors",
-    "expect": "sun-visors"
+    "input": "heat shields",
+    "expect": "heat-shield"
   },
   {
     "game": "miata",
-    "promptId": "mx-0091",
+    "promptId": "mx-0102",
     "kind": "alias",
-    "input": "tune",
-    "expect": "ecu-tune"
+    "input": "ATF",
+    "expect": "automatic-transmission-fluid"
   },
   {
     "game": "miata",
-    "promptId": "mx-0100",
+    "promptId": "mx-0110",
     "kind": "alias",
-    "input": "electrical contact cleaner",
-    "expect": "contact-cleaner"
+    "input": "locking lug nut key",
+    "expect": "wheel-lock-key"
   },
   {
     "game": "miata",
-    "promptId": "mx-0109",
+    "promptId": "mx-0119",
     "kind": "alias",
-    "input": "market value",
-    "expect": "price"
+    "input": "pits",
+    "expect": "pit-lane"
   },
   {
     "game": "miata",
-    "promptId": "mx-0118",
+    "promptId": "mx-0121",
     "kind": "alias",
-    "input": "Charlotte roval",
-    "expect": "charlotte-motor-speedway"
+    "input": "A-397",
+    "expect": "ronda-road"
   },
   {
     "game": "miata",
-    "promptId": "mx-0127",
+    "promptId": "mx-0134",
     "kind": "alias",
-    "input": "directional",
-    "expect": "directional-tires"
+    "input": "Audi TT",
+    "expect": "audi-tt-roadster"
   },
   {
     "game": "miata",
-    "promptId": "mx-0138",
+    "promptId": "mx-0137",
     "kind": "alias",
-    "input": "Datsun 280Z",
-    "expect": "280z"
+    "input": "SiriusXM",
+    "expect": "satellite-radio"
   },
   {
     "game": "miata",
-    "promptId": "mx-0146",
+    "promptId": "mx-0148",
     "kind": "alias",
-    "input": "hardtop bolts",
-    "expect": "hardtop-mounting-bolts"
+    "input": "Eunos 800",
+    "expect": "millenia"
   },
   {
     "game": "miata",
     "promptId": "mx-0152",
     "kind": "alias",
-    "input": "850i",
-    "expect": "bmw-8-series"
+    "input": "S12",
+    "expect": "nissan-silvia-s12"
   },
   {
     "game": "miata",
@@ -533,23 +533,23 @@
   },
   {
     "game": "miata",
-    "promptId": "mx-0021",
+    "promptId": "mx-0022",
     "kind": "digit",
     "input": "40th Anniversary",
     "expect": null
   },
   {
     "game": "miata",
-    "promptId": "mx-0034",
+    "promptId": "mx-0035",
     "kind": "digit",
-    "input": "NA7CE",
+    "input": "B7-ZE",
     "expect": null
   },
   {
     "game": "miata",
-    "promptId": "mx-0052",
+    "promptId": "mx-0055",
     "kind": "digit",
-    "input": "285/60R14",
+    "input": "60:50 weight distribution",
     "expect": null
   },
   {
@@ -568,30 +568,30 @@
   },
   {
     "game": "miata",
-    "promptId": "mx-0093",
+    "promptId": "mx-0097",
     "kind": "digit",
-    "input": "Mobil 2",
+    "input": "20mm socket",
     "expect": null
   },
   {
     "game": "miata",
-    "promptId": "mx-0127",
+    "promptId": "mx-0126",
     "kind": "digit",
-    "input": "300 treadwear",
+    "input": "34 Hours of Le Mans",
     "expect": null
   },
   {
     "game": "miata",
-    "promptId": "mx-0138",
+    "promptId": "mx-0137",
     "kind": "digit",
-    "input": "340Z",
+    "input": "3.0-liter engine",
     "expect": null
   },
   {
     "game": "miata",
-    "promptId": "mx-0151",
+    "promptId": "mx-0150",
     "kind": "digit",
-    "input": "60:50 weight distribution",
+    "input": "RX-11",
     "expect": null
   },
   {
@@ -605,98 +605,98 @@
     "game": "miata",
     "promptId": "mx-0009",
     "kind": "foreign",
-    "input": "Silver Tongues",
+    "input": "Annah Mac",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0021",
     "kind": "foreign",
-    "input": "Philadelphia",
+    "input": "Since We're Alone",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0033",
     "kind": "foreign",
-    "input": "Familiar",
+    "input": "Back for You",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0041",
     "kind": "foreign",
-    "input": "Our Song",
+    "input": "Does He Know?",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0053",
     "kind": "foreign",
-    "input": "The Greatest",
+    "input": "Madrid",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0065",
     "kind": "foreign",
-    "input": "False Starts",
+    "input": "Boyfriends",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0073",
     "kind": "foreign",
-    "input": "Love You Goodbye",
+    "input": "Put a Little Love on Me",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0085",
     "kind": "foreign",
-    "input": "Diana",
+    "input": "Estonia",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0097",
     "kind": "foreign",
-    "input": "Stole My Heart",
+    "input": "Good Years",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0105",
     "kind": "foreign",
-    "input": "Wells Fargo Center",
+    "input": "Stardust",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0117",
     "kind": "foreign",
-    "input": "Sheffield",
+    "input": "Spectacular",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0129",
     "kind": "foreign",
-    "input": "Stockholm Syndrome",
+    "input": "Sydney",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0137",
     "kind": "foreign",
-    "input": "A Whole New World",
+    "input": "Since We're Alone",
     "expect": null
   },
   {
     "game": "miata",
     "promptId": "mx-0149",
     "kind": "foreign",
-    "input": "Saturdays",
+    "input": "What a Feeling",
     "expect": null
   },
   {
@@ -722,10 +722,10 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0017",
+    "promptId": "od-0018",
     "kind": "exact",
-    "input": "You & I",
-    "expect": "you-and-i"
+    "input": "History",
+    "expect": "history"
   },
   {
     "game": "one-direction",
@@ -743,10 +743,10 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0034",
+    "promptId": "od-0035",
     "kind": "exact",
-    "input": "Only Angel",
-    "expect": "only-angel"
+    "input": "To Be So Lonely",
+    "expect": "to-be-so-lonely"
   },
   {
     "game": "one-direction",
@@ -757,17 +757,17 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0045",
+    "promptId": "od-0046",
     "kind": "exact",
-    "input": "Always You",
-    "expect": "always-you"
+    "input": "Silver Tongues",
+    "expect": "silver-tongues"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0051",
+    "promptId": "od-0052",
     "kind": "exact",
-    "input": "You Wish You Knew",
-    "expect": "you-wish-you-knew"
+    "input": "Trampoline",
+    "expect": "trampoline"
   },
   {
     "game": "one-direction",
@@ -778,101 +778,101 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0062",
+    "promptId": "od-0063",
     "kind": "exact",
-    "input": "Edmonton",
-    "expect": "edmonton"
+    "input": "Nashville",
+    "expect": "nashville"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0068",
+    "promptId": "od-0069",
     "kind": "exact",
-    "input": "Verizon Center",
-    "expect": "verizon-center"
+    "input": "Scotland",
+    "expect": "scotland"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0073",
+    "promptId": "od-0074",
     "kind": "exact",
-    "input": "Aiden Grimshaw",
-    "expect": "aiden-grimshaw"
+    "input": "The Beatles",
+    "expect": "the-beatles"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0079",
+    "promptId": "od-0080",
     "kind": "exact",
-    "input": "Sweden",
-    "expect": "sweden"
+    "input": "Norway",
+    "expect": "norway"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0085",
+    "promptId": "od-0086",
     "kind": "exact",
-    "input": "Lindy Robbins",
-    "expect": "lindy-robbins"
+    "input": "Fireproof",
+    "expect": "fireproof"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0090",
+    "promptId": "od-0091",
     "kind": "exact",
-    "input": "Over Again",
-    "expect": "over-again"
+    "input": "Steal My Girl",
+    "expect": "steal-my-girl"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0096",
+    "promptId": "od-0097",
     "kind": "exact",
-    "input": "Don't Forget Where You Belong",
-    "expect": "dont-forget-where-you-belong"
+    "input": "Irresistible",
+    "expect": "irresistible"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0101",
+    "promptId": "od-0103",
     "kind": "exact",
-    "input": "Four",
-    "expect": "four"
+    "input": "Drag Me Down",
+    "expect": "drag-me-down"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0107",
+    "promptId": "od-0108",
     "kind": "exact",
-    "input": "Columbia Records",
-    "expect": "columbia-records"
+    "input": "Johnny Ruffo",
+    "expect": "johnny-ruffo"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0113",
+    "promptId": "od-0114",
+    "kind": "exact",
+    "input": "Fire Away",
+    "expect": "fire-away"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0120",
     "kind": "exact",
     "input": "Sideways",
     "expect": "sideways"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0118",
+    "promptId": "od-0125",
     "kind": "exact",
-    "input": "Midnight",
-    "expect": "midnight"
+    "input": "Still Got Time",
+    "expect": "still-got-time"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0124",
+    "promptId": "od-0131",
     "kind": "exact",
-    "input": "Still",
-    "expect": "still"
+    "input": "Made in the A.M.",
+    "expect": "made-in-the-a-m"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0129",
+    "promptId": "od-0137",
     "kind": "exact",
-    "input": "Treat People with Kindness",
-    "expect": "treat-people-with-kindness"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0135",
-    "kind": "exact",
-    "input": "Cincinnati",
-    "expect": "cincinnati"
+    "input": "Latvia",
+    "expect": "latvia"
   },
   {
     "game": "one-direction",
@@ -883,101 +883,101 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0019",
+    "promptId": "od-0031",
     "kind": "alias",
-    "input": "One Way or Another",
-    "expect": "one-way-or-another-teenage-kicks"
+    "input": "LTWT",
+    "expect": "louis-tomlinson-world-tour"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0039",
+    "promptId": "od-0060",
     "kind": "alias",
-    "input": "SOTT",
-    "expect": "sign-of-the-times"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0059",
-    "kind": "alias",
-    "input": "Salt Lake City",
-    "expect": "west-valley-city"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0063",
-    "kind": "alias",
-    "input": "New Jersey",
-    "expect": "east-rutherford"
+    "input": "Wien",
+    "expect": "vienna"
   },
   {
     "game": "one-direction",
     "promptId": "od-0067",
     "kind": "alias",
-    "input": "Subiaco Oval",
-    "expect": "domain-stadium"
+    "input": "Wankdorf",
+    "expect": "stade-de-suisse"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0070",
+    "promptId": "od-0075",
     "kind": "alias",
-    "input": "5SOS",
-    "expect": "5-seconds-of-summer"
+    "input": "GMA",
+    "expect": "good-morning-america"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0078",
+    "promptId": "od-0084",
+    "kind": "alias",
+    "input": "Lima Peru",
+    "expect": "lima"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0094",
+    "kind": "alias",
+    "input": "SOML",
+    "expect": "story-of-my-life"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0111",
+    "kind": "alias",
+    "input": "Band Aid 30",
+    "expect": "do-they-know-its-christmas"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0113",
+    "kind": "alias",
+    "input": "First Kiss",
+    "expect": "last-first-kiss"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0114",
+    "kind": "alias",
+    "input": "Borders",
+    "expect": "borderz"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0129",
     "kind": "alias",
     "input": "LWWY",
     "expect": "live-while-we-re-young"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0085",
-    "kind": "alias",
-    "input": "Lukasz Gottwald",
-    "expect": "dr-luke"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0101",
-    "kind": "alias",
-    "input": "TMH",
-    "expect": "take-me-home"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0107",
-    "kind": "alias",
-    "input": "Syco",
-    "expect": "syco-music"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0114",
-    "kind": "alias",
-    "input": "For You",
-    "expect": "for-you-fifty-shades-freed"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0125",
-    "kind": "alias",
-    "input": "ESNY",
-    "expect": "ever-since-new-york"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0133",
-    "kind": "alias",
-    "input": "New York",
-    "expect": "new-york-city"
-  },
-  {
-    "game": "one-direction",
     "promptId": "od-0135",
     "kind": "alias",
-    "input": "München",
-    "expect": "munich"
+    "input": "LA",
+    "expect": "los-angeles"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0141",
+    "kind": "alias",
+    "input": "crying",
+    "expect": "tears"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0141",
+    "kind": "alias",
+    "input": "roadies",
+    "expect": "crew"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0142",
+    "kind": "alias",
+    "input": "style",
+    "expect": "stylish"
   },
   {
     "game": "one-direction",
@@ -1016,10 +1016,10 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0047",
+    "promptId": "od-0048",
     "kind": "decorated",
-    "input": "  THE JUST HOLD ON!! ",
-    "expect": "just-hold-on"
+    "input": "  THE STACK IT UP!! ",
+    "expect": "stack-it-up"
   },
   {
     "game": "one-direction",
@@ -1030,59 +1030,59 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0066",
+    "promptId": "od-0067",
     "kind": "decorated",
-    "input": "  THE CALIFORNIA!! ",
-    "expect": "california"
+    "input": "  THE WEMBLEY STADIUM!! ",
+    "expect": "wembley-stadium"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0075",
+    "promptId": "od-0076",
     "kind": "decorated",
-    "input": "  THE X FACTOR!! ",
-    "expect": "the-x-factor"
+    "input": "  THE THIS IS US!! ",
+    "expect": "this-is-us"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0085",
+    "promptId": "od-0086",
     "kind": "decorated",
-    "input": "  THE ALAINA BEATON!! ",
-    "expect": "alaina-beaton"
+    "input": "  THE C'MON, C'MON!! ",
+    "expect": "cmon-cmon"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0094",
+    "promptId": "od-0095",
     "kind": "decorated",
     "input": "  THE TAKEN!! ",
     "expect": "taken"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0103",
+    "promptId": "od-0105",
     "kind": "decorated",
     "input": "  THE WHAT MAKES YOU BEAUTIFUL!! ",
     "expect": "what-makes-you-beautiful"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0113",
+    "promptId": "od-0114",
     "kind": "decorated",
-    "input": "  THE ADORE YOU!! ",
-    "expect": "adore-you"
+    "input": "  THE PILLOWTALK!! ",
+    "expect": "pillowtalk"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0122",
+    "promptId": "od-0124",
     "kind": "decorated",
-    "input": "  THE I DON'T WANNA LIVE FOREVER!! ",
-    "expect": "i-dont-wanna-live-forever"
+    "input": "  THE SIGN OF THE TIMES!! ",
+    "expect": "sign-of-the-times"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0131",
+    "promptId": "od-0133",
     "kind": "decorated",
-    "input": "  THE FINE LINE!! ",
-    "expect": "fine-line"
+    "input": "  THE AMSTERDAM!! ",
+    "expect": "amsterdam"
   },
   {
     "game": "one-direction",
@@ -1093,133 +1093,133 @@
   },
   {
     "game": "one-direction",
-    "promptId": "od-0007",
+    "promptId": "od-0008",
     "kind": "typo",
-    "input": "Steal y Girl",
-    "expect": "steal-my-girl"
+    "input": "Hey ngel",
+    "expect": "hey-angel"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0014",
-    "kind": "typo",
-    "input": "LittleThings",
-    "expect": "little-things"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0021",
-    "kind": "typo",
-    "input": "Steal y Girl",
-    "expect": "steal-my-girl"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0028",
-    "kind": "typo",
-    "input": "LittleThings",
-    "expect": "little-things"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0035",
-    "kind": "typo",
-    "input": "Watermeln Sugar",
-    "expect": "watermelon-sugar"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0042",
-    "kind": "typo",
-    "input": "If You eave Me",
-    "expect": "if-you-leave-me"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0049",
-    "kind": "typo",
-    "input": "Strip Tat Down",
-    "expect": "strip-that-down"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0056",
-    "kind": "typo",
-    "input": "Strip Tat Down",
-    "expect": "strip-that-down"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0063",
-    "kind": "typo",
-    "input": "Manchster",
-    "expect": "manchester"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0070",
-    "kind": "typo",
-    "input": "OllyMurs",
-    "expect": "olly-murs"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0077",
-    "kind": "typo",
-    "input": "Dare to Dream: Lif as One Direction",
-    "expect": "dare-to-dream-life-as-one-direction"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0084",
-    "kind": "typo",
-    "input": "Manchster",
-    "expect": "manchester"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0091",
-    "kind": "typo",
-    "input": "EverythingAbout You",
-    "expect": "everything-about-you"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0098",
-    "kind": "typo",
-    "input": "Story ofMy Life",
-    "expect": "story-of-my-life"
-  },
-  {
-    "game": "one-direction",
-    "promptId": "od-0105",
+    "promptId": "od-0015",
     "kind": "typo",
     "input": "What Makes Yu Beautiful",
     "expect": "what-makes-you-beautiful"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0113",
+    "promptId": "od-0022",
     "kind": "typo",
-    "input": "As I Was",
-    "expect": "as-it-was"
+    "input": "Fireroof",
+    "expect": "fireproof"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0120",
+    "promptId": "od-0029",
+    "kind": "typo",
+    "input": "Sign of he Times",
+    "expect": "sign-of-the-times"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0036",
+    "kind": "typo",
+    "input": "Music for a Suhi Restaurant",
+    "expect": "music-for-a-sushi-restaurant"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0043",
+    "kind": "typo",
+    "input": "Tastes o Good",
+    "expect": "tastes-so-good"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0050",
+    "kind": "typo",
+    "input": "Mind of Mie (Intro)",
+    "expect": "mind-of-mine-intro"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0057",
+    "kind": "typo",
+    "input": "Up All Nght Tour",
+    "expect": "up-all-night-tour"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0064",
+    "kind": "typo",
+    "input": "Westclif-on-Sea",
+    "expect": "westcliff-on-sea"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0071",
+    "kind": "typo",
+    "input": "Viva l Vida",
+    "expect": "viva-la-vida"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0078",
+    "kind": "typo",
+    "input": "What Makes Yu Beautiful",
+    "expect": "what-makes-you-beautiful"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0085",
+    "kind": "typo",
+    "input": "AlainaBeaton",
+    "expect": "alaina-beaton"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0092",
+    "kind": "typo",
+    "input": "Irresitible",
+    "expect": "irresistible"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0099",
+    "kind": "typo",
+    "input": "What Makes Yu Beautiful",
+    "expect": "what-makes-you-beautiful"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0106",
+    "kind": "typo",
+    "input": "UnitedStates",
+    "expect": "united-states"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0114",
     "kind": "typo",
     "input": "Pillotalk",
     "expect": "pillowtalk"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0127",
+    "promptId": "od-0121",
     "kind": "typo",
-    "input": "Ador You",
-    "expect": "adore-you"
+    "input": "What Makes Yu Beautiful",
+    "expect": "what-makes-you-beautiful"
   },
   {
     "game": "one-direction",
-    "promptId": "od-0134",
+    "promptId": "od-0128",
+    "kind": "typo",
+    "input": "Back o You",
+    "expect": "back-to-you"
+  },
+  {
+    "game": "one-direction",
+    "promptId": "od-0135",
     "kind": "typo",
     "input": "Amstrdam",
     "expect": "amsterdam"
@@ -1305,98 +1305,98 @@
     "game": "one-direction",
     "promptId": "od-0008",
     "kind": "foreign",
-    "input": "Fairthorpe Electron",
+    "input": "Timing belt tensioner",
     "expect": null
   },
   {
     "game": "one-direction",
     "promptId": "od-0018",
     "kind": "foreign",
-    "input": "Transfăgărășan",
+    "input": "Mazda RX-7",
     "expect": null
   },
   {
     "game": "one-direction",
     "promptId": "od-0029",
     "kind": "foreign",
-    "input": "Thermostat",
+    "input": "Bearing puller",
     "expect": null
   },
   {
     "game": "one-direction",
     "promptId": "od-0036",
     "kind": "foreign",
-    "input": "Bosal",
+    "input": "Bobblehead",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0046",
+    "promptId": "od-0047",
     "kind": "foreign",
-    "input": "Fuel rail",
+    "input": "Subframe brace",
     "expect": null
   },
   {
     "game": "one-direction",
     "promptId": "od-0057",
     "kind": "foreign",
-    "input": "British Racing Green",
+    "input": "Weekend car",
     "expect": null
   },
   {
     "game": "one-direction",
     "promptId": "od-0064",
     "kind": "foreign",
-    "input": "Gran Turismo 5 Prologue",
+    "input": "Mariner Blue",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0074",
+    "promptId": "od-0075",
     "kind": "foreign",
-    "input": "Pontiac Solstice",
+    "input": "Col d'Izoard",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0085",
+    "promptId": "od-0086",
     "kind": "foreign",
-    "input": "Charles Leclerc",
+    "input": "Magnuson",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0092",
+    "promptId": "od-0093",
     "kind": "foreign",
-    "input": "Propane torch",
+    "input": "Duct tape",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0102",
+    "promptId": "od-0103",
     "kind": "foreign",
-    "input": "Bushings",
+    "input": "Power windows",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0113",
+    "promptId": "od-0114",
     "kind": "foreign",
-    "input": "Front bumper",
+    "input": "Bugatti EB110",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0120",
+    "promptId": "od-0121",
     "kind": "foreign",
-    "input": "Yamamoto Signature",
+    "input": "Fits in a small garage",
     "expect": null
   },
   {
     "game": "one-direction",
-    "promptId": "od-0130",
+    "promptId": "od-0132",
     "kind": "foreign",
-    "input": "Mountain pass",
+    "input": "Ken Block",
     "expect": null
   }
 ]

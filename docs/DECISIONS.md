@@ -230,3 +230,32 @@ schedule; every later date stayed as it was. Puzzle #1 is 2026-12-21.
   view on a 390 × 664 phone.
 - The per-game favicon (`src/lib/icon.ts`) now draws the letter from a built-in
   5 × 7 pixel font, so it needs no font on the visitor's machine.
+
+## 2026-12-22 — Forgiving matching (owner, after the first play-test)
+
+The owner wants close answers accepted, so the plan's "strict about meaning" is
+relaxed in three steps, all in `src/lib/match.ts` and `src/lib/words.ts`:
+
+- Spacing and hyphens never matter: "a pillar" = "A-pillar" = "apillar". (The
+  dropped leading article used to turn "A pillar" into "pillar".)
+- Singular and plural are the same.
+- `"loose": true` prompts (things, reasons, words; never names or titles) also
+  match on core words when one answer clearly fits best and the shared words are
+  at least half of the longer side: "pop up headlight cover" finds "Pop-up
+  headlights"; "radio cover panel" does not find "Radio".
+
+Digits must still match exactly, and rejects still compete.
+
+## 2026-12-22 — Open questions only
+
+`openPrompts: { minAnswers, from }` in `game.json` bars closed lists (smallSet)
+and thin lists from the schedule from that date on; validator and scheduler both
+enforce it. Older prompts stay in the repo because past days used them. A prompt
+is "easy" when its mean pop is under 2.5 or it has 15 or more pop 1-2 answers:
+a mean alone punishes long lists. Reuse is 14 days until the pools grow.
+
+## 2026-12-22 — Rehearsals and daily triage
+
+Before a prompt is scheduled, simulated players who have not seen its list type
+answers; `pnpm content:rehearse` scores them, and rejected answers are reviewed.
+`daily-misses.yml` collects real rejected answers into one issue every evening.

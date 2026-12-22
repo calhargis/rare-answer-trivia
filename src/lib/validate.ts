@@ -5,7 +5,7 @@
 import type { LoadedGame } from "./content";
 import { addDays, dateRange, daysBetween } from "./dates";
 import { normalize } from "./normalize";
-import type { Prompt } from "./schema";
+import type { GameConfig, Prompt } from "./schema";
 
 export const MIN_ANSWERS = 30;
 export const RUNWAY_DAYS = 14;
@@ -20,6 +20,29 @@ export function meanPop(p: Prompt): number {
 }
 
 export const EASY_MEAN_POP = 2.5;
+export const EASY_COMMON_ANSWERS = 15;
+
+/** Easy = a low mean pop, or plenty of common (pop 1-2) answers in a long list. */
+export function isEasy(p: Prompt): boolean {
+  return (
+    meanPop(p) < EASY_MEAN_POP ||
+    p.answers.filter((a) => a.pop <= 2).length >= EASY_COMMON_ANSWERS
+  );
+}
+
+/** Why a prompt may not be scheduled on a date under the game's openPrompts rule, or null. */
+export function openPromptProblem(
+  config: Pick<GameConfig, "openPrompts">,
+  p: Prompt,
+  date: string,
+): string | null {
+  const rule = config.openPrompts;
+  if (!rule || date < rule.from) return null;
+  if (p.smallSet) return "is a closed list (smallSet)";
+  if (p.answers.length < rule.minAnswers)
+    return `has ${p.answers.length} answers; scheduled prompts need ${rule.minAnswers}`;
+  return null;
+}
 
 export function validatePrompt(game: string, p: Prompt): ValidationReport {
   const errors: Finding[] = [];
@@ -73,6 +96,13 @@ export function validatePrompt(game: string, p: Prompt): ValidationReport {
         message: `answer ${a.id} is marked verify`,
       });
   }
+
+  if (p.loose && p.strictSpelling)
+    errors.push({
+      game,
+      where,
+      message: "loose and strictSpelling can't both be set",
+    });
 
   for (const r of p.rejects ?? []) {
     const owner = seen.get(normalize(r));
@@ -136,6 +166,9 @@ export function validateGame(
         errors.push({ game: slug, where, message: `unknown prompt ${id}` });
         continue;
       }
+      const problem = openPromptProblem(game.config, p, date);
+      if (problem)
+        errors.push({ game: slug, where, message: `${id} ${problem}` });
       if (p.draft)
         errors.push({ game: slug, where, message: `${id} is a draft` });
       if (p.answers.some((a) => a.verify)) {

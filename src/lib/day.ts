@@ -38,6 +38,7 @@ export function dayPrompts(game: LoadedGame, ids: string[]): DayPrompt[] {
     const out: DayPrompt = { id: p.id, text: p.text, answers: p.answers };
     if (p.smallSet) out.smallSet = true;
     if (p.strictSpelling) out.strictSpelling = true;
+    if (p.loose) out.loose = true;
     if (p.rejects?.length) out.rejects = p.rejects;
     return out;
   });

@@ -120,7 +120,7 @@ describe("matchAnswer: typos", () => {
 
   it("uses the shorter string's length for the edit allowance", () => {
     const p: MatchablePrompt = { answers: [{ id: "redd", display: "Redd" }] };
-    expect(hit(p, "Redds")).toBeNull(); // 4-char answer allows 0 edits
+    expect(hit(p, "Reddz")).toBeNull(); // 4-char answer allows 0 edits
   });
 });
 
@@ -129,7 +129,7 @@ describe("matchAnswer: digit rule", () => {
     expect(hit(codes, "NA6")).toBe("na6");
     expect(hit(codes, "NA8")).toBe("na8");
     expect(hit(codes, "NA7")).toBeNull();
-    expect(hit(codes, "1.6L B6")).toBeNull(); // "16l" is not the token "16"
+    expect(hit(codes, "1.6L B6")).toBe("b6"); // spacing never matters
     expect(hit(codes, "1.6 L B6")).toBe("b6");
     expect(hit(codes, "1.8 L B6")).toBeNull();
     expect(hit(codes, "1.8 L BQ")).toBe("bp"); // letters may have a typo (7 chars allow 1 edit); digits may not

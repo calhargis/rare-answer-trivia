@@ -2,7 +2,9 @@ import { execFileSync } from "node:child_process";
 import { cpSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
+
+vi.setConfig({ testTimeout: 30_000 }); // each case starts several CLI processes
 
 let root: string;
 const tsx = (script: string, ...args: string[]) => {
@@ -10,8 +12,8 @@ const tsx = (script: string, ...args: string[]) => {
     return {
       code: 0,
       out: execFileSync(
-        "pnpm",
-        ["-s", "exec", "tsx", `scripts/${script}.ts`, ...args, "--root", root],
+        "node_modules/.bin/tsx",
+        [`scripts/${script}.ts`, ...args, "--root", root],
         { encoding: "utf8" },
       ),
     };
