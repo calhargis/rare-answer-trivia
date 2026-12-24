@@ -261,3 +261,12 @@ again; questions only experts could answer were retired after the rehearsals.
 Before a prompt is scheduled, simulated players who have not seen its list type
 answers; `pnpm content:rehearse` scores them, and rejected answers are reviewed.
 `daily-misses.yml` collects real rejected answers into one issue every evening.
+
+## 2026-12-23 — Evening triage runs by itself (owner)
+
+A cloud scheduled task reads the open `daily-misses` issue every evening and opens
+a pull request from a `claude/triage-*` branch. It never merges.
+`triage-land.yml` merges and deploys that branch only when CI passed and
+`scripts/check-triage.ts` (main's copy) finds nothing but added answers, aliases
+and rejects. Anything else waits for the owner. The repo and the players' input
+are public, so the limit is in code, not in the agent's instructions.

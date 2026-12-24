@@ -1,13 +1,18 @@
 name: Daily rejected answers
 
-# 04:00 UTC = evening in the US: early enough to fix lists before the next day's play.
+# Hourly through the US evening, off the full hour: GitHub starts scheduled jobs
+# late, sometimes by hours, and the triage task needs fresh data by 05:45 UTC.
 on:
   schedule:
-    - cron: "0 4 * * *"
+    - cron: "17 0-5 * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: daily-misses
+  cancel-in-progress: false
 
 jobs:
   misses:
