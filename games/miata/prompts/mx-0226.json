@@ -43,7 +43,14 @@
     {
       "id": "deer",
       "display": "Deer",
-      "aliases": ["deers", "doe", "buck", "deer crossing the road"],
+      "aliases": [
+        "deers",
+        "doe",
+        "buck",
+        "deer crossing the road",
+        "deer on the road",
+        "deer in the road"
+      ],
       "pop": 1
     },
     {
@@ -64,7 +71,15 @@
     {
       "id": "cows",
       "display": "Cows",
-      "aliases": ["cow", "cattle", "bulls", "bull", "herd of cows"],
+      "aliases": [
+        "cow",
+        "cattle",
+        "bulls",
+        "bull",
+        "herd of cows",
+        "cows in a field",
+        "cows in a feild"
+      ],
       "pop": 1
     },
     {
