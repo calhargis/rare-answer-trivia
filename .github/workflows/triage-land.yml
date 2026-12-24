@@ -1,0 +1,63 @@
+name: Land triage
+
+# Merges the evening triage branch, and only that: same repository, CI green,
+# and nothing but added answers. This file and the check run from main, so the
+# branch can't loosen its own rules.
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: ["claude/triage-*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: triage-land
+  cancel-in-progress: false
+
+jobs:
+  land:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: write
+      contents: write
+      issues: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+      HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Find the pull request for exactly this commit
+        run: |
+          num="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --base main --head "$HEAD_BRANCH" --json number,headRefOid --jq "map(select(.headRefOid == \"$HEAD_SHA\")) | .[0].number // empty")"
+          [ -n "$num" ] || { echo "no open pull request at $HEAD_SHA"; exit 1; }
+          echo "PR=$num" >> "$GITHUB_ENV"
+      - name: Allow additions only
+        run: |
+          git fetch --quiet origin "$HEAD_SHA"
+          pnpm -s exec tsx scripts/check-triage.ts "$(git merge-base origin/main "$HEAD_SHA")" "$HEAD_SHA"
+      - name: Merge and deploy
+        run: |
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --merge --match-head-commit "$HEAD_SHA"
+          # A merge made with GITHUB_TOKEN does not start deploy.yml, so start it.
+          gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
+      - name: Say so when it was not merged
+        if: failure() && env.PR != ''
+        run: gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Not merged automatically; the owner needs to look. See the Land triage run for the reason."
