@@ -58,6 +58,13 @@ jobs:
           gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --merge --match-head-commit "$HEAD_SHA"
           # A merge made with GITHUB_TOKEN does not start deploy.yml, so start it.
           gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
+      - name: Close the triaged issue
+        # GitHub does not act on "Closes #n" when a workflow token merges.
+        run: |
+          gh issue list --repo "$GITHUB_REPOSITORY" --label daily-misses --state open --json number --jq '.[].number' |
+            while read -r n; do
+              gh issue close "$n" --repo "$GITHUB_REPOSITORY" --comment "Triaged in #$PR."
+            done
       - name: Say so when it was not merged
         if: failure() && env.PR != ''
         run: gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "Not merged automatically; the owner needs to look. See the Land triage run for the reason."
